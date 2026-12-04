@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source_manifest": "corpus-manifest-20261204.json",
+  "aliases": [
+    {
+      "canonical_artifact_id": "windows-v1_7-20261029",
+      "equivalence": "exact-SHA-256-and-size",
+      "artifact_id": "windows-v1_7-root-copy",
+      "source": "Nextcloud authenticated checkout download",
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky_ESC_Tool_V1.7_20261029(1).exe",
+      "source_etag": "66f0af05114f54c670d478acd6b8f17a",
+      "local_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_7-root-copy/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "size_bytes": 50611200,
+      "sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38",
+      "acquired_at": "2026-12-04T17:27:30.159638+00:00",
+      "original_modified": false,
+      "sample_executed": false,
+      "transfer_sha256_verified": true
+    }
+  ],
+  "distinct_distributions": 15,
+  "source_file_occurrences": 16
+}

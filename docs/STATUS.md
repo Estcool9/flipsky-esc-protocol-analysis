@@ -1,5 +1,7 @@
 # Project status
 
+> **4 December 2026 update:** the verified acquisition now includes all 15 Windows/Android/macOS distributions in the ESC Tool subtree. See [the current source inventory](NEXTCLOUD_SOFTWARE_INVENTORY.md), [corpus manifest](../analysis-data/corpus-manifest-20261204.json) and [triage method](CORPUS_STATIC_TRIAGE.md). The dated observations and estimates below are historical and do not measure complete multi-version decompilation.
+
 **Reference date:** 2026-11-25  
 **Overall project progress: 72.6% unrounded (73% rounded)** toward a reusable open-source Flipsky client with explicitly separated FTESC and VESC/FSESC protocol adapters.
 

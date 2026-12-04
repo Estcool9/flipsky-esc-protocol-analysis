@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "payload": "corpus-inventory-20261204.json.gz.b64",
+  "uncompressed_sha256": "a95d06b7049ffb95b65036b823b259e5a5d1ac5a647c0c2862564d564aab6c77",
+  "uncompressed_size_bytes": 582435,
+  "source_manifest_sha256": "c5ab86ada19c6ece865662b1a14397a9a64f8810b5b02849424367ac2fd190b9",
+  "tool_sha256": "c863aaedbc5acfefc5046faaa8680fa128bd9e2b524338dd0a4b586d1374aa81",
+  "remote_report": "/data/analysis/reports/corpus-inventory-v2-20261204.json",
+  "exit_code": 0,
+  "summary": {
+    "artifact_count": 15,
+    "kinds": {
+      "apk_zip": 3,
+      "dmg_udif": 3,
+      "pe": 9
+    },
+    "with_issues": 0
+  },
+  "sample_execution": false
+}
