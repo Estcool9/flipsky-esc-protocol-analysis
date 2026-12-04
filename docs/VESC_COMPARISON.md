@@ -1,7 +1,7 @@
 # FTESC V1.7 vs VESC Tool — source-pinned protocol and architecture comparison
 
-**Initial research:** 2026-11-22  
-**Source recheck and evidence reconciliation:** 2026-12-04  
+**Initial research:** 2026-11-22
+**Source recheck and evidence reconciliation:** 2026-12-04
 **FTESC binary:** `Flipsky_ESC_Tool_V1.7_20261029.exe`, SHA-256 `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`
 
 ## Executive conclusion
@@ -314,4 +314,3 @@ The new `scripts/vesc_uart.py` and `scripts/vesc_can.py` modules are independent
 Use the matrix to choose adapters and label capability support; it is not permission to transmit commands or evidence that every released Flipsky version behaves identically. Capture and replay code should retain the protocol family alongside the command byte. Checks at the 255/256 boundary must distinguish canonical transmitter output from the broader parser acceptance, and the 10,000-byte application defaults from the representable wire length.
 
 This update re-read the pinned VESC source files and reconciled the existing hash/address-backed FTESC reports. It does not claim a new hardware capture or a complete decompilation.
-

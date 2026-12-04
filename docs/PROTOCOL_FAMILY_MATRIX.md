@@ -42,4 +42,3 @@ A null value with UNKNOWN confidence is unresolved evidence. Do not silently con
 - Shared desktop UI, actual serial/BLE device transport, firmware upload UI and live-device integration: not implemented.
 
 See [FLIPSKY_VESC_PROTOCOL_V1.0.md](FLIPSKY_VESC_PROTOCOL_V1.0.md), [VESC_COMPARISON.md](VESC_COMPARISON.md) and [STATUS.md](STATUS.md).
-
