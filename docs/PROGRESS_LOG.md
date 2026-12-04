@@ -1,5 +1,17 @@
 # Progress log
 
+## 2026-12-04 — Verified acquisition and static triage of every supplied ESC Tool release
+
+- Acquired all 15 distributions in the Flipsky ESC Tool subtree (nine Windows, three Android, three macOS; 679,786,643 bytes) through authenticated downloads, exact-size checks and SHA-256 receipts. All transferred copies were independently hashed on REA.
+- Acquired the additional root-level V1.7 occurrence and proved its size/full SHA-256 identical to the V1.7 subtree artifact. There are 16 verified source occurrences and 15 distinct distribution files; no filename/size-only deduplication.
+- Added `triage_corpus.py` and 11 targeted tests for bounded PE/APK/UDIF inspection and selective APK extraction. Real intake exposed a virtual-address mapping bug: `.enigma1` raw data was incorrectly treated as entirely mapped. The corrected reader separates declared virtual extents from stored raw bytes and still rejects real virtual overlap.
+- Corrected full-corpus run: exit 0, 15 matching hashes/sizes, zero inventory issues. Every Windows image exposes 200 normal imports under the static mapping. Three APK inventories identify eight application libraries across their ABIs; those libraries/resources were extracted without executing them.
+- Published the acquisition manifest, duplicate receipt, complete compressed inventory and its SHA-256/tool/source-manifest provenance. Earlier “not staged” observations are explicitly marked historical.
+- Combined offline validation: 204 tests pass locally, no skipped tests; Python compilation and diff checks pass. The earlier capture/VESC PR #1 was merged after its Python 3.11 CI gate succeeded.
+
+Native export queues, Java reconstruction and cross-version XML/macOS findings continue in separate measured reports. Intake completion does not close semantic reconstruction, packed-container contents or hardware validation.
+
+
 ## 2026-12-04 — Autonomous multi-version continuation: integration and VESC review
 
 Three actual collaborative agents split native decompilation, VESC comparison and code review. Their outputs are reviewed and integrated centrally; the older OpenTerminal working tree with an uncommitted checkpoint edit remains untouched.

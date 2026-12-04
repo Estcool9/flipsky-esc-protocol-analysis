@@ -37,3 +37,6 @@ analysis-data/profile-order.json
 
 # Extracted source XML is reconstructed from the compressed payloads
 embedded-xml/original/*.xml
+
+# Restored full corpus metadata (canonical compressed payload is tracked)
+analysis-data/corpus-inventory-20261204.json
