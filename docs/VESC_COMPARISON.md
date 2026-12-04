@@ -1,6 +1,7 @@
 # FTESC V1.7 vs VESC Tool — source-pinned protocol and architecture comparison
 
-**Research date:** 2026-11-22  
+**Initial research:** 2026-11-22
+**Source recheck and evidence reconciliation:** 2026-12-04
 **FTESC binary:** `Flipsky_ESC_Tool_V1.7_20261029.exe`, SHA-256 `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`
 
 ## Executive conclusion
@@ -25,6 +26,7 @@ The comparison uses source code rather than relying only on screenshots or produ
   - [`commands.cpp`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/commands.cpp) — command builders, response dispatch and CAN forwarding
   - [`datatypes.h`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/datatypes.h) — UART and CAN command IDs
   - [`bleuart.cpp`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/bleuart.cpp) — BLE UART service and characteristics
+  - [`configparams.cpp`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/configparams.cpp) — XML serialization order, typed values and configuration signature
   - [`README.md`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/README.md) — project and licence statement
 
 ### VESC firmware
@@ -48,7 +50,7 @@ The file hashes and commit identities are also recorded in [`analysis-data/vesc-
 | Implementation | Native PE32 x86 application | Public C++/Qt source |
 | UI technology observed | Qt 5 / QML, QtQuick, QtCharts | Qt/C++ application with application/pages/widgets and resource collections |
 | Transport abstractions | Flipsky `FtescLowLevelFace`, `uartcomm`, `bleuart` | `Packet`, `Commands`, `BleUart` |
-| Configuration model | 19 recovered ValueSetup XML variants, ordered by `ValueSeque`, marker-prefixed blocks | VESC configuration structures and typed command serialization such as MC configuration and setup-values queries |
+| Configuration model | 19 recovered ValueSetup XML variants, ordered by `ValueSeque`, marker-prefixed blocks | XML-backed `ConfigParams`, explicit `SerOrder`, typed serialization and a computed 32-bit signature; motor/app configuration commands |
 | Protocol family | FTESC-specific UART and CAN | VESC COMM and VESC CAN |
 | Source availability | The analyzed Flipsky V1.7 program is a shipped binary; its source was not available in the supplied project | Official public source repository; GPL-3.0 |
 
@@ -81,6 +83,8 @@ Long:       04 | LEN24_BE   | PAYLOAD | CRC16_BE | 03
 - CRC covers the payload (including the VESC command byte).
 - The VESC CRC lookup table is the non-reflected `0x1021` family and the accumulator starts at zero; the wire order is high byte then low byte.
 - VESC's parser validates the `0x03` stop byte and CRC before returning the payload.
+- At this pinned commit, `Packet::Packet()` initializes `mMaxPacketLen` to **10,000 INFO bytes**, and both send and receive paths enforce it. The 24-bit wire form exists in the implementation, but cannot pass that default bound. A generic capture codec that accepts larger frames does not reproduce this application limit.
+- Sender boundaries and parser boundaries differ by one: the sender selects medium form from 256 bytes and long form from 65,536 bytes; `try_decode_packet()` accepts medium lengths from 255 and long lengths from 65,535 before applying the 10,000-byte bound. FTESC V1.7 similarly accepts a BB frame of length 255 while its sender uses AA at that length. Preserve these distinctions when testing encoders versus parsers.
 
 **Interoperability consequence:** even though both systems use a length, payload, CRC and terminator, the start/stop markers, extended-length forms and CRC initialisation/polynomial differ. A VESC packet encoder cannot emit a valid FTESC frame by changing only the command ID.
 
@@ -105,6 +109,17 @@ Examples of dangerous collisions:
 - FTESC `0x04` is a current-control command; VESC `0x04` requests telemetry.
 - FTESC `0x00` requests realtime telemetry; VESC `0x00` requests firmware-version information.
 - FTESC `0x06` is brake current; VESC `0x06` is motor current.
+
+Additional collisions matter for configuration and firmware integration:
+
+| Numeric command | FTESC meaning and evidence scope | VESC meaning at the pinned commit |
+|---|---|---|
+| `0x01` | Windows V1.7 `ftescObtainIdOverCan` request | Jump to bootloader |
+| `0x10` | Published FTESC UART V1.6 CAN forwarding | Write app configuration |
+| `0x11` | Windows V1.7 firmware identity query | Read app configuration |
+| `0x22` | Android V1.6 `writeMcuEncrypt` authorization request | Forward a VESC command over CAN |
+
+FTESC sources: [V1_7_REQUEST_DISPATCH_MAP.md](V1_7_REQUEST_DISPATCH_MAP.md), [FTESC_UART_PROTOCOL_V1.6.md](FTESC_UART_PROTOCOL_V1.6.md), and [ANDROID_V1_6_NATIVE_VALUESETUP_FIRMWARE_CODEC.md](ANDROID_V1_6_NATIVE_VALUESETUP_FIRMWARE_CODEC.md). VESC source: pinned [`datatypes.h`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/datatypes.h). These are version-scoped observations, not a universal mapping for every release.
 
 Never send an opcode based only on its numeric value or a UI label.
 
@@ -182,25 +197,53 @@ The same PDF's section 3.1.7 says CAN telemetry 0x0B is emitted every 10 ms, whi
 
 ## 7. Parameter and firmware-update data models
 
-| Area | FTESC V1.7 | VESC |
+### Configuration: explicit order in both applications, different prefix semantics
+
+| Property | FTESC evidence | VESC Tool pinned source |
 |---|---|---|
-| Configuration | XML `ValueSetups` records plus explicit `ValueSeque` order; setup payloads contain fixed 32-bit marker values | VESC configuration structures and typed `COMM_GET_VALUES_SETUP` / MC configuration commands |
-| Firmware boot/update commands | enter boot mode `0x13`, erase `0x16`, block write `0x18` | jump-to-bootloader `0x01`, erase `0x02`, write-new-app-data `0x03` |
-| Update security | V1.7 UUID request, 16-byte TEA challenge/response and block XOR transform | Separate VESC firmware update implementation and firmware image handling |
-| Block model | 240-byte image blocks in the analyzed V1.7 desktop flow | VESC Tool/firmware's own chunk and image protocol |
+| Parameter metadata | `ValueSetups` XML with typed `Values` definitions | `ConfigParams` metadata and typed `ConfigParam` values |
+| Serialization order | `ValueSeque/seque` populates an ordered list; Android ARM64 `ValueSetups::configValueStreamXml` at `0x002539E8` | `SerOrder/ser` populates `mSerializeOrder` in `ConfigParams::setParamsXML` |
+| Wire prefix | Caller-supplied 32-bit marker, checked by the matching decoder | 32-bit value returned by `getSignature()`, checked before deserialization |
+| Signature/marker origin | No equivalence to VESC's signature algorithm established | CRC32C over an ordered UTF-8 string built from parameter names, outer types, wire types and enum labels |
+| Value serialization | Ordered per-parameter encoders with `valueTET` and `evalScl` | Ordered `getParamSerial` calls with `vTx` and scaling metadata |
+| Configuration commands | FTESC motor/signal setup command families and version-specific profiles | Motor configuration `13/14/15`; app configuration `16/17/18` (write/read/default) |
 
-These models are not interchangeable. The public VESC sources were inspected for comparison only; no VESC code was copied into the FTESC codec.
+The FTESC marker and order behavior is directly evidenced in Android ARM64 `valueArralize` at `0x0025324C` and `valueDeArralize` at `0x002532F8`; the Windows V1.7 order is separately documented in [V1_7_PROFILE_SERIALIZATION_ORDER.md](V1_7_PROFILE_SERIALIZATION_ORDER.md). The VESC observations come from [`configparams.cpp`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/configparams.cpp) (`serialize`, `deSerialize`, `setParamsXML`, `getSignature`) and [`commands.cpp`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/commands.cpp) (`getMcconf`, `setMcconf`, `getAppConf`, `setAppConf`).
 
-## 8. BLE: VESC's UART service known; FTESC's UUID unresolved
+**Correction to the earlier comparison:** VESC `COMM_GET_VALUES_SETUP=47` returns setup-oriented **telemetry** (temperatures, currents, duty, RPM, speed, etc.). It is not the motor/app configuration-block read command. Both projects use explicit metadata-driven serialization order; this architectural similarity does not establish byte-for-byte compatibility, shared source, or a valid parameter conversion.
 
-The pinned VESC Tool `bleuart.cpp` uses the Nordic UART Service UUID:
-- service: `6e400001-b5a3-f393-e0a9-e50e24dcca9e`;
-- RX characteristic: `6e400002-b5a3-f393-e0a9-e50e24dcca9e`;
-- TX characteristic: `6e400003-b5a3-f393-e0a9-e50e24dcca9e`.
+For a new application, retain the exact profile identifier, ordered field list, primitive wire type, scale and marker/signature provenance. Map user-visible physical quantities only after their units and version scopes agree. Never serialize from alphabetical field order or UI grouping.
 
-The VESC implementation writes in 20-byte chunks using `WriteWithoutResponse`.
+### Firmware: compare exact stages and preserve version scope
 
-The FTESC binary contains the internal `Flipsky.ftesc.bleuart` module and Qt5Bluetooth usage. The three exact VESC UUID strings were not found in the Ghidra-defined string inventory. That does not prove FTESC uses a different service: values could be constructed, stored in a different resource/data form, or missed by the current string analysis. FTESC BLE UUIDs, MTU/chunk size and write mode remain open.
+| Area | FTESC recovered behavior | VESC Tool pinned source |
+|---|---|---|
+| Basic boot/erase/write opcodes | `0x13 / 0x16 / 0x18` in the analyzed Windows V1.7 and Android V1.6 paths | `0x01 / 0x02 / 0x03`; additional explicit all-CAN, hardware-targeted and LZO variants exist |
+| Erase message | FTESC-specific erase path | `eraseNewApp` appends a 32-bit firmware size |
+| Write message | FTESC-specific transform/block layout | `writeNewAppData` appends a 32-bit offset followed by the supplied data; LZO variant also appends a 16-bit decompressed length |
+| Preflight | Android V1.6 uses a 16-byte TEA input and a distinct `0x22` request; complete device-side validation semantics remain unknown | No equivalence to the FTESC challenge/response is established by the compared functions |
+| Image slices | At most 240 bytes per block in the analyzed FTESC flow | The command builder accepts its supplied data; this inspection does not establish one universal upload chunk size |
+| Retry evidence | Android V1.6 ARM64 helper `0x00231628`: at most three total attempts, associated 2,000 ms response timer | Not reconstructed here; do not transfer the FTESC constants into VESC or other FTESC builds |
+
+See [ANDROID_V1_6_NATIVE_VALUESETUP_FIRMWARE_CODEC.md](ANDROID_V1_6_NATIVE_VALUESETUP_FIRMWARE_CODEC.md) for addresses and [FIRMWARE_UPDATE_FLOW.md](FIRMWARE_UPDATE_FLOW.md) for the Windows investigation. The bytewise XOR layer is an observed transform, not evidence of image authentication. Exact hardware/image compatibility, failure recovery, full state machines and live behavior remain open. No key material or firmware image is included in this comparison.
+
+## 8. BLE: distinct GATT services with a shared stream-transport pattern
+
+The earlier UUID-unknown statement is superseded by the Windows V1.7 constructor and subsequent Android transport analysis. Directions below are described from the application toward the peripheral to avoid ambiguity in TX/RX naming.
+
+| Property | FTESC Windows V1.7 | FTESC Android V1.6 | VESC Tool pinned source |
+|---|---|---|---|
+| Service UUID | `0000fff0-0000-1000-8000-00805f9b34fb` | Do not infer the constructor mapping from transport evidence alone | `6e400001-b5a3-f393-e0a9-e50e24dcca9e` |
+| Configured application TX / write characteristic | FTESC member named TX: `0000fff2-0000-1000-8000-00805f9b34fb` | Final call resolves the configured characteristic; exact UUID mapping is not newly established here | VESC member named RX: `6e400002-b5a3-f393-e0a9-e50e24dcca9e` |
+| Configured application RX / notification characteristic | FTESC member named RX: `0000fff1-0000-1000-8000-00805f9b34fb` | Exact UUID mapping is not newly established here | VESC member named TX: `6e400003-b5a3-f393-e0a9-e50e24dcca9e` |
+| Application chunk size | 20 bytes in `FUN_004050C0` | 20 bytes in ARM64 `BleUart::writeData` at `0x000FE09C`, independently corroborated on ARMv7 | 20 bytes in `BleUart::writeData` |
+| Characteristic write mode | Candidate argument `1` at protected indirect call `0x00404FEC`; exact target not proven | Direct Qt call at `0x000FE2C4` with C++ enum `1`: WriteWithoutResponse | Explicit WriteWithoutResponse |
+| Notification CCCD value | Exact Windows literal-to-call chain remains unresolved | ARM64 `serviceStateChanged` at `0x000FF648` writes bytes `01 00`; ARMv7 literal-to-call link remains weaker | `serviceStateChanged` writes `01 00` on the notification characteristic |
+| Application receive payload | Shared FTESC AA/BB stream parser | Shared FTESC stream-parser slot; constructor connection edge remains separately unresolved | `updateData` emits received characteristic bytes for the VESC stream path |
+
+Windows constructor `FUN_004051C0` assigns the UUID literals at VAs `0x005206A0 / 0x005206C8 / 0x005206F0`. These and the named members are **static evidence**; they do not prove a live peripheral accepted an operation. See [BLE_GATT_V1_7_REVERSE_ENGINEERED.md](BLE_GATT_V1_7_REVERSE_ENGINEERED.md) and [ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md](ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md). VESC details are directly visible in [`bleuart.cpp`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/bleuart.cpp), functions `BleUart`, `writeData`, `serviceStateChanged` and `updateData`.
+
+The two applications share a 20-byte application segmentation pattern. That number is **not the negotiated ATT MTU** and does not imply matching GATT UUIDs, identical write-queue scheduling, or compatible command payloads. Runtime MTU, reconnect behavior and controller-specific acceptance have not been measured. A new application can share a generic byte-stream transport interface while supplying the GATT profile and UART codec explicitly for each supported build.
 
 ## 9. Compatibility verdict
 
@@ -210,7 +253,7 @@ The FTESC binary contains the internal `Flipsky.ftesc.bleuart` module and Qt5Blu
 | Can VESC UART command IDs be reused? | **No** — multiple numeric IDs have different meanings. |
 | Can VESC direct-CAN IDs be reused? | **No** — node/command bit positions and command IDs differ. |
 | Is UART-to-CAN forwarding conceptually similar? | **Yes** — both prefix a target ID and nested command, but opcode and native routing differ. |
-| Is BLE transport known to be identical? | **Unknown** — VESC uses Nordic UART; FTESC service UUID not recovered. |
+| Is BLE transport known to be identical? | **No at the configured GATT-profile level** — FTESC Windows V1.7 uses FFF0/FFF2/FFF1; VESC uses Nordic UART UUIDs. The shared 20-byte segmentation pattern is not wire compatibility. |
 | Are configuration records interchangeable? | **No evidence** — FTESC uses ValueSetup/ValueSeque and marker blocks. |
 | Are firmware images or update flows interchangeable? | **No evidence; treat as incompatible** — different commands and authorization/block formats. |
 
@@ -224,8 +267,8 @@ The VESC Tool repository declares GPL-3.0. This project records protocol and arc
 
 1. Obtain and hash a legitimate VESC Tool binary only if binary-to-source analysis is needed; the current comparison uses the VESC public source.
 2. Compare VESC and FTESC receive-buffer handling under identical fragmented/concatenated synthetic packet sequences using independent test harnesses.
-3. Search the FTESC binary/resource data for BLE service/characteristic UUIDs; do not infer them from VESC.
-4. Compare setup serialization semantics at the data-model level without translating GPL source.
+3. Finish the Windows protected GATT-call mapping and verify the Android UUID-constructor mapping per APK; preserve the already recovered Windows FFF0/FFF2/FFF1 evidence.
+4. Extend the configuration comparison from the explicit order/prefix semantics below to versioned field units and signatures; do not translate VESC source into the FTESC implementation.
 5. Keep the V1.7 UART CMD 0x10 wrapper insertion point, slave reply routing, TopFlow XML and live-device behavior in the residual-unknown list.
 
 No ESC was connected and no VESC/FTESC control command was transmitted.
@@ -262,3 +305,12 @@ Flipsky's [Differences Between FT ESC and FSESC](https://flipsky.net/blogs/vesc-
 ### Clean-room implementation
 
 The new `scripts/vesc_uart.py` and `scripts/vesc_can.py` modules are independent offline implementations of Flipsky VESC V1.0 protocol details. They do not import FTESC code and do not include VESC Tool source. Their tests include the Flipsky VESC GET_VALUES reference frame `02 01 04 40 84 03`, 02/03/04 length boundaries and the documented direct-CAN identifier/scaling examples.
+
+
+## 13. Machine-readable comparison for the replacement application
+
+[`analysis-data/protocol-capabilities.json`](../analysis-data/protocol-capabilities.json) records the current framing, command namespaces, BLE profiles, CAN envelopes and configuration/firmware boundaries as scoped claims. Every claim names its build/document scope and evidence references. A null value with UNKNOWN confidence is an unresolved observation, not a feature flag set to false.
+
+Use the matrix to choose adapters and label capability support; it is not permission to transmit commands or evidence that every released Flipsky version behaves identically. Capture and replay code should retain the protocol family alongside the command byte. Checks at the 255/256 boundary must distinguish canonical transmitter output from the broader parser acceptance, and the 10,000-byte application defaults from the representable wire length.
+
+This update re-read the pinned VESC source files and reconciled the existing hash/address-backed FTESC reports. It does not claim a new hardware capture or a complete decompilation.

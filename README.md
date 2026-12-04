@@ -1,6 +1,13 @@
 # Flipsky ESC Tool Protocol Research
 
-Static reverse engineering and protocol research for **Flipsky ESC Tool V1.7**. This public repository contains the evidence log, extracted application metadata, protocol documentation, offline codecs, reproducible scripts and test suite.
+Static reverse engineering and protocol research for **Flipsky ESC Tool V1.1–V1.7**, including Windows, Android and macOS distributions, with a source-pinned VESC Tool comparison. Most existing semantic findings concern Windows V1.7 and Android V1.6; findings are not automatically transferable to another build. This public repository contains the evidence log, extracted application metadata, protocol documentation, offline codecs, reproducible scripts and test suite.
+
+## Current checkpoint — 4 December 2026
+
+- The offline integration review passes **193 tests** locally. It fixes VESC wire-length accounting and a fragmentation bug that could emit a frame embedded inside another valid frame. See [integration review](reports/INTEGRATION_REVIEW_2026-12-04.md) and [capture API contract](docs/OFFLINE_CAPTURE_INTEGRATION.md).
+- The [protocol capabilities matrix](analysis-data/protocol-capabilities.json) records 22 scoped claims, 14 evidence sources and seven opcode collisions. [VESC comparison](docs/VESC_COMPARISON.md) now distinguishes XML serialization order, signatures, BLE directions and application limits from format capacity.
+- Nextcloud inventory identifies **15 distributions: nine Windows EXEs, three Android APKs and three macOS DMGs**. Acquisition and native exports are in progress. Per-build hashes and measured export results will be recorded separately from semantic understanding.
+- The table below is a **historical replacement-readiness estimate**, scoped to the earlier V1.7 work packages. Its 100% inventory/mapping entry does not mean every function or every version has been recovered. No complete source reconstruction or hardware validation is claimed.
 
 > **Overall project progress: 72.6% unrounded (displayed as 73%, estimated, 23 November 2026).** This is a weighted estimate for a complete open-source desktop replacement, not merely the offline protocol codecs. It replaces the earlier 90–92% figures, which overstated readiness because the desktop UI, actual serial/BLE transports and hardware validation are not implemented.
 
@@ -18,7 +25,7 @@ Static reverse engineering and protocol research for **Flipsky ESC Tool V1.7**. 
 | Hardware validation | 5% | 0% |
 | **Weighted overall estimate** | **110 points** | **72.6%** |
 
-The project goal is a maintainable open-source client with an FTESC adapter and a separate VESC/FSESC adapter. GitHub Actions [run #301](https://github.com/Estcool9/flipsky-esc-protocol-analysis/actions/runs/45066338144) validates the current **177-test** offline suite; research-artifact restoration, catalog/profile regeneration and Python compilation also pass. The 72.6% project score (73% rounded) does not mean it is ready to control an ESC: no hardware session has been validated and all encoders are offline-only.
+The project goal is a maintainable open-source client with an FTESC adapter and a separate VESC/FSESC adapter. Historical GitHub Actions [run #301](https://github.com/Estcool9/flipsky-esc-protocol-analysis/actions/runs/45066338144) validated the earlier **177-test** suite. The 4 December local review validates 193 tests, restores 25 payloads and reproduces all five catalog/profile outputs byte for byte; the current pull request runs the repository's Python 3.11 CI gate. The 72.6% project score (73% rounded) does not mean it is ready to control an ESC: no hardware session has been validated and all encoders are offline-only.
 
 See [STATUS](docs/STATUS.md), [ROADMAP](docs/ROADMAP.md), [PROGRESS_LOG](docs/PROGRESS_LOG.md), [OPENWEBUI_SUBAGENT_SETUP](docs/OPENWEBUI_SUBAGENT_SETUP.md), [NEXTCLOUD_SOFTWARE_INVENTORY](docs/NEXTCLOUD_SOFTWARE_INVENTORY.md), [TOOLING_AUDIT](docs/TOOLING_AUDIT.md) and [ANALYSIS_CHECKPOINT](docs/ANALYSIS_CHECKPOINT.md) for scoring, source inventory, tooling and blockers.
 

@@ -27,7 +27,10 @@ class VescStreamDecoder:
 
     Invalid candidates are discarded one byte at a time, matching the
     resynchronization strategy used by the FTESC stream decoder. Incomplete
-    candidates remain buffered until the next feed().
+    candidates remain buffered until the next feed(). A complete frame can
+    occur inside another frame's payload, so finding one later in the buffer
+    does not justify discarding an incomplete prefix. After known input loss
+    or an external stream boundary, callers can request resynchronize().
     """
 
     def __init__(self, *, max_info_length: int = 0x100000) -> None:
@@ -41,13 +44,13 @@ class VescStreamDecoder:
         self._discarded = 0
 
     def _later_valid_frame_offset(self) -> int | None:
-        """Find a later complete CRC-valid frame behind a false/incomplete prefix.
+        """Find a later complete CRC-valid frame behind an incomplete prefix.
 
         VESC uses 0x03 both as a medium-frame start marker and as the common
         end marker. After dropping a corrupt short frame, its terminator can
         therefore look like a plausible medium-frame header whose length
-        consumes the following good frame. Only skip that prefix when a
-        later candidate is complete and validates as a full frame.
+        consumes the following good frame. This heuristic is used only by
+        explicit resynchronize(), never during ordinary fragmented input.
         """
         for offset in range(1, len(self._buffer)):
             if self._buffer[offset] not in (0x02, 0x03, 0x04):
@@ -92,6 +95,18 @@ class VescStreamDecoder:
         self._frames = 0
         self._discarded = 0
 
+    def resynchronize(self) -> list[VescFrame]:
+        """Discard an incomplete prefix after a caller-established boundary.
+
+        A CRC-valid later candidate may also be payload inside the prefix.
+        Call this only when the prefix is known to be abandoned, for example
+        after a capture gap or timeout established outside this offline codec.
+        If no later complete valid candidate exists, retain the buffer.
+        """
+        if not self._recover_later_valid_frame():
+            return []
+        return self.feed(b"")
+
     def feed(self, data: bytes | bytearray | memoryview) -> list[VescFrame]:
         self._buffer.extend(data)
         decoded: list[VescFrame] = []
@@ -105,8 +120,6 @@ class VescStreamDecoder:
             try:
                 frame_length = extract_complete_frame_length(self._buffer)
             except NeedMoreData:
-                if self._recover_later_valid_frame():
-                    continue
                 break
             except VescFrameError:
                 del self._buffer[0]
@@ -121,8 +134,6 @@ class VescStreamDecoder:
                 continue
 
             if len(self._buffer) < frame_length:
-                if self._recover_later_valid_frame():
-                    continue
                 break
 
             candidate = bytes(self._buffer[:frame_length])
