@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "method": "Independent static PE byte parsing plus GNU objdump; not an authenticated REA Evidence object",
+  "target_path": "/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe",
+  "target_sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38",
+  "index_sha256": "05f28400cb8f90888f60ee72d6c707d77882471c2f3b77ef4df5421bf38190e6",
+  "registration": {
+    "version": 3,
+    "tree_va": "0x5e4d20",
+    "names_va": "0x5e50c0",
+    "data_va": "0x5e52e0",
+    "tree_file_offset": "0x1e2720",
+    "names_file_offset": "0x1e2ac0",
+    "data_file_offset": "0x1e2ce0"
+  },
+  "imports": {
+    "preserved_iat_slot_va": "0xf59170",
+    "import_by_name_file_offset": "0xb55834",
+    "raw_import_name": "_Z21qRegisterResourceDataiPKhS0_S0_",
+    "note": "Preserved .idata table; not present in the currently declared PE import directory"
+  },
+  "functions": [
+    {
+      "start_va": "0x4c07e8",
+      "end_va_exclusive": "0x4c07ee",
+      "file_offset": "0xbfbe8",
+      "bytes_hex": "ff257091f500",
+      "bytes_sha256": "4fbc1b99deae0fe20c9b3839e36ddbca376573ceb6d302d454be8500e4bc3e6d",
+      "export_index_containing_entrypoints": [
+        "0x4c07e8"
+      ],
+      "objdump_command": [
+        "objdump",
+        "-d",
+        "-M",
+        "intel",
+        "--start-address=4982760",
+        "--stop-address=4982766",
+        "/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe"
+      ],
+      "assembly": "\n/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe:     file format pei-i386\n\n\nDisassembly of section .text:\n\n004c07e8 <.text+0xbf7e8>:\n  4c07e8:\tff 25 70 91 f5 00    \tjmp    DWORD PTR ds:0xf59170\n"
+    },
+    {
+      "start_va": "0x4aa2c0",
+      "end_va_exclusive": "0x4aa2f0",
+      "file_offset": "0xa96c0",
+      "bytes_hex": "83ec1cc744240ce0525e00c7442408c0505e00c7442404204d5e00c7042403000000e801650100b80100000083c41cc3",
+      "bytes_sha256": "2c8e0f75bd53fe1edf4f85b7eea28295212fb22c4668789cb5ce01c16bf0f17a",
+      "export_index_containing_entrypoints": [],
+      "objdump_command": [
+        "objdump",
+        "-d",
+        "-M",
+        "intel",
+        "--start-address=4891328",
+        "--stop-address=4891376",
+        "/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe"
+      ],
+      "assembly": "\n/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe:     file format pei-i386\n\n\nDisassembly of section .text:\n\n004aa2c0 <.text+0xa92c0>:\n  4aa2c0:\t83 ec 1c             \tsub    esp,0x1c\n  4aa2c3:\tc7 44 24 0c e0 52 5e \tmov    DWORD PTR [esp+0xc],0x5e52e0\n  4aa2ca:\t00 \n  4aa2cb:\tc7 44 24 08 c0 50 5e \tmov    DWORD PTR [esp+0x8],0x5e50c0\n  4aa2d2:\t00 \n  4aa2d3:\tc7 44 24 04 20 4d 5e \tmov    DWORD PTR [esp+0x4],0x5e4d20\n  4aa2da:\t00 \n  4aa2db:\tc7 04 24 03 00 00 00 \tmov    DWORD PTR [esp],0x3\n  4aa2e2:\te8 01 65 01 00       \tcall   0x4c07e8\n  4aa2e7:\tb8 01 00 00 00       \tmov    eax,0x1\n  4aa2ec:\t83 c4 1c             \tadd    esp,0x1c\n  4aa2ef:\tc3                   \tret\n"
+    },
+    {
+      "start_va": "0x5102e0",
+      "end_va_exclusive": "0x510317",
+      "file_offset": "0x10f6e0",
+      "bytes_hex": "83ec1cc744240ce0525e00c7442408c0505e00c7442404204d5e00c7042403000000e8e104fbffc7042430a34a00e8ad11efff83c41cc3",
+      "bytes_sha256": "e3d49a4a0034c33716eafa94ec52f52b62436987ed695560a23b8b8ede678171",
+      "export_index_containing_entrypoints": [],
+      "objdump_command": [
+        "objdump",
+        "-d",
+        "-M",
+        "intel",
+        "--start-address=5309152",
+        "--stop-address=5309207",
+        "/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe"
+      ],
+      "assembly": "\n/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe:     file format pei-i386\n\n\nDisassembly of section .text:\n\n005102e0 <.text+0x10f2e0>:\n  5102e0:\t83 ec 1c             \tsub    esp,0x1c\n  5102e3:\tc7 44 24 0c e0 52 5e \tmov    DWORD PTR [esp+0xc],0x5e52e0\n  5102ea:\t00 \n  5102eb:\tc7 44 24 08 c0 50 5e \tmov    DWORD PTR [esp+0x8],0x5e50c0\n  5102f2:\t00 \n  5102f3:\tc7 44 24 04 20 4d 5e \tmov    DWORD PTR [esp+0x4],0x5e4d20\n  5102fa:\t00 \n  5102fb:\tc7 04 24 03 00 00 00 \tmov    DWORD PTR [esp],0x3\n  510302:\te8 e1 04 fb ff       \tcall   0x4c07e8\n  510307:\tc7 04 24 30 a3 4a 00 \tmov    DWORD PTR [esp],0x4aa330\n  51030e:\te8 ad 11 ef ff       \tcall   0x4014c0\n  510313:\t83 c4 1c             \tadd    esp,0x1c\n  510316:\tc3                   \tret\n"
+    }
+  ],
+  "limitations": [
+    "Observed bytes and instructions, no target execution; runtime registration behavior is not measured.",
+    "API identity is inferred from preserved import-by-name and its matching thunk/argument layout.",
+    "Missing analyzed function entries or body ranges demonstrate incomplete provider discovery, not absence of code."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "windows-v1_1",
+      "local_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_1/Flipsky_ESC_Tool_V1.1.exe",
+      "size_bytes": 25850368,
+      "sha256": "36933cdc24993ccc3386ea30540046b7c0eb4b915280b7d4720f239f072727fc"
+    },
+    {
+      "artifact_id": "windows-v1_2",
+      "local_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_2/Flipsky_ESC_Tool_V1.2.exe",
+      "size_bytes": 28235776,
+      "sha256": "646f54ec2a6c7b448920f9327d5bef248afdbe2de9b3c150c16e6df196776236"
+    },
+    {
+      "artifact_id": "windows-v1_3",
+      "local_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_3/Flipsky_ESC_Tool_V1.3.exe",
+      "size_bytes": 28941312,
+      "sha256": "a11061dd9ae9e1b4d6ad7680b0881e3fd4ca4609a9abb745137d93e12528fe72"
+    },
+    {
+      "artifact_id": "windows-v1_4-20240826",
+      "local_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_4-20240826/Flipsky_ESC_Tool_V1.4_20240826.exe",
+      "size_bytes": 18999808,
+      "sha256": "3c76e4cb9930583563eff1ab12179014a51e0509d49e93949ccb3f3a622f258f"
+    },
+    {
+      "artifact_id": "windows-v1_5-20250511",
+      "local_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_5-20250511/Flipsky_ESC_Tool_V1.5_20250511.exe",
+      "size_bytes": 97531904,
+      "sha256": "6aff4ac60b4d0ed872b23acb397f53c5942622948f8dbfcbd0bc2a2a919b73b4"
+    },
+    {
+      "artifact_id": "windows-v1_6-20251014",
+      "local_path": "/data/analysis/pe/v1.6_20251014/Flipsky_ESC_Tool_V1.6_20251014.exe",
+      "size_bytes": 97949184,
+      "sha256": "1dc93bd84f4dab1a3ee7b3946fa0522c78fc870227523d8d5fe6d6e187ea2b07"
+    },
+    {
+      "artifact_id": "windows-v1_6-20260806",
+      "local_path": "/data/analysis/pe/v1.6_20260806/Flipsky_ESC_Tool_V1.6_20260806.exe",
+      "size_bytes": 44867072,
+      "sha256": "94cfd851a5ccce38b8c42c9f154128e10fa2906ce9efc9cddfa39c4a00361a03"
+    },
+    {
+      "artifact_id": "windows-v1_6-20260912",
+      "local_path": "/data/analysis/pe/v1.6_20260912/Flipsky_ESC_Tool_V1.6_20260912.exe",
+      "size_bytes": 45582336,
+      "sha256": "051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968"
+    },
+    {
+      "artifact_id": "windows-v1_7-20261029",
+      "local_path": "/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "size_bytes": 50611200,
+      "sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38"
+    }
+  ]
+}

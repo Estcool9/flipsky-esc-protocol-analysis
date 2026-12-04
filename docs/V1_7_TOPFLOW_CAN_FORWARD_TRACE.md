@@ -4,6 +4,7 @@
 **SHA-256:** dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38  
 **Provider:** REA 6.10.1 / Ghidra 12.2  
 **Analysis date:** 2026-11-25
+**Resource binding updated:** 2026-12-04 — [TopFlow Qt resource proof](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md).
 
 ## Artifact identity and preservation
 
@@ -80,7 +81,7 @@ PTR_FUN_00F591C0 points to `0x00B5AADC`; Ghidra reports invalid/truncated instru
 
 Rizin recognizes the V1.7 file as PE32 x86. Its parsed .rdata section spans raw file offsets 0x11DA00–0xB28E00. The standard PE resource listing (`rz-bin -U`) is empty, and there is no .rsrc section in the Rizin section table.
 
-A read-only bounded scan of .rdata tested zlib signatures 78 01, 78 5E, 78 9C and 78 DA. It found 1,197 candidate headers, 41 complete streams, 36 unique decompressed payloads and 19 valid XML documents. Those 19 documents are ValueSetups tables already represented by the existing extraction offsets; none contains TopFlowSetupValueTable.
+A read-only bounded scan of .rdata tested zlib signatures 78 01, 78 5E, 78 9C and 78 DA. It found 1,197 candidate headers, 41 complete streams, 36 unique decompressed payloads and 19 valid XML documents. Those 19 documents are ValueSetups tables already represented by the existing extraction offsets; none contains the literal filename TopFlowSetupValueTable. That text search did not identify resource names. The 2026-12-04 Qt tree binding below proves that one of these existing bodies is the TopFlow table.
 
 A scan of the remaining PE file regions found 2,648 candidate signatures and no complete zlib streams. Three raw XML-declaration candidates at file offsets 0xD8E14A, 0xDA0A20 and 0x22A50CF are garbled/non-UTF-8 and do not parse as XML. They remain protected/undecoded candidates, not extracted files.
 
@@ -88,17 +89,19 @@ Rizin string output includes qResourceFeatureZlib and qRegisterResourceData name
 
 A full V1.7 Evidence bundle is retained on CT107 at `/data/analysis/reports/evidence-v1.7-topflow-can-20261125-final.json` (308 records, 32,692,246 bytes, 0 unknowns; SHA-256 `3b94f6ae5e3ab59b9031c517ab33c4e642f876e612490bc7c23aa1f0fce25413`).
 
-The TopFlow payload remains unresolved. The scan only excludes common zlib streams in the inspected regions; it does not exclude Enigma-transformed resource bytes or another serialization format.
+### Resource-binding resolution — 2026-12-04
+
+Independent registration-argument and Qt tree parsing now binds `:/ftesc/1.7/TopFlowSetupValueTable.xml` to node 10, record file offset `0x20fe77`, zlib offset `0x20fe7f`, and XML SHA-256 `0e3f2d99e64222b9cfdcb6dbb7446ea21cae4824d8f90977220ca88a688bcf57`. The 100,744-byte table has 62 ordered parameters and was previously labelled `encoder_setup`. Its name association is now proven statically; the lack of a filename inside its XML was not evidence of absence.
+
+The same V1.7 binary contains an identical payload at `:/ftesc/1.6/TopFlowSetupValueTable.xml`; that internal path does not identify a separate V1.6 executable. See [the complete resource-binding report](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md) and its machine-readable named profile map. SKU, firmware behavior and the final CAN bytes remain unresolved.
 
 ## Facts, inferences and unknowns
 
-## Facts, inferences and unknowns
-
-**Confirmed:** selector 1 selects TopFlowMainController and the TopFlow XML resource name; the Read Setup handler chooses the manual path for selector 1; the automatic dispatcher routes selector 1 to FUN_004972F0; FUN_004972F0 requests command 0x3B and calls FUN_00495910; the shared TX helper calls the CAN helper with canId then 0x10 when canForward is set.
+**Confirmed:** the TopFlow resource name now binds to the 62-parameter XML SHA above; selector 1 selects TopFlowMainController and that resource name; the Read Setup handler chooses the manual path for selector 1; the automatic dispatcher routes selector 1 to FUN_004972F0; FUN_004972F0 requests command 0x3B and calls FUN_00495910; the shared TX helper calls the CAN helper with canId then 0x10 when canForward is set.
 
 **Strong inference, not byte-level proof:** the two protected calls build the CAN-forward wrapper in the same functional pattern observed in the V1.6 TX helper.
 
-**Unknown:** actual TopFlow XML resource bytes; exact product/SKU represented by selector 1; exact bytes produced by PTR_FUN_00F591C0; slave response correlation and retry semantics; whether all non-UartComm transports share this helper.
+**Unknown:** exact product/SKU represented by selector 1; target firmware/configuration-marker compatibility; exact bytes produced by PTR_FUN_00F591C0; slave response correlation and retry semantics; whether all non-UartComm transports share this helper.
 
 ## Evidence IDs
 
@@ -115,7 +118,7 @@ The TopFlow payload remains unresolved. The scan only excludes common zlib strea
 ## Next work
 
 1. Recover or independently characterize the two Enigma-protected helper targets without executing the PE.
-2. Extract the actual TopFlow RCC/XML bytes using a bounded raw-resource scanner appropriate for the malformed/overlapping PE section mapping.
+2. Use the confirmed named TopFlow profile to complete offline CMD 0x3B/0x3C schema and configuration-marker checks; resource extraction/name binding is complete for this binary.
 3. Trace the selector `+0x40` writers and map its values to actual device families/SKUs.
 4. Trace TopFlow response/ACK parsing and slave response correlation.
 

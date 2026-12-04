@@ -1,6 +1,6 @@
 # Technical roadmap — open-source Flipsky client
 
-**Reference date:** 2026-11-22  
+**Current resource/corpus update:** 2026-12-04. The dated milestones below retain their original scope; the percentage is the historical replacement-readiness estimate.
 **Overall project progress: 72.6% unrounded (73% rounded)** (weighted whole-product estimate; scoring table in [STATUS.md](STATUS.md); 79.9 / 110 = 72.64%).
 
 ## Phase A — Artifact intake and static reverse engineering
@@ -10,11 +10,13 @@
 - [x] Inventory Ghidra 12.2 and Rizin 0.9.1 tools on REA.
 - [x] Map key Qt meta-objects, signals/slots and static meta-call indexes.
 - [x] Map the main UART receive and transmit paths.
-- [x] Trace the normal UartComm transmit path end-to-end and document the scoped CMD 0x10 negative finding.
+- [x] Trace the UartComm transmit path and correct the older CMD 0x10 negative finding: V1.7 invokes the helper with canId then 0x10; exact helper output remains separate evidence.
 - [x] Add a generic bounded Zlib/XML resource scanner and regression tests.
 - [ ] Finish QML resource tree and all remaining UI/property dynamic behaviour.
 - [x] Inventory the complete Nextcloud Software tree and identify three dated V1.6 Windows builds plus Android BLE and macOS V1.6 packages.
 - [x] Stage the three V1.6 Windows EXEs and BLE APK; verify SHA-256 before/after transfer.
+- [x] Acquire all 15 supplied Windows/Android/macOS distributions, verify their full identities after transfer and record the duplicate root-level V1.7 occurrence.
+- [x] Compare all nine Windows XML sets and all three Mac executables with per-build identities and explicit semantic limits.
 - [x] Perform first-pass PE32 identity and BLE/FTESC marker comparison across all V1.6 EXEs and V1.7.
 - [ ] Complete function-level V1.6-to-V1.7 comparison; import tables are partial due Enigma/virtual-span mapping.
 
@@ -26,7 +28,8 @@
 - [x] Implement offline request/response codecs for discovered control, identity, telemetry, setup and string operations.
 - [x] Recover typed setup value serialization and response decoding for observed types.
 - [x] Extract 19 unique ValueSetup resources and generate reproducible catalogs and ValueSeque order files.
-- [ ] Recover TopFlow ValueSetup XML and exact model/SKU mapping. The FTESC Android XML parser now proves ValueSeque is copied into the native wire-order list; do not substitute FTESC tables for TopFlow.
+- [x] Bind the V1.7 TopFlow Qt name to the recovered 62-parameter XML and publish all 24 named profile occurrences for the 19 existing XML bodies.
+- [ ] Resolve exact model/SKU, target-firmware and configuration-marker selection for those named profiles.
 - [ ] Validate all V1.7 command response layouts against passive captures.
 - [ ] Resolve remaining V1.7 request-schema and unknown command cases.
 
@@ -35,13 +38,15 @@
 - [x] Implement and test FTESC direct CAN V1.4 ID, CRC and periodic telemetry decoders.
 - [x] Document the V1.4 PDF ambiguities around brake IDs, status cadence and 0x0D parser widths.
 - [x] Map the V1.7 CAN target UI state, ID discovery and request call sites.
-- [x] Trace the standard UartComm path: it does not prepend the public V1.6 CMD 0x10 wrapper at the examined insertion points.
-- [ ] Determine how the V1.7 selected CAN ID reaches the external FTESC Gateway (side channel or alternate path).
+- [x] Trace the standard V1.7 UartComm helper calls with canId then 0x10; the older unchanged-INFO claim is superseded.
+- [x] Prove `[0x10, slave_id, INFO]` through native Qt prepend calls on macOS V1.4, V1.5 and V1.6.
+- [ ] Resolve the V1.7 helper's exact emitted bytes and the subsequent Gateway/slave response path.
 - [ ] Recover slave response correlation and error/time-out mapping.
 - [x] Recover the V1.7 BLE UART service, TX and RX UUIDs from the native `BleUart` constructor.
 - [x] Map BLE controller/service signal registration, service discovery, characteristic-change callback and missing-characteristic paths.
 - [x] Confirm constructor connection from BleUart::bleDataRx(QByteArray) to app-level dataRx(QByteArray) receiver.
 - [x] Locate the CCCD descriptor UUID `0x2902` lookup in the service-state handler.
+- [x] Prove FFF0/FFF2/FFF1 roles, WriteWithoutResponse, CCCD 0100 and 20-byte application chunks on all three macOS artifacts; preserve V1.6's changed sendNextPacket path.
 - [ ] Finish the native `writeData` / `sendNextPacket` → `QLowEnergyService::writeCharacteristic` chain and identify response/no-response mode.
 - [ ] Confirm the exact CCCD value, negotiated MTU, packet chunk size and receive reassembly from native code and passive captures.
 - [ ] Implement FTESC BLE transport only after the wire path is established.
@@ -56,7 +61,7 @@
 - [x] Add `scripts/vesc_stream.py` for incremental VESC UART decoding, fragmentation, concatenation and resynchronization.
 - [x] Add explicit adapter-family matrix: FTESC NON-VESC vs FSESC VESC.
 - [ ] Expand VESC GET_VALUES response decoder and firmware-version compatibility profiles.
-- [ ] Run CI against the newly added 7 VESC stream tests (not yet verified in this checkpoint).
+- [x] Verify VESC stream regressions and explicit capture-family integration in merged PR #1, followed by the 204-test corpus CI in merged PR #2.
 - [ ] Add version negotiation and explicit user-selected protocol-profile UX; never infer protocol from brand alone.
 - [ ] Decide whether the open-source app will implement only the documented Flipsky V3.00 profile or multiple VESC firmware generations.
 
@@ -107,11 +112,11 @@
 
 ## Current blockers
 
-1. **TopFlow:** the V1.7 executable references `:/ftesc/1.7/TopFlowSetupValueTable.xml`; the complete scan found more ValueSetup profiles but not the TopFlow table itself.
-2. **CAN target path:** the UI stores the flag and target ID, but the standard send path inspected does not add the V1.6 `0x10` envelope. Need an authorized Gateway document, alternate path or passive trace.
+1. **TopFlow:** Qt name-to-XML binding is complete for V1.7. Exact SKU, target firmware and marker behavior remain open.
+2. **CAN target path:** the V1.7 send path invokes the helper with canId then 0x10. The final bytes and response correlation remain open in that wrapper-image analysis. All three Mac artifacts independently prove the expected envelope.
 3. **Firmware update:** the authorization and block codec are partially recovered; image container/recovery state is incomplete.
 4. **Desktop application:** no serial/BLE UI or device integration has been implemented yet.
-5. **BLE:** service/TX/RX UUIDs and controller/service callbacks are statically mapped; write mode, CCCD value, negotiated ATT MTU, retries and live behavior remain unknown; the static application-level chunk stride is 20 bytes.
+5. **BLE:** Windows V1.7's final protected write edge remains open. Android V1.6 and all three Mac artifacts establish their own write mode/CCCD; negotiated ATT MTU, retries and live behavior remain unverified. The static application-level chunk stride is 20 bytes.
 6. **Hardware:** no live controller validation has occurred.
 7. **V1.6 binary comparison / Android BLE cross-check:** all four artifacts are staged and hash-verified; Android QML/FTESC/firmware resource collections are extracted; both Android ABIs prove 20-byte chunking, WriteWithoutResponse and shared parser routing. Windows marker-level comparison is complete, but function-level PE diffs and the protected Windows write edge remain open.
 

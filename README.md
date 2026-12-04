@@ -4,9 +4,12 @@ Static reverse engineering and protocol research for **Flipsky ESC Tool V1.1–V
 
 ## Current checkpoint — 4 December 2026
 
-- The offline suite passes **204 tests** locally, including 11 corpus-triage tests. The earlier 193-test integration review fixes VESC wire-length accounting and a fragmentation bug that could emit a frame embedded inside another valid frame. See [integration review](reports/INTEGRATION_REVIEW_2026-12-04.md) and [capture API contract](docs/OFFLINE_CAPTURE_INTEGRATION.md).
-- The [protocol capabilities matrix](analysis-data/protocol-capabilities.json) records 22 scoped claims, 14 evidence sources and seven opcode collisions. [VESC comparison](docs/VESC_COMPARISON.md) now distinguishes XML serialization order, signatures, BLE directions and application limits from format capacity.
+- The offline suite passes **220 tests** locally, including corpus triage, profile metadata, Qt resource binding and Mac evidence-provenance regressions. The earlier integration review fixes VESC wire-length accounting and a fragmentation bug that could emit a frame embedded inside another valid frame. See [integration review](reports/INTEGRATION_REVIEW_2026-12-04.md), [resource review](reports/RESOURCE_INTEGRATION_REVIEW_2026-12-04.md) and [capture API contract](docs/OFFLINE_CAPTURE_INTEGRATION.md).
+- The [protocol capabilities matrix](analysis-data/protocol-capabilities.json) records 25 scoped claims, 16 evidence sources, nine artifact/document scopes and seven opcode collisions. [VESC comparison](docs/VESC_COMPARISON.md) distinguishes XML serialization order, signatures, BLE directions and application limits from format capacity.
 - All **15 distributions: nine Windows EXEs, three Android APKs and three macOS DMGs** have been acquired and independently hashed after transfer. A root-level V1.7 copy is byte-identical by SHA-256: 16 source occurrences, 15 distinct distributions. See the [source manifest](analysis-data/corpus-manifest-20261204.json), [current inventory](docs/NEXTCLOUD_SOFTWARE_INVENTORY.md) and [triage provenance](analysis-data/corpus-inventory-provenance-20261204.json). Native export results remain separate from semantic understanding.
+- **TopFlow is identified:** the V1.7 Qt resource tree binds `:/ftesc/1.7/TopFlowSetupValueTable.xml` to the existing 62-parameter XML. The [binding report](docs/WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md) and [named profile map](analysis-data/windows-v1_7-named-profile-bindings.json) provide 24 named occurrences for all 19 existing profile bodies.
+- [Nine-build Windows profile comparison](docs/WINDOWS_PROFILE_CORPUS_2026-12-04.md): 94 occurrences, 24 distinct XML bodies and 17 ordered ID/type schemas. All three V1.6 builds share the same 14 XML bodies; V1.7 retains them and adds five. Full repeated enum labels and unknown metadata fields are preserved in the comparison.
+- [macOS V1.4/V1.5/V1.6 native comparison](docs/MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) proves the CAN envelope and BLE UUID roles, WriteWithoutResponse, notification CCCD and 20-byte chunks separately for each Mach-O. V1.6 changes the BLE send path and ADC signal reader; equal resource hashes do not establish equal application behavior.
 - The table below is a **historical replacement-readiness estimate**, scoped to the earlier V1.7 work packages. Its 100% inventory/mapping entry does not mean every function or every version has been recovered. No complete source reconstruction or hardware validation is claimed.
 
 > **Overall project progress: 72.6% unrounded (displayed as 73%, estimated, 23 November 2026).** This is a weighted estimate for a complete open-source desktop replacement, not merely the offline protocol codecs. It replaces the earlier 90–92% figures, which overstated readiness because the desktop UI, actual serial/BLE transports and hardware validation are not implemented.
@@ -84,7 +87,7 @@ The receive parser distinguishes valid consumed frames, invalid candidates and i
 - 1,135 parameters listed in `ValueSeque` transmission order;
 - 17 metadata entries omitted from `ValueSeque` (preserved as omitted, not serialized).
 
-Families: 7 control, 6 motor, 5 motor-signal/FOC and 1 encoder profile. Only 1 of 19 profiles has its `Values` XML order identical to `ValueSeque`; the serializer therefore uses the explicit sequence, never document order.
+Field-name heuristic families: 7 control, 6 motor, 5 motor-signal/FOC and 1 encoder-labelled profile. The last is now bound by its Qt resource name to the 62-parameter TopFlow table. Only 1 of 19 profiles has its `Values` XML order identical to `ValueSeque`; the serializer therefore uses the explicit sequence, never document order.
 
 Families include CAN, UART, PPM, ADC, PAS, battery and motor current, eRPM, phase resistance and inductance, flux, FOC gains, encoders, PWM, thermal sensing and battery cutoffs.
 
@@ -122,7 +125,7 @@ python -m unittest discover -s tests -v
 python -m compileall -q scripts tests
 ```
 
-**Latest verified result:** GitHub Actions [run #301](https://github.com/Estcool9/flipsky-esc-protocol-analysis/actions/runs/45066338144) passed **177 tests, 0 failures**. The same run successfully restored research payloads, rebuilt the parameter catalog and ordered setup profiles, ran all offline tests and compiled Python sources.
+**Last merged CI result:** [PR #2's GitHub Actions run](https://github.com/Estcool9/flipsky-esc-protocol-analysis/actions/runs/47387846736) passed **204 tests, 0 failures**, including payload restoration, deterministic catalog/profile generation and Python compilation. The dated Windows V1.6 sections below retain their historical test counts.
 
 ## Official V1.4/V1.6 protocol references
 
@@ -187,7 +190,7 @@ For Windows V1.7, the final indirect `writeCharacteristic` target and write mode
 
 ## What remains before 100%
 
-1. Recover the missing TopFlow ValueSetup XML and map profiles to exact hardware SKUs. The separate FTESC V1.0–V1.6 Android ValueSetup XML family is now extracted and analyzed; do not substitute it for TopFlow.
+1. Map the now-identified TopFlow profile and other named schemas to exact hardware SKUs, target firmware and configuration markers. Resource identity is established for the V1.7 executable; live controller compatibility remains separate.
 2. Locate the V1.7 native insertion point for UART CMD 0x10 and complete slave response routing/correlation.
 3. Complete the firmware-update state machine, retries, bootloader transitions and exact image format; obtain a legitimate firmware sample for offline validation.
 4. Complete function-level comparison of the three staged V1.6 Windows executables against V1.7; first-pass PE32 identity/marker comparison is now recorded.

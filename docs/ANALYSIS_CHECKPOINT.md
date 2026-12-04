@@ -1,4 +1,4 @@
-# Analysis checkpoint — 2026-11-25
+# Analysis checkpoint — 2026-12-04
 
 **Repository:** `Estcool9/flipsky-esc-protocol-analysis`  
 **Overall project progress: 72.6% unrounded (73% rounded)** (weighted full open-source desktop replacement; 79.9 / 110 points; authoritative weights in [STATUS.md](STATUS.md)).  
@@ -6,6 +6,16 @@
 **Executable SHA-256 (V1.6 2026-09-12 active):** `051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968`
 
 This is the authoritative hand-off note. Update it at every significant milestone. The latest V1.7 findings below supersede the earlier V1.7 CAN-wrapper negative conclusion.
+
+## Latest milestone: TopFlow Qt name-to-XML binding established (2026-12-04)
+
+- Source identity remains V1.7 SHA `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`.
+- Static registration routines pass format version 3 and tree/name/data VAs `0x5e4d20`, `0x5e50c0`, `0x5e52e0`, corresponding to file offsets `0x1e2720`, `0x1e2ac0`, `0x1e2ce0`.
+- A bounded, hash-validated walk resolves all 42 nodes and 32 named files. `:/ftesc/1.7/TopFlowSetupValueTable.xml` maps through node 10 to record `0x20fe77`, zlib `0x20fe7f`, and XML SHA `0e3f2d99e64222b9cfdcb6dbb7446ea21cae4824d8f90977220ca88a688bcf57`.
+- That 100,744-byte XML has 62 ordered parameters, none omitted, and was already catalogued under the `encoder_setup` heuristic. Its resource identity is now resolved; the body also contains GPS/IMU/magnetometer/anchoring/thruster fields.
+- An internal `ftesc/1.6/TopFlowSetupValueTable.xml` alias in this same V1.7 executable has identical bytes. It does not prove presence in a separate V1.6 binary.
+- [Complete binding evidence and named-profile API data](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md). Exact SKU, target firmware, configuration-marker compatibility, CAN bytes and live behavior remain open.
+- No sample execution, hardware access or active Ghidra session change was required.
 
 ## Previous milestone: V1.6 CMD 0x10 CAN wrapper confirmed in TX helper (2026-11-25)
 
@@ -17,7 +27,7 @@ This is the authoritative hand-off note. Update it at every significant mileston
 - Evidence IDs: `ev_9407521b152a83ed0c9eb9e261cdfff4faea8a455c2c11d9a5c1fbe5020ed0ca` (analyze_function summary), pseudocode in `ev_8bdacaa9c6eb4c4e31b3c9da89f2389f5dd77756f2f86b4b36a1d7f7cd97ca07` context.
 - Commit: `7464055983d5de47cf25ea54f1e884b118c0e2fe`
 
-## Latest milestone: V1.7 TopFlow read path and CAN-forward TX helper traced (2026-11-25)
+## Previous milestone: V1.7 TopFlow read path and CAN-forward TX helper traced (2026-11-25)
 
 ### Artifact staging and session preservation
 
@@ -25,7 +35,7 @@ This is the authoritative hand-off note. Update it at every significant mileston
 - Created a separate read-only analysis copy at /data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe; its SHA-256 and size match the expected artifact identity. The original /data/samples file was preserved.
 - Before switching the live Ghidra target, exported the V1.6 investigation to /data/analysis/reports/evidence-v1.6-pre-v1.7-20261125.json (232 evidence records, 19,440,198 bytes), then closed V1.6 normally so its owned checkpoint was saved.
 - Opened the staged V1.7 copy in REA/Ghidra 12.2. The active target hash is the expected V1.7 SHA-256.
-- REA inspect_pe_resources rejects this custom PE with “PE section raw bytes overlap headers”; Ghidra itself loads the PE. Qt resource bytes still need a separate bounded extraction path.
+- REA inspect_pe_resources rejects this custom PE with “PE section raw bytes overlap headers”; Ghidra itself loads the PE. The later 2026-12-04 bounded Qt tree parser resolves resource names and payloads independently of that PE parser.
 
 ### TopFlow table and controller selection
 
@@ -36,7 +46,7 @@ This is the authoritative hand-off note. Update it at every significant mileston
 - FUN_004880c0 is a target-communication preflight: it returns 0 if the device/target field at +0x1c is absent; otherwise it logs “Prepare config target communication”, the target and reason, and returns 1.
 - FUN_004891d0's automatic setup dispatcher reads the same +0x40 selector; selector 1 dispatches FUN_004972f0, otherwise it dispatches FUN_00496bf0.
 - FUN_004972f0 is explicitly logged as “Send TopFlow setup read command”. It clears/guards pending TopFlow factory-restore/read state, calls FUN_0049ce30(0x3B), logs canForward and canId, then calls FUN_00495910. This identifies INFO command 0x3B as the TopFlow setup-read request path in this binary.
-- Selector value 1 is confirmed to choose the TopFlow controller/table and manual setup path. Its exact product/SKU meaning is still unknown; the actual XML resource payload has not yet been extracted.
+- Selector value 1 is confirmed to choose the TopFlow controller/table and manual setup path. Its exact product/SKU meaning is still unknown; the actual XML name-to-payload binding was resolved on 2026-12-04 as recorded above.
 
 ### V1.7 CAN-forward wrapper: correction to the earlier negative finding
 
@@ -48,7 +58,7 @@ This is the authoritative hand-off note. Update it at every significant mileston
 ### Bounded Qt/RCC and raw-resource scan (2026-11-25)
 
 - Rizin recognizes the V1.7 file as PE32 x86. Its parsed .rdata section maps raw file offsets 0x11DA00–0xB28E00 (size 0xA0B200); no .rsrc section is listed and `rz-bin -U` returns an empty standard PE resource list.
-- A bounded read-only zlib scan of .rdata tested signatures 78 01, 78 5E, 78 9C and 78 DA: 1,197 candidate headers, 41 complete streams, 36 unique decompressed payloads, and 19 valid XML roots. Those 19 XML documents are ValueSetups resources; none contains TopFlowSetupValueTable.
+- A bounded read-only zlib scan of .rdata tested signatures 78 01, 78 5E, 78 9C and 78 DA: 1,197 candidate headers, 41 complete streams, 36 unique decompressed payloads, and 19 valid XML roots. Those 19 XML documents are ValueSetups resources; none contains the literal filename TopFlowSetupValueTable. This did not establish resource absence: the later Qt tree binding identifies one of those bodies as TopFlow.
 - The same signature scan over the remaining file regions found 2,648 candidate headers and zero complete streams. This only rules out the tested zlib signatures in those regions; it does not rule out Enigma-protected, transformed or differently encoded resources.
 - Raw byte search finds additional XML-declaration candidates at file offsets 0xD8E14A, 0xDA0A20 and 0x22A50CF. Their surrounding bytes are garbled/non-UTF-8 and do not parse as XML; treat them as protected or otherwise undecoded candidates, not extracted resources.
 - Rizin strings include qResourceFeatureZlib and qRegisterResourceData at VAs 0xF5A81A and 0xF5A836. Ghidra reports no xrefs for those strings, so their presence alone does not prove the resource-registration routine or specific table bytes.
@@ -70,7 +80,7 @@ Detailed report: [V1.7 TopFlow selection and CAN-forward trace](V1_7_TOPFLOW_CAN
 ### Next probes
 
 1. Determine the Enigma-protected helper semantics and exact serialized CAN envelope without assuming the two calls equal a particular byte layout.
-2. Extract the actual TopFlow Qt resource payload with a bounded raw/RCC-aware scan; then map table IDs and product/SKU selector values.
+2. Use the confirmed named TopFlow profile to resolve configuration-marker/response schema details and map product/SKU selector values.
 3. Trace TopFlow response parsing, ACK correlation and slave response routing.
 4. Continue the V1.7 CMD 0x02 and firmware/bootloader paths, then update tests/docs only when supported by evidence.
 
@@ -81,7 +91,7 @@ Detailed report: [V1.7 TopFlow selection and CAN-forward trace](V1_7_TOPFLOW_CAN
 - Full bounded XML scan found 19 unique ValueSetup resources; catalog now has 1,152 rows, 286 distinct XML IDs, 1,135 ValueSeque entries and 17 omissions.
 - The initial V1.7 negative finding on CMD 0x10 was superseded on 2026-11-25: FUN_00495910 calls its CAN helper with canId then 0x10 when canForward is active. Exact emitted bytes remain obscured by Enigma; see the latest milestone and CAN_FORWARDING_STATE.md.
 - V1.6/V1.7 static marker comparison published, three-build UUID helper trace, VirtualProtect call mapping.
-- TopFlow metadata, full firmware state machine, BLE transport V1.7 and desktop client remain incomplete.
+- At this earlier milestone TopFlow metadata was unbound. The 2026-12-04 result resolves its resource identity; full firmware state machine, protected V1.7 transport behavior and desktop client remain incomplete.
 
 ## Outer framing and CRC
 
@@ -131,7 +141,7 @@ Reconciliation note (2026-11-25): an earlier version of this table showed CAN/ga
 
 ## Next tasks
 
-1. Load V1.7 binary into REA (download from Nextcloud to CT107 `/data/analysis/pe/v1.7_20261029/`) and search for `TopFlowSetupValueTable` string.
+1. Use the confirmed V1.7 TopFlow resource binding and retained selector evidence to resolve the remaining model/firmware and configuration-marker questions.
 2. Resolve the V1.7 CAN wrapper insertion path (may be in a Qt slot not in the normal transmit chain).
 3. Complete firmware image/container, retries, bootloader transitions and recovery state machine.
 4. Implement the desktop UI shell and safe read-only serial session/telemetry workflow.
