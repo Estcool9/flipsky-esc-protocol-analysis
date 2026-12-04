@@ -18,7 +18,9 @@ def inventory(path: Path) -> dict:
     for line in text.splitlines():
         p = line.split()
         if len(p) >= 8 and p[0].endswith(":") and p[3] == "FUNC" and p[6] != "UND" and p[4] in ("GLOBAL", "WEAK"):
-            symbols.setdefault(p[7], []).append({"value": p[1], "size": int(p[2]), "binding": p[4]})
+            # GNU readelf switches large symbol sizes to hexadecimal notation.
+            size = int(p[2], 16 if p[2].lower().startswith("0x") else 10)
+            symbols.setdefault(p[7], []).append({"value": p[1], "size": size, "binding": p[4]})
     return symbols
 
 

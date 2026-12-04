@@ -36,6 +36,24 @@ class CaptureAdapterTests(unittest.TestCase):
             self.assertEqual(got[0].info, data)
             self.assertEqual(got[0].wire_length, len(frame))
 
+    def test_vesc_three_byte_length_has_correct_wire_size(self):
+        info = b"\x01" + bytes(65535)
+        frame = vesc(info)
+        got = CaptureDecoder("vesc").feed(frame)[0]
+        self.assertEqual(got.marker, 0x04)
+        self.assertEqual(got.wire_length, len(frame))
+        self.assertEqual(got.info, info)
+
+    def test_embedded_frame_is_payload_regardless_of_fragmentation(self):
+        for family, build in (("ftesc", ft), ("vesc", vesc)):
+            info = b"\x04" + build(b"\x05nested") + b"after"
+            frame = build(info)
+            for split in range(1, len(frame)):
+                with self.subTest(family=family, split=split):
+                    decoder = CaptureDecoder(family)
+                    self.assertEqual(decoder.feed(frame[:split]), [])
+                    self.assertEqual([f.info for f in decoder.feed(frame[split:])], [info])
+
     def test_no_autodetection_or_fallback(self):
         with self.assertRaises(ValueError):
             CaptureDecoder("auto")

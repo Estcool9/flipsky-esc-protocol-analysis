@@ -1,5 +1,27 @@
 # Progress log
 
+## 2026-12-04 — Autonomous multi-version continuation: integration and VESC review
+
+Three actual collaborative agents split native decompilation, VESC comparison and code review. Their outputs are reviewed and integrated centrally; the older OpenTerminal working tree with an uncommitted checkpoint edit remains untouched.
+
+### Completed and verified in this change
+
+- Added the common offline `CaptureDecoder` interface while preserving the explicit FTESC/VESC family on every frame. Fixed VESC total-wire-length accounting, including noncanonical wider headers.
+- Reproduced a stream bug: a CRC-valid frame inside an incomplete outer frame could be emitted and corrupt the valid outer message. Ordinary input now retains incomplete candidates; ambiguous recovery requires an explicit caller-established boundary.
+- Hardened `verify_decompile_index.py` against malformed JSON/schema, duplicate normalized addresses, reused files, missing/hash-mismatched outputs and paths escaping the export. Counts describe indexed outputs, never semantic completeness.
+- Corrected `compare_elf_symbols.py` for GNU readelf's hexadecimal notation for large symbol sizes; exact-name matches remain candidates rather than proof of semantic equivalence.
+- Reconciled VESC documentation with the existing Windows/Android evidence. The new machine-readable matrix has 22 scoped claims, 14 sources and seven opcode collisions. The VESC commits remain pinned; `configparams.cpp` was added with its exact blob identity.
+- Validation: 193 tests passed, zero skipped; compileall and diff checks passed; 25 payloads restored; five regenerated catalog/profile files are byte-identical (19 profiles, 1,135 ordered values, 17 omitted values). Commands and limits are in [the integration review](../reports/INTEGRATION_REVIEW_2026-12-04.md).
+
+### Acquisition and decompilation checkpoint
+
+The authenticated Nextcloud inventory contains 15 application distributions: nine Windows, three Android and three macOS. The first additional copies (Windows V1.1, V1.2, V1.3 and macOS V1.4) were downloaded with exact-size checks, SHA-256 receipts and transferred to the REA incoming directory. The remaining acquisition and per-version triage are a separate ongoing work item; original Nextcloud bytes have not been replaced.
+
+The previous CLI workers had produced `provider_unavailable` because `GHIDRA_INSTALL_DIR` was missing. The worker environment now supplies the installed Ghidra and JDK paths. A resumed V1.7 batch progressed from 1,365 written outputs to 1,876, with one explicit decompiler failure; V1.6 August produced an initial 512 outputs. These are transient batch observations, not final corpus totals. A following measured manifest will record independent inventory denominators, failures, untouched addresses, export hashes and final process status.
+
+No binary sample was executed and no device command was sent. The historical replacement-readiness percentage is not raised on the basis of raw export counts.
+
+
 ## 2026-11-25 — OpenWebUI single LFM3 background sub-agent configured
 
 ### OpenWebUI configuration

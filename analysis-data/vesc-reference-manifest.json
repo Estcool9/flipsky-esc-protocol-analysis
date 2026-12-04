@@ -24,7 +24,8 @@
         },
         {
           "path": "packet.h",
-          "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/packet.h"
+          "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/packet.h",
+          "blob_sha": "9f4110cec159a4bbe61aef516963b129b2bea6e5"
         },
         {
           "path": "commands.cpp",
@@ -45,6 +46,11 @@
           "path": "LICENSE",
           "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
           "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/LICENSE"
+        },
+        {
+          "path": "configparams.cpp",
+          "blob_sha": "1d556cc22ef805daed5349db3fa7dc783d27258d",
+          "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/configparams.cpp"
         }
       ]
     },
@@ -83,6 +89,11 @@
     "No VESC code was copied or vendored.",
     "Protocol comparisons were derived from pinned public source files and the user-supplied FTESC protocol documents.",
     "No VESC or FTESC controller was connected; no commands were transmitted.",
-    "The FTESC BLE service UUID was not recovered from the current Ghidra-defined string inventory."
-  ]
+    "The initial 2026-11-22 string-inventory UUID gap is superseded: Windows V1.7 constructor evidence establishes FFF0 service, configured TX FFF2 and RX FFF1. The Windows final GATT call remains unresolved; Android V1.6 separately confirms 20-byte chunks, WriteWithoutResponse and ARM64 CCCD bytes 01 00.",
+    "The 2026-12-04 recheck uses the same pinned VESC commits, not a moving latest-version comparison.",
+    "VESC Packet defaults to 10000 INFO bytes despite implementing 24-bit frame lengths. Wire representability is separate from application limits.",
+    "VESC ConfigParams uses explicit SerOrder and a computed CRC32C configuration signature; FTESC ValueSeque and caller-supplied marker semantics remain distinct."
+  ],
+  "last_verified_at": "2026-12-04"
 }
+

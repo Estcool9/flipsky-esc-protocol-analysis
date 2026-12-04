@@ -1,0 +1,972 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "purpose": "Evidence-indexed offline adapter specification for an independent replacement application.",
+  "verification": {
+    "vesc": "Pinned official source re-read.",
+    "ftesc": "Reconciliation of existing hash/address-backed repository reports and vendor document digests.",
+    "hardware_validation": false,
+    "all_flipsky_versions_covered": false
+  },
+  "interpretation": {
+    "integer_constants": "JSON integers are decimal; hex shown in the Markdown report is the same value.",
+    "unknown": "Null with UNKNOWN confidence is unresolved evidence, not false or unsupported.",
+    "compatibility": "A family, transport layer and version/build scope are required. No cross-family fallback or brand-based detection.",
+    "source_code": "No VESC implementation source is included."
+  },
+  "scopes": {
+    "ftesc-windows-v17": {
+      "artifact": "Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38"
+    },
+    "ftesc-android-v16-arm64": {
+      "apk_sha256": "26404ff6467971ff7c0fedbe1f326c6b0ccb5722571b7309d9913818960b4d7e",
+      "artifact": "libFilpsky_ESC_Tool_V1.6_20251014_arm64-v8a.so",
+      "sha256": "7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc"
+    },
+    "ftesc-uart-doc-v16": {
+      "document": "FT-CM-UART-20250422-01",
+      "firmware_version_stated": "V1.6"
+    },
+    "ftesc-can-doc-v14": {
+      "document": "FT-CM-CAN-20250423-04",
+      "firmware_version_stated": "V1.4"
+    },
+    "vesc-tool-pinned": {
+      "repository": "vedderb/vesc_tool",
+      "commit": "04614bf50909b78f23716af694bf19ab9745e7df"
+    },
+    "vesc-firmware-pinned": {
+      "repository": "vedderb/bldc",
+      "commit": "6fda11c299a475d5e6a6d1c5f5efd2539643d70b"
+    }
+  },
+  "sources": {
+    "vesc-packet": {
+      "kind": "official-source",
+      "repository": "https://github.com/vedderb/vesc_tool",
+      "commit": "04614bf50909b78f23716af694bf19ab9745e7df",
+      "path": "packet.cpp",
+      "blob_sha": "ce2d626f19367d2132c2beaca4f6a0c5a3b065a2",
+      "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/packet.cpp",
+      "locators": [
+        "Packet::Packet",
+        "Packet::sendPacket",
+        "Packet::try_decode_packet",
+        "Packet::crc16"
+      ]
+    },
+    "vesc-commands": {
+      "kind": "official-source",
+      "repository": "https://github.com/vedderb/vesc_tool",
+      "commit": "04614bf50909b78f23716af694bf19ab9745e7df",
+      "path": "commands.cpp",
+      "blob_sha": "7dac973739b4864a209909baeae63b53b52d1b33",
+      "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/commands.cpp",
+      "locators": [
+        "Commands::emitData",
+        "Commands::getMcconf",
+        "Commands::setMcconf",
+        "Commands::writeNewAppData",
+        "Commands::processPacket"
+      ]
+    },
+    "vesc-enums": {
+      "kind": "official-source",
+      "repository": "https://github.com/vedderb/vesc_tool",
+      "commit": "04614bf50909b78f23716af694bf19ab9745e7df",
+      "path": "datatypes.h",
+      "blob_sha": "43714d017f799639817e5daaa672accfd38cdf78",
+      "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/datatypes.h",
+      "locators": [
+        "COMM_PACKET_ID",
+        "VESC_TX_T"
+      ]
+    },
+    "vesc-ble": {
+      "kind": "official-source",
+      "repository": "https://github.com/vedderb/vesc_tool",
+      "commit": "04614bf50909b78f23716af694bf19ab9745e7df",
+      "path": "bleuart.cpp",
+      "blob_sha": "9007b7634dcc46d35fac8a0895820cf706dc58af",
+      "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/bleuart.cpp",
+      "locators": [
+        "BleUart::BleUart",
+        "BleUart::writeData",
+        "BleUart::serviceStateChanged",
+        "BleUart::updateData"
+      ]
+    },
+    "vesc-config": {
+      "kind": "official-source",
+      "repository": "https://github.com/vedderb/vesc_tool",
+      "commit": "04614bf50909b78f23716af694bf19ab9745e7df",
+      "path": "configparams.cpp",
+      "blob_sha": "1d556cc22ef805daed5349db3fa7dc783d27258d",
+      "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/configparams.cpp",
+      "locators": [
+        "ConfigParams::setParamsXML",
+        "ConfigParams::serialize",
+        "ConfigParams::deSerialize",
+        "ConfigParams::getSignature"
+      ]
+    },
+    "vesc-can": {
+      "kind": "official-source",
+      "repository": "https://github.com/vedderb/bldc",
+      "commit": "6fda11c299a475d5e6a6d1c5f5efd2539643d70b",
+      "path": "comm/comm_can.c",
+      "blob_sha": "49cf723839a26ffa34bc1de1d5f67506b3d49f90",
+      "url": "https://github.com/vedderb/bldc/blob/6fda11c299a475d5e6a6d1c5f5efd2539643d70b/comm/comm_can.c",
+      "locators": [
+        "comm_can_set_duty",
+        "comm_can_set_current",
+        "comm_can_set_current_brake",
+        "comm_can_set_rpm",
+        "comm_can_set_pos"
+      ]
+    },
+    "ftesc-v17-wire": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "commit": "dcf9590bf73923b017ca555e8465020d8f9543b5",
+      "path": "docs/WIRE_FRAME_FORMAT.md",
+      "blob_sha": "d23bfd5ce2a459f1da90ce2ed1fde6d0e7fcb7b9",
+      "url": "https://github.com/Estcool9/flipsky-esc-protocol-analysis/blob/dcf9590bf73923b017ca555e8465020d8f9543b5/docs/WIRE_FRAME_FORMAT.md",
+      "locators": [
+        "0x0049C460",
+        "0x0049C830",
+        "0x0049C5C0",
+        "0x005310C0",
+        "0x005311C0"
+      ]
+    },
+    "ftesc-v17-ble": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "commit": "dcf9590bf73923b017ca555e8465020d8f9543b5",
+      "path": "docs/BLE_GATT_V1_7_REVERSE_ENGINEERED.md",
+      "blob_sha": "5a33f60ba87022b3785ce29a177ced0b6f2420f6",
+      "url": "https://github.com/Estcool9/flipsky-esc-protocol-analysis/blob/dcf9590bf73923b017ca555e8465020d8f9543b5/docs/BLE_GATT_V1_7_REVERSE_ENGINEERED.md",
+      "locators": [
+        "0x004051C0",
+        "0x005206A0",
+        "0x005206C8",
+        "0x005206F0",
+        "0x004050C0",
+        "0x00404FEC"
+      ]
+    },
+    "ftesc-android-v16-ble": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "commit": "dcf9590bf73923b017ca555e8465020d8f9543b5",
+      "path": "docs/ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md",
+      "blob_sha": "341210521d67ce4c167f8e3d016143a4bddea0ec",
+      "url": "https://github.com/Estcool9/flipsky-esc-protocol-analysis/blob/dcf9590bf73923b017ca555e8465020d8f9543b5/docs/ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md",
+      "locators": [
+        "ARM64 0x000FE09C",
+        "ARM64 0x000FE2C4",
+        "ARM64 0x000FF648",
+        "ARM64 0x00234730"
+      ]
+    },
+    "ftesc-android-v16-config-fw": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "commit": "dcf9590bf73923b017ca555e8465020d8f9543b5",
+      "path": "docs/ANDROID_V1_6_NATIVE_VALUESETUP_FIRMWARE_CODEC.md",
+      "blob_sha": "8d4ee34867ca75b8d2f3875cb9d378990a0118a1",
+      "url": "https://github.com/Estcool9/flipsky-esc-protocol-analysis/blob/dcf9590bf73923b017ca555e8465020d8f9543b5/docs/ANDROID_V1_6_NATIVE_VALUESETUP_FIRMWARE_CODEC.md",
+      "locators": [
+        "ARM64 0x002539E8",
+        "ARM64 0x0025324C",
+        "ARM64 0x002532F8",
+        "ARM64 0x0023316C",
+        "ARM64 0x00231628"
+      ]
+    },
+    "ftesc-uart-v16-doc": {
+      "kind": "vendor-document-digest",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "commit": "dcf9590bf73923b017ca555e8465020d8f9543b5",
+      "path": "docs/FTESC_UART_PROTOCOL_V1.6.md",
+      "blob_sha": "ee18bf16a9325330d77ac5848fec0f351ce1b1e2",
+      "url": "https://github.com/Estcool9/flipsky-esc-protocol-analysis/blob/dcf9590bf73923b017ca555e8465020d8f9543b5/docs/FTESC_UART_PROTOCOL_V1.6.md",
+      "locators": [
+        "FT-CM-UART-20250422-01, firmware V1.6"
+      ]
+    },
+    "ftesc-can-v14-doc": {
+      "kind": "vendor-document-digest",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "commit": "dcf9590bf73923b017ca555e8465020d8f9543b5",
+      "path": "docs/FTESC_CAN_PROTOCOL_V1.4.md",
+      "blob_sha": "07a618418f09181e10a086219649798f7884aea1",
+      "url": "https://github.com/Estcool9/flipsky-esc-protocol-analysis/blob/dcf9590bf73923b017ca555e8465020d8f9543b5/docs/FTESC_CAN_PROTOCOL_V1.4.md",
+      "locators": [
+        "FT-CM-CAN-20250423-04, firmware V1.4"
+      ]
+    },
+    "ftesc-v17-requests": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "commit": "dcf9590bf73923b017ca555e8465020d8f9543b5",
+      "path": "docs/V1_7_REQUEST_DISPATCH_MAP.md",
+      "blob_sha": "71f50d099231a90be469b8e9150f467de5bee0b4",
+      "url": "https://github.com/Estcool9/flipsky-esc-protocol-analysis/blob/dcf9590bf73923b017ca555e8465020d8f9543b5/docs/V1_7_REQUEST_DISPATCH_MAP.md",
+      "locators": [
+        "0x00495EE0",
+        "0x00496370",
+        "0x00496480",
+        "0x004968C0",
+        "0x004966A0",
+        "0x004967B0"
+      ]
+    },
+    "ftesc-v17-forward": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "commit": "dcf9590bf73923b017ca555e8465020d8f9543b5",
+      "path": "docs/V1_7_OUTBOUND_TRANSMIT_CHAIN.md",
+      "blob_sha": "5513e278310eac1bbd4415c6e9e1c74d9452f424",
+      "url": "https://github.com/Estcool9/flipsky-esc-protocol-analysis/blob/dcf9590bf73923b017ca555e8465020d8f9543b5/docs/V1_7_OUTBOUND_TRANSMIT_CHAIN.md",
+      "locators": [
+        "FUN_00495910",
+        "29 request methods"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "ftesc-v17-framing",
+      "applies_to": [
+        "ftesc-windows-v17"
+      ],
+      "layer": "uart",
+      "property": "framing",
+      "value": {
+        "terminator": 221,
+        "length_byte_order": "big",
+        "crc_byte_order": "big",
+        "info_includes_command": true,
+        "transmit_forms": [
+          {
+            "marker": 170,
+            "length_bytes": 1,
+            "min_info_bytes": 1,
+            "max_info_bytes": 255
+          },
+          {
+            "marker": 187,
+            "length_bytes": 2,
+            "min_info_bytes": 256,
+            "max_info_bytes": 65535
+          }
+        ],
+        "receive_forms": [
+          {
+            "marker": 170,
+            "length_bytes": 1,
+            "min_info_bytes": 1
+          },
+          {
+            "marker": 187,
+            "length_bytes": 2,
+            "min_info_bytes": 255
+          }
+        ],
+        "native_receive_default_max_info_bytes": 10000
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-v17-wire"
+      ],
+      "limitations": [
+        "The 16-bit format capacity is not the native parser limit.",
+        "No universal hardware limit is inferred."
+      ]
+    },
+    {
+      "id": "ftesc-crc",
+      "applies_to": [
+        "ftesc-windows-v17",
+        "ftesc-uart-doc-v16"
+      ],
+      "layer": "uart",
+      "property": "crc",
+      "value": {
+        "name": "CRC-16/MODBUS",
+        "width": 16,
+        "polynomial_normal": 32773,
+        "polynomial_reflected": 40961,
+        "initial": 65535,
+        "refin": true,
+        "refout": true,
+        "xorout": 0,
+        "coverage": "INFO",
+        "wire_byte_order": "big",
+        "check_ascii_123456789": 19255
+      },
+      "confidence": "CROSS-CHECKED",
+      "source_refs": [
+        "ftesc-v17-wire",
+        "ftesc-uart-v16-doc"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "vesc-framing",
+      "applies_to": [
+        "vesc-tool-pinned"
+      ],
+      "layer": "uart",
+      "property": "framing",
+      "value": {
+        "terminator": 3,
+        "length_byte_order": "big",
+        "crc_byte_order": "big",
+        "info_includes_command": true,
+        "transmit_forms": [
+          {
+            "marker": 2,
+            "length_bytes": 1,
+            "min_info_bytes": 1,
+            "max_info_bytes": 255
+          },
+          {
+            "marker": 3,
+            "length_bytes": 2,
+            "min_info_bytes": 256,
+            "max_info_bytes": 65535
+          },
+          {
+            "marker": 4,
+            "length_bytes": 3,
+            "min_info_bytes": 65536,
+            "max_info_bytes": 16777215
+          }
+        ],
+        "receive_forms": [
+          {
+            "marker": 2,
+            "length_bytes": 1,
+            "min_info_bytes": 1
+          },
+          {
+            "marker": 3,
+            "length_bytes": 2,
+            "min_info_bytes": 255
+          },
+          {
+            "marker": 4,
+            "length_bytes": 3,
+            "min_info_bytes": 65535
+          }
+        ],
+        "native_send_default_max_info_bytes": 10000,
+        "native_receive_default_max_info_bytes": 10000
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "vesc-packet"
+      ],
+      "limitations": [
+        "Long-form branch exists but cannot pass the default 10000-byte bound.",
+        "Generic offline format support may exceed this pinned application limit."
+      ]
+    },
+    {
+      "id": "vesc-crc",
+      "applies_to": [
+        "vesc-tool-pinned"
+      ],
+      "layer": "uart",
+      "property": "crc",
+      "value": {
+        "name": "CRC-16/XMODEM",
+        "width": 16,
+        "polynomial_normal": 4129,
+        "initial": 0,
+        "refin": false,
+        "refout": false,
+        "xorout": 0,
+        "coverage": "INFO",
+        "wire_byte_order": "big",
+        "check_ascii_123456789": 12739
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "vesc-packet"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "ftesc-v17-controls",
+      "applies_to": [
+        "ftesc-windows-v17"
+      ],
+      "layer": "uart",
+      "property": "representative_commands",
+      "value": {
+        "firmware_version": 17,
+        "enter_bootloader": 19,
+        "erase_application": 22,
+        "write_firmware_block": 24,
+        "duty": 3,
+        "current": 4,
+        "brake_current": 6,
+        "electrical_rpm": 39,
+        "position": 38,
+        "motor_config_read": 9,
+        "motor_config_write": 7,
+        "signal_config_read": 10,
+        "motor_signal_config_read": 28,
+        "motor_signal_config_write": 27
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-v17-requests"
+      ],
+      "limitations": [
+        "Representative recovered requests, not a complete command enum.",
+        "Payload schemas and physical units must be selected independently of the opcode."
+      ]
+    },
+    {
+      "id": "ftesc-v16-telemetry",
+      "applies_to": [
+        "ftesc-uart-doc-v16"
+      ],
+      "layer": "uart",
+      "property": "telemetry_request",
+      "value": {
+        "command": 0,
+        "data_length": 0
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-uart-v16-doc"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "vesc-commands",
+      "applies_to": [
+        "vesc-tool-pinned"
+      ],
+      "layer": "uart",
+      "property": "representative_commands",
+      "value": {
+        "firmware_version": 0,
+        "telemetry": 4,
+        "enter_bootloader": 1,
+        "erase_application": 2,
+        "write_firmware_block": 3,
+        "duty": 5,
+        "current": 6,
+        "brake_current": 7,
+        "electrical_rpm": 8,
+        "position": 9,
+        "motor_config_write": 13,
+        "motor_config_read": 14,
+        "motor_config_default": 15,
+        "app_config_write": 16,
+        "app_config_read": 17,
+        "app_config_default": 18,
+        "setup_telemetry": 47
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "vesc-enums",
+        "vesc-commands"
+      ],
+      "limitations": [
+        "setup_telemetry=47 is not a configuration-block read command.",
+        "Additional command variants exist at the pinned commit."
+      ]
+    },
+    {
+      "id": "ftesc-uart-can-envelope",
+      "applies_to": [
+        "ftesc-uart-doc-v16"
+      ],
+      "layer": "uart-can",
+      "property": "forwarding",
+      "value": {
+        "command": 16,
+        "field_order": [
+          "command_u8",
+          "slave_id_u8",
+          "inner_command_u8",
+          "inner_data"
+        ]
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-uart-v16-doc"
+      ],
+      "limitations": [
+        "This published envelope does not prove the V1.7 desktop insertion path."
+      ]
+    },
+    {
+      "id": "ftesc-v17-can-insertion",
+      "applies_to": [
+        "ftesc-windows-v17"
+      ],
+      "layer": "uart-can",
+      "property": "native_wrapper_insertion",
+      "value": null,
+      "confidence": "UNKNOWN",
+      "source_refs": [
+        "ftesc-v17-forward"
+      ],
+      "limitations": [
+        "The reviewed standard path forwards unchanged INFO at FUN_00495910; this is not proof of absence on every path."
+      ]
+    },
+    {
+      "id": "vesc-uart-can-envelope",
+      "applies_to": [
+        "vesc-tool-pinned"
+      ],
+      "layer": "uart-can",
+      "property": "forwarding",
+      "value": {
+        "command": 34,
+        "field_order": [
+          "command_u8",
+          "slave_id_u8",
+          "inner_command_u8",
+          "inner_data"
+        ],
+        "insertion_symbol": "Commands::emitData"
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "vesc-enums",
+        "vesc-commands"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "ftesc-can-id",
+      "applies_to": [
+        "ftesc-can-doc-v14"
+      ],
+      "layer": "direct-can",
+      "property": "identifier",
+      "value": {
+        "extended": true,
+        "bits": 29,
+        "prefix": 268435456,
+        "node_shift": 8,
+        "node_bits": 8,
+        "command_shift": 0,
+        "command_bits": 8
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-can-v14-doc"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "vesc-can-id",
+      "applies_to": [
+        "vesc-firmware-pinned"
+      ],
+      "layer": "direct-can",
+      "property": "identifier",
+      "value": {
+        "extended": true,
+        "bits": 29,
+        "basic_command_prefix": 0,
+        "node_shift": 0,
+        "node_bits": 8,
+        "command_shift": 8
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "vesc-can"
+      ],
+      "limitations": [
+        "This claim covers the inspected basic command builders, not every firmware CAN extension."
+      ]
+    },
+    {
+      "id": "ftesc-can-conflicts",
+      "applies_to": [
+        "ftesc-can-doc-v14"
+      ],
+      "layer": "direct-can",
+      "property": "document_conflicts",
+      "value": {
+        "no_crc_brake_command_candidates": [
+          26,
+          32
+        ],
+        "no_crc_brake_percentage_command_candidates": [
+          27,
+          33
+        ],
+        "telemetry_11_period_ms_candidates": [
+          10,
+          20
+        ]
+      },
+      "confidence": "CONTRADICTORY",
+      "source_refs": [
+        "ftesc-can-v14-doc"
+      ],
+      "limitations": [
+        "Keep alternatives visible; neither source formatting nor an offline encoder resolves firmware behavior."
+      ]
+    },
+    {
+      "id": "ftesc-v17-gatt-identifiers",
+      "applies_to": [
+        "ftesc-windows-v17"
+      ],
+      "layer": "ble",
+      "property": "configured_uuids",
+      "value": {
+        "service": "0000fff0-0000-1000-8000-00805f9b34fb",
+        "application_named_tx": "0000fff2-0000-1000-8000-00805f9b34fb",
+        "application_named_rx": "0000fff1-0000-1000-8000-00805f9b34fb"
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-v17-ble"
+      ],
+      "limitations": [
+        "Source member names are retained; the final protected write-call mapping remains unresolved.",
+        "No live GATT discovery or successful operation is claimed."
+      ]
+    },
+    {
+      "id": "ftesc-v17-ble-chunk",
+      "applies_to": [
+        "ftesc-windows-v17"
+      ],
+      "layer": "ble",
+      "property": "application_chunk_bytes",
+      "value": 20,
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-v17-ble"
+      ],
+      "limitations": [
+        "Not a negotiated ATT MTU."
+      ]
+    },
+    {
+      "id": "ftesc-v17-ble-write-mode",
+      "applies_to": [
+        "ftesc-windows-v17"
+      ],
+      "layer": "ble",
+      "property": "write_mode",
+      "value": null,
+      "confidence": "UNKNOWN",
+      "source_refs": [
+        "ftesc-v17-ble"
+      ],
+      "limitations": [
+        "Argument 1 observed at indirect call 0x00404FEC; target-to-Qt-symbol edge not proven."
+      ]
+    },
+    {
+      "id": "ftesc-android-ble",
+      "applies_to": [
+        "ftesc-android-v16-arm64"
+      ],
+      "layer": "ble",
+      "property": "application_transport",
+      "value": {
+        "application_chunk_bytes": 20,
+        "qt_write_mode": 1,
+        "write_mode": "WriteWithoutResponse",
+        "notification_cccd_hex": "0100",
+        "rx_parser": "shared FTESC uartPackDataHandle"
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-android-v16-ble"
+      ],
+      "limitations": [
+        "Not proof of negotiated ATT MTU or live notifications.",
+        "The constructor signal-to-slot connection edge is separately unresolved.",
+        "Exact UUID constructor mapping is not re-established by this claim."
+      ]
+    },
+    {
+      "id": "vesc-ble",
+      "applies_to": [
+        "vesc-tool-pinned"
+      ],
+      "layer": "ble",
+      "property": "application_transport",
+      "value": {
+        "service": "6e400001-b5a3-f393-e0a9-e50e24dcca9e",
+        "application_to_device": "6e400002-b5a3-f393-e0a9-e50e24dcca9e",
+        "device_to_application": "6e400003-b5a3-f393-e0a9-e50e24dcca9e",
+        "source_write_member_name": "mRxUuid",
+        "source_notify_member_name": "mTxUuid",
+        "application_chunk_bytes": 20,
+        "write_mode": "WriteWithoutResponse",
+        "notification_cccd_hex": "0100"
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "vesc-ble"
+      ],
+      "limitations": [
+        "Not proof of negotiated ATT MTU."
+      ]
+    },
+    {
+      "id": "ftesc-android-config",
+      "applies_to": [
+        "ftesc-android-v16-arm64"
+      ],
+      "layer": "configuration",
+      "property": "serialization",
+      "value": {
+        "xml_order_container": "ValueSeque",
+        "xml_order_entry": "seque",
+        "prefix_bits": 32,
+        "prefix_byte_order": "big",
+        "prefix_origin": "caller-supplied marker",
+        "order": "explicit list",
+        "extra_values_absent_from_order": "not serialized"
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-android-v16-config-fw"
+      ],
+      "limitations": [
+        "No claim that VESC CRC32C generates FTESC markers."
+      ]
+    },
+    {
+      "id": "vesc-config",
+      "applies_to": [
+        "vesc-tool-pinned"
+      ],
+      "layer": "configuration",
+      "property": "serialization",
+      "value": {
+        "xml_order_container": "SerOrder",
+        "xml_order_entry": "ser",
+        "prefix_bits": 32,
+        "prefix_origin": "ConfigParams::getSignature",
+        "signature_algorithm": "CRC32C",
+        "signature_input": "UTF-8 concatenation in serialize order: parameter name, numeric type, numeric wire type, enum labels",
+        "order": "explicit list",
+        "signature_checked_before_values": true
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "vesc-config"
+      ],
+      "limitations": [
+        "Similar order/type abstractions do not prove compatible schemas or shared source."
+      ]
+    },
+    {
+      "id": "ftesc-android-firmware",
+      "applies_to": [
+        "ftesc-android-v16-arm64"
+      ],
+      "layer": "firmware",
+      "property": "observed_transfer",
+      "value": {
+        "authorization_command": 34,
+        "authorization_input_bytes": 16,
+        "authorization_transform": "TEA",
+        "write_command": 24,
+        "write_transform": "bytewise XOR table",
+        "image_chunk_max_bytes": 240,
+        "block_max_total_attempts": 3,
+        "response_timer_ms": 2000
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-android-v16-config-fw"
+      ],
+      "limitations": [
+        "Full device-side challenge validation, image compatibility and recovery remain unresolved.",
+        "No key material or XOR table is included.",
+        "Do not generalize Android retry constants to every Windows build."
+      ]
+    },
+    {
+      "id": "vesc-firmware-builders",
+      "applies_to": [
+        "vesc-tool-pinned"
+      ],
+      "layer": "firmware",
+      "property": "basic_messages",
+      "value": {
+        "erase": {
+          "command": 2,
+          "fields": [
+            "firmware_size_u32"
+          ]
+        },
+        "write": {
+          "command": 3,
+          "fields": [
+            "offset_u32",
+            "data"
+          ]
+        },
+        "lzo_variant_extra_fields": [
+          "decompressed_length_u16"
+        ],
+        "universal_upload_chunk_bytes": null
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "vesc-commands",
+        "vesc-enums"
+      ],
+      "limitations": [
+        "Command builder inspection does not establish a universal caller chunk size, retry state machine or target image policy."
+      ]
+    }
+  ],
+  "namespace_collisions": [
+    {
+      "command": 0,
+      "ftesc": {
+        "scope": "ftesc-uart-doc-v16",
+        "meaning": "one-shot telemetry",
+        "sources": [
+          "ftesc-uart-v16-doc"
+        ]
+      },
+      "vesc": {
+        "scope": "vesc-tool-pinned",
+        "meaning": "firmware version",
+        "sources": [
+          "vesc-enums"
+        ]
+      }
+    },
+    {
+      "command": 1,
+      "ftesc": {
+        "scope": "ftesc-windows-v17",
+        "meaning": "ftescObtainIdOverCan",
+        "sources": [
+          "ftesc-v17-requests"
+        ]
+      },
+      "vesc": {
+        "scope": "vesc-tool-pinned",
+        "meaning": "jump to bootloader",
+        "sources": [
+          "vesc-enums"
+        ]
+      }
+    },
+    {
+      "command": 4,
+      "ftesc": {
+        "scope": "ftesc-windows-v17",
+        "meaning": "motor current control",
+        "sources": [
+          "ftesc-v17-requests"
+        ]
+      },
+      "vesc": {
+        "scope": "vesc-tool-pinned",
+        "meaning": "telemetry",
+        "sources": [
+          "vesc-enums"
+        ]
+      }
+    },
+    {
+      "command": 6,
+      "ftesc": {
+        "scope": "ftesc-windows-v17",
+        "meaning": "brake current control",
+        "sources": [
+          "ftesc-v17-requests"
+        ]
+      },
+      "vesc": {
+        "scope": "vesc-tool-pinned",
+        "meaning": "motor current control",
+        "sources": [
+          "vesc-enums"
+        ]
+      }
+    },
+    {
+      "command": 16,
+      "ftesc": {
+        "scope": "ftesc-uart-doc-v16",
+        "meaning": "CAN forwarding",
+        "sources": [
+          "ftesc-uart-v16-doc"
+        ]
+      },
+      "vesc": {
+        "scope": "vesc-tool-pinned",
+        "meaning": "write app configuration",
+        "sources": [
+          "vesc-enums"
+        ]
+      }
+    },
+    {
+      "command": 17,
+      "ftesc": {
+        "scope": "ftesc-windows-v17",
+        "meaning": "firmware identity",
+        "sources": [
+          "ftesc-v17-requests"
+        ]
+      },
+      "vesc": {
+        "scope": "vesc-tool-pinned",
+        "meaning": "read app configuration",
+        "sources": [
+          "vesc-enums"
+        ]
+      }
+    },
+    {
+      "command": 34,
+      "ftesc": {
+        "scope": "ftesc-android-v16-arm64",
+        "meaning": "firmware authorization",
+        "sources": [
+          "ftesc-android-v16-config-fw"
+        ]
+      },
+      "vesc": {
+        "scope": "vesc-tool-pinned",
+        "meaning": "CAN forwarding",
+        "sources": [
+          "vesc-enums"
+        ]
+      }
+    }
+  ],
+  "integration_rules": [
+    "Persist protocol family and layer with every decoded command; opcodes alone are not identifiers.",
+    "Keep canonical transmit length thresholds separate from parser acceptance thresholds and runtime limits.",
+    "Keep BLE endpoint naming separate from application-to-device direction.",
+    "Keep configuration order and marker/signature provenance in the device profile.",
+    "Do not infer FTESC V1.7 native CAN insertion from the V1.6 document wrapper.",
+    "Resolve contradictory document alternatives before selecting a hardware-specific value.",
+    "Represent firmware and live-transport support as incomplete until their state machines and version mapping are evidenced."
+  ]
+}
+

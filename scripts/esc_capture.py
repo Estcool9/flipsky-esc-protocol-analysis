@@ -58,7 +58,10 @@ class CaptureDecoder:
         if self.family is ProtocolFamily.FTESC:
             return [CaptureFrame(self.family, f.payload[0], f.payload[1:], f.marker, f.consumed)
                     for f in frames]
-        return [CaptureFrame(self.family, f.info[0], f.info[1:], f.start_marker, f.encoded_length)
+        # VescFrame.encoded_length is the INFO field length, not the wire size.
+        # Use the actual marker, since captures can use a longer length field.
+        return [CaptureFrame(self.family, f.info[0], f.info[1:], f.start_marker,
+                             f.encoded_length + {0x02: 2, 0x03: 3, 0x04: 4}[f.start_marker] + 3)
                 for f in frames]
 
     @property

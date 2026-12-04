@@ -24,15 +24,27 @@ class VescStreamDecoderTests(unittest.TestCase):
         self.assertEqual([item.info for item in decoded], [b"\x04"])
         self.assertEqual(decoder.stats.discarded_bytes, 5)
 
-    def test_bad_crc_recovers_to_following_frame(self):
+    def test_bad_crc_requires_boundary_for_ambiguous_incomplete_prefix(self):
         bad = bytearray(encode_frame(b"\x04"))
         bad[-2] ^= 0x80
         good = encode_frame(b"\x05")
         decoder = VescStreamDecoder()
         decoded = decoder.feed(bytes(bad) + good)
+        # A corrupt frame's 0x03 terminator looks like a medium frame start.
+        # Its incomplete length could still describe a real outer frame.
+        self.assertEqual(decoded, [])
+        decoded = decoder.resynchronize()
         self.assertEqual([item.info for item in decoded], [b"\x05"])
         self.assertGreater(decoder.stats.discarded_bytes, 0)
         self.assertEqual(decoder.buffered_bytes, 0)
+
+    def test_resynchronization_without_later_frame_retains_buffer(self):
+        frame = encode_frame(b"\x04payload")
+        decoder = VescStreamDecoder()
+        decoder.feed(frame[:3])
+        self.assertEqual(decoder.resynchronize(), [])
+        self.assertEqual(decoder.buffered_bytes, 3)
+        self.assertEqual(decoder.feed(frame[3:]), [decode_frame(frame)])
 
     def test_medium_and_long_frames(self):
         medium = encode_frame(b"\x20" + bytes(255))
