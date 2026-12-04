@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "method": "Exact full SHA-256 set intersection of extracted ValueSetups XML; no semantic equivalence inferred.",
+  "input_reports": {
+    "analysis-data/macos-build-comparison-2026-12-04.json": "1066549acbe4109b3e24a462a485497977e6252e12d061073fa1cd1794f5d877",
+    "analysis-data/windows-profile-comparison-2026-12-04.json": "0a13bec6c1dc777431d912ce6d0badc3ad1b32887c27bc121fefdb63b983a599"
+  },
+  "comparisons": [
+    {
+      "macos_version": "v1_4",
+      "windows_artifact_id": "windows-v1_4-20240826",
+      "macos_native_sha256": "db439b3f3a5ac0da6ff75b6a05ca514ffe5cc5ac84b4b78a2f901d1353a64f65",
+      "windows_binary_sha256": "3c76e4cb9930583563eff1ab12179014a51e0509d49e93949ccb3f3a622f258f",
+      "macos_profile_count": 9,
+      "windows_profile_count": 9,
+      "shared_hashes": [
+        "729177495616b87105dbff87eb76dfff8ce06f97da3a3ef9d2d380c4effe3746",
+        "77661c7e8c5caea40d4bc3603327f4e188eb048d0a46b3bd8508b20cae8bc0e7",
+        "83c9b84975be63af5238163d4ae56f755e6b148d85b6a11909cbc852958368fc",
+        "a20aabef0c16f5842ca2136dd686cd9c313e37251a1b402f2e9afba0d77eb69a",
+        "ee6844f1c8c022a2b966a41f39a0ec67ad2232e84d82eb003bb314c90919adf3",
+        "f8d19ad975e44fe90da8d7408bccf1a253f99b18eb189694772a0dfee9cadff0",
+        "fa1b2970603ce1681190888cfab6b753a2cdd3b42609da11919fe91383a70257"
+      ],
+      "macos_only_hashes": [
+        "447603096775a9cf74af27a59751dcb51f3cee9b2ba038c957da1b9b45b15fe7",
+        "7895cf9c32e65b0444e06929bc7c54c1c0b750dc4bfc59beb0b6eec86a14588f"
+      ],
+      "windows_only_hashes": [
+        "2c4c2c777dc84a4f76fb16f2ef2aae637c45823d4cdbcf83243150d418ae2e1f",
+        "a1cab3ee0f0839c13450ba5f90bc52c88bfa1a61b845cf84e946a268f531b50c"
+      ],
+      "equal_observed_xml_sets": false
+    },
+    {
+      "macos_version": "v1_5",
+      "windows_artifact_id": "windows-v1_5-20250511",
+      "macos_native_sha256": "4bdc81625e193adffa86b1453abb7b28bbafed22153116fa25febe4a5262b566",
+      "windows_binary_sha256": "6aff4ac60b4d0ed872b23acb397f53c5942622948f8dbfcbd0bc2a2a919b73b4",
+      "macos_profile_count": 12,
+      "windows_profile_count": 12,
+      "shared_hashes": [
+        "217ccf2b0d11c0c92032c9fc6f585b8058771a7ec870eebc63493d92e6e12edb",
+        "447603096775a9cf74af27a59751dcb51f3cee9b2ba038c957da1b9b45b15fe7",
+        "729177495616b87105dbff87eb76dfff8ce06f97da3a3ef9d2d380c4effe3746",
+        "7380eb27675dc8efa984292a18c8800e384f48c71ecedba9f9d85c9ada3fa1e8",
+        "77661c7e8c5caea40d4bc3603327f4e188eb048d0a46b3bd8508b20cae8bc0e7",
+        "83c9b84975be63af5238163d4ae56f755e6b148d85b6a11909cbc852958368fc",
+        "a1cab3ee0f0839c13450ba5f90bc52c88bfa1a61b845cf84e946a268f531b50c",
+        "a20aabef0c16f5842ca2136dd686cd9c313e37251a1b402f2e9afba0d77eb69a",
+        "ee6844f1c8c022a2b966a41f39a0ec67ad2232e84d82eb003bb314c90919adf3",
+        "f8d19ad975e44fe90da8d7408bccf1a253f99b18eb189694772a0dfee9cadff0",
+        "fa1b2970603ce1681190888cfab6b753a2cdd3b42609da11919fe91383a70257"
+      ],
+      "macos_only_hashes": [
+        "5226d3fb779cfba44d2053ec54e9292350f6a5e0961add0a09f1edebc40ef592"
+      ],
+      "windows_only_hashes": [
+        "358be6864c8d1fb2927ac568d2e82dc745d1f12ec45eb3b0aa49c938a446494c"
+      ],
+      "equal_observed_xml_sets": false
+    },
+    {
+      "macos_version": "v1_6",
+      "windows_artifact_id": "windows-v1_6-20251014",
+      "macos_native_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+      "windows_binary_sha256": "1dc93bd84f4dab1a3ee7b3946fa0522c78fc870227523d8d5fe6d6e187ea2b07",
+      "macos_profile_count": 14,
+      "windows_profile_count": 14,
+      "shared_hashes": [
+        "148d4564a7e1bf5e5d8e33937b67321fb186566d79d1007ef21b030e541384d9",
+        "217ccf2b0d11c0c92032c9fc6f585b8058771a7ec870eebc63493d92e6e12edb",
+        "3bd75125f48c39a12e47184fcdcff8f143e9066ff03f06f4c5cbcd97338665f7",
+        "447603096775a9cf74af27a59751dcb51f3cee9b2ba038c957da1b9b45b15fe7",
+        "5d3a06b3f9dcbebbe7f94ab49eb0c2a5cf5675f490d7da51f09522da6186f9da",
+        "729177495616b87105dbff87eb76dfff8ce06f97da3a3ef9d2d380c4effe3746",
+        "77661c7e8c5caea40d4bc3603327f4e188eb048d0a46b3bd8508b20cae8bc0e7",
+        "83c9b84975be63af5238163d4ae56f755e6b148d85b6a11909cbc852958368fc",
+        "a1cab3ee0f0839c13450ba5f90bc52c88bfa1a61b845cf84e946a268f531b50c",
+        "a20aabef0c16f5842ca2136dd686cd9c313e37251a1b402f2e9afba0d77eb69a",
+        "a6aee37f394c14c39531301c372149d83d33c0ff1e27aecdb7bab9e566bca95d",
+        "ee6844f1c8c022a2b966a41f39a0ec67ad2232e84d82eb003bb314c90919adf3",
+        "f8d19ad975e44fe90da8d7408bccf1a253f99b18eb189694772a0dfee9cadff0",
+        "fa1b2970603ce1681190888cfab6b753a2cdd3b42609da11919fe91383a70257"
+      ],
+      "macos_only_hashes": [],
+      "windows_only_hashes": [],
+      "equal_observed_xml_sets": true
+    }
+  ],
+  "limitations": [
+    "Labels identify supplied artifacts, not proof of equal build times.",
+    "Equal XML does not prove equal profile selection, firmware compatibility, native code or transport behavior."
+  ]
+}

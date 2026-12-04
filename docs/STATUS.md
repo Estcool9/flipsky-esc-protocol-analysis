@@ -2,6 +2,8 @@
 
 > **4 December 2026 update:** the verified acquisition now includes all 15 Windows/Android/macOS distributions in the ESC Tool subtree. See [the current source inventory](NEXTCLOUD_SOFTWARE_INVENTORY.md), [corpus manifest](../analysis-data/corpus-manifest-20261204.json) and [triage method](CORPUS_STATIC_TRIAGE.md). The dated observations and estimates below are historical and do not measure complete multi-version decompilation.
 
+The subsequent [nine-build Windows XML comparison](WINDOWS_PROFILE_CORPUS_2026-12-04.md), [three-build Mac native comparison](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) and [TopFlow Qt binding](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md) are now available. TopFlow resource identity is resolved for V1.7. The named profile map and 25-claim protocol matrix preserve artifact scopes; model/firmware compatibility and live operation remain separate work.
+
 **Reference date:** 2026-11-25  
 **Overall project progress: 72.6% unrounded (73% rounded)** toward a reusable open-source Flipsky client with explicitly separated FTESC and VESC/FSESC protocol adapters.
 
@@ -28,14 +30,14 @@ The score does not mean safe or hardware-validated operation. All encoders are o
 - FTESC V1.7 executable SHA-256 verified: `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`; the original sample is preserved at CT107 `/data/samples/`, and a read-only working copy is staged at `/data/analysis/pe/v1.7_20261029/` and opened in Ghidra 12.2.
 - 19 unique compressed `ValueSetups` XML resources from 20 candidate offsets (one duplicate).
 - 1,152 metadata rows, 286 distinct XML IDs, 1,135 `ValueSeque` entries and 17 values omitted from transmission sequences.
-- Profile families: 7 control, 6 motor, 5 motor-signal/FOC and 1 encoder.
+- Field-name heuristic families: 7 control, 6 motor, 5 motor-signal/FOC and 1 encoder-labelled profile. The last profile is now statically bound to `TopFlowSetupValueTable.xml`; see [Qt resource bindings](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md).
 - Only 1 of 19 profiles has the same order in `Values` and `ValueSeque`; use the explicit sequence.
 - Earlier REA baseline before the VESC stream addition: **148 tests passed, 0 failed**; `compileall` passed.
 - Latest GitHub Actions run #301 verifies the complete suite: **177 tests passed, 0 failed**; research-payload restoration, catalog/profile regeneration and `compileall` passed. Run #301 is a docs-only follow-on to the tested #298 code head.
-- V1.7 TopFlow selection traced: selector at object offset `+0x40`, value 1 selects `TopFlowMainController` and `ftesc/1.7/TopFlowSetupValueTable.xml`; the Read Setup manual path and TopFlow read command `0x3B` are mapped. SKU meaning and raw XML payload remain unresolved.
-- Bounded V1.7 raw-resource scan: 19 valid XML ValueSetups resources were reconfirmed in .rdata; no TopFlow payload was found in tested zlib streams. Other PE regions contain garbled XML-like markers in .enigma1, not parseable resources; TopFlow extraction remains open.
+- V1.7 TopFlow selection traced: selector at object offset `+0x40`, value 1 selects `TopFlowMainController` and `ftesc/1.7/TopFlowSetupValueTable.xml`; the Read Setup manual path and TopFlow read command `0x3B` are mapped. SKU meaning remains unresolved. The XML payload is now bound by the Qt resource tree to SHA-256 `0e3f2d99e64222b9cfdcb6dbb7446ea21cae4824d8f90977220ca88a688bcf57` (62 ordered parameters).
+- V1.7 Qt resource binding completed on 2026-12-04: 42 verified nodes resolve 32 named files, including 24 setup-profile occurrences backed by the 19 existing XML identities. `:/ftesc/1.7/TopFlowSetupValueTable.xml` resolves to zlib file offset `0x20fe7f`; absence of the filename inside XML was not evidence that the resource was missing.
 - V1.7 CAN-forward helper re-analysis: `FUN_00495910` invokes the protected helper with `canId` then `0x10` when `canForward` is active, before the common send signal. This supersedes the earlier no-wrapper negative finding; emitted bytes remain unverified because the helper target is Enigma-protected.
-- The generic PE resource parser rejects V1.7 with `PE section raw bytes overlap headers`; Ghidra loads the PE successfully. TopFlow raw Qt resource extraction still requires a bounded alternate parser.
+- The generic PE resource parser rejects V1.7 with `PE section raw bytes overlap headers`; Ghidra loads the PE successfully. The bounded alternate Qt tree/name/data parser now resolves TopFlow without relying on the generic PE resource parser.
 - V1.7 BLE GATT service/TX/RX UUIDs and controller/service lifecycle statically identified; the native bleDataRx callback forwards its QByteArray to the shared AA/BB stream parser, and the outbound shared send path segments the framed byte array into 20-byte application chunks. Exact GATT write mode, CCCD value, negotiated MTU and live BLE behavior remain unverified.
 - No physical controller connected and no serial, BLE or CAN command transmitted.
 
@@ -277,7 +279,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 - CMD 0x1C requires both marker blocks and checks payload length; success emits secret-key status 0, failure -1.
 - CMD 0x3B/0x3C validates the TopFlow marker and payload length; success 0, failure -1.
 - Added high-level motor-signal and generic TopFlow response decoders, plus no-DATA setup ACK validation.
-- TopFlow XML metadata remains missing.
+- TopFlow XML metadata was unbound at this historical milestone; its Qt name-to-payload binding was resolved on 2026-12-04. See [Qt resource bindings](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md).
 - Fresh clone now has 110 passing tests.
 
 
@@ -295,8 +297,8 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 
 ## Remaining blockers
 
-1. The built-in V1.7 TopFlow metadata resource and exact SKU mapping are missing.
-2. V1.7 CAN selection is stored by the UI but the standard UartComm send chain does not prepend the published V1.6 CMD 0x10 envelope; the external gateway path still needs evidence.
+1. The V1.7 TopFlow resource identity is resolved; exact device/SKU mapping and target firmware/configuration-marker compatibility remain open.
+2. V1.7 invokes the CAN helper with canId then 0x10, but its final emitted byte sequence, gateway behavior and response correlation still need independent evidence.
 3. Firmware image layout, full retry/rollback flow and complete bootloader state machine remain open.
 4. The desktop UI, actual serial/BLE transports, read-only session discovery and passive capture replay are not implemented.
 5. Windows V1.7 protected GATT write target/runtime MTU, function-level V1.6 PE diff and controlled hardware validation remain open. Android V1.6 app-selected mode/CCCD and ARM64/ARMv7 receive parser are statically established.

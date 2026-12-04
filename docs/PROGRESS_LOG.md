@@ -1,5 +1,17 @@
 # Progress log
 
+## 2026-12-04 — TopFlow resource binding and cross-platform profile evidence
+
+- Traversed the V1.7 Qt resource tree with independent registration-argument evidence: 42 nodes, 32 named files, 27 distinct payloads and no structural/decompression errors. The TopFlow path resolves to the already extracted 62-parameter XML, SHA `0e3f2d99e64222b9cfdcb6dbb7446ea21cae4824d8f90977220ca88a688bcf57`. Earlier filename searches inside XML did not prove resource absence.
+- Published 24 named profile occurrences mapped to all 19 existing XML/catalog identities. Verified every occurrence against the restored XML and ordered catalog, including source SHA, XML size/hash and ordered/omitted counts. The internal `/1.6/` TopFlow path belongs to this same V1.7 executable.
+- Scanned all nine Windows releases with verified input identities: 94 profile occurrences, 24 distinct XML bodies and 17 ordered ID/type schemas. All three V1.6 editions share 14 XML bodies; V1.7 retains them and adds five. The schema-2 metadata projection preserves repeated enum labels, unknown fields, attributes and element order; a middle enum-label change cannot disappear from the fingerprint.
+- Extracted and identified the three Mac application executables without mounting or executing them. Native instructions prove each CAN wrapper `[0x10, id, INFO]` and BLE FFF0/FFF2/FFF1 roles, WriteWithoutResponse, CCCD 0100 and 20-byte chunks. V1.6 introduces a sendNextPacket path and a six-value ADC signal reader; the dispatch opcode edge remains separately unresolved.
+- Compared Mac and Windows XML hash sets: 7/9 identical for V1.4, 11/12 for V1.5, 14/14 for V1.6 against Windows 2025-10-14. Equal labels or profile counts are insufficient to infer platform parity.
+- Extended the source-indexed protocol matrix to 25 claims, 16 sources and nine scopes. Corrected stale unchanged-INFO wording for the V1.7 CAN helper without claiming its final bytes from the Mac evidence.
+- Integration validation: 220 offline tests passed, zero skipped; compilation and diff checks passed; all 26 compressed payloads restored successfully. Independent review fixed Mac cache/source binding, plist identity checks, archive path aliases and non-profile XML reparsing. See [the resource integration review](../reports/RESOURCE_INTEGRATION_REVIEW_2026-12-04.md).
+
+Detailed evidence: [Windows profile corpus](WINDOWS_PROFILE_CORPUS_2026-12-04.md), [Mac comparison](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md), [TopFlow binding](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md). These results resolve resource identities and bounded static behavior; SKU, target firmware, final Windows helper semantics and live hardware remain distinct unknowns.
+
 ## 2026-12-04 — Verified acquisition and static triage of every supplied ESC Tool release
 
 - Acquired all 15 distributions in the Flipsky ESC Tool subtree (nine Windows, three Android, three macOS; 679,786,643 bytes) through authenticated downloads, exact-size checks and SHA-256 receipts. All transferred copies were independently hashed on REA.

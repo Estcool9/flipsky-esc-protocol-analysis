@@ -1,0 +1,1474 @@
+{
+  "versions": {
+    "v1_4": {
+      "extraction": {
+        "schema_version": 1,
+        "created_at_utc": "2026-12-04T17:10:54.724352+00:00",
+        "source": {
+          "path": "/data/analysis/incoming/nextcloud-20261204/macos-v1_4-20241113/Flipsky_ESC_Tool_V1.4_20241113_beta.dmg",
+          "size_bytes": 21607671,
+          "sha256": "cbbe51f29e3f2736c3a38f4bd785b233e3d57fa5e98d020f576bf5a602d5d549"
+        },
+        "method": "7z l -slt; selected regular Contents/MacOS, Contents/Resources and Info.plist; 7z x",
+        "tool_banner": [
+          "",
+          "7-Zip 25.01 (x64) : Copyright (c) 1999-2025 Igor Pavlov : 2025-08-03",
+          " 64-bit locale=C.UTF-8 Threads:36 OPEN_MAX:1024, ASM",
+          "",
+          "Scanning the drive for archives:",
+          "1 file, 21607671 bytes (21 MiB)",
+          "",
+          "Listing archive: /data/analysis/incoming/nextcloud-20261204/macos-v1_4-20241113/Flipsky_ESC_Tool_V1.4_20241113_beta.dmg"
+        ],
+        "bounds": {
+          "listing_timeout_seconds": 60,
+          "extraction_timeout_seconds": 120,
+          "max_selected_total_bytes": 1073741824,
+          "max_entry_bytes": 536870912
+        },
+        "archive_entries": 204,
+        "selected_entries": 4,
+        "files": [
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/Info.plist",
+            "path": "/data/analysis/extracted/macos-v1_4-20261204/files/_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/Info.plist",
+            "size_bytes": 770,
+            "sha256": "5c5770d971636077391ad29c1c99398141273a75f56f56706ed88bd4c8e56649",
+            "first_8_bytes_hex": "3c3f786d6c207665"
+          },
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/MacOS/Filpsky_ESC_Tool_V1.4_20240826",
+            "path": "/data/analysis/extracted/macos-v1_4-20261204/files/_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/MacOS/Filpsky_ESC_Tool_V1.4_20240826",
+            "size_bytes": 4500184,
+            "sha256": "db439b3f3a5ac0da6ff75b6a05ca514ffe5cc5ac84b4b78a2f901d1353a64f65",
+            "first_8_bytes_hex": "cffaedfe07000001"
+          },
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/Resources/empty.lproj",
+            "path": "/data/analysis/extracted/macos-v1_4-20261204/files/_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/Resources/empty.lproj",
+            "size_bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "first_8_bytes_hex": ""
+          },
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/Resources/qt.conf",
+            "path": "/data/analysis/extracted/macos-v1_4-20261204/files/_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/Resources/qt.conf",
+            "size_bytes": 78,
+            "sha256": "aa97375f75685d268b1db060f26bc955931c1688312300b61d998115f8001fb0",
+            "first_8_bytes_hex": "5b50617468735d0a"
+          }
+        ],
+        "limitations": [
+          "Frameworks, PlugIns, symlinks and other bundle entries were not extracted.",
+          "No application was executed and no device was accessed."
+        ]
+      },
+      "native_summary": {
+        "native": {
+          "archive_path": "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/MacOS/Filpsky_ESC_Tool_V1.4_20240826",
+          "path": "/data/analysis/extracted/macos-v1_4-20261204/files/_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/MacOS/Filpsky_ESC_Tool_V1.4_20240826",
+          "size_bytes": 4500184,
+          "sha256": "db439b3f3a5ac0da6ff75b6a05ca514ffe5cc5ac84b4b78a2f901d1353a64f65",
+          "first_8_bytes_hex": "cffaedfe07000001"
+        },
+        "binary_info": {
+          "info": {
+            "arch": "x86",
+            "cpu": "x86 64 all",
+            "baddr": 4294967296,
+            "binsz": 4500184,
+            "bintype": "mach0",
+            "bits": 64,
+            "class": "MACH064",
+            "compiler": "",
+            "endian": "LE",
+            "intrp": "/usr/lib/dyld",
+            "laddr": 0,
+            "lang": "c++",
+            "machine": "x86 64 all",
+            "maxopsz": 16,
+            "minopsz": 1,
+            "os": "darwin",
+            "pcalign": 1,
+            "subsys": "macOS",
+            "stripped": false,
+            "havecode": true,
+            "va": true,
+            "static": false,
+            "linenum": false,
+            "lsyms": false,
+            "canary": true,
+            "pie": true,
+            "relrocs": false,
+            "nx": false
+          }
+        },
+        "plist": [
+          {
+            "CFBundleExecutable": "Filpsky_ESC_Tool_V1.4_20240826",
+            "CFBundleIconFile": "",
+            "CFBundleIdentifier": "com.yourcompany.Filpsky-ESC-Tool-V1.4-20240826",
+            "CFBundlePackageType": "APPL",
+            "CFBundleSignature": "????",
+            "LSMinimumSystemVersion": "10.13",
+            "NOTE": "This file was generated by Qt/QMake.",
+            "NSPrincipalClass": "NSApplication",
+            "NSSupportsAutomaticGraphicsSwitching": true
+          }
+        ],
+        "symbol_records": 6516,
+        "defined_function_records": 5768,
+        "distinct_defined_function_addresses": 3489,
+        "direct_class_function_records": {
+          "BleUart": 38,
+          "UartComm": 54,
+          "FtescLowLevelFace": 74,
+          "uartPackData": 17,
+          "ValueSetups": 67,
+          "ValueSetup": 3,
+          "ValueByteArr": 23,
+          "ToolLib": 27
+        },
+        "targeted_disassembly": [
+          {
+            "key": "ble-constructor-base",
+            "status": "disassembled",
+            "name": "BleUart::BleUart(QObject*)",
+            "vaddr": "0x100005a10",
+            "file_offset": "0x5a10",
+            "rizin_function_size": 356,
+            "instruction_count": 98
+          },
+          {
+            "key": "ble-write",
+            "status": "disassembled",
+            "name": "BleUart::writeData(QByteArray)",
+            "vaddr": "0x1000063d0",
+            "file_offset": "0x63d0",
+            "rizin_function_size": 315,
+            "instruction_count": 90
+          },
+          {
+            "key": "ble-next",
+            "status": "symbol-not-present"
+          },
+          {
+            "key": "ble-service",
+            "status": "disassembled",
+            "name": "BleUart::serviceStateChanged(QLowEnergyService::ServiceState)",
+            "vaddr": "0x100007b60",
+            "file_offset": "0x7b60",
+            "rizin_function_size": 966,
+            "instruction_count": 235
+          },
+          {
+            "key": "ble-update",
+            "status": "disassembled",
+            "name": "BleUart::updateData(QLowEnergyCharacteristic const&, QByteArray const&)",
+            "vaddr": "0x1000080a0",
+            "file_offset": "0x80a0",
+            "rizin_function_size": 209,
+            "instruction_count": 62
+          },
+          {
+            "key": "can-send",
+            "status": "disassembled",
+            "name": "UartComm::uartSendDataToFtesc(QByteArray)",
+            "vaddr": "0x1000e2760",
+            "file_offset": "0xe2760",
+            "rizin_function_size": 60,
+            "instruction_count": 20
+          },
+          {
+            "key": "can-setter",
+            "status": "disassembled",
+            "name": "UartComm::setCanForwardSendFlag(bool, int)",
+            "vaddr": "0x1000e1160",
+            "file_offset": "0xe1160",
+            "rizin_function_size": 39,
+            "instruction_count": 16
+          }
+        ],
+        "topflow_symbol_matches": [],
+        "limitations": [
+          "Rizin FUNC records include aliases and are not a decompiler function census.",
+          "Zero symbol sizes do not define native function boundaries.",
+          "Only selected functions were disassembled; no sample was executed."
+        ]
+      },
+      "xml_summary": {
+        "xml_occurrences": 11,
+        "unique_xml": 9,
+        "candidate_headers": 331,
+        "completed_zlib_streams": 27,
+        "profiles": [
+          {
+            "offset": 1902600,
+            "compressed_size": 10399,
+            "uncompressed_size": 139391,
+            "sha256": "729177495616b87105dbff87eb76dfff8ce06f97da3a3ef9d2d380c4effe3746",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 139391,
+            "qcompress_prefix_matches": true,
+            "file": "resource_01_001d0808.xml",
+            "values_count": 46,
+            "sequence_count": 46,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1913328,
+            "compressed_size": 8453,
+            "uncompressed_size": 93683,
+            "sha256": "77661c7e8c5caea40d4bc3603327f4e188eb048d0a46b3bd8508b20cae8bc0e7",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 93683,
+            "qcompress_prefix_matches": true,
+            "file": "resource_02_001d31f0.xml",
+            "values_count": 60,
+            "sequence_count": 59,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1921789,
+            "compressed_size": 8482,
+            "uncompressed_size": 93607,
+            "sha256": "7895cf9c32e65b0444e06929bc7c54c1c0b750dc4bfc59beb0b6eec86a14588f",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 93607,
+            "qcompress_prefix_matches": true,
+            "file": "resource_03_001d52fd.xml",
+            "values_count": 60,
+            "sequence_count": 59,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1930279,
+            "compressed_size": 8259,
+            "uncompressed_size": 113554,
+            "sha256": "ee6844f1c8c022a2b966a41f39a0ec67ad2232e84d82eb003bb314c90919adf3",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 113554,
+            "qcompress_prefix_matches": true,
+            "file": "resource_04_001d7427.xml",
+            "values_count": 36,
+            "sequence_count": 36,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1938867,
+            "compressed_size": 4031,
+            "uncompressed_size": 41057,
+            "sha256": "447603096775a9cf74af27a59751dcb51f3cee9b2ba038c957da1b9b45b15fe7",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 41057,
+            "qcompress_prefix_matches": true,
+            "file": "resource_05_001d95b3.xml",
+            "values_count": 25,
+            "sequence_count": 22,
+            "omitted_count": 3,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1942906,
+            "compressed_size": 6256,
+            "uncompressed_size": 86774,
+            "sha256": "fa1b2970603ce1681190888cfab6b753a2cdd3b42609da11919fe91383a70257",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 86774,
+            "qcompress_prefix_matches": true,
+            "file": "resource_06_001da57a.xml",
+            "values_count": 26,
+            "sequence_count": 26,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1949491,
+            "compressed_size": 3793,
+            "uncompressed_size": 38702,
+            "sha256": "f8d19ad975e44fe90da8d7408bccf1a253f99b18eb189694772a0dfee9cadff0",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 38702,
+            "qcompress_prefix_matches": true,
+            "file": "resource_07_001dbf33.xml",
+            "values_count": 24,
+            "sequence_count": 21,
+            "omitted_count": 3,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1953292,
+            "compressed_size": 5604,
+            "uncompressed_size": 75055,
+            "sha256": "83c9b84975be63af5238163d4ae56f755e6b148d85b6a11909cbc852958368fc",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 75055,
+            "qcompress_prefix_matches": true,
+            "file": "resource_08_001dce0c.xml",
+            "values_count": 24,
+            "sequence_count": 24,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1959225,
+            "compressed_size": 3786,
+            "uncompressed_size": 38632,
+            "sha256": "a20aabef0c16f5842ca2136dd686cd9c313e37251a1b402f2e9afba0d77eb69a",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 38632,
+            "qcompress_prefix_matches": true,
+            "file": "resource_09_001de539.xml",
+            "values_count": 24,
+            "sequence_count": 21,
+            "omitted_count": 3,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          }
+        ]
+      },
+      "topflow_literal_occurrences": {
+        "ascii": 0,
+        "utf-16-le": 0,
+        "utf-16-be": 0
+      }
+    },
+    "v1_5": {
+      "extraction": {
+        "schema_version": 1,
+        "created_at_utc": "2026-12-04T17:16:14.141126+00:00",
+        "source": {
+          "path": "/data/analysis/incoming/nextcloud-20261204/macos-v1_5-20250511/Flipsky_ESC_Tool_V1.5_20250511.dmg",
+          "size_bytes": 23026010,
+          "sha256": "96601fd43e3a4e6e735036a32c21d5bb1c0d635a98b2e5d4bb65d426518b212f"
+        },
+        "method": "7z l -slt; selected regular Contents/MacOS, Contents/Resources and Info.plist; 7z x",
+        "tool_banner": [
+          "",
+          "7-Zip 25.01 (x64) : Copyright (c) 1999-2025 Igor Pavlov : 2025-08-03",
+          " 64-bit locale=C.UTF-8 Threads:36 OPEN_MAX:1024, ASM",
+          "",
+          "Scanning the drive for archives:",
+          "1 file, 23026010 bytes (22 MiB)",
+          "",
+          "Listing archive: /data/analysis/incoming/nextcloud-20261204/macos-v1_5-20250511/Flipsky_ESC_Tool_V1.5_20250511.dmg"
+        ],
+        "bounds": {
+          "listing_timeout_seconds": 60,
+          "extraction_timeout_seconds": 120,
+          "max_selected_total_bytes": 1073741824,
+          "max_entry_bytes": 536870912
+        },
+        "archive_entries": 204,
+        "selected_entries": 4,
+        "files": [
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/Info.plist",
+            "path": "/data/analysis/extracted/macos-v1_5-20261204/files/_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/Info.plist",
+            "size_bytes": 770,
+            "sha256": "fb9e52ff0f1611731eeefba658472ddc835244e829d11a317ace888cc36bcb88",
+            "first_8_bytes_hex": "3c3f786d6c207665"
+          },
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/MacOS/Filpsky_ESC_Tool_V1.5_20250511",
+            "path": "/data/analysis/extracted/macos-v1_5-20261204/files/_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/MacOS/Filpsky_ESC_Tool_V1.5_20250511",
+            "size_bytes": 7574448,
+            "sha256": "4bdc81625e193adffa86b1453abb7b28bbafed22153116fa25febe4a5262b566",
+            "first_8_bytes_hex": "cffaedfe07000001"
+          },
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/Resources/empty.lproj",
+            "path": "/data/analysis/extracted/macos-v1_5-20261204/files/_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/Resources/empty.lproj",
+            "size_bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "first_8_bytes_hex": ""
+          },
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/Resources/qt.conf",
+            "path": "/data/analysis/extracted/macos-v1_5-20261204/files/_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/Resources/qt.conf",
+            "size_bytes": 78,
+            "sha256": "aa97375f75685d268b1db060f26bc955931c1688312300b61d998115f8001fb0",
+            "first_8_bytes_hex": "5b50617468735d0a"
+          }
+        ],
+        "limitations": [
+          "Frameworks, PlugIns, symlinks and other bundle entries were not extracted.",
+          "No application was executed and no device was accessed."
+        ]
+      },
+      "native_summary": {
+        "native": {
+          "archive_path": "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/MacOS/Filpsky_ESC_Tool_V1.5_20250511",
+          "path": "/data/analysis/extracted/macos-v1_5-20261204/files/_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/MacOS/Filpsky_ESC_Tool_V1.5_20250511",
+          "size_bytes": 7574448,
+          "sha256": "4bdc81625e193adffa86b1453abb7b28bbafed22153116fa25febe4a5262b566",
+          "first_8_bytes_hex": "cffaedfe07000001"
+        },
+        "binary_info": {
+          "info": {
+            "arch": "x86",
+            "cpu": "x86 64 all",
+            "baddr": 4294967296,
+            "binsz": 7574448,
+            "bintype": "mach0",
+            "bits": 64,
+            "class": "MACH064",
+            "compiler": "",
+            "endian": "LE",
+            "intrp": "/usr/lib/dyld",
+            "laddr": 0,
+            "lang": "c++",
+            "machine": "x86 64 all",
+            "maxopsz": 16,
+            "minopsz": 1,
+            "os": "darwin",
+            "pcalign": 1,
+            "subsys": "macOS",
+            "stripped": false,
+            "havecode": true,
+            "va": true,
+            "static": false,
+            "linenum": false,
+            "lsyms": false,
+            "canary": true,
+            "pie": true,
+            "relrocs": false,
+            "nx": false
+          }
+        },
+        "plist": [
+          {
+            "CFBundleExecutable": "Filpsky_ESC_Tool_V1.5_20250511",
+            "CFBundleIconFile": "",
+            "CFBundleIdentifier": "com.yourcompany.Filpsky-ESC-Tool-V1.5-20250511",
+            "CFBundlePackageType": "APPL",
+            "CFBundleSignature": "????",
+            "LSMinimumSystemVersion": "10.15",
+            "NOTE": "This file was generated by Qt/QMake.",
+            "NSPrincipalClass": "NSApplication",
+            "NSSupportsAutomaticGraphicsSwitching": true
+          }
+        ],
+        "symbol_records": 6565,
+        "defined_function_records": 5817,
+        "distinct_defined_function_addresses": 3517,
+        "direct_class_function_records": {
+          "BleUart": 38,
+          "UartComm": 57,
+          "FtescLowLevelFace": 74,
+          "uartPackData": 17,
+          "ValueSetups": 67,
+          "ValueSetup": 3,
+          "ValueByteArr": 23,
+          "ToolLib": 27
+        },
+        "targeted_disassembly": [
+          {
+            "key": "ble-constructor-base",
+            "status": "disassembled",
+            "name": "BleUart::BleUart(QObject*)",
+            "vaddr": "0x100006380",
+            "file_offset": "0x6380",
+            "rizin_function_size": 356,
+            "instruction_count": 98
+          },
+          {
+            "key": "ble-write",
+            "status": "disassembled",
+            "name": "BleUart::writeData(QByteArray)",
+            "vaddr": "0x100006d40",
+            "file_offset": "0x6d40",
+            "rizin_function_size": 315,
+            "instruction_count": 90
+          },
+          {
+            "key": "ble-next",
+            "status": "symbol-not-present"
+          },
+          {
+            "key": "ble-service",
+            "status": "disassembled",
+            "name": "BleUart::serviceStateChanged(QLowEnergyService::ServiceState)",
+            "vaddr": "0x1000084d0",
+            "file_offset": "0x84d0",
+            "rizin_function_size": 966,
+            "instruction_count": 235
+          },
+          {
+            "key": "ble-update",
+            "status": "disassembled",
+            "name": "BleUart::updateData(QLowEnergyCharacteristic const&, QByteArray const&)",
+            "vaddr": "0x100008a10",
+            "file_offset": "0x8a10",
+            "rizin_function_size": 209,
+            "instruction_count": 62
+          },
+          {
+            "key": "can-send",
+            "status": "disassembled",
+            "name": "UartComm::uartSendDataToFtesc(QByteArray)",
+            "vaddr": "0x1000ea1e0",
+            "file_offset": "0xea1e0",
+            "rizin_function_size": 60,
+            "instruction_count": 20
+          },
+          {
+            "key": "can-setter",
+            "status": "disassembled",
+            "name": "UartComm::setCanForwardSendFlag(bool, int)",
+            "vaddr": "0x1000e8f40",
+            "file_offset": "0xe8f40",
+            "rizin_function_size": 39,
+            "instruction_count": 16
+          }
+        ],
+        "topflow_symbol_matches": [],
+        "limitations": [
+          "Rizin FUNC records include aliases and are not a decompiler function census.",
+          "Zero symbol sizes do not define native function boundaries.",
+          "Only selected functions were disassembled; no sample was executed."
+        ]
+      },
+      "xml_summary": {
+        "xml_occurrences": 14,
+        "unique_xml": 12,
+        "candidate_headers": 349,
+        "completed_zlib_streams": 30,
+        "profiles": [
+          {
+            "offset": 1945352,
+            "compressed_size": 18898,
+            "uncompressed_size": 267405,
+            "sha256": "5226d3fb779cfba44d2053ec54e9292350f6a5e0961add0a09f1edebc40ef592",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 267405,
+            "qcompress_prefix_matches": true,
+            "file": "resource_01_001daf08.xml",
+            "values_count": 53,
+            "sequence_count": 53,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1964579,
+            "compressed_size": 10048,
+            "uncompressed_size": 125765,
+            "sha256": "217ccf2b0d11c0c92032c9fc6f585b8058771a7ec870eebc63493d92e6e12edb",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 125765,
+            "qcompress_prefix_matches": true,
+            "file": "resource_02_001dfa23.xml",
+            "values_count": 80,
+            "sequence_count": 79,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1974635,
+            "compressed_size": 8714,
+            "uncompressed_size": 95615,
+            "sha256": "7380eb27675dc8efa984292a18c8800e384f48c71ecedba9f9d85c9ada3fa1e8",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 95615,
+            "qcompress_prefix_matches": true,
+            "file": "resource_03_001e216b.xml",
+            "values_count": 50,
+            "sequence_count": 49,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": true
+          },
+          {
+            "offset": 1983357,
+            "compressed_size": 10399,
+            "uncompressed_size": 139391,
+            "sha256": "729177495616b87105dbff87eb76dfff8ce06f97da3a3ef9d2d380c4effe3746",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 139391,
+            "qcompress_prefix_matches": true,
+            "file": "resource_04_001e437d.xml",
+            "values_count": 46,
+            "sequence_count": 46,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1994085,
+            "compressed_size": 8453,
+            "uncompressed_size": 93683,
+            "sha256": "77661c7e8c5caea40d4bc3603327f4e188eb048d0a46b3bd8508b20cae8bc0e7",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 93683,
+            "qcompress_prefix_matches": true,
+            "file": "resource_05_001e6d65.xml",
+            "values_count": 60,
+            "sequence_count": 59,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 2002546,
+            "compressed_size": 8482,
+            "uncompressed_size": 93608,
+            "sha256": "a1cab3ee0f0839c13450ba5f90bc52c88bfa1a61b845cf84e946a268f531b50c",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 93608,
+            "qcompress_prefix_matches": true,
+            "file": "resource_06_001e8e72.xml",
+            "values_count": 60,
+            "sequence_count": 59,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 2011036,
+            "compressed_size": 8259,
+            "uncompressed_size": 113554,
+            "sha256": "ee6844f1c8c022a2b966a41f39a0ec67ad2232e84d82eb003bb314c90919adf3",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 113554,
+            "qcompress_prefix_matches": true,
+            "file": "resource_07_001eaf9c.xml",
+            "values_count": 36,
+            "sequence_count": 36,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 2019624,
+            "compressed_size": 4031,
+            "uncompressed_size": 41057,
+            "sha256": "447603096775a9cf74af27a59751dcb51f3cee9b2ba038c957da1b9b45b15fe7",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 41057,
+            "qcompress_prefix_matches": true,
+            "file": "resource_08_001ed128.xml",
+            "values_count": 25,
+            "sequence_count": 22,
+            "omitted_count": 3,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 2023663,
+            "compressed_size": 6256,
+            "uncompressed_size": 86774,
+            "sha256": "fa1b2970603ce1681190888cfab6b753a2cdd3b42609da11919fe91383a70257",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 86774,
+            "qcompress_prefix_matches": true,
+            "file": "resource_09_001ee0ef.xml",
+            "values_count": 26,
+            "sequence_count": 26,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 2030248,
+            "compressed_size": 3793,
+            "uncompressed_size": 38702,
+            "sha256": "f8d19ad975e44fe90da8d7408bccf1a253f99b18eb189694772a0dfee9cadff0",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 38702,
+            "qcompress_prefix_matches": true,
+            "file": "resource_10_001efaa8.xml",
+            "values_count": 24,
+            "sequence_count": 21,
+            "omitted_count": 3,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 2034049,
+            "compressed_size": 5604,
+            "uncompressed_size": 75055,
+            "sha256": "83c9b84975be63af5238163d4ae56f755e6b148d85b6a11909cbc852958368fc",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 75055,
+            "qcompress_prefix_matches": true,
+            "file": "resource_11_001f0981.xml",
+            "values_count": 24,
+            "sequence_count": 24,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 2039982,
+            "compressed_size": 3786,
+            "uncompressed_size": 38632,
+            "sha256": "a20aabef0c16f5842ca2136dd686cd9c313e37251a1b402f2e9afba0d77eb69a",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 38632,
+            "qcompress_prefix_matches": true,
+            "file": "resource_12_001f20ae.xml",
+            "values_count": 24,
+            "sequence_count": 21,
+            "omitted_count": 3,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          }
+        ]
+      },
+      "topflow_literal_occurrences": {
+        "ascii": 0,
+        "utf-16-le": 0,
+        "utf-16-be": 0
+      }
+    },
+    "v1_6": {
+      "extraction": {
+        "schema_version": 1,
+        "created_at_utc": "2026-12-04T17:13:40.042358+00:00",
+        "source": {
+          "path": "/data/analysis/incoming/nextcloud-20261204/macos-v1_6-20251014/Flipsky_ESC_Tool_V1.6_20251014.dmg",
+          "size_bytes": 23527248,
+          "sha256": "eb183f54412df2d512f4fc350dcf113f0f80c737026c716045fa320cd36cfadd"
+        },
+        "method": "7z l -slt; selected regular Contents/MacOS, Contents/Resources and Info.plist; 7z x",
+        "tool_banner": [
+          "",
+          "7-Zip 25.01 (x64) : Copyright (c) 1999-2025 Igor Pavlov : 2025-08-03",
+          " 64-bit locale=C.UTF-8 Threads:36 OPEN_MAX:1024, ASM",
+          "",
+          "Scanning the drive for archives:",
+          "1 file, 23527248 bytes (23 MiB)",
+          "",
+          "Listing archive: /data/analysis/incoming/nextcloud-20261204/macos-v1_6-20251014/Flipsky_ESC_Tool_V1.6_20251014.dmg"
+        ],
+        "bounds": {
+          "listing_timeout_seconds": 60,
+          "extraction_timeout_seconds": 120,
+          "max_selected_total_bytes": 1073741824,
+          "max_entry_bytes": 536870912
+        },
+        "archive_entries": 204,
+        "selected_entries": 4,
+        "files": [
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/Info.plist",
+            "path": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/Info.plist",
+            "size_bytes": 770,
+            "sha256": "a0f6ed695aabaea79204eb37ac67d9eb3cdd60e63cc36485d84e793355576cb6",
+            "first_8_bytes_hex": "3c3f786d6c207665"
+          },
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+            "path": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+            "size_bytes": 8680648,
+            "sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+            "first_8_bytes_hex": "cffaedfe07000001"
+          },
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/Resources/empty.lproj",
+            "path": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/Resources/empty.lproj",
+            "size_bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "first_8_bytes_hex": ""
+          },
+          {
+            "archive_path": "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/Resources/qt.conf",
+            "path": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/Resources/qt.conf",
+            "size_bytes": 78,
+            "sha256": "aa97375f75685d268b1db060f26bc955931c1688312300b61d998115f8001fb0",
+            "first_8_bytes_hex": "5b50617468735d0a"
+          }
+        ],
+        "limitations": [
+          "Frameworks, PlugIns, symlinks and other bundle entries were not extracted.",
+          "No application was executed and no device was accessed."
+        ]
+      },
+      "native_summary": {
+        "native": {
+          "archive_path": "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+          "path": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+          "size_bytes": 8680648,
+          "sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+          "first_8_bytes_hex": "cffaedfe07000001"
+        },
+        "binary_info": {
+          "info": {
+            "arch": "x86",
+            "cpu": "x86 64 all",
+            "baddr": 4294967296,
+            "binsz": 8680648,
+            "bintype": "mach0",
+            "bits": 64,
+            "class": "MACH064",
+            "compiler": "",
+            "endian": "LE",
+            "intrp": "/usr/lib/dyld",
+            "laddr": 0,
+            "lang": "c++",
+            "machine": "x86 64 all",
+            "maxopsz": 16,
+            "minopsz": 1,
+            "os": "darwin",
+            "pcalign": 1,
+            "subsys": "macOS",
+            "stripped": false,
+            "havecode": true,
+            "va": true,
+            "static": false,
+            "linenum": false,
+            "lsyms": false,
+            "canary": true,
+            "pie": true,
+            "relrocs": false,
+            "nx": false
+          }
+        },
+        "plist": [
+          {
+            "CFBundleExecutable": "Filpsky_ESC_Tool_V1.6_20251014",
+            "CFBundleIconFile": "",
+            "CFBundleIdentifier": "com.yourcompany.Filpsky-ESC-Tool-V1.6-20251014",
+            "CFBundlePackageType": "APPL",
+            "CFBundleSignature": "????",
+            "LSMinimumSystemVersion": "10.15",
+            "NOTE": "This file was generated by Qt/QMake.",
+            "NSPrincipalClass": "NSApplication",
+            "NSSupportsAutomaticGraphicsSwitching": true
+          }
+        ],
+        "symbol_records": 15678,
+        "defined_function_records": 14904,
+        "distinct_defined_function_addresses": 9147,
+        "direct_class_function_records": {
+          "BleUart": 40,
+          "UartComm": 57,
+          "FtescLowLevelFace": 75,
+          "uartPackData": 17,
+          "ValueSetups": 80,
+          "ValueSetup": 4,
+          "ValueByteArr": 23,
+          "ToolLib": 28
+        },
+        "targeted_disassembly": [
+          {
+            "key": "ble-constructor-base",
+            "status": "disassembled",
+            "name": "BleUart::BleUart(QObject*)",
+            "vaddr": "0x100005a00",
+            "file_offset": "0x5a00",
+            "rizin_function_size": 261,
+            "instruction_count": 64
+          },
+          {
+            "key": "ble-write",
+            "status": "disassembled",
+            "name": "BleUart::writeData(QByteArray)",
+            "vaddr": "0x1000066e0",
+            "file_offset": "0x66e0",
+            "rizin_function_size": 151,
+            "instruction_count": 41
+          },
+          {
+            "key": "ble-next",
+            "status": "disassembled",
+            "name": "BleUart::sendNextPacket()",
+            "vaddr": "0x100006810",
+            "file_offset": "0x6810",
+            "rizin_function_size": 307,
+            "instruction_count": 76
+          },
+          {
+            "key": "ble-service",
+            "status": "disassembled",
+            "name": "BleUart::serviceStateChanged(QLowEnergyService::ServiceState)",
+            "vaddr": "0x100008390",
+            "file_offset": "0x8390",
+            "rizin_function_size": 944,
+            "instruction_count": 195
+          },
+          {
+            "key": "ble-update",
+            "status": "disassembled",
+            "name": "BleUart::updateData(QLowEnergyCharacteristic const&, QByteArray const&)",
+            "vaddr": "0x100008a30",
+            "file_offset": "0x8a30",
+            "rizin_function_size": 215,
+            "instruction_count": 57
+          },
+          {
+            "key": "can-send",
+            "status": "disassembled",
+            "name": "UartComm::uartSendDataToFtesc(QByteArray)",
+            "vaddr": "0x100158550",
+            "file_offset": "0x158550",
+            "rizin_function_size": 86,
+            "instruction_count": 24
+          },
+          {
+            "key": "can-setter",
+            "status": "disassembled",
+            "name": "UartComm::setCanForwardSendFlag(bool, int)",
+            "vaddr": "0x100156e60",
+            "file_offset": "0x156e60",
+            "rizin_function_size": 106,
+            "instruction_count": 36
+          }
+        ],
+        "topflow_symbol_matches": [],
+        "limitations": [
+          "Rizin FUNC records include aliases and are not a decompiler function census.",
+          "Zero symbol sizes do not define native function boundaries.",
+          "Only selected functions were disassembled; no sample was executed."
+        ]
+      },
+      "xml_summary": {
+        "xml_occurrences": 17,
+        "unique_xml": 14,
+        "candidate_headers": 729,
+        "completed_zlib_streams": 55,
+        "profiles": [
+          {
+            "offset": 1877320,
+            "compressed_size": 21999,
+            "uncompressed_size": 315367,
+            "sha256": "3bd75125f48c39a12e47184fcdcff8f143e9066ff03f06f4c5cbcd97338665f7",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 315367,
+            "qcompress_prefix_matches": true,
+            "file": "resource_01_001ca548.xml",
+            "values_count": 67,
+            "sequence_count": 67,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1899648,
+            "compressed_size": 10048,
+            "uncompressed_size": 125765,
+            "sha256": "217ccf2b0d11c0c92032c9fc6f585b8058771a7ec870eebc63493d92e6e12edb",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 125765,
+            "qcompress_prefix_matches": true,
+            "file": "resource_02_001cfc80.xml",
+            "values_count": 80,
+            "sequence_count": 79,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1909704,
+            "compressed_size": 12248,
+            "uncompressed_size": 162855,
+            "sha256": "a6aee37f394c14c39531301c372149d83d33c0ff1e27aecdb7bab9e566bca95d",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 162855,
+            "qcompress_prefix_matches": true,
+            "file": "resource_03_001d23c8.xml",
+            "values_count": 94,
+            "sequence_count": 93,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1921960,
+            "compressed_size": 10399,
+            "uncompressed_size": 139391,
+            "sha256": "729177495616b87105dbff87eb76dfff8ce06f97da3a3ef9d2d380c4effe3746",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 139391,
+            "qcompress_prefix_matches": true,
+            "file": "resource_04_001d53a8.xml",
+            "values_count": 46,
+            "sequence_count": 46,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1932688,
+            "compressed_size": 8453,
+            "uncompressed_size": 93683,
+            "sha256": "77661c7e8c5caea40d4bc3603327f4e188eb048d0a46b3bd8508b20cae8bc0e7",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 93683,
+            "qcompress_prefix_matches": true,
+            "file": "resource_05_001d7d90.xml",
+            "values_count": 60,
+            "sequence_count": 59,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1941149,
+            "compressed_size": 8482,
+            "uncompressed_size": 93608,
+            "sha256": "a1cab3ee0f0839c13450ba5f90bc52c88bfa1a61b845cf84e946a268f531b50c",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 93608,
+            "qcompress_prefix_matches": true,
+            "file": "resource_06_001d9e9d.xml",
+            "values_count": 60,
+            "sequence_count": 59,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1949639,
+            "compressed_size": 8259,
+            "uncompressed_size": 113554,
+            "sha256": "ee6844f1c8c022a2b966a41f39a0ec67ad2232e84d82eb003bb314c90919adf3",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 113554,
+            "qcompress_prefix_matches": true,
+            "file": "resource_07_001dbfc7.xml",
+            "values_count": 36,
+            "sequence_count": 36,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1958227,
+            "compressed_size": 4031,
+            "uncompressed_size": 41057,
+            "sha256": "447603096775a9cf74af27a59751dcb51f3cee9b2ba038c957da1b9b45b15fe7",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 41057,
+            "qcompress_prefix_matches": true,
+            "file": "resource_08_001de153.xml",
+            "values_count": 25,
+            "sequence_count": 22,
+            "omitted_count": 3,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1962266,
+            "compressed_size": 6256,
+            "uncompressed_size": 86774,
+            "sha256": "fa1b2970603ce1681190888cfab6b753a2cdd3b42609da11919fe91383a70257",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 86774,
+            "qcompress_prefix_matches": true,
+            "file": "resource_09_001df11a.xml",
+            "values_count": 26,
+            "sequence_count": 26,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1968851,
+            "compressed_size": 3793,
+            "uncompressed_size": 38702,
+            "sha256": "f8d19ad975e44fe90da8d7408bccf1a253f99b18eb189694772a0dfee9cadff0",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 38702,
+            "qcompress_prefix_matches": true,
+            "file": "resource_10_001e0ad3.xml",
+            "values_count": 24,
+            "sequence_count": 21,
+            "omitted_count": 3,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1972652,
+            "compressed_size": 5604,
+            "uncompressed_size": 75055,
+            "sha256": "83c9b84975be63af5238163d4ae56f755e6b148d85b6a11909cbc852958368fc",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 75055,
+            "qcompress_prefix_matches": true,
+            "file": "resource_11_001e19ac.xml",
+            "values_count": 24,
+            "sequence_count": 24,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1978585,
+            "compressed_size": 3786,
+            "uncompressed_size": 38632,
+            "sha256": "a20aabef0c16f5842ca2136dd686cd9c313e37251a1b402f2e9afba0d77eb69a",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 38632,
+            "qcompress_prefix_matches": true,
+            "file": "resource_12_001e30d9.xml",
+            "values_count": 24,
+            "sequence_count": 21,
+            "omitted_count": 3,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 1992106,
+            "compressed_size": 22258,
+            "uncompressed_size": 318113,
+            "sha256": "148d4564a7e1bf5e5d8e33937b67321fb186566d79d1007ef21b030e541384d9",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 318113,
+            "qcompress_prefix_matches": true,
+            "file": "resource_13_001e65aa.xml",
+            "values_count": 69,
+            "sequence_count": 69,
+            "omitted_count": 0,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          },
+          {
+            "offset": 2026949,
+            "compressed_size": 12263,
+            "uncompressed_size": 162884,
+            "sha256": "5d3a06b3f9dcbebbe7f94ab49eb0c2a5cf5675f490d7da51f09522da6186f9da",
+            "root_tag": "ValueSetups",
+            "duplicate_of_offset": null,
+            "qcompress_length_prefix": 162884,
+            "qcompress_prefix_matches": true,
+            "file": "resource_14_001eedc5.xml",
+            "values_count": 94,
+            "sequence_count": 93,
+            "omitted_count": 1,
+            "duplicate_sequence_ids": 0,
+            "unknown_sequence_ids": [],
+            "values_order_matches_sequence": false
+          }
+        ]
+      },
+      "topflow_literal_occurrences": {
+        "ascii": 0,
+        "utf-16-le": 0,
+        "utf-16-be": 0
+      }
+    }
+  },
+  "profile_hash_comparisons": [
+    {
+      "left": "v1_4",
+      "right": "v1_5",
+      "shared_content_hashes": [
+        "447603096775a9cf74af27a59751dcb51f3cee9b2ba038c957da1b9b45b15fe7",
+        "729177495616b87105dbff87eb76dfff8ce06f97da3a3ef9d2d380c4effe3746",
+        "77661c7e8c5caea40d4bc3603327f4e188eb048d0a46b3bd8508b20cae8bc0e7",
+        "83c9b84975be63af5238163d4ae56f755e6b148d85b6a11909cbc852958368fc",
+        "a20aabef0c16f5842ca2136dd686cd9c313e37251a1b402f2e9afba0d77eb69a",
+        "ee6844f1c8c022a2b966a41f39a0ec67ad2232e84d82eb003bb314c90919adf3",
+        "f8d19ad975e44fe90da8d7408bccf1a253f99b18eb189694772a0dfee9cadff0",
+        "fa1b2970603ce1681190888cfab6b753a2cdd3b42609da11919fe91383a70257"
+      ],
+      "left_only_content_hashes": [
+        "7895cf9c32e65b0444e06929bc7c54c1c0b750dc4bfc59beb0b6eec86a14588f"
+      ],
+      "right_only_content_hashes": [
+        "217ccf2b0d11c0c92032c9fc6f585b8058771a7ec870eebc63493d92e6e12edb",
+        "5226d3fb779cfba44d2053ec54e9292350f6a5e0961add0a09f1edebc40ef592",
+        "7380eb27675dc8efa984292a18c8800e384f48c71ecedba9f9d85c9ada3fa1e8",
+        "a1cab3ee0f0839c13450ba5f90bc52c88bfa1a61b845cf84e946a268f531b50c"
+      ]
+    },
+    {
+      "left": "v1_5",
+      "right": "v1_6",
+      "shared_content_hashes": [
+        "217ccf2b0d11c0c92032c9fc6f585b8058771a7ec870eebc63493d92e6e12edb",
+        "447603096775a9cf74af27a59751dcb51f3cee9b2ba038c957da1b9b45b15fe7",
+        "729177495616b87105dbff87eb76dfff8ce06f97da3a3ef9d2d380c4effe3746",
+        "77661c7e8c5caea40d4bc3603327f4e188eb048d0a46b3bd8508b20cae8bc0e7",
+        "83c9b84975be63af5238163d4ae56f755e6b148d85b6a11909cbc852958368fc",
+        "a1cab3ee0f0839c13450ba5f90bc52c88bfa1a61b845cf84e946a268f531b50c",
+        "a20aabef0c16f5842ca2136dd686cd9c313e37251a1b402f2e9afba0d77eb69a",
+        "ee6844f1c8c022a2b966a41f39a0ec67ad2232e84d82eb003bb314c90919adf3",
+        "f8d19ad975e44fe90da8d7408bccf1a253f99b18eb189694772a0dfee9cadff0",
+        "fa1b2970603ce1681190888cfab6b753a2cdd3b42609da11919fe91383a70257"
+      ],
+      "left_only_content_hashes": [
+        "5226d3fb779cfba44d2053ec54e9292350f6a5e0961add0a09f1edebc40ef592",
+        "7380eb27675dc8efa984292a18c8800e384f48c71ecedba9f9d85c9ada3fa1e8"
+      ],
+      "right_only_content_hashes": [
+        "148d4564a7e1bf5e5d8e33937b67321fb186566d79d1007ef21b030e541384d9",
+        "3bd75125f48c39a12e47184fcdcff8f143e9066ff03f06f4c5cbcd97338665f7",
+        "5d3a06b3f9dcbebbe7f94ab49eb0c2a5cf5675f490d7da51f09522da6186f9da",
+        "a6aee37f394c14c39531301c372149d83d33c0ff1e27aecdb7bab9e566bca95d"
+      ]
+    },
+    {
+      "left": "v1_4",
+      "right": "v1_6",
+      "shared_content_hashes": [
+        "447603096775a9cf74af27a59751dcb51f3cee9b2ba038c957da1b9b45b15fe7",
+        "729177495616b87105dbff87eb76dfff8ce06f97da3a3ef9d2d380c4effe3746",
+        "77661c7e8c5caea40d4bc3603327f4e188eb048d0a46b3bd8508b20cae8bc0e7",
+        "83c9b84975be63af5238163d4ae56f755e6b148d85b6a11909cbc852958368fc",
+        "a20aabef0c16f5842ca2136dd686cd9c313e37251a1b402f2e9afba0d77eb69a",
+        "ee6844f1c8c022a2b966a41f39a0ec67ad2232e84d82eb003bb314c90919adf3",
+        "f8d19ad975e44fe90da8d7408bccf1a253f99b18eb189694772a0dfee9cadff0",
+        "fa1b2970603ce1681190888cfab6b753a2cdd3b42609da11919fe91383a70257"
+      ],
+      "left_only_content_hashes": [
+        "7895cf9c32e65b0444e06929bc7c54c1c0b750dc4bfc59beb0b6eec86a14588f"
+      ],
+      "right_only_content_hashes": [
+        "148d4564a7e1bf5e5d8e33937b67321fb186566d79d1007ef21b030e541384d9",
+        "217ccf2b0d11c0c92032c9fc6f585b8058771a7ec870eebc63493d92e6e12edb",
+        "3bd75125f48c39a12e47184fcdcff8f143e9066ff03f06f4c5cbcd97338665f7",
+        "5d3a06b3f9dcbebbe7f94ab49eb0c2a5cf5675f490d7da51f09522da6186f9da",
+        "a1cab3ee0f0839c13450ba5f90bc52c88bfa1a61b845cf84e946a268f531b50c",
+        "a6aee37f394c14c39531301c372149d83d33c0ff1e27aecdb7bab9e566bca95d"
+      ]
+    }
+  ],
+  "class_name_differences": [
+    {
+      "left": "v1_4",
+      "right": "v1_5",
+      "classes": {
+        "BleUart": {
+          "shared_distinct_demangled_names": 35,
+          "left_only_names": [],
+          "right_only_names": []
+        },
+        "UartComm": {
+          "shared_distinct_demangled_names": 53,
+          "left_only_names": [],
+          "right_only_names": [
+            "UartComm::ftescObtainImuCalibration(double)",
+            "UartComm::ftescSetMotorSetup()",
+            "UartComm::imuCalibrationReceived(FTESC_IMU_CALIBRATION)"
+          ]
+        },
+        "FtescLowLevelFace": {
+          "shared_distinct_demangled_names": 71,
+          "left_only_names": [],
+          "right_only_names": []
+        },
+        "uartPackData": {
+          "shared_distinct_demangled_names": 14,
+          "left_only_names": [],
+          "right_only_names": []
+        },
+        "ValueSetups": {
+          "shared_distinct_demangled_names": 65,
+          "left_only_names": [
+            "ValueSetups::signalTypeChange()"
+          ],
+          "right_only_names": [
+            "ValueSetups::signalTypeChange(int)"
+          ]
+        }
+      }
+    },
+    {
+      "left": "v1_5",
+      "right": "v1_6",
+      "classes": {
+        "BleUart": {
+          "shared_distinct_demangled_names": 35,
+          "left_only_names": [],
+          "right_only_names": [
+            "BleUart::sendNextPacket()",
+            "BleUart::tr(char const*, char const*, int)"
+          ]
+        },
+        "UartComm": {
+          "shared_distinct_demangled_names": 55,
+          "left_only_names": [
+            "UartComm::signalADCRecAck(double, double)"
+          ],
+          "right_only_names": [
+            "UartComm::signalADCRecAck(double, double, double, double, double, double)"
+          ]
+        },
+        "FtescLowLevelFace": {
+          "shared_distinct_demangled_names": 71,
+          "left_only_names": [],
+          "right_only_names": [
+            "FtescLowLevelFace::hasBluetooth()"
+          ]
+        },
+        "uartPackData": {
+          "shared_distinct_demangled_names": 14,
+          "left_only_names": [],
+          "right_only_names": []
+        },
+        "ValueSetups": {
+          "shared_distinct_demangled_names": 66,
+          "left_only_names": [],
+          "right_only_names": [
+            "ValueSetups::fileSelected(QString const&)",
+            "ValueSetups::getValueStreamXml(QXmlStreamWriter&)",
+            "ValueSetups::isMotorXml()",
+            "ValueSetups::obtainValueVisible(QString const&)",
+            "ValueSetups::onXmlLoadFinished(bool)",
+            "ValueSetups::openSaveAsFileDialog()",
+            "ValueSetups::openSaveFileDialog(QString const&)",
+            "ValueSetups::qmlloadXml(QString)",
+            "ValueSetups::saveValueStreamXml(QString)",
+            "ValueSetups::setMotorXmlFlag(bool)",
+            "ValueSetups::tr(char const*, char const*, int)",
+            "ValueSetups::updateControlsAfterXmlParsed(ValueSetup, QString)",
+            "ValueSetups::xmlLoadFinished(bool)"
+          ]
+        }
+      }
+    },
+    {
+      "left": "v1_4",
+      "right": "v1_6",
+      "classes": {
+        "BleUart": {
+          "shared_distinct_demangled_names": 35,
+          "left_only_names": [],
+          "right_only_names": [
+            "BleUart::sendNextPacket()",
+            "BleUart::tr(char const*, char const*, int)"
+          ]
+        },
+        "UartComm": {
+          "shared_distinct_demangled_names": 52,
+          "left_only_names": [
+            "UartComm::signalADCRecAck(double, double)"
+          ],
+          "right_only_names": [
+            "UartComm::ftescObtainImuCalibration(double)",
+            "UartComm::ftescSetMotorSetup()",
+            "UartComm::imuCalibrationReceived(FTESC_IMU_CALIBRATION)",
+            "UartComm::signalADCRecAck(double, double, double, double, double, double)"
+          ]
+        },
+        "FtescLowLevelFace": {
+          "shared_distinct_demangled_names": 71,
+          "left_only_names": [],
+          "right_only_names": [
+            "FtescLowLevelFace::hasBluetooth()"
+          ]
+        },
+        "uartPackData": {
+          "shared_distinct_demangled_names": 14,
+          "left_only_names": [],
+          "right_only_names": []
+        },
+        "ValueSetups": {
+          "shared_distinct_demangled_names": 65,
+          "left_only_names": [
+            "ValueSetups::signalTypeChange()"
+          ],
+          "right_only_names": [
+            "ValueSetups::fileSelected(QString const&)",
+            "ValueSetups::getValueStreamXml(QXmlStreamWriter&)",
+            "ValueSetups::isMotorXml()",
+            "ValueSetups::obtainValueVisible(QString const&)",
+            "ValueSetups::onXmlLoadFinished(bool)",
+            "ValueSetups::openSaveAsFileDialog()",
+            "ValueSetups::openSaveFileDialog(QString const&)",
+            "ValueSetups::qmlloadXml(QString)",
+            "ValueSetups::saveValueStreamXml(QString)",
+            "ValueSetups::setMotorXmlFlag(bool)",
+            "ValueSetups::signalTypeChange(int)",
+            "ValueSetups::tr(char const*, char const*, int)",
+            "ValueSetups::updateControlsAfterXmlParsed(ValueSetup, QString)",
+            "ValueSetups::xmlLoadFinished(bool)"
+          ]
+        }
+      }
+    }
+  ],
+  "schema_version": 1,
+  "analysis_date": "2026-12-04",
+  "method": "Hash-checked DMG selection with 7-Zip; static rz-bin inventories and bounded zlib XML scan.",
+  "limitations": [
+    "Symbol name equality is a match candidate, not semantic equivalence.",
+    "Distinct symbol addresses are not a decompiler function census.",
+    "XML SHA matches prove exact extracted content equality; profile-to-hardware mapping is unresolved.",
+    "No TopFlow exact match in the inspected symbol inventory/ASCII/UTF-16 searches does not prove complete feature absence."
+  ]
+}

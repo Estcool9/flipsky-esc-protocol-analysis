@@ -1,0 +1,28 @@
+{
+  "repository": "qt/qtbase",
+  "ref": "refs/tags/v5.15.2",
+  "commit": "f5bcf9b017a84c08983d8e8d00d7177ecd6bbd2e",
+  "format_scope": "Qt compiled resource structure versions 1 to 3; not an identification of the embedded library build",
+  "files": [
+    {
+      "path": "src/corelib/io/qresource.cpp",
+      "blob_sha": "8bf63e8a63caa34b422f02c75bcafb051fe77243",
+      "functions": [
+        "QResourceRoot::findOffset",
+        "QResourceRoot::name",
+        "QResourceRoot::children",
+        "QResourceRoot::data",
+        "qRegisterResourceData"
+      ]
+    },
+    {
+      "path": "src/corelib/tools/qhash.cpp",
+      "functions": [
+        "qt_hash"
+      ],
+      "blob_sha": "025c6e9dc06b3af9c71c38c91e7cc6b440d2acf4"
+    }
+  ],
+  "retrieved_from": "GitHub connector pinned tag resolved to commit",
+  "retrieved_date": "2026-12-04"
+}

@@ -20,7 +20,7 @@ The goal of the open-source replacement is to support Flipsky's two controller f
 
 ## Evidence-driven profile selection
 
-The [machine-readable comparison](../analysis-data/protocol-capabilities.json) contains 22 scoped claims and seven representative UART command collisions. Each claim links to a pinned source or a hash/address-backed analysis report. It deliberately keeps separate scopes for Windows V1.7, Android V1.6 ARM64, vendor UART V1.6 and CAN V1.4 documents, VESC Tool source, and VESC firmware source.
+The [machine-readable comparison](../analysis-data/protocol-capabilities.json) contains 25 scoped claims, 16 evidence sources and seven representative UART command collisions. Each claim links to a pinned source or a hash/address-backed analysis report. The nine scopes distinguish Windows V1.7, Android V1.6 ARM64, all three Mac executables, vendor UART V1.6 and CAN V1.4 documents, VESC Tool source and VESC firmware source.
 
 A profile should resolve at least:
 
@@ -35,7 +35,7 @@ A null value with UNKNOWN confidence is unresolved evidence. Do not silently con
 
 ## Current implementation
 
-- FTESC offline codecs and tests: substantial, but TopFlow XML/profile mapping and the V1.7 native CAN routing path remain incomplete.
+- FTESC offline codecs and tests: substantial. TopFlow's name-to-XML binding is established for V1.7; exact SKU/firmware selection and final Windows CAN helper semantics remain incomplete.
 - VESC UART offline framing/CRC codec: added from Flipsky V1.0 document.
 - VESC direct-CAN ID and basic offline command codec: added from Flipsky V1.0 document and cross-checked against VESC firmware.
 - `scripts/esc_capture.py`: a common offline frame record retaining the explicitly selected family; it performs no transport I/O.

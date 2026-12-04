@@ -132,9 +132,9 @@ Both tools can address a remote ESC through a UART forwarding command:
 | UART forwarding command | `0x10` | `COMM_FORWARD_CAN = 34 = 0x22` |
 | Target ID | one-byte slave ESC ID | one-byte `mCanId` |
 | Nested content | slave command followed by slave DATA | VESC command followed by DATA |
-| Desktop implementation observed | FTESC UI/target state and offline envelope codec are known; native V1.7 insertion point is still unresolved | `Commands::emitData()` prepends `COMM_FORWARD_CAN` and `mCanId` when CAN forwarding is enabled |
+| Desktop implementation observed | Mac V1.4/V1.5/V1.6 native prepend calls prove `[0x10, id, INFO]`; Windows V1.7 invokes its helper with id then 0x10, with final helper bytes still unresolved | `Commands::emitData()` prepends `COMM_FORWARD_CAN` and `mCanId` when CAN forwarding is enabled |
 
-This is a conceptual similarity, not a compatible wrapper. The FTESC desktop binary's precise wrapper insertion and slave-response correlation remain an open reverse-engineering task; the standalone `build_can_forward_info()` function implements the versioned FTESC protocol envelope, not a proven full reproduction of every V1.7 UI call path.
+The command families use different opcodes. [The three Mac artifacts](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) now establish their native wrapper bytes; [the Windows V1.7 helper trace](V1_7_TOPFLOW_CAN_FORWARD_TRACE.md) establishes its two calls but leaves exact helper semantics and slave-response correlation open. The standalone `build_can_forward_info()` implements the versioned FTESC protocol envelope; it does not reproduce every V1.7 UI call path.
 
 ## 6. Direct CAN: identifier layout, command IDs and payloads differ
 
@@ -269,7 +269,7 @@ The VESC Tool repository declares GPL-3.0. This project records protocol and arc
 2. Compare VESC and FTESC receive-buffer handling under identical fragmented/concatenated synthetic packet sequences using independent test harnesses.
 3. Finish the Windows protected GATT-call mapping and verify the Android UUID-constructor mapping per APK; preserve the already recovered Windows FFF0/FFF2/FFF1 evidence.
 4. Extend the configuration comparison from the explicit order/prefix semantics below to versioned field units and signatures; do not translate VESC source into the FTESC implementation.
-5. Keep the V1.7 UART CMD 0x10 wrapper insertion point, slave reply routing, TopFlow XML and live-device behavior in the residual-unknown list.
+5. Keep V1.7's final CAN helper bytes, slave reply routing, exact SKU/firmware selection and live behavior in the residual-unknown list. [TopFlow XML identity is now resolved](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md) through the Qt resource tree.
 
 No ESC was connected and no VESC/FTESC control command was transmitted.
 
@@ -294,9 +294,10 @@ These details validate a separate VESC adapter; they do not make FTESC compatibl
 |---|---:|---|
 | VESC Tool / VESC UART | `0x22` | target VESC ID, then inner VESC command and DATA; confirmed in `Commands::emitData()` |
 | Published FTESC V1.6 UART | `0x10` | slave ESC ID, then inner FTESC command and DATA |
-| FTESC Tool V1.7 normal UartComm path | no prepend observed | 29 request methods converge on `FUN_00495910`, which logs CAN state then forwards the unchanged INFO buffer; the standard chain encodes AA/BB UART framing but does not add the published `0x10` wrapper |
+| FTESC Tool V1.7 normal UartComm path | helper receives id then `0x10` | `FUN_00495910` invokes the helper twice when forwarding is active; the earlier unchanged-INFO statement is superseded, while emitted bytes remain unresolved in wrapper-image evidence |
+| FTESC macOS V1.4/V1.5/V1.6 | `0x10` | Native `QByteArray::prepend(char)` calls prove `[0x10, id, INFO]` for each of the three exact Mach-O artifacts |
 
-This difference is important for a replacement: use separate VESC and FTESC forwarding adapters. For V1.7, do not assume the published V1.6 envelope is what the shipped desktop binary transmits on every path. See [V1_7_OUTBOUND_TRANSMIT_CHAIN.md](V1_7_OUTBOUND_TRANSMIT_CHAIN.md).
+Use separate VESC and FTESC forwarding adapters. Keep [Windows helper evidence](V1_7_TOPFLOW_CAN_FORWARD_TRACE.md) and [Mac native byte evidence](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) scoped by artifact; neither proves every UI path or slave-response behavior.
 
 ### Flipsky's current product-family and Gateway statements
 
