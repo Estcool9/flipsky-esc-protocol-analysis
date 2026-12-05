@@ -60,6 +60,27 @@
       "sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
       "derived_from": "ftesc-windows-v17",
       "extraction_manifest_sha256": "74b030e5fa9e8505269912a58f8bc428bb5ef56cbf0fb089798201018a2a5b3a"
+    },
+    "ftesc-windows-v16-20251014": {
+      "artifact": "Windows V1.6 20251014 metadata-restoration-for-static-analysis",
+      "sha256": "05b95a5b6375b9ab0fb5bbcc7bae2a818ae86bd79850e89dc2a214eaac1143a5",
+      "distributed_wrapper_sha256": "1dc93bd84f4dab1a3ee7b3946fa0522c78fc870227523d8d5fe6d6e187ea2b07",
+      "derivation": "metadata-restoration-for-static-analysis",
+      "provenance_manifest_sha256": "31f47905eaaafef0a6825a8d48505175eaf10c8f8c1b01f10ee8c4fbae3571c4"
+    },
+    "ftesc-windows-v16-20260806": {
+      "artifact": "Windows V1.6 20260806 exact-vfs-extraction",
+      "sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "distributed_wrapper_sha256": "94cfd851a5ccce38b8c42c9f154128e10fa2906ce9efc9cddfa39c4a00361a03",
+      "derivation": "exact-vfs-extraction",
+      "provenance_manifest_sha256": "df71eb061ebd6ba9aff939d533e3bd495975bb1bcfee8ee752177c85110720da"
+    },
+    "ftesc-windows-v16-20260912": {
+      "artifact": "Windows V1.6 20260912 exact-vfs-extraction",
+      "sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "distributed_wrapper_sha256": "051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968",
+      "derivation": "exact-vfs-extraction",
+      "provenance_manifest_sha256": "a0a60282fa5b5c95baf5a7fe22ba4e85b2c5bae7a902198fdb87e468bf66716b"
     }
   },
   "sources": {
@@ -342,6 +363,46 @@
       "url": "https://github.com/qt/qtconnectivity/blob/ca6cc606d9fc0947ea6c27738a1ca8f12f3258ea/src/bluetooth/doc/snippets/doc_src_qtbluetooth.cpp",
       "locators": [
         "enable_btle_notifications"
+      ]
+    },
+    "ftesc-da32-contract": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "analysis-data/da32-contract-proof-20261205.json",
+      "sha256": "43674c228b84b67c9db406a705cda6d07daa3c5b4ca84205001c6713352807b0",
+      "blob_sha": "cd340dbf39515153318b55d730a37d806631ba03",
+      "locators": [
+        "windows:encode_formula",
+        "windows:decode_formula",
+        "android:encode_formula",
+        "android:decode_formula",
+        "android_symbols",
+        "math_bindings"
+      ]
+    },
+    "ftesc-v16-qbytearray-contracts": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "analysis-data/windows-v1_6-qbytearray-contracts-20261205.json",
+      "sha256": "f7b47fbd2770876c7d86940ad48d57433ca8b82de7a90c258dfa9a0b9de437b3",
+      "blob_sha": "cafd0f76fbed538293b0cfefaa09ba0b037da8ae",
+      "locators": [
+        "builds:imports",
+        "builds:code_windows",
+        "builds:cmd21_dispatch"
+      ]
+    },
+    "qt5-qbytearray-replace": {
+      "kind": "official-source",
+      "repository": "https://github.com/qt/qtbase",
+      "commit": "40143c189b7c1bf3c2058b77d00ea5c4e3be8b28",
+      "path": "src/corelib/text/qbytearray.cpp",
+      "blob_sha": "9a72df58d36777236f1ce4141235ddf90df83bc5",
+      "url": "https://github.com/qt/qtbase/blob/40143c189b7c1bf3c2058b77d00ea5c4e3be8b28/src/corelib/text/qbytearray.cpp",
+      "locators": [
+        "QByteArray::replace(int, int, const QByteArray &)",
+        "QByteArray::remove(int, int)",
+        "QByteArray::insert(int, const QByteArray &)"
       ]
     }
   },
@@ -1075,6 +1136,108 @@
         "CCCD UUID 0x2902 is selected from the RX FFF1 characteristic; native writeDescriptor call is at 0x401D4C.",
         "This is a static request to enable notifications, not a received notification or successful descriptor write.",
         "Full enable/disable sequencing, negotiated ATT MTU and other builds remain outside this claim."
+      ]
+    },
+    {
+      "id": "ftesc-da32-normal-zero",
+      "applies_to": [
+        "ftesc-windows-v17",
+        "ftesc-windows-v17-embedded-original",
+        "ftesc-android-v16-arm64"
+      ],
+      "layer": "configuration",
+      "property": "value_tet_9_contract",
+      "value": {
+        "valType": 1,
+        "valueTET": 9,
+        "normal_finite_layout": "big-endian IEEE binary32 bits",
+        "encoded_zero_hex": "00000000",
+        "received_negative_zero_sign_preserved": true,
+        "nonzero_decode_formula": "sign * (0.5 + fraction / 2^24) * 2^(exponent - 126), narrowed to binary32"
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-da32-contract"
+      ],
+      "limitations": [
+        "Manual DA32 arithmetic is not a generic IEEE special/subnormal codec.",
+        "The strict offline configuration API supports finite normal values and zero; rejection of other classes is an explicit API policy.",
+        "Runtime FPU modes, native NaN/infinity encoding and hardware behavior are not established.",
+        "Formula-model corner vectors are predictions under stated assumptions, not target execution."
+      ]
+    },
+    {
+      "id": "ftesc-v16-can-insertion",
+      "applies_to": [
+        "ftesc-windows-v16-20251014",
+        "ftesc-windows-v16-20260806",
+        "ftesc-windows-v16-20260912"
+      ],
+      "layer": "uart-can-gateway",
+      "property": "outgoing_info_envelope",
+      "value": "0x10 | canId_u8 | original_INFO",
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-v16-qbytearray-contracts",
+        "qt5-qbytearray-prepend"
+      ],
+      "limitations": [
+        "Three exact artifact scopes; 20251014 uses metadata restoration with retained-byte verification.",
+        "Native client prefix only; gateway behavior, slave-response correlation and hardware acceptance remain unknown."
+      ]
+    },
+    {
+      "id": "ftesc-v16-uuid-copy",
+      "applies_to": [
+        "ftesc-windows-v16-20251014",
+        "ftesc-windows-v16-20260806",
+        "ftesc-windows-v16-20260912"
+      ],
+      "layer": "uart",
+      "property": "cmd21_response_data_copy",
+      "value": {
+        "command": 33,
+        "destination_initial_size": 0,
+        "replace_position": 0,
+        "destination_replace_length": 12,
+        "source_policy": "entire DATA after the command byte is removed",
+        "signal_index": 1
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-v16-qbytearray-contracts",
+        "qt5-qbytearray-replace"
+      ],
+      "limitations": [
+        "The length 12 is not a source truncation or validation rule.",
+        "Canonical device UUID format, upstream/downstream transformations and hardware behavior are not established."
+      ]
+    },
+    {
+      "id": "ftesc-v16-mcu-bytearray",
+      "applies_to": [
+        "ftesc-windows-v16-20251014",
+        "ftesc-windows-v16-20260806",
+        "ftesc-windows-v16-20260912"
+      ],
+      "layer": "uart",
+      "property": "cmd22_request_data_copy",
+      "value": {
+        "command": 34,
+        "destination_initial_hex": "22",
+        "replace_position": 1,
+        "destination_replace_length": 16,
+        "source_policy": "entire caller-provided QByteArray",
+        "result": "0x22 | entire_argument before the common send helper"
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-v16-qbytearray-contracts",
+        "qt5-qbytearray-replace"
+      ],
+      "limitations": [
+        "The length 16 is not a source truncation or validation rule in this helper.",
+        "No claim about authorization generation, canonical authorization length or controller acceptance."
       ]
     }
   ],
