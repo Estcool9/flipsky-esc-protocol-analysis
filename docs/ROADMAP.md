@@ -3,6 +3,16 @@
 **Current resource/corpus update:** 2026-12-05. The dated milestones below retain their original scope; the percentage is the historical replacement-readiness estimate.
 **Historical replacement-readiness estimate: 72.6% displayed (79.9 / 110 = 72.636…%; 73% to a whole percent)** (weighted whole-product estimate; scoring table in [STATUS.md](STATUS.md); 79.9 / 110 = 72.64%).
 
+## Measured corpus work — 5 December 2026
+
+- [x] Reverify all 15 distribution files and define 20 principal application images with explicit provenance.
+- [x] Audit the bundled libraries, VFS files and macOS resources outside the principal-image denominator.
+- [x] Complete a measured export inventory for all 20 principal images (100% of that explicit image cohort), retaining 21 application deadlines and all discovery/semantic limitations.
+- [ ] Retry the remaining application deadlines in copied output directories, retaining prior indexes, bodies and denominators.
+- [x] Independently resolve the three Windows V1.6 UUID/MCU copy contracts and CAN prefix.
+- [x] Correct DA32 zero/sign and supported-domain behavior, with native review and all 717 initializer encodings unchanged.
+- [ ] Establish a classified semantic/function ownership ledger and source/behavior equivalence; exported bodies alone do not close this work.
+
 ## Phase A — Artifact intake and static reverse engineering
 
 - [x] Inventory and SHA-256 verify the V1.7 PE32 executable.
@@ -217,8 +227,8 @@ All current protocol encoders and decoders are offline. No UART, CAN or BLE inte
 
 - [x] Prove configValueStreamXml reads ValueSeque/seque into native QList at ValueSetups+0x28; Clustering goes to a separate list.
 - [x] Prove valueArralize and valueDeArralize use that same list for ordered serialization and marker-validated response parsing.
-- [x] Map all nine native valueTET codecs, big-endian integer/binary32 encodings and ties-away-from-zero scaled rounding.
-- [x] Add negative-halfway and IEEE negative-zero regression tests; run CI #199: 162 tests, 0 failures.
+- [x] Map all nine native valueTET dispatch cases, big-endian integer encodings and ties-away-from-zero scaled rounding. The DA32 finite-normal/zero contract was corrected independently on 5 December; its other wire classes remain outside the strict codec domain.
+- [x] Historical checkpoint: add negative-halfway and an assumed IEEE negative-zero test; CI #199 passed 162 tests. The negative-zero expectation was incorrect and is superseded by the 5 December native DA32 proof and corrected tests.
 - [x] Map Android V1.6 TEA preflight, 0x22 request, erase 0x16 response wait, write 0x18 XOR transform, 240-byte blocks and three total attempts. **Historical correction, 2026-12-05:** the former firmware ACK=0 validity claim was incorrect; CMD0x22 emits a boolean and the caller checks timer activity, while the integer ACK=0 rule belongs to configuration CMD0x1C. See [the independent Android state machine](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md).
 - [ ] Recover device-side key/challenge selection, entire firmware frame/ACK schema, integrity/authentication and recovery/resume.
 - [ ] Compare equivalent auth/erase/write paths in Windows V1.6/V1.7 to establish version parity or differences.
