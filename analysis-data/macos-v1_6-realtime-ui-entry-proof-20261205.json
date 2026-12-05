@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "scope": "static function-entry corroboration for a bounded decompiler retry; no target execution",
+  "target_path": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+  "target_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+  "entry_va": "0x100019660",
+  "symbols": [
+    {
+      "name": "__ZN16Ui_frameRealtime7setupUiEP7QWidget",
+      "value": "0x100019660",
+      "type": "0xf",
+      "section_ordinal": 1,
+      "desc": 128,
+      "nlist_offset": 8224224
+    }
+  ],
+  "section": {
+    "ordinal": 1,
+    "segment": "__TEXT",
+    "section": "__text",
+    "address": 4294990336,
+    "size": 1593840,
+    "file_offset": 23040,
+    "flags": "0x80000400",
+    "segment_init_protection": 5
+  },
+  "LC_FUNCTION_STARTS": {
+    "command": [
+      8184768,
+      10832
+    ],
+    "count": 8770,
+    "entry_present": true,
+    "previous": "0x100019640",
+    "next": "0x100025f00"
+  },
+  "window_file_offset": 104032,
+  "instructions": [
+    {
+      "address": "0x100019660",
+      "bytes": "55",
+      "mnemonic": "push",
+      "operands": "rbp"
+    },
+    {
+      "address": "0x100019661",
+      "bytes": "4889e5",
+      "mnemonic": "mov",
+      "operands": "rbp, rsp"
+    },
+    {
+      "address": "0x100019664",
+      "bytes": "b8e01f0000",
+      "mnemonic": "mov",
+      "operands": "eax, 0x1fe0"
+    },
+    {
+      "address": "0x100019669",
+      "bytes": "e88c771700",
+      "mnemonic": "call",
+      "operands": "0x100190dfa"
+    },
+    {
+      "address": "0x10001966e",
+      "bytes": "4829c4",
+      "mnemonic": "sub",
+      "operands": "rsp, rax"
+    },
+    {
+      "address": "0x100019671",
+      "bytes": "48897df8",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbp - 8], rdi"
+    },
+    {
+      "address": "0x100019675",
+      "bytes": "488975f0",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbp - 0x10], rsi"
+    },
+    {
+      "address": "0x100019679",
+      "bytes": "488b45f8",
+      "mnemonic": "mov",
+      "operands": "rax, qword ptr [rbp - 8]"
+    },
+    {
+      "address": "0x10001967d",
+      "bytes": "48898540f4ffff",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbp - 0xbc0], rax"
+    },
+    {
+      "address": "0x100019684",
+      "bytes": "488b75f0",
+      "mnemonic": "mov",
+      "operands": "rsi, qword ptr [rbp - 0x10]"
+    },
+    {
+      "address": "0x100019688",
+      "bytes": "488d7de8",
+      "mnemonic": "lea",
+      "operands": "rdi, [rbp - 0x18]"
+    },
+    {
+      "address": "0x10001968c",
+      "bytes": "4889bd48f4ffff",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbp - 0xbb8], rdi"
+    },
+    {
+      "address": "0x100019693",
+      "bytes": "e8f06d1700",
+      "mnemonic": "call",
+      "operands": "0x100190488"
+    },
+    {
+      "address": "0x100019698",
+      "bytes": "488bbd48f4ffff",
+      "mnemonic": "mov",
+      "operands": "rdi, qword ptr [rbp - 0xbb8]"
+    },
+    {
+      "address": "0x10001969f",
+      "bytes": "e8b06e1700",
+      "mnemonic": "call",
+      "operands": "0x100190554"
+    },
+    {
+      "address": "0x1000196a4",
+      "bytes": "888553f4ffff",
+      "mnemonic": "mov",
+      "operands": "byte ptr [rbp - 0xbad], al"
+    },
+    {
+      "address": "0x1000196aa",
+      "bytes": "eb00",
+      "mnemonic": "jmp",
+      "operands": "0x1000196ac"
+    },
+    {
+      "address": "0x1000196ac",
+      "bytes": "488d7de8",
+      "mnemonic": "lea",
+      "operands": "rdi, [rbp - 0x18]"
+    }
+  ],
+  "index_path": "/data/analysis/reports/macos-v1_6-deadline-retry-20261205/decompile-index.json",
+  "index_sha256": "a43612888c93c19e0c224d7089b1876a6b8b8908baffb60b01e3b3ed13c50ab7",
+  "selected_row": {
+    "address": "0x100019660",
+    "name": "Ui_frameRealtime::setupUi",
+    "status": "failed",
+    "body": {
+      "available": true,
+      "ranges": [
+        {
+          "start": "0x100019660",
+          "end": "0x100019707"
+        },
+        {
+          "start": "0x10001973c",
+          "end": "0x100024375"
+        }
+      ],
+      "non_contiguous": true
+    },
+    "failure": {
+      "code": "deadline",
+      "message": "The decompiler deadline elapsed."
+    }
+  },
+  "limitations": [
+    "Mach-O symbol and LC_FUNCTION_STARTS corroborate a real declared entry; the prologue is a separate native-byte check.",
+    "The next declared start is not used as a claim about exact function extent or complete control-flow recovery.",
+    "Static preferred VAs only; no runtime ASLR observation.",
+    "A further deadline budget may still fail; no successful decompilation is asserted.",
+    "The body ranges are existing Ghidra observations, not independently established full function extent."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "target_execution": false,
+  "provider_invocations": 0,
+  "script_sha256": "8f56cb3db787d6e78f753be7a0dff5ebf49f2c7f50c3cc34e59008c782c124c8",
+  "mac_proof_sha256": "f3ae4b9b85c7bf7cabf9be4e3cc50b3bbc61cb1e054434e29bb0c6065140a00b",
+  "windows_proof_sha256": "ca3ae87b49578de944f2824a956f3d9bfcd60d682eb42aee5867f52b38f66311",
+  "macos": {
+    "target_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+    "entry_va": "0x100019660",
+    "instruction_records_verified": 18,
+    "symbol_and_function_start_verified": true
+  },
+  "windows": [
+    {
+      "target_sha256": "43c25db8fd504438eda5c5d5c95250c1fbbc10ec3b3e2dd13a77295195df342e",
+      "entry_va": "0x4bb1d0",
+      "instruction_records_verified": 82,
+      "direct_calls_verified": 1
+    },
+    {
+      "target_sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "entry_va": "0x4dfc50",
+      "instruction_records_verified": 51,
+      "direct_calls_verified": 1
+    }
+  ]
+}

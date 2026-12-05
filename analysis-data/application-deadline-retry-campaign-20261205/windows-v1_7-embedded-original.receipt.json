@@ -1,0 +1,10 @@
+{
+  "id": "windows-v1_7-embedded-original",
+  "target": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.7_20261029.exe",
+  "expected_sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+  "output": "/data/analysis/reports/windows-v1_7-embedded-original-deadline-retry-20261205",
+  "state": "not_started_budget",
+  "reason": "Global analysis budget exhausted",
+  "target_execution": false,
+  "finished_at_utc": "2026-12-05T14:27:38.629598+00:00"
+}
