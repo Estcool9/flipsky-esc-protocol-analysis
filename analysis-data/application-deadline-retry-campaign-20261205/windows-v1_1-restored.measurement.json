@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-05T14:23:56.676026+00:00",
+  "target_path": "/data/analysis/extracted/evb-v1_1-20261204/restored/Flipsky_ESC_Tool_V1.1.analysis-restored.exe",
+  "target_sha256_observed": "5f3512274900bf66c97269cebe4e8b94eee417bb4204f35db3db47012a94fd22",
+  "target_bytes": 1581568,
+  "index_path": "/data/analysis/reports/windows-v1_1-restored-deadline-retry-20261205/decompile-index.json",
+  "integrity": {
+    "target_sha256": "5f3512274900bf66c97269cebe4e8b94eee417bb4204f35db3db47012a94fd22",
+    "analysis_profile_digest": "8c6e2fdeb120b4a8034f28ec2ad5e340b49deb1b433a68f3ca59db142817f859",
+    "index_sha256": "94b5c76bd545a515634286429b46d67675169a875167919140ea904a7ea54ebe",
+    "provider": {
+      "id": "ghidra",
+      "name": "Ghidra",
+      "version": "12.2"
+    },
+    "selected_in_latest_run": 2426,
+    "index_rows": 2426,
+    "distinct_indexed_addresses": 2426,
+    "status_counts": {
+      "external": 825,
+      "written": 1601
+    },
+    "verified_written_files": 1601,
+    "verified_written_addresses": 1601,
+    "issues": [],
+    "semantic_coverage": "unknown",
+    "hardware_coverage": "not-measured"
+  },
+  "latest_run": {
+    "resume": true,
+    "selected": 2426,
+    "excluded": 0,
+    "selection": {
+      "name": null,
+      "namespace": null,
+      "address_start": null,
+      "address_end": null,
+      "limit": 32768
+    }
+  },
+  "pe_sections": [
+    {
+      "name": ".text",
+      "start": "0x401000",
+      "end_exclusive": "0x4da450",
+      "virtual_size": 889936,
+      "raw_size": 890368,
+      "raw_offset": 1024,
+      "executable_flag": true,
+      "function_entry_status_counts": {
+        "written": 1601
+      },
+      "written_function_body_union_bytes": 587918
+    },
+    {
+      "name": ".data",
+      "start": "0x4db000",
+      "end_exclusive": "0x4db338",
+      "virtual_size": 824,
+      "raw_size": 1024,
+      "raw_offset": 891392,
+      "executable_flag": false,
+      "function_entry_status_counts": {},
+      "written_function_body_union_bytes": 0
+    },
+    {
+      "name": ".rdata",
+      "start": "0x4dc000",
+      "end_exclusive": "0x552c40",
+      "virtual_size": 486464,
+      "raw_size": 486912,
+      "raw_offset": 892416,
+      "executable_flag": false,
+      "function_entry_status_counts": {},
+      "written_function_body_union_bytes": 0
+    },
+    {
+      "name": ".eh_fram",
+      "start": "0x553000",
+      "end_exclusive": "0x579cb8",
+      "virtual_size": 158904,
+      "raw_size": 159232,
+      "raw_offset": 1379328,
+      "executable_flag": false,
+      "function_entry_status_counts": {},
+      "written_function_body_union_bytes": 0
+    },
+    {
+      "name": ".bss",
+      "start": "0x57a000",
+      "end_exclusive": "0x57a40c",
+      "virtual_size": 1036,
+      "raw_size": 0,
+      "raw_offset": 0,
+      "executable_flag": false,
+      "function_entry_status_counts": {},
+      "written_function_body_union_bytes": 0
+    },
+    {
+      "name": ".idata",
+      "start": "0x57b000",
+      "end_exclusive": "0x585344",
+      "virtual_size": 41796,
+      "raw_size": 41984,
+      "raw_offset": 1538560,
+      "executable_flag": false,
+      "function_entry_status_counts": {},
+      "written_function_body_union_bytes": 0
+    },
+    {
+      "name": ".CRT",
+      "start": "0x586000",
+      "end_exclusive": "0x586034",
+      "virtual_size": 52,
+      "raw_size": 512,
+      "raw_offset": 1580544,
+      "executable_flag": false,
+      "function_entry_status_counts": {},
+      "written_function_body_union_bytes": 0
+    },
+    {
+      "name": ".tls",
+      "start": "0x587000",
+      "end_exclusive": "0x587008",
+      "virtual_size": 8,
+      "raw_size": 512,
+      "raw_offset": 1581056,
+      "executable_flag": false,
+      "function_entry_status_counts": {},
+      "written_function_body_union_bytes": 0
+    }
+  ],
+  "entry_counts_outside_sections": {
+    "external-address-space": {
+      "external": 825
+    }
+  },
+  "written_files_with_text_markers": {
+    "Could not recover jumptable": 168,
+    "WARNING:": 241
+  },
+  "failures": [],
+  "issues": [],
+  "limitations": [
+    "Inventory exhaustion only covers provider-discovered function rows, not all code in the artifact.",
+    "Pseudocode is decompiler output, not original source or a verified behaviorally equivalent reconstruction.",
+    "PE body-byte measurements intersect inclusive Ghidra ranges with PE virtual section extents. They do not prove instruction validity, semantic coverage, or successful control-flow recovery.",
+    "Warning-marker counts describe literal strings in written outputs and are diagnostic indicators only.",
+    "Static-only analysis; no target execution, ESC transmission, hardware validation, or firmware flashing."
+  ]
+}
