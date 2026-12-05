@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="title description">
   <title id="title">Flipsky research progress: historical readiness 72.6%</title>
-  <desc id="description">Historical replacement readiness 72.6 percent, 79.9 of 110 points. Verified application body files 154022 of 154026, 99.997403 percent of discovered inventory. 20 of 20 principal images measured. 0 validated hardware sessions. Semantic completeness unknown.</desc>
+  <desc id="description">Historical replacement readiness 72.6 percent, 79.9 of 110 points. Verified application body files 154026 of 154026, 100 percent of discovered inventory. 20 of 20 principal images measured. 0 validated hardware sessions. Semantic completeness unknown.</desc>
   <defs>
     <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#111e35"/><stop offset="1" stop-color="#0b1322"/></linearGradient>
     <linearGradient id="progress"><stop stop-color="#33bed0"/><stop offset="1" stop-color="#8ae5b9"/></linearGradient>
@@ -18,10 +18,10 @@
     <text x="1088" y="174" fill="#a5b6d0" font-size="13" text-anchor="end">Includes desktop UI, live transports and hardware validation</text>
     <g fill="#16233a" stroke="#304058"><rect x="32" y="196" width="336" height="130" rx="12"/><rect x="392" y="196" width="336" height="130" rx="12"/><rect x="752" y="196" width="336" height="130" rx="12"/></g>
     <g fill="#b9c9e0" font-size="11" font-weight="700" letter-spacing="1.2"><text x="48" y="220">APPLICATION EXPORTS</text><text x="408" y="220">PRINCIPAL IMAGE COVERAGE</text><text x="768" y="220">HARDWARE VALIDATION</text></g>
-    <text x="48" y="261" fill="#69d5e4" font-size="31" font-weight="700">99.997403%</text>
+    <text x="48" y="261" fill="#69d5e4" font-size="31" font-weight="700">100%</text>
     <text x="408" y="261" fill="#f3f7ff" font-size="32" font-weight="700">20 / 20 images</text>
     <text x="768" y="261" fill="#f4c778" font-size="32" font-weight="700">0 sessions</text>
-    <g fill="#d2dded" font-size="14"><text x="48" y="286">154,022 / 154,026 verified files</text><text x="408" y="286">15 distinct supplied distributions</text><text x="768" y="286">Semantic completeness: unknown</text></g>
+    <g fill="#d2dded" font-size="14"><text x="48" y="286">154,026 / 154,026 verified files</text><text x="408" y="286">15 distinct supplied distributions</text><text x="768" y="286">Semantic completeness: unknown</text></g>
     <g fill="#a5b6d0" font-size="12"><text x="48" y="308">Discovered provider inventory only</text><text x="408" y="308">Windows · Android · macOS</text><text x="768" y="308">Evidence required per device and scenario</text></g>
     <text x="32" y="348" fill="#91a7c7" font-size="11">Scoped indicators · definitions, evidence and remaining work in the scorecard below</text>
   </g>

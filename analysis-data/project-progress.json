@@ -88,8 +88,8 @@
         "label": "Direct CAN and V1.7 gateway/slave routing",
         "weight_points": 10,
         "baseline_percent": 60,
-        "completed": "Direct-CAN V1.4 codecs and telemetry; independently proven V1.7 outgoing 10 | canId | INFO prefix.",
-        "remaining": "Resolve gateway reply identity/correlation, errors, timeout behavior and live transport observations.",
+        "completed": "Direct-CAN V1.4 codecs and telemetry; proven V1.7 outgoing prefix and bounded shared setup-ACK association/Qt wiring.",
+        "remaining": "Establish physical gateway reply identity, reliable target correlation, errors, timeouts and live transport behavior.",
         "acceptance": "Establish response identity/correlation and gateway behavior per build, including errors and timeouts, then compare against captured exchanges.",
         "evidence": [
           [
@@ -103,6 +103,10 @@
           [
             "Gateway state",
             "docs/CAN_FORWARDING_STATE.md"
+          ],
+          [
+            "Bounded receive association",
+            "docs/WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md"
           ]
         ]
       },
@@ -200,14 +204,14 @@
     ]
   },
   "measurements": {
-    "application_progress": "analysis-data/application-progress-20261205T1442Z.json",
-    "corpus_manifest": "analysis-data/decompilation-corpus-manifest-20261205T1442Z.json",
-    "corpus_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
-    "diagnostic_audit": "analysis-data/pseudocode-warning-audit-20261205T1442Z.json",
-    "diagnostic_sha256": "65b044be3aacda1d53d38f8ae206cbca0d4f9cf7d6f944e5847a6beaa43e59cc",
+    "application_progress": "analysis-data/application-progress-20261205T1848Z.json",
+    "corpus_manifest": "analysis-data/decompilation-corpus-manifest-20261205T1848Z.json",
+    "corpus_sha256": "ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de",
+    "diagnostic_audit": "analysis-data/pseudocode-warning-audit-20261205T1848Z.json",
+    "diagnostic_sha256": "add966733fe14af5dcb198c62b94dbf6f0bd6acbd68916e4b3eb67e972285c69",
     "validated_hardware_sessions": 0,
     "hardware_record": "docs/RECONSTRUCTION_REMAINING_WORK_2026-12-05.md",
-    "application_progress_sha256": "543fc07e2b380dac74ea0ce0d3c6b64cfc46ca41b9a32c52cebf0ec029cacdd9",
+    "application_progress_sha256": "9850a54bc70d7636bd45374ed1ac6238ca0b47bacb9034aef8cb5bb2f7b67049",
     "application_universe": "analysis-data/application-image-universe-20261205.json",
     "application_universe_sha256": "7624ad413446a8d0fb8783e27d9941bb6668eb9a0fc472954eea00e14d6c6040"
   },
@@ -215,6 +219,10 @@
     {
       "date": "2026-12-05",
       "change": "Replace the buried score table with a generated dashboard and explicit evidence/acceptance criteria. Preserve all historical weights and package estimates."
+    },
+    {
+      "date": "2026-12-05",
+      "change": "Accepted four qualified Windows retries at T1848Z: 154026/154026 verified application body files, unchanged denominator and historical readiness. Added scoped CAN receive-association evidence; physical response identity remains open."
     }
   ]
 }

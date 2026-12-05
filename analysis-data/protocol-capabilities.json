@@ -507,6 +507,47 @@
         "Implementation of offline byte construction; not native evidence or a transport/hardware test.",
         "Its rejection of an empty image is local API policy, not proof of a native lower size bound."
       ]
+    },
+    "ftesc-v17-can-receive-association-proof": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "analysis-data/windows-v1_7-can-receive-association-proof-20261205.json",
+      "sha256": "b97b6a174017226613734fcffd2157bff7464d77a8c13e96daa2a01fee780e92",
+      "blob_sha": "2bae024d27db2da844c6dc3c49e591b0e505bbc6",
+      "locators": [
+        "image and frozen_index: exact original VFS Windows V1.7 SHA identities",
+        "instruction_windows:receive_slot_passes_to_shared_uartcomm,bounded_dispatch,motor_setup_clears_counter_then_checks_marker,topflow_setup_clears_counter_then_checks_marker",
+        "qt_metadata:UartComm selected_methods local_index 7 and 9",
+        "instruction_windows:motor_ack_signal_7,topflow_ack_signal_9,motor_write_ack_uses_same_signal_7",
+        "instruction_windows:wait_requested_signal_directly_to_quit,wait_timer_to_quit_and_exec,selection_read_and_200ms_wait",
+        "dispatch_table.selected_routes",
+        "connection_interpretation.calls",
+        "not_proven",
+        "instruction_windows:wait_timer_construct_and_unmodified_duration; timer_duration_transfer"
+      ],
+      "report_path": "docs/WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md",
+      "limitations": [
+        "Static bytes, Qt metadata and hash-verified exports only; no live receive event or gateway firmware observation.",
+        "Selected setup response paths only; other commands, builds and whole-program correlation remain outside this proof."
+      ]
+    },
+    "ftesc-v17-can-receive-association-script": {
+      "kind": "static-analysis-script",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "scripts/inspect_v17_can_receive_association.py",
+      "sha256": "66ddf6fb3c49ac39ab14acfa036fe7c775a7dce4566ecc35c2123c57e26eee47",
+      "blob_sha": "a7391a05ee12bfcfc4c6a653dff485ae5100ee31",
+      "locators": [
+        "EXPECTED_IMAGE and EXPECTED_INDEX",
+        "FUNCTIONS, WINDOWS, IMPORTS and STRINGS",
+        "main: exact input and export hashes, instruction alignment, metadata decoding and dispatch checks",
+        "main: connection_interpretation and bounded_conclusions",
+        "main: duration_bytes exact instruction assertions and timer_duration_transfer"
+      ],
+      "limitations": [
+        "Reproduction/verification utility for the paired native report, not a second independent native observation.",
+        "Does not execute the sample or prove connection delivery, physical response origin, concurrency or hardware compatibility."
+      ]
     }
   },
   "claims": [
@@ -1484,6 +1525,118 @@
         "No key material or XOR-mask table is included in this matrix.",
         "Native instruction/CRC evidence and offline synthetic vectors do not establish bootloader acceptance, image/SKU compatibility or a successful device update.",
         "No physical-device validation was performed."
+      ]
+    },
+    {
+      "id": "ftesc-v17-setup-response-association",
+      "applies_to": [
+        "ftesc-windows-v17-embedded-original"
+      ],
+      "layer": "uart-can",
+      "property": "native_setup_response_routing_and_wait",
+      "value": {
+        "evidence_mode": "static-only",
+        "receive_slot_address": "0x481930",
+        "uartcomm_field_in_low_level_object": 32,
+        "response_dispatcher_address": "0x4997a0",
+        "forward_envelope_command": 16,
+        "forward_envelope_dispatch_target": "0x499c70",
+        "forward_envelope_dispatch_action": "shared cleanup/default return in this dispatcher",
+        "setup_response_branches": [
+          {
+            "commands": [
+              28
+            ],
+            "entry_address": "0x49ab84",
+            "pending_counter_member_offset": 44,
+            "counter_cleared_before_marker_validation": true,
+            "configuration_object_member_offsets": [
+              24,
+              28
+            ]
+          },
+          {
+            "commands": [
+              59,
+              60
+            ],
+            "entry_address": "0x499e83",
+            "pending_counter_member_offset": 68,
+            "counter_cleared_before_marker_validation": true,
+            "configuration_object_member_offsets": [
+              32
+            ]
+          }
+        ],
+        "selected_ack_signals": [
+          {
+            "local_index": 7,
+            "name": "ftescMotorSignalReadAck",
+            "arguments": [
+              {
+                "type": "QString",
+                "name": "ackType"
+              },
+              {
+                "type": "bool",
+                "name": "pro"
+              }
+            ],
+            "explicit_can_id_argument": false,
+            "explicit_request_token_argument": false,
+            "also_emitted_by_write_ack_command": 27
+          },
+          {
+            "local_index": 9,
+            "name": "ftescTopFlowSetupReadAck",
+            "arguments": [
+              {
+                "type": "QString",
+                "name": "ackType"
+              },
+              {
+                "type": "bool",
+                "name": "pro"
+              }
+            ],
+            "explicit_can_id_argument": false,
+            "explicit_request_token_argument": false
+          }
+        ],
+        "selected_wait": {
+          "helper_address": "0x4934b0",
+          "completion_connection": "caller-provided signal directly to QEventLoop::quit()",
+          "timeout_connection": "QTimer::timeout() directly to the same QEventLoop::quit()",
+          "filters_signal_arguments": false,
+          "qtimer_start_call_address": "0x4934ef",
+          "qtimer_start_iat_address": "0xf592e0",
+          "duration_argument_transferred_unchanged": true
+        },
+        "selected_can_ui_path": {
+          "function_address": "0x48ce90",
+          "target_setter_call": "0x48d4fe",
+          "motor_signal_read_call": "0x48d510",
+          "wait_call": "0x48d541",
+          "requested_signal": "ftescMotorSignalReadAck(QString,bool)",
+          "timer_ms": 200
+        }
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-v17-can-receive-association-proof",
+        "ftesc-v17-can-receive-association-script"
+      ],
+      "evidence_basis": "Bounded Windows V1.7 native static observations; the script reproduces the same observation and is not independent corroboration.",
+      "limitations": [
+        "Exact original VFS application scope only; no extrapolation to the wrapper, another build, Android or macOS.",
+        "CONFIRMED applies to the listed byte/metadata/connection observations, not to the physical origin of any response.",
+        "The selected setup ACK signatures contain no explicit CAN target or request token; this does not assert that every FTESC response lacks identifying fields.",
+        "Shared host state and the selected request/wait sequence support a contextual association interpretation; gateway routing, transaction exclusivity and reliable target matching are not established.",
+        "The selected helper does not filter signal arguments. No whole-program absence of correlation, observed race or late-response hardware defect is claimed.",
+        "The bool argument is retained as native pro; no universal success meaning is assigned.",
+        "Registration of a Qt connection does not establish successful connection delivery at runtime.",
+        "The 200 ms value is a selected QTimer duration, not a unit assigned to internal UartComm counters.",
+        "Hardware validation remains false and no full-project progress-score increase follows from this claim."
       ]
     }
   ],

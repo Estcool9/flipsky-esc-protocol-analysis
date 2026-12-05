@@ -32,7 +32,8 @@ def number(value):
 def percent(numerator, denominator, digits=6):
     if denominator <= 0 or not 0 <= numerator <= denominator:
         raise ValueError("Invalid measured fraction")
-    return f"{number(numerator) * 100 / number(denominator):.{digits}f}"
+    formatted = f"{number(numerator) * 100 / number(denominator):.{digits}f}"
+    return formatted.rstrip("0").rstrip(".") if "." in formatted else formatted
 
 
 def file_at(root, value):

@@ -15,13 +15,13 @@ The project goal is a maintainable open-source desktop client with an FTESC adap
 
 | Measured indicator | Result | Scope |
 |---|---:|---|
-| Principal images with a measured export | **20 / 20** | 15 supplied distributions; [image inventory](analysis-data/application-progress-20261205T1442Z.json) |
-| Verified application body files | **154,022 / 154,026 · 99.997403%** | Provider-discovered nonexternal rows; 4 remaining failures |
-| Applications plus Windows wrappers | **184,225 / 184,616 · 99.788209%** | 387 wrapper failures tracked separately; [snapshot](analysis-data/decompilation-corpus-manifest-20261205T1442Z.json) |
+| Principal images with a measured export | **20 / 20** | 15 supplied distributions; [image inventory](analysis-data/application-progress-20261205T1848Z.json) |
+| Verified application body files | **154,026 / 154,026 · 100%** | Provider-discovered nonexternal rows; 0 remaining failures |
+| Applications plus Windows wrappers | **184,229 / 184,616 · 99.790376%** | 387 wrapper failures tracked separately; [snapshot](analysis-data/decompilation-corpus-manifest-20261205T1848Z.json) |
 | Validated hardware sessions | **0** | Exact device/firmware/transport outcomes required |
 | Whole-software semantic reconstruction | **Unknown** | No complete reviewed denominator or equivalence proof |
 
-Measurement snapshot: **2026-12-05T14:42:21.892086+00:00**. File hashes establish identity; the separate diagnostic audit flags **41,327 application files** for review. Neither measure establishes complete function discovery or semantic correctness.
+Measurement snapshot: **2026-12-05T18:48:39.921722+00:00**. File hashes establish identity; the separate diagnostic audit flags **41,327 application files** for review. Neither measure establishes complete function discovery or semantic correctness.
 
 ### Detailed work packages
 
@@ -31,7 +31,7 @@ Measurement snapshot: **2026-12-05T14:42:21.892086+00:00**. File hashes establis
 | [FTESC UART framing, parser and stream handling](docs/PROJECT_PROGRESS.md#framing) | 10 | 100% | 10.0 | AA/BB framing, CRC-16/MODBUS, explicit lengths and incremental recovery implemented and tested offline. **Remaining scope:** Live timing and controller compatibility are tracked separately from this completed offline scope. |
 | [V1.7 request/response command coverage](docs/PROJECT_PROGRESS.md#commands) | 20 | 87% | 17.4 | Scoped native dispatch evidence and offline builders/decoders cover identity, telemetry and many setup operations. **Remaining scope:** Complete remaining command cases, unknown fields, errors and comparisons with reference captures. |
 | [Setup metadata, ValueSeque ordering and typed serializer](docs/PROJECT_PROGRESS.md#setup) | 10 | 95% | 9.5 | 19 profiles, 1,135 ordered entries and 17 omitted metadata entries; all 717 DA32 initializer encodings preserved. **Remaining scope:** Establish exact profile/SKU/firmware/marker selection and remaining typed edge cases. |
-| [Direct CAN and V1.7 gateway/slave routing](docs/PROJECT_PROGRESS.md#can) | 10 | 60% | 6.0 | Direct-CAN V1.4 codecs and telemetry; independently proven V1.7 outgoing 10 \| canId \| INFO prefix. **Remaining scope:** Resolve gateway reply identity/correlation, errors, timeout behavior and live transport observations. |
+| [Direct CAN and V1.7 gateway/slave routing](docs/PROJECT_PROGRESS.md#can) | 10 | 60% | 6.0 | Direct-CAN V1.4 codecs and telemetry; proven V1.7 outgoing prefix and bounded shared setup-ACK association/Qt wiring. **Remaining scope:** Establish physical gateway reply identity, reliable target correlation, errors, timeouts and live transport behavior. |
 | [Firmware authorization, transfer and bootloader flow](docs/PROJECT_PROGRESS.md#firmware) | 10 | 55% | 5.5 | Scoped native footer, chunking, erase/write boolean ACK mapping and timeout-only retry contracts. **Remaining scope:** Complete preflight, image/device matching, bootloader transitions, device acceptance and recovery. |
 | [Separate VESC/FSESC adapter foundations and comparison](docs/PROJECT_PROGRESS.md#vesc) | 10 | 85% | 8.5 | Separate offline framing, stream and basic CAN codecs; explicit family separation and pinned-source comparisons. **Remaining scope:** Expand response schemas, version negotiation and the supported firmware-generation policy. |
 | [Desktop client and live serial/BLE integration](docs/PROJECT_PROGRESS.md#desktop) | 15 | 20% | 3.0 | Architecture, adapter boundaries and offline foundations only. **Remaining scope:** Build the desktop shell, real serial/BLE transports, telemetry/log/replay views, configuration and connection recovery. |
@@ -45,6 +45,12 @@ Measurement snapshot: **2026-12-05T14:42:21.892086+00:00**. File hashes establis
 
 [Evidence, acceptance criteria and update rules](docs/PROJECT_PROGRESS.md) · [Native export dashboard](docs/DECOMPILATION_PROGRESS.md) · [Remaining reconstruction work](docs/RECONSTRUCTION_REMAINING_WORK_2026-12-05.md)
 <!-- END GENERATED PROJECT PROGRESS -->
+
+## Latest research — 5 December 2026
+
+- **Four remaining Windows exports recovered:** the accepted T1848Z snapshot has **154,026 / 154,026 verified application body files**, with the same provider-discovered denominator. The nine Windows wrappers retain **387 failures** separately. See [campaign closure](docs/REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md) and [independent review](reports/REMAINING_WINDOWS_RETRY_INDEPENDENT_REVIEW_2026-12-05.md).
+- **V1.7 setup-response association refined:** selected ACKs use shared UartComm state and carry QString/bool without an explicit CAN target or request token. The examined wait connects its signal directly to event-loop quit; six Qt connections and the unchanged 200 ms timer argument are resolved. Physical response identity and gateway behavior remain open. See [native receive proof](docs/WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md).
+- **Quality and readiness remain distinct:** four new files add no diagnostic motifs under the existing rules. The application audit still flags 41,327 files; semantic completeness remains unknown. The capability matrix now contains **33 scoped claims and 32 sources**. The historical readiness estimate stays **72.6%**.
 
 ## Research checkpoints
 
