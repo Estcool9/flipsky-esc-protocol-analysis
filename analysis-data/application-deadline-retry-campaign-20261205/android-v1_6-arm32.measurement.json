@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-05T14:22:42.326270+00:00",
+  "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_6/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.6_20251014_armeabi-v7a.so",
+  "target_sha256_observed": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+  "target_bytes": 8491756,
+  "index_path": "/data/analysis/reports/android-v1_6-arm32-deadline-retry-20261205/decompile-index.json",
+  "integrity": {
+    "target_sha256": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+    "analysis_profile_digest": "ca00d673a642aaf27dc75f6bf6f9684f6955a9ed5daf46605ffd1798a727e35c",
+    "index_sha256": "337d0cca3bd07bdb4aa6bd9bd3c3fd9f387d9f5f2a79aa9cf26ca9a4b9bdc02f",
+    "provider": {
+      "id": "ghidra",
+      "name": "Ghidra",
+      "version": "12.2"
+    },
+    "selected_in_latest_run": 26254,
+    "index_rows": 26254,
+    "distinct_indexed_addresses": 26254,
+    "status_counts": {
+      "external": 921,
+      "failed": 1,
+      "written": 25332
+    },
+    "verified_written_files": 25332,
+    "verified_written_addresses": 25332,
+    "issues": [],
+    "semantic_coverage": "unknown",
+    "hardware_coverage": "not-measured"
+  },
+  "latest_run": {
+    "resume": true,
+    "selected": 26254,
+    "excluded": 0,
+    "selection": {
+      "name": null,
+      "namespace": null,
+      "address_start": null,
+      "address_end": null,
+      "limit": 32768
+    }
+  },
+  "pe_sections": null,
+  "entry_counts_outside_sections": {},
+  "written_files_with_text_markers": {
+    "Bad instruction": 921,
+    "Could not recover jumptable": 103,
+    "WARNING:": 8575,
+    "halt_baddata": 921
+  },
+  "failures": [
+    {
+      "address": "0xf0d48",
+      "name": "Ui_frameRealtime::setupUi",
+      "section": null,
+      "failure": {
+        "code": "deadline",
+        "message": "The decompiler deadline elapsed."
+      }
+    }
+  ],
+  "issues": [],
+  "limitations": [
+    "Inventory exhaustion only covers provider-discovered function rows, not all code in the artifact.",
+    "Pseudocode is decompiler output, not original source or a verified behaviorally equivalent reconstruction.",
+    "PE body-byte measurements intersect inclusive Ghidra ranges with PE virtual section extents. They do not prove instruction validity, semantic coverage, or successful control-flow recovery.",
+    "Warning-marker counts describe literal strings in written outputs and are diagnostic indicators only.",
+    "Static-only analysis; no target execution, ESC transmission, hardware validation, or firmware flashing."
+  ]
+}

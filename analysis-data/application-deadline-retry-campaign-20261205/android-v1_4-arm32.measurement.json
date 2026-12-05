@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-05T14:17:22.299200+00:00",
+  "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.4_20240826_armeabi-v7a.so",
+  "target_sha256_observed": "21d7e584b0835f0039df65be8468ff8042dc882a0b255f0dd7eb927efda468e4",
+  "target_bytes": 3893804,
+  "index_path": "/data/analysis/reports/android-v1_4-arm32-deadline-retry-20261205/decompile-index.json",
+  "integrity": {
+    "target_sha256": "21d7e584b0835f0039df65be8468ff8042dc882a0b255f0dd7eb927efda468e4",
+    "analysis_profile_digest": "95fe89ea26b971dfcf4a48e3a70138324a49feefcc4054c094cc9a686b155ea3",
+    "index_sha256": "3694ea419b6ff26e6d4b3a610b1a8365c4153cdea1f58a3a506b272940115ab4",
+    "provider": {
+      "id": "ghidra",
+      "name": "Ghidra",
+      "version": "12.2"
+    },
+    "selected_in_latest_run": 10500,
+    "index_rows": 10500,
+    "distinct_indexed_addresses": 10500,
+    "status_counts": {
+      "external": 908,
+      "written": 9592
+    },
+    "verified_written_files": 9592,
+    "verified_written_addresses": 9592,
+    "issues": [],
+    "semantic_coverage": "unknown",
+    "hardware_coverage": "not-measured"
+  },
+  "latest_run": {
+    "resume": true,
+    "selected": 10500,
+    "excluded": 0,
+    "selection": {
+      "name": null,
+      "namespace": null,
+      "address_start": null,
+      "address_end": null,
+      "limit": 32768
+    }
+  },
+  "pe_sections": null,
+  "entry_counts_outside_sections": {},
+  "written_files_with_text_markers": {
+    "Bad instruction": 915,
+    "Could not recover jumptable": 17,
+    "WARNING:": 2844,
+    "halt_baddata": 915
+  },
+  "failures": [],
+  "issues": [],
+  "limitations": [
+    "Inventory exhaustion only covers provider-discovered function rows, not all code in the artifact.",
+    "Pseudocode is decompiler output, not original source or a verified behaviorally equivalent reconstruction.",
+    "PE body-byte measurements intersect inclusive Ghidra ranges with PE virtual section extents. They do not prove instruction validity, semantic coverage, or successful control-flow recovery.",
+    "Warning-marker counts describe literal strings in written outputs and are diagnostic indicators only.",
+    "Static-only analysis; no target execution, ESC transmission, hardware validation, or firmware flashing."
+  ]
+}
