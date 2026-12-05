@@ -1,0 +1,75 @@
+{
+  "id": "android-v1_5-arm32",
+  "started_at_utc": "2026-12-05T14:34:19.058537+00:00",
+  "target": "/data/analysis/extracted/apk-corpus-20261204/android-v1_5/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.5_20250511_armeabi-v7a.so",
+  "expected_sha256": "72a6f981215928ee5dd881d598271904d2e08f5ba83ba18761163458924faddc",
+  "output": "/data/analysis/reports/android-v1_5-arm32-code-deadline-retry-20261205",
+  "target_execution": false,
+  "function_timeout_seconds": 180,
+  "wall_timeout_seconds": 600,
+  "startup_timeout_ms": 300000,
+  "state": "completed",
+  "observed_sha256": "72a6f981215928ee5dd881d598271904d2e08f5ba83ba18761163458924faddc",
+  "eligibility_validation": {
+    "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+    "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+    "snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac",
+    "eligible_failure_addresses": [
+      "0xba870"
+    ],
+    "issues": []
+  },
+  "command": [
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=30",
+    "600",
+    "/usr/local/bin/rea",
+    "decompile-all",
+    "/data/analysis/extracted/apk-corpus-20261204/android-v1_5/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.5_20250511_armeabi-v7a.so",
+    "--output",
+    "/data/analysis/reports/android-v1_5-arm32-code-deadline-retry-20261205",
+    "--provider",
+    "ghidra",
+    "--limit",
+    "32768",
+    "--json",
+    "--resume",
+    "--retry-failed",
+    "independent_fresh"
+  ],
+  "stdout_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.rea.json",
+  "stderr_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.stderr.log",
+  "exit_code": 0,
+  "evidence_id": "ev_be6208292fc616f15ac37aa9e968e90973a48c49c1e8f343ec7d07cca3711ff8",
+  "counts": {
+    "selected": 10591,
+    "excluded": 0,
+    "requested": 1,
+    "written": 1,
+    "failed": 0,
+    "external": 0,
+    "skipped": 10590,
+    "remaining": 0
+  },
+  "error_code": null,
+  "measurement_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.measurement.json",
+  "measurement_exit_code": 0,
+  "measurement_sha256": "cc5aa1eb634eb7ce5657a659e78d72c5cb06b04928c0d1d8a632389599846890",
+  "preservation": {
+    "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_5-arm32/index.json",
+    "source_index_path": "/data/analysis/reports/android-v1_5-arm32-deadline-retry-20261205/decompile-index.json",
+    "source_index_sha256": "a496600cca033e9ecf89f462a6a90449b07537ea5c216659fd4955a51a3916c0",
+    "previous_written_files": 9667,
+    "previous_written_files_preserved": 9667,
+    "previous_failed_files": 1,
+    "resolved_failure_addresses": [
+      "0xba870"
+    ],
+    "source_export_unchanged": true,
+    "issues": []
+  },
+  "result_validation_issues": [],
+  "finished_at_utc": "2026-12-05T14:35:57.420869+00:00",
+  "elapsed_seconds": 98.362
+}
