@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "snapshot_time_utc": "2026-12-05T18:48:39.921722+00:00",
+  "universe_observed_at_utc": "2026-12-05T13:36:19.879808+00:00",
+  "image_inventory_fraction": {
+    "numerator": 20,
+    "denominator": 20,
+    "percent": 100.0
+  },
+  "observed_application_inventory_body_fraction": {
+    "numerator": 154026,
+    "denominator": 154026,
+    "percent": 100.0,
+    "unavailable_reasons": []
+  },
+  "observed_application_inventory_totals": {
+    "verified_written_files": 154026,
+    "native_inventory_rows": 154026,
+    "external_inventory_rows": 21336,
+    "failed_rows": 0,
+    "unavailable_rows": 0,
+    "image_count": 20,
+    "distinct_target_provider_profiles": 20,
+    "export_inventory_fraction": {
+      "numerator": 154026,
+      "denominator": 154026,
+      "percent": 100.0,
+      "unavailable_reasons": []
+    }
+  },
+  "missing_or_unverified_image_count": 0,
+  "distributions": {
+    "android-v1_4": {
+      "images": 4,
+      "measured_images": 4
+    },
+    "android-v1_5": {
+      "images": 2,
+      "measured_images": 2
+    },
+    "android-v1_6": {
+      "images": 2,
+      "measured_images": 2
+    },
+    "macos-v1_4-20241113": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "macos-v1_5-20250511": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "macos-v1_6-20251014": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "windows-v1_1": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "windows-v1_2": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "windows-v1_3": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "windows-v1_4-20240826": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "windows-v1_5-20250511": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "windows-v1_6-20251014": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "windows-v1_6-20260806": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "windows-v1_6-20260912": {
+      "images": 1,
+      "measured_images": 1
+    },
+    "windows-v1_7-20261029": {
+      "images": 1,
+      "measured_images": 1
+    }
+  },
+  "images": [
+    {
+      "id": "android-v1_4-arm64",
+      "distribution_id": "android-v1_4",
+      "target_sha256": "c6d00c07c85fdb8e57ac039f7b7354f6bfaa4cbdc10fd63cfc2e99b2abdd83c0",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 14215,
+      "verified_bodies": 14215,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "android-v1_4-arm64",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "b181bc925542db24a14639aca46a0065e484272efb66d3d135a248d8f7f72d44",
+      "observed_at_utc": "2026-12-05T14:17:18.664255+00:00"
+    },
+    {
+      "id": "android-v1_4-arm32",
+      "distribution_id": "android-v1_4",
+      "target_sha256": "21d7e584b0835f0039df65be8468ff8042dc882a0b255f0dd7eb927efda468e4",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 9592,
+      "verified_bodies": 9592,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "android-v1_4-arm32",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "95fe89ea26b971dfcf4a48e3a70138324a49feefcc4054c094cc9a686b155ea3",
+      "observed_at_utc": "2026-12-05T14:17:22.299200+00:00"
+    },
+    {
+      "id": "android-v1_4-x86",
+      "distribution_id": "android-v1_4",
+      "target_sha256": "2ac39d1ee972f7e81e7165c842bfa701713709c17f3a5316675b1433e48c48c6",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 14592,
+      "verified_bodies": 14592,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "android-v1_4-x86",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "5241e7b1cc561161a2be68359c2b172e5a353968422e6afd54ca81b69141a6e7",
+      "observed_at_utc": "2026-12-05T14:36:36.578367+00:00"
+    },
+    {
+      "id": "android-v1_4-x86_64",
+      "distribution_id": "android-v1_4",
+      "target_sha256": "2067ac6127b440b15173e75b7ff59d622b1409f410d0c5db153684930d949fcc",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 15315,
+      "verified_bodies": 15315,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "android-v1_4-x86_64",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "6ffc8ae540a9ad67079e5284dee1db863c2b32d8fe5482268cba1b2acd41f16e",
+      "observed_at_utc": "2026-12-05T14:18:36.848059+00:00"
+    },
+    {
+      "id": "android-v1_5-arm64",
+      "distribution_id": "android-v1_5",
+      "target_sha256": "01b1c2f643cb72481b077b3d4888b2b9aa5399112fb67fd3c3bec755c6a17397",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 14303,
+      "verified_bodies": 14303,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "android-v1_5-arm64",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "692ec1b2a884a69e67f2bd6edf963903714615c08e39a1eb1e5d8f85004a18e0",
+      "observed_at_utc": "2026-12-05T14:20:06.311753+00:00"
+    },
+    {
+      "id": "android-v1_5-arm32",
+      "distribution_id": "android-v1_5",
+      "target_sha256": "72a6f981215928ee5dd881d598271904d2e08f5ba83ba18761163458924faddc",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 9668,
+      "verified_bodies": 9668,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "android-v1_5-arm32",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "b325d38bfc2fb267b8eed381de91ee252fa86105e0ec123fece48a97ce09b108",
+      "observed_at_utc": "2026-12-05T14:35:55.547549+00:00"
+    },
+    {
+      "id": "android-v1_6-arm64",
+      "distribution_id": "android-v1_6",
+      "target_sha256": "7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 14374,
+      "verified_bodies": 14374,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "android-v1_6-arm64",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "6ad470d97abeee2ee20271a9343b98b6e3f48331a6ea9f26503f91e9fac8fbbf",
+      "observed_at_utc": "2026-12-05T14:21:34.950960+00:00"
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "distribution_id": "android-v1_6",
+      "target_sha256": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 25333,
+      "verified_bodies": 25333,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "android-v1_6-arm32",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "ca00d673a642aaf27dc75f6bf6f9684f6955a9ed5daf46605ffd1798a727e35c",
+      "observed_at_utc": "2026-12-05T14:37:45.031071+00:00"
+    },
+    {
+      "id": "macos-v1_4",
+      "distribution_id": "macos-v1_4-20241113",
+      "target_sha256": "db439b3f3a5ac0da6ff75b6a05ca514ffe5cc5ac84b4b78a2f901d1353a64f65",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 3980,
+      "verified_bodies": 3980,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "macos-v1_4",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "295391861e583f45fb7cf7b90e800f2b645b14da549800ad51352601a59d1a01",
+      "observed_at_utc": "2026-12-04T17:15:58.402758+00:00"
+    },
+    {
+      "id": "macos-v1_5",
+      "distribution_id": "macos-v1_5-20250511",
+      "target_sha256": "4bdc81625e193adffa86b1453abb7b28bbafed22153116fa25febe4a5262b566",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 4003,
+      "verified_bodies": 4003,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "macos-v1_5",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "80499edc7bd98019efcbe87098da8db4f5f1874d755dc2228276d1ff0eda13c9",
+      "observed_at_utc": "2026-12-05T13:35:02.435980+00:00"
+    },
+    {
+      "id": "macos-v1_6",
+      "distribution_id": "macos-v1_6-20251014",
+      "target_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 13113,
+      "verified_bodies": 13113,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "macos-v1_6",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "35dc08a05e81b95a2aa3caae57b1b50a471ae6e6534909655d77768db17141a0",
+      "observed_at_utc": "2026-12-05T14:38:43.046921+00:00"
+    },
+    {
+      "id": "windows-v1_1-restored",
+      "distribution_id": "windows-v1_1",
+      "target_sha256": "5f3512274900bf66c97269cebe4e8b94eee417bb4204f35db3db47012a94fd22",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 1601,
+      "verified_bodies": 1601,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "windows-v1_1-restored",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "8c6e2fdeb120b4a8034f28ec2ad5e340b49deb1b433a68f3ca59db142817f859",
+      "observed_at_utc": "2026-12-05T14:23:56.676026+00:00"
+    },
+    {
+      "id": "windows-v1_2-restored",
+      "distribution_id": "windows-v1_2",
+      "target_sha256": "4e3f044bd9cabbd3188999bd3442aac5f47b97698ddbd04cbd1162467e062161",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 1633,
+      "verified_bodies": 1633,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "windows-v1_2-restored",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "e4ef5c922e5d349ed279e94089139a4d2bddd22c54fbd5dc5c3ece8f6b02b975",
+      "observed_at_utc": "2026-12-05T14:24:19.716279+00:00"
+    },
+    {
+      "id": "windows-v1_3-restored",
+      "distribution_id": "windows-v1_3",
+      "target_sha256": "3122a17b01e5ecbaf664df61031874d1a20e0e06501c2e6b2bbdfed7ba881bab",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 1643,
+      "verified_bodies": 1643,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "windows-v1_3-restored",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "6f35211e8ffb4c6cc5e221c37fe4be492b932470b50d40fe97533718dec6e631",
+      "observed_at_utc": "2026-12-05T14:25:06.179271+00:00"
+    },
+    {
+      "id": "windows-v1_4-20240826-restored",
+      "distribution_id": "windows-v1_4-20240826",
+      "target_sha256": "43c25db8fd504438eda5c5d5c95250c1fbbc10ec3b3e2dd13a77295195df342e",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 1650,
+      "verified_bodies": 1650,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "windows-v1_4-20240826-restored",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "c9b57c817c0074211060b71476e70615979a2297a3f86d1271ebfd97626da5e7",
+      "observed_at_utc": "2026-12-05T14:39:41.039415+00:00"
+    },
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "distribution_id": "windows-v1_5-20250511",
+      "target_sha256": "2db71ada2b39a76b819fb6d6a3a4cbebee7fe01e7b029b09b7d658d2f75ab059",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 1773,
+      "verified_bodies": 1773,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "windows-v1_5-20250511-restored",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "8e23d1a3ef94c72b726899a7a091a3806376828be899b852660f39c84c82cd91",
+      "observed_at_utc": "2026-12-05T18:44:07.032780+00:00"
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "distribution_id": "windows-v1_6-20251014",
+      "target_sha256": "05b95a5b6375b9ab0fb5bbcc7bae2a818ae86bd79850e89dc2a214eaac1143a5",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 1795,
+      "verified_bodies": 1795,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "windows-v1_6-20251014-restored",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "5297193e5ce105af7851d21eb38deccce34ae42995e8b0ea3d797e2f32e0ebe9",
+      "observed_at_utc": "2026-12-05T18:44:10.358830+00:00"
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "distribution_id": "windows-v1_6-20260806",
+      "target_sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 1807,
+      "verified_bodies": 1807,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "windows-v1_6-20260806-embedded-original",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "f0b32e3ebee6e16b8f20210c8f13f95ba4c83d2bb3700550e85f32e6cb399344",
+      "observed_at_utc": "2026-12-05T18:46:47.991719+00:00"
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "distribution_id": "windows-v1_6-20260912",
+      "target_sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 1807,
+      "verified_bodies": 1807,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "windows-v1_6-20260912-embedded-original",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "57785bf83f404c1c479fe5717f775c21e53965f72641de86934af7d66e1ef9a2",
+      "observed_at_utc": "2026-12-05T18:46:53.500328+00:00"
+    },
+    {
+      "id": "windows-v1_7-embedded-original",
+      "distribution_id": "windows-v1_7-20261029",
+      "target_sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "measured_export": true,
+      "issues": [],
+      "native_inventory_rows": 1829,
+      "verified_bodies": 1829,
+      "failed_or_unavailable": 0,
+      "state": "measured",
+      "export_id": "windows-v1_7-embedded-original",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "b1b804f5100fed6b9b0f45e1166d71dc86deef3a141f64eea214faa2de0197f2",
+      "observed_at_utc": "2026-12-05T14:41:16.459249+00:00"
+    }
+  ],
+  "whole_software_percent": null,
+  "semantic_coverage": "unknown",
+  "hardware_validation_percent": null,
+  "hardware_validation_basis": "Not measured by this script; see the separately maintained hardware record.",
+  "limitations": [
+    "The universe is an explicit supplied scope; this join does not discover additional modules or authenticate its completeness.",
+    "A measured image has a complete accounted provider inventory and verified output records; failed functions may remain.",
+    "Function percentages cover only observed provider inventories; missing images have unknown function denominators.",
+    "All wrapper exports and other non-universe targets are excluded from application counts.",
+    "Function discovery completeness, pseudocode correctness, original source and behavioral equivalence remain unknown."
+  ],
+  "snapshot_sha256": "ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de",
+  "universe_sha256": "7624ad413446a8d0fb8783e27d9941bb6668eb9a0fc472954eea00e14d6c6040"
+}

@@ -1,0 +1,115 @@
+{
+  "new_body_count": 4,
+  "new_reference_count": 4,
+  "counting_basis": "new_body_count counts newly classified distinct SHA values; new_reference_count counts image/address file observations without reducing the corpus numerator",
+  "new_bodies": [
+    {
+      "image": "windows-v1_6-20260806-embedded-original",
+      "address": "0x4daa00",
+      "provider_name": "FUN_004daa00",
+      "body_sha256": "6b635b86b77f52477c551c8afe601dd8c3d45a823ad14877650b62777670b29f",
+      "bytes": 52125,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 0
+      },
+      "index_sha256": "1ed9b09f0c91d526c6cf68d1b779aef3c6d987fa9f6429f79f46a7e3306a28cb",
+      "references": [
+        {
+          "image": "windows-v1_6-20260806-embedded-original",
+          "address": "0x4daa00",
+          "provider_name": "FUN_004daa00",
+          "index_sha256": "1ed9b09f0c91d526c6cf68d1b779aef3c6d987fa9f6429f79f46a7e3306a28cb"
+        }
+      ]
+    },
+    {
+      "image": "windows-v1_6-20260912-embedded-original",
+      "address": "0x4daa00",
+      "provider_name": "FUN_004daa00",
+      "body_sha256": "ab64d3c3befe90d18ffb3bc417da22db1aa624dcb3ff976742dd2ca52b6686a9",
+      "bytes": 52125,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 0
+      },
+      "index_sha256": "b385c4fa1eb45589a15ce58ac011a76843d3b90136f51829cfcd9bc7708f78f9",
+      "references": [
+        {
+          "image": "windows-v1_6-20260912-embedded-original",
+          "address": "0x4daa00",
+          "provider_name": "FUN_004daa00",
+          "index_sha256": "b385c4fa1eb45589a15ce58ac011a76843d3b90136f51829cfcd9bc7708f78f9"
+        }
+      ]
+    },
+    {
+      "image": "windows-v1_5-20250511-restored",
+      "address": "0x4d5910",
+      "provider_name": "FUN_004d5910",
+      "body_sha256": "c5ba4252307505f3ef2ca55a7ef0d927adabecc845da3ca9924de65fb162372d",
+      "bytes": 52160,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 0
+      },
+      "index_sha256": "60ce5cff9dbad03bb2bef8112fab23fd2cfdc2b50d56c3ac9e19056225b1724d",
+      "references": [
+        {
+          "image": "windows-v1_5-20250511-restored",
+          "address": "0x4d5910",
+          "provider_name": "FUN_004d5910",
+          "index_sha256": "60ce5cff9dbad03bb2bef8112fab23fd2cfdc2b50d56c3ac9e19056225b1724d"
+        }
+      ]
+    },
+    {
+      "image": "windows-v1_6-20251014-restored",
+      "address": "0x4da290",
+      "provider_name": "FUN_004da290",
+      "body_sha256": "e61f47c8802911baf8d39e0ac8d14ce2fe28d975ad9192cc3fca7ca9595d98cf",
+      "bytes": 52125,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 0
+      },
+      "index_sha256": "3af2888629ece5f60fd86a4f5b8daff7bd2b468cbb7631e7beb36135d8ec28a8",
+      "references": [
+        {
+          "image": "windows-v1_6-20251014-restored",
+          "address": "0x4da290",
+          "provider_name": "FUN_004da290",
+          "index_sha256": "3af2888629ece5f60fd86a4f5b8daff7bd2b468cbb7631e7beb36135d8ec28a8"
+        }
+      ]
+    }
+  ],
+  "baseline_cache_sha256": "187e1cec673cf6fbe466209d54a8e1cccec8fb4033f7db9abf55e5a4726d21ec",
+  "final_cache_sha256": "b025bdfc84822d271b0dc60061f860b9eb00867684e7be16da111a8cd0ad14e8",
+  "snapshot_sha256": "ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de",
+  "target_execution": false
+}

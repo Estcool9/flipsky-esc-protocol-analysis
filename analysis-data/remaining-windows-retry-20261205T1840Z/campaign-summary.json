@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-12-05T18:41:27.180079+00:00",
+  "state": "queue_accounted_for",
+  "queue_sha256": "677cc12fe8641ff9368914a2d72c0bc1902de1ade81cbab7b48c3704cd9cc0f2",
+  "runner_sha256": "727afd12d60de2881a42bbfe78807ed64e53baf03d5ea880ef5258152bbfa5eb",
+  "reviewed_worker_sha256": "364d91b3cf21e7ad8fd57b4f0639595ec15c05ef33e0344439e3a29d7a410bef",
+  "max_workers": 2,
+  "wall_budget_seconds": 900,
+  "measurement_cleanup_reserve_seconds": 210,
+  "target_execution": false,
+  "jobs": [
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "target": "/data/analysis/extracted/evb-v1_5_20250511-20261204/restored/Flipsky_ESC_Tool_V1.5_20250511.analysis-restored.exe",
+      "sha256": "2db71ada2b39a76b819fb6d6a3a4cbebee7fe01e7b029b09b7d658d2f75ab059",
+      "output": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_5-20250511-restored-remaining-retry-published-20261205t1840z",
+      "startup_timeout_ms": 300000,
+      "retry_failed": "independent_fresh",
+      "seed_reference": {
+        "source_export_path": "/data/analysis/reports/windows-v1_5-20250511-restored-deadline-retry-20261205",
+        "source_index_path": "/data/analysis/reports/windows-v1_5-20250511-restored-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "5cc5b2c9c9740db8fb4ac09aeff1dd8942e3876d6228d2382ac518896441edde",
+        "source_journal_path": "/data/analysis/reports/windows-v1_5-20250511-restored-deadline-retry-20261205/decompile-journal.jsonl",
+        "source_journal_sha256": "86fe4363e65bdc81a9990846f5856c99cf2eac2a60027ebb14cddcb4919204bd",
+        "source_measurement_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/windows-v1_5-20250511-restored.measurement.json",
+        "source_measurement_sha256": "92008644644e7cb4861aeccc6c3a5211d7abca186c35053027c09a4e462ee8a5",
+        "analysis_profile_digest": "8e23d1a3ef94c72b726899a7a091a3806376828be899b852660f39c84c82cd91",
+        "previous_written_files": 1772,
+        "previous_failed_files": 1,
+        "failed_functions": [
+          {
+            "address": "0x4d5910",
+            "name": "FUN_004d5910",
+            "failure": {
+              "code": "deadline",
+              "message": "The decompiler deadline elapsed."
+            }
+          }
+        ],
+        "source_receipt_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/windows-v1_5-20250511-restored.receipt.json",
+        "source_receipt_sha256": "8570d6bbe88e53143d00d124e4d9604ba2582f705d27abafe32e9285b435d5b9",
+        "reference_index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_5-20250511-restored/index.json",
+        "reference_journal_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_5-20250511-restored/journal.jsonl",
+        "reference_measurement_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_5-20250511-restored/measurement.json",
+        "reference_receipt_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_5-20250511-restored/receipt.json"
+      },
+      "eligibility_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/eligibility.json",
+      "eligibility_sha256": "46932d7df01d8c1e051ffd259a0efa572a0dece78e93218d9a47746a46cd1f16",
+      "eligibility_snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774"
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "target": "/data/analysis/extracted/evb-v1_6_20251014-20261204/restored/Flipsky_ESC_Tool_V1.6_20251014.analysis-restored.exe",
+      "sha256": "05b95a5b6375b9ab0fb5bbcc7bae2a818ae86bd79850e89dc2a214eaac1143a5",
+      "output": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20251014-restored-remaining-retry-published-20261205t1840z",
+      "startup_timeout_ms": 300000,
+      "retry_failed": "independent_fresh",
+      "seed_reference": {
+        "source_export_path": "/data/analysis/reports/windows-v1_6-20251014-restored-deadline-retry-20261205",
+        "source_index_path": "/data/analysis/reports/windows-v1_6-20251014-restored-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "680e7672735d0d0608478940bcce842c5fc0c0cb49441c3f89fd0ce1a0602eb8",
+        "source_journal_path": "/data/analysis/reports/windows-v1_6-20251014-restored-deadline-retry-20261205/decompile-journal.jsonl",
+        "source_journal_sha256": "b85c813b19353f7b1dd5702c84d6b81d2352ca32b1cd7a332d2c251e5763f4ae",
+        "source_measurement_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/windows-v1_6-20251014-restored.measurement.json",
+        "source_measurement_sha256": "ded91c9035e743d04e9c1094ad43642e18e01d160d8726bc096ffb9f52de7465",
+        "analysis_profile_digest": "5297193e5ce105af7851d21eb38deccce34ae42995e8b0ea3d797e2f32e0ebe9",
+        "previous_written_files": 1794,
+        "previous_failed_files": 1,
+        "failed_functions": [
+          {
+            "address": "0x4da290",
+            "name": "FUN_004da290",
+            "failure": {
+              "code": "deadline",
+              "message": "The decompiler deadline elapsed."
+            }
+          }
+        ],
+        "source_receipt_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/windows-v1_6-20251014-restored.receipt.json",
+        "source_receipt_sha256": "a3810a3b9f8146e6f92f39ee5cd9d5010935e3cf41540ae5b4a468a769d0ed3a",
+        "reference_index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20251014-restored/index.json",
+        "reference_journal_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20251014-restored/journal.jsonl",
+        "reference_measurement_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20251014-restored/measurement.json",
+        "reference_receipt_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20251014-restored/receipt.json"
+      },
+      "eligibility_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/eligibility.json",
+      "eligibility_sha256": "46932d7df01d8c1e051ffd259a0efa572a0dece78e93218d9a47746a46cd1f16",
+      "eligibility_snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774"
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "target": "/data/analysis/extracted/evb-v1_6-20260806-20261204/vfs-main/files/Filpsky_ESC_Tool_V1.6_20260806.exe",
+      "sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "output": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260806-embedded-original-remaining-retry-published-20261205t1840z",
+      "startup_timeout_ms": 300000,
+      "retry_failed": "independent_fresh",
+      "seed_reference": {
+        "source_export_path": "/data/analysis/reports/windows-v1_6-20260806-embedded-original-decompile-20261204",
+        "source_index_path": "/data/analysis/reports/windows-v1_6-20260806-embedded-original-decompile-20261204/decompile-index.json",
+        "source_index_sha256": "d6c686ca987e8db6c0c82c9e0f0cd7944215dc02337d48fe207f3c2162b6c4db",
+        "source_journal_path": "/data/analysis/reports/windows-v1_6-20260806-embedded-original-decompile-20261204/decompile-journal.jsonl",
+        "source_journal_sha256": "0ac5df44200622c4d50d258ffe7bef17be3f65a36d54d9e246acf7e84ccf91d3",
+        "source_measurement_path": "/data/analysis/reports/corpus-campaign-derived-extra-20261204/windows-v1_6-20260806-embedded-original.measurement.json",
+        "source_measurement_sha256": "a18299431f96cc7b0dac5937884ccc1143fb78858fede46421206ff2cacf1d92",
+        "analysis_profile_digest": "f0b32e3ebee6e16b8f20210c8f13f95ba4c83d2bb3700550e85f32e6cb399344",
+        "previous_written_files": 1806,
+        "previous_failed_files": 1,
+        "failed_functions": [
+          {
+            "address": "0x4daa00",
+            "name": "FUN_004daa00",
+            "failure": {
+              "code": "deadline",
+              "message": "The decompiler deadline elapsed."
+            }
+          }
+        ],
+        "source_receipt_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/windows-v1_6-20260806-embedded-original.receipt.json",
+        "source_receipt_sha256": "746ab97d4d8b077671fd0f1baf77bd15f40f079f1e3c892efe4683b31e0ecdae",
+        "reference_index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20260806-embedded-original/index.json",
+        "reference_journal_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20260806-embedded-original/journal.jsonl",
+        "reference_measurement_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20260806-embedded-original/measurement.json",
+        "reference_receipt_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20260806-embedded-original/receipt.json"
+      },
+      "eligibility_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/eligibility.json",
+      "eligibility_sha256": "46932d7df01d8c1e051ffd259a0efa572a0dece78e93218d9a47746a46cd1f16",
+      "eligibility_snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774"
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "target": "/data/analysis/extracted/evb-v1_6-20260912-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.6_20260912.exe",
+      "sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "output": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260912-embedded-original-remaining-retry-published-20261205t1840z",
+      "startup_timeout_ms": 300000,
+      "retry_failed": "independent_fresh",
+      "seed_reference": {
+        "source_export_path": "/data/analysis/reports/windows-v1_6-20260912-embedded-original-decompile-20261204",
+        "source_index_path": "/data/analysis/reports/windows-v1_6-20260912-embedded-original-decompile-20261204/decompile-index.json",
+        "source_index_sha256": "2fa71418eca21763509f83f3a7dff9da64b63dc77550bb3dfc78bf0deed891de",
+        "source_journal_path": "/data/analysis/reports/windows-v1_6-20260912-embedded-original-decompile-20261204/decompile-journal.jsonl",
+        "source_journal_sha256": "3b9306689b5f54efc872d7cb5de5685b885b6f2171de90afbfdbb865fe0992b9",
+        "source_measurement_path": "/data/analysis/reports/corpus-campaign-derived-extra-20261204/windows-v1_6-20260912-embedded-original.measurement.json",
+        "source_measurement_sha256": "7b6b0834f0065ac037f72004069ebc43a724081a8ca2c334b7875d1212e132ce",
+        "analysis_profile_digest": "57785bf83f404c1c479fe5717f775c21e53965f72641de86934af7d66e1ef9a2",
+        "previous_written_files": 1806,
+        "previous_failed_files": 1,
+        "failed_functions": [
+          {
+            "address": "0x4daa00",
+            "name": "FUN_004daa00",
+            "failure": {
+              "code": "deadline",
+              "message": "The decompiler deadline elapsed."
+            }
+          }
+        ],
+        "source_receipt_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/windows-v1_6-20260912-embedded-original.receipt.json",
+        "source_receipt_sha256": "df0d5d0006ebe012e07e638e2d69affa281224c9a66fa579c8a25d83e1745b38",
+        "reference_index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20260912-embedded-original/index.json",
+        "reference_journal_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20260912-embedded-original/journal.jsonl",
+        "reference_measurement_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20260912-embedded-original/measurement.json",
+        "reference_receipt_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20260912-embedded-original/receipt.json"
+      },
+      "eligibility_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/eligibility.json",
+      "eligibility_sha256": "46932d7df01d8c1e051ffd259a0efa572a0dece78e93218d9a47746a46cd1f16",
+      "eligibility_snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774"
+    }
+  ],
+  "results": [
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "started_at_utc": "2026-12-05T18:41:27.180779+00:00",
+      "target": "/data/analysis/extracted/evb-v1_5_20250511-20261204/restored/Flipsky_ESC_Tool_V1.5_20250511.analysis-restored.exe",
+      "expected_sha256": "2db71ada2b39a76b819fb6d6a3a4cbebee7fe01e7b029b09b7d658d2f75ab059",
+      "output": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_5-20250511-restored-remaining-retry-published-20261205t1840z",
+      "target_execution": false,
+      "function_timeout_seconds": 180,
+      "wall_timeout_seconds": 600,
+      "startup_timeout_ms": 300000,
+      "state": "completed",
+      "observed_sha256": "2db71ada2b39a76b819fb6d6a3a4cbebee7fe01e7b029b09b7d658d2f75ab059",
+      "eligibility_validation": {
+        "eligibility_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/eligibility.json",
+        "eligibility_sha256": "46932d7df01d8c1e051ffd259a0efa572a0dece78e93218d9a47746a46cd1f16",
+        "snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+        "eligible_failure_addresses": [
+          "0x4d5910"
+        ],
+        "issues": []
+      },
+      "command": [
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=30",
+        "600",
+        "/usr/local/bin/rea",
+        "decompile-all",
+        "/data/analysis/extracted/evb-v1_5_20250511-20261204/restored/Flipsky_ESC_Tool_V1.5_20250511.analysis-restored.exe",
+        "--output",
+        "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_5-20250511-restored-remaining-retry-published-20261205t1840z",
+        "--provider",
+        "ghidra",
+        "--limit",
+        "32768",
+        "--json",
+        "--resume",
+        "--retry-failed",
+        "independent_fresh"
+      ],
+      "stdout_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_5-20250511-restored.rea.json",
+      "stderr_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_5-20250511-restored.stderr.log",
+      "exit_code": 0,
+      "evidence_id": "ev_02bac274c57b84a37e285d769c11306bca6cf7bda06946c0727ba023fc994d4a",
+      "counts": {
+        "selected": 2684,
+        "excluded": 0,
+        "requested": 1,
+        "written": 1,
+        "failed": 0,
+        "external": 0,
+        "skipped": 2683,
+        "remaining": 0
+      },
+      "error_code": null,
+      "measurement_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_5-20250511-restored.measurement.json",
+      "measurement_exit_code": 0,
+      "measurement_sha256": "52dcfb652cdc56cfbefea506b7889ef6dc0796dfd7aa8751523b6b895ef58096",
+      "preservation": {
+        "reference_index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_5-20250511-restored/index.json",
+        "source_index_path": "/data/analysis/reports/windows-v1_5-20250511-restored-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "5cc5b2c9c9740db8fb4ac09aeff1dd8942e3876d6228d2382ac518896441edde",
+        "previous_written_files": 1772,
+        "previous_written_files_preserved": 1772,
+        "previous_failed_files": 1,
+        "resolved_failure_addresses": [
+          "0x4d5910"
+        ],
+        "source_export_unchanged": true,
+        "issues": []
+      },
+      "result_validation_issues": [],
+      "finished_at_utc": "2026-12-05T18:44:07.449858+00:00",
+      "elapsed_seconds": 160.269
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "started_at_utc": "2026-12-05T18:41:27.181076+00:00",
+      "target": "/data/analysis/extracted/evb-v1_6_20251014-20261204/restored/Flipsky_ESC_Tool_V1.6_20251014.analysis-restored.exe",
+      "expected_sha256": "05b95a5b6375b9ab0fb5bbcc7bae2a818ae86bd79850e89dc2a214eaac1143a5",
+      "output": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20251014-restored-remaining-retry-published-20261205t1840z",
+      "target_execution": false,
+      "function_timeout_seconds": 180,
+      "wall_timeout_seconds": 600,
+      "startup_timeout_ms": 300000,
+      "state": "completed",
+      "observed_sha256": "05b95a5b6375b9ab0fb5bbcc7bae2a818ae86bd79850e89dc2a214eaac1143a5",
+      "eligibility_validation": {
+        "eligibility_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/eligibility.json",
+        "eligibility_sha256": "46932d7df01d8c1e051ffd259a0efa572a0dece78e93218d9a47746a46cd1f16",
+        "snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+        "eligible_failure_addresses": [
+          "0x4da290"
+        ],
+        "issues": []
+      },
+      "command": [
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=30",
+        "600",
+        "/usr/local/bin/rea",
+        "decompile-all",
+        "/data/analysis/extracted/evb-v1_6_20251014-20261204/restored/Flipsky_ESC_Tool_V1.6_20251014.analysis-restored.exe",
+        "--output",
+        "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20251014-restored-remaining-retry-published-20261205t1840z",
+        "--provider",
+        "ghidra",
+        "--limit",
+        "32768",
+        "--json",
+        "--resume",
+        "--retry-failed",
+        "independent_fresh"
+      ],
+      "stdout_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20251014-restored.rea.json",
+      "stderr_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20251014-restored.stderr.log",
+      "exit_code": 0,
+      "evidence_id": "ev_2cc09e369f316ce4b12a9c58caa4bcbcaa9ae0e5c5e472b0376ed68bcb67c431",
+      "counts": {
+        "selected": 2720,
+        "excluded": 0,
+        "requested": 1,
+        "written": 1,
+        "failed": 0,
+        "external": 0,
+        "skipped": 2719,
+        "remaining": 0
+      },
+      "error_code": null,
+      "measurement_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20251014-restored.measurement.json",
+      "measurement_exit_code": 0,
+      "measurement_sha256": "a44cb03437eac0e9b51fe5159ced5bf6f912c688d849e68df9e804502d054e0f",
+      "preservation": {
+        "reference_index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20251014-restored/index.json",
+        "source_index_path": "/data/analysis/reports/windows-v1_6-20251014-restored-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "680e7672735d0d0608478940bcce842c5fc0c0cb49441c3f89fd0ce1a0602eb8",
+        "previous_written_files": 1794,
+        "previous_written_files_preserved": 1794,
+        "previous_failed_files": 1,
+        "resolved_failure_addresses": [
+          "0x4da290"
+        ],
+        "source_export_unchanged": true,
+        "issues": []
+      },
+      "result_validation_issues": [],
+      "finished_at_utc": "2026-12-05T18:44:10.751475+00:00",
+      "elapsed_seconds": 163.57
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "started_at_utc": "2026-12-05T18:44:07.452531+00:00",
+      "target": "/data/analysis/extracted/evb-v1_6-20260806-20261204/vfs-main/files/Filpsky_ESC_Tool_V1.6_20260806.exe",
+      "expected_sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "output": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260806-embedded-original-remaining-retry-published-20261205t1840z",
+      "target_execution": false,
+      "function_timeout_seconds": 180,
+      "wall_timeout_seconds": 529,
+      "startup_timeout_ms": 300000,
+      "state": "completed",
+      "observed_sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "eligibility_validation": {
+        "eligibility_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/eligibility.json",
+        "eligibility_sha256": "46932d7df01d8c1e051ffd259a0efa572a0dece78e93218d9a47746a46cd1f16",
+        "snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+        "eligible_failure_addresses": [
+          "0x4daa00"
+        ],
+        "issues": []
+      },
+      "command": [
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=30",
+        "529",
+        "/usr/local/bin/rea",
+        "decompile-all",
+        "/data/analysis/extracted/evb-v1_6-20260806-20261204/vfs-main/files/Filpsky_ESC_Tool_V1.6_20260806.exe",
+        "--output",
+        "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260806-embedded-original-remaining-retry-published-20261205t1840z",
+        "--provider",
+        "ghidra",
+        "--limit",
+        "32768",
+        "--json",
+        "--resume",
+        "--retry-failed",
+        "independent_fresh"
+      ],
+      "stdout_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20260806-embedded-original.rea.json",
+      "stderr_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20260806-embedded-original.stderr.log",
+      "exit_code": 0,
+      "evidence_id": "ev_c32f8d347c983164642bfd1a613462c37b00b89c4534e93b3083141ffa26439f",
+      "counts": {
+        "selected": 2744,
+        "excluded": 0,
+        "requested": 1,
+        "written": 1,
+        "failed": 0,
+        "external": 0,
+        "skipped": 2743,
+        "remaining": 0
+      },
+      "error_code": null,
+      "measurement_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20260806-embedded-original.measurement.json",
+      "measurement_exit_code": 0,
+      "measurement_sha256": "e22cc0132063864ee3659fc4af934695173ea7bfe116e2f2b10070df70deba09",
+      "preservation": {
+        "reference_index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20260806-embedded-original/index.json",
+        "source_index_path": "/data/analysis/reports/windows-v1_6-20260806-embedded-original-decompile-20261204/decompile-index.json",
+        "source_index_sha256": "d6c686ca987e8db6c0c82c9e0f0cd7944215dc02337d48fe207f3c2162b6c4db",
+        "previous_written_files": 1806,
+        "previous_written_files_preserved": 1806,
+        "previous_failed_files": 1,
+        "resolved_failure_addresses": [
+          "0x4daa00"
+        ],
+        "source_export_unchanged": true,
+        "issues": []
+      },
+      "result_validation_issues": [],
+      "finished_at_utc": "2026-12-05T18:46:48.399809+00:00",
+      "elapsed_seconds": 160.947
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "started_at_utc": "2026-12-05T18:44:10.752650+00:00",
+      "target": "/data/analysis/extracted/evb-v1_6-20260912-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.6_20260912.exe",
+      "expected_sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "output": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260912-embedded-original-remaining-retry-published-20261205t1840z",
+      "target_execution": false,
+      "function_timeout_seconds": 180,
+      "wall_timeout_seconds": 526,
+      "startup_timeout_ms": 300000,
+      "state": "completed",
+      "observed_sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "eligibility_validation": {
+        "eligibility_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/eligibility.json",
+        "eligibility_sha256": "46932d7df01d8c1e051ffd259a0efa572a0dece78e93218d9a47746a46cd1f16",
+        "snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+        "eligible_failure_addresses": [
+          "0x4daa00"
+        ],
+        "issues": []
+      },
+      "command": [
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=30",
+        "526",
+        "/usr/local/bin/rea",
+        "decompile-all",
+        "/data/analysis/extracted/evb-v1_6-20260912-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.6_20260912.exe",
+        "--output",
+        "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260912-embedded-original-remaining-retry-published-20261205t1840z",
+        "--provider",
+        "ghidra",
+        "--limit",
+        "32768",
+        "--json",
+        "--resume",
+        "--retry-failed",
+        "independent_fresh"
+      ],
+      "stdout_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20260912-embedded-original.rea.json",
+      "stderr_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20260912-embedded-original.stderr.log",
+      "exit_code": 0,
+      "evidence_id": "ev_e539f6cde26352a8ac2fc78ba4ffb5cd8096bb78227bcd20a0c606554bc64131",
+      "counts": {
+        "selected": 2744,
+        "excluded": 0,
+        "requested": 1,
+        "written": 1,
+        "failed": 0,
+        "external": 0,
+        "skipped": 2743,
+        "remaining": 0
+      },
+      "error_code": null,
+      "measurement_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20260912-embedded-original.measurement.json",
+      "measurement_exit_code": 0,
+      "measurement_sha256": "b6a0759273dfeeab4232bd6d3a51eee22bdba1263dc080f8c890d791ed8e626d",
+      "preservation": {
+        "reference_index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/windows-v1_6-20260912-embedded-original/index.json",
+        "source_index_path": "/data/analysis/reports/windows-v1_6-20260912-embedded-original-decompile-20261204/decompile-index.json",
+        "source_index_sha256": "2fa71418eca21763509f83f3a7dff9da64b63dc77550bb3dfc78bf0deed891de",
+        "previous_written_files": 1806,
+        "previous_written_files_preserved": 1806,
+        "previous_failed_files": 1,
+        "resolved_failure_addresses": [
+          "0x4daa00"
+        ],
+        "source_export_unchanged": true,
+        "issues": []
+      },
+      "result_validation_issues": [],
+      "finished_at_utc": "2026-12-05T18:46:53.885146+00:00",
+      "elapsed_seconds": 163.133
+    }
+  ],
+  "limitations": [
+    "The provider inventory is not proof of all application code.",
+    "Written pseudocode is not original source or proof of behavior.",
+    "The wall budget reserves 180 seconds for measurement and 30 seconds for timeout cleanup."
+  ],
+  "finished_at_utc": "2026-12-05T18:46:53.888645+00:00"
+}

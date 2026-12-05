@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "before_audit_sha256": "65b044be3aacda1d53d38f8ae206cbca0d4f9cf7d6f944e5847a6beaa43e59cc",
+  "after_audit_sha256": "add966733fe14af5dcb198c62b94dbf6f0bd6acbd68916e4b3eb67e972285c69",
+  "before_snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+  "after_snapshot_sha256": "ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de",
+  "scanner_spec_sha256": "f70521eb89b74f30523ac026164c2df4c5c14ce27712347ebfebfba373876141",
+  "universe_sha256": "7624ad413446a8d0fb8783e27d9941bb6668eb9a0fc472954eea00e14d6c6040",
+  "groups": {
+    "principal_applications": {
+      "before": {
+        "images": 20,
+        "written_files": 154022,
+        "files_with_any_diagnostic": 41327,
+        "files_with_WARNING_records": 41327,
+        "warning_record_occurrences": 70895,
+        "freshly_read_and_hashed_files": 17,
+        "reused_without_body_read_files": 154005,
+        "category_files": {
+          "bad_instruction_or_halt": 7648,
+          "unrecovered_jump_table": 7571,
+          "indirect_jump_as_call": 7571,
+          "unreachable_block": 1098,
+          "other_warning": 35294
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 22956,
+          "unrecovered_jump_table": 7862,
+          "indirect_jump_as_call": 7862,
+          "unreachable_block": 3197,
+          "other_warning": 36672
+        },
+        "literal_occurrences": {
+          "bad_instruction": 15302,
+          "halt_baddata": 7654,
+          "unrecovered_jump_table": 7862,
+          "indirect_jump_as_call": 7862,
+          "unreachable_block": 3197
+        }
+      },
+      "after": {
+        "images": 20,
+        "written_files": 154026,
+        "files_with_any_diagnostic": 41327,
+        "files_with_WARNING_records": 41327,
+        "warning_record_occurrences": 70895,
+        "freshly_read_and_hashed_files": 4,
+        "reused_without_body_read_files": 154022,
+        "category_files": {
+          "bad_instruction_or_halt": 7648,
+          "unrecovered_jump_table": 7571,
+          "indirect_jump_as_call": 7571,
+          "unreachable_block": 1098,
+          "other_warning": 35294
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 22956,
+          "unrecovered_jump_table": 7862,
+          "indirect_jump_as_call": 7862,
+          "unreachable_block": 3197,
+          "other_warning": 36672
+        },
+        "literal_occurrences": {
+          "bad_instruction": 15302,
+          "halt_baddata": 7654,
+          "unrecovered_jump_table": 7862,
+          "indirect_jump_as_call": 7862,
+          "unreachable_block": 3197
+        }
+      },
+      "delta": {
+        "images": 0,
+        "written_files": 4,
+        "files_with_any_diagnostic": 0,
+        "files_with_WARNING_records": 0,
+        "warning_record_occurrences": 0,
+        "category_files": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "literal_occurrences": {
+          "bad_instruction": 0,
+          "halt_baddata": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0
+        }
+      }
+    },
+    "wrappers": {
+      "before": {
+        "images": 9,
+        "written_files": 30203,
+        "files_with_any_diagnostic": 7983,
+        "files_with_WARNING_records": 7983,
+        "warning_record_occurrences": 17966,
+        "freshly_read_and_hashed_files": 0,
+        "reused_without_body_read_files": 30203,
+        "category_files": {
+          "bad_instruction_or_halt": 2504,
+          "unrecovered_jump_table": 3441,
+          "indirect_jump_as_call": 3441,
+          "unreachable_block": 707,
+          "other_warning": 2588
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 8111,
+          "unrecovered_jump_table": 3573,
+          "indirect_jump_as_call": 3573,
+          "unreachable_block": 2155,
+          "other_warning": 3358
+        },
+        "literal_occurrences": {
+          "bad_instruction": 5307,
+          "halt_baddata": 2804,
+          "unrecovered_jump_table": 3573,
+          "indirect_jump_as_call": 3573,
+          "unreachable_block": 2155
+        }
+      },
+      "after": {
+        "images": 9,
+        "written_files": 30203,
+        "files_with_any_diagnostic": 7983,
+        "files_with_WARNING_records": 7983,
+        "warning_record_occurrences": 17966,
+        "freshly_read_and_hashed_files": 0,
+        "reused_without_body_read_files": 30203,
+        "category_files": {
+          "bad_instruction_or_halt": 2504,
+          "unrecovered_jump_table": 3441,
+          "indirect_jump_as_call": 3441,
+          "unreachable_block": 707,
+          "other_warning": 2588
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 8111,
+          "unrecovered_jump_table": 3573,
+          "indirect_jump_as_call": 3573,
+          "unreachable_block": 2155,
+          "other_warning": 3358
+        },
+        "literal_occurrences": {
+          "bad_instruction": 5307,
+          "halt_baddata": 2804,
+          "unrecovered_jump_table": 3573,
+          "indirect_jump_as_call": 3573,
+          "unreachable_block": 2155
+        }
+      },
+      "delta": {
+        "images": 0,
+        "written_files": 0,
+        "files_with_any_diagnostic": 0,
+        "files_with_WARNING_records": 0,
+        "warning_record_occurrences": 0,
+        "category_files": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "literal_occurrences": {
+          "bad_instruction": 0,
+          "halt_baddata": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0
+        }
+      }
+    }
+  },
+  "changed_images": [
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "group": "principal_applications",
+      "target_sha256": "2db71ada2b39a76b819fb6d6a3a4cbebee7fe01e7b029b09b7d658d2f75ab059",
+      "analysis_profile_digest": "8e23d1a3ef94c72b726899a7a091a3806376828be899b852660f39c84c82cd91",
+      "before_index_sha256": "5cc5b2c9c9740db8fb4ac09aeff1dd8942e3876d6228d2382ac518896441edde",
+      "after_index_sha256": "60ce5cff9dbad03bb2bef8112fab23fd2cfdc2b50d56c3ac9e19056225b1724d",
+      "delta": {
+        "images": 0,
+        "written_files": 1,
+        "files_with_any_diagnostic": 0,
+        "files_with_WARNING_records": 0,
+        "warning_record_occurrences": 0,
+        "category_files": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "literal_occurrences": {
+          "bad_instruction": 0,
+          "halt_baddata": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0
+        }
+      }
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "group": "principal_applications",
+      "target_sha256": "05b95a5b6375b9ab0fb5bbcc7bae2a818ae86bd79850e89dc2a214eaac1143a5",
+      "analysis_profile_digest": "5297193e5ce105af7851d21eb38deccce34ae42995e8b0ea3d797e2f32e0ebe9",
+      "before_index_sha256": "680e7672735d0d0608478940bcce842c5fc0c0cb49441c3f89fd0ce1a0602eb8",
+      "after_index_sha256": "3af2888629ece5f60fd86a4f5b8daff7bd2b468cbb7631e7beb36135d8ec28a8",
+      "delta": {
+        "images": 0,
+        "written_files": 1,
+        "files_with_any_diagnostic": 0,
+        "files_with_WARNING_records": 0,
+        "warning_record_occurrences": 0,
+        "category_files": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "literal_occurrences": {
+          "bad_instruction": 0,
+          "halt_baddata": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0
+        }
+      }
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "group": "principal_applications",
+      "target_sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "analysis_profile_digest": "f0b32e3ebee6e16b8f20210c8f13f95ba4c83d2bb3700550e85f32e6cb399344",
+      "before_index_sha256": "d6c686ca987e8db6c0c82c9e0f0cd7944215dc02337d48fe207f3c2162b6c4db",
+      "after_index_sha256": "1ed9b09f0c91d526c6cf68d1b779aef3c6d987fa9f6429f79f46a7e3306a28cb",
+      "delta": {
+        "images": 0,
+        "written_files": 1,
+        "files_with_any_diagnostic": 0,
+        "files_with_WARNING_records": 0,
+        "warning_record_occurrences": 0,
+        "category_files": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "literal_occurrences": {
+          "bad_instruction": 0,
+          "halt_baddata": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0
+        }
+      }
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "group": "principal_applications",
+      "target_sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "analysis_profile_digest": "57785bf83f404c1c479fe5717f775c21e53965f72641de86934af7d66e1ef9a2",
+      "before_index_sha256": "2fa71418eca21763509f83f3a7dff9da64b63dc77550bb3dfc78bf0deed891de",
+      "after_index_sha256": "b385c4fa1eb45589a15ce58ac011a76843d3b90136f51829cfcd9bc7708f78f9",
+      "delta": {
+        "images": 0,
+        "written_files": 1,
+        "files_with_any_diagnostic": 0,
+        "files_with_WARNING_records": 0,
+        "warning_record_occurrences": 0,
+        "category_files": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "literal_occurrences": {
+          "bad_instruction": 0,
+          "halt_baddata": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0
+        }
+      }
+    }
+  ],
+  "final_cache": {
+    "input_sha256": "187e1cec673cf6fbe466209d54a8e1cccec8fb4033f7db9abf55e5a4726d21ec",
+    "path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/warning-audit/body-diagnostic-cache.json.gz",
+    "sha256": "b025bdfc84822d271b0dc60061f860b9eb00867684e7be16da111a8cd0ad14e8",
+    "distinct_body_hashes_in_snapshot": 184229,
+    "new_classifications": 4,
+    "reused_classifications": 184225,
+    "reuse_measured_diagnostics_without_read": true
+  },
+  "target_execution": false,
+  "native_provider_invocations": 0,
+  "semantic_coverage": "unknown",
+  "limitations": [
+    "This compares existing evidence only; it does not read or rehash pseudocode bodies.",
+    "A reused diagnostic is an earlier observation tied to a body SHA, not a new physical read.",
+    "Nondecreasing counters alone cannot prove preservation; use the separate preservation evidence.",
+    "No marker does not establish correct code; diagnostic categories overlap and may match string literals."
+  ],
+  "strict_pattern_comparison": {
+    "principal_applications": {
+      "strict_WARNING_colon_files": 41304,
+      "broad_diagnostic_files": 41327,
+      "broad_minus_strict": 23
+    },
+    "wrappers": {
+      "strict_WARNING_colon_files": 7964,
+      "broad_diagnostic_files": 7983,
+      "broad_minus_strict": 19
+    }
+  },
+  "strict_pattern_limit": "The historical case-sensitive literal WARNING: and the broader case-insensitive rules are different counters; their difference is not proven additional defects.",
+  "preservation_evidence": {
+    "sha256": "89edbf8775a1535e8a2a20d454fd239047e12840d5a81d1cbb3d79bc3f0b74f4",
+    "validated_transition_count": 4,
+    "basis": "Recorded independent preservation checks for accepted cloned exports; unchanged indexes reuse earlier body observations. This chain does not claim cached bodies were freshly reread."
+  },
+  "new_body_metadata": {
+    "sha256": "a7508dbd6e5793cb39208b302b430381a016e726e3f2e67c6d84ea6828c79099",
+    "new_bodies": 4,
+    "with_diagnostics": 0,
+    "without_selected_diagnostics": 4,
+    "bad_instruction_or_halt": []
+  }
+}

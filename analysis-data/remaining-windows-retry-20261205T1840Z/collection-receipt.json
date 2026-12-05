@@ -1,0 +1,268 @@
+{
+  "observed_at_utc": "2026-12-05T18:49:26.246168+00:00",
+  "accepted_images": [
+    "windows-v1_5-20250511-restored",
+    "windows-v1_6-20251014-restored",
+    "windows-v1_6-20260806-embedded-original",
+    "windows-v1_6-20260912-embedded-original"
+  ],
+  "campaign_started_at_utc": "2026-12-05T18:41:27.180079+00:00",
+  "campaign_finished_at_utc": "2026-12-05T18:46:53.888645+00:00",
+  "campaign_elapsed_seconds": 326.708566,
+  "prior_written_files_preserved": 7178,
+  "application_counts": {
+    "verified_written_files": 154026,
+    "native_inventory_rows": 154026,
+    "external_inventory_rows": 21336,
+    "failed_rows": 0,
+    "unavailable_rows": 0,
+    "image_count": 20,
+    "distinct_target_provider_profiles": 20,
+    "export_inventory_fraction": {
+      "numerator": 154026,
+      "denominator": 154026,
+      "percent": 100.0,
+      "unavailable_reasons": []
+    }
+  },
+  "overall_counts": {
+    "verified_written_files": 184229,
+    "native_inventory_rows": 184616,
+    "external_inventory_rows": 23136,
+    "failed_rows": 387,
+    "unavailable_rows": 0,
+    "image_count": 29,
+    "distinct_target_provider_profiles": 29,
+    "export_inventory_fraction": {
+      "numerator": 184229,
+      "denominator": 184616,
+      "percent": 99.790376,
+      "unavailable_reasons": []
+    }
+  },
+  "diagnostic_delta": {
+    "principal_applications": {
+      "before": {
+        "images": 20,
+        "written_files": 154022,
+        "files_with_any_diagnostic": 41327,
+        "files_with_WARNING_records": 41327,
+        "warning_record_occurrences": 70895,
+        "freshly_read_and_hashed_files": 17,
+        "reused_without_body_read_files": 154005,
+        "category_files": {
+          "bad_instruction_or_halt": 7648,
+          "unrecovered_jump_table": 7571,
+          "indirect_jump_as_call": 7571,
+          "unreachable_block": 1098,
+          "other_warning": 35294
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 22956,
+          "unrecovered_jump_table": 7862,
+          "indirect_jump_as_call": 7862,
+          "unreachable_block": 3197,
+          "other_warning": 36672
+        },
+        "literal_occurrences": {
+          "bad_instruction": 15302,
+          "halt_baddata": 7654,
+          "unrecovered_jump_table": 7862,
+          "indirect_jump_as_call": 7862,
+          "unreachable_block": 3197
+        }
+      },
+      "after": {
+        "images": 20,
+        "written_files": 154026,
+        "files_with_any_diagnostic": 41327,
+        "files_with_WARNING_records": 41327,
+        "warning_record_occurrences": 70895,
+        "freshly_read_and_hashed_files": 4,
+        "reused_without_body_read_files": 154022,
+        "category_files": {
+          "bad_instruction_or_halt": 7648,
+          "unrecovered_jump_table": 7571,
+          "indirect_jump_as_call": 7571,
+          "unreachable_block": 1098,
+          "other_warning": 35294
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 22956,
+          "unrecovered_jump_table": 7862,
+          "indirect_jump_as_call": 7862,
+          "unreachable_block": 3197,
+          "other_warning": 36672
+        },
+        "literal_occurrences": {
+          "bad_instruction": 15302,
+          "halt_baddata": 7654,
+          "unrecovered_jump_table": 7862,
+          "indirect_jump_as_call": 7862,
+          "unreachable_block": 3197
+        }
+      },
+      "delta": {
+        "images": 0,
+        "written_files": 4,
+        "files_with_any_diagnostic": 0,
+        "files_with_WARNING_records": 0,
+        "warning_record_occurrences": 0,
+        "category_files": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "literal_occurrences": {
+          "bad_instruction": 0,
+          "halt_baddata": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0
+        }
+      }
+    },
+    "wrappers": {
+      "before": {
+        "images": 9,
+        "written_files": 30203,
+        "files_with_any_diagnostic": 7983,
+        "files_with_WARNING_records": 7983,
+        "warning_record_occurrences": 17966,
+        "freshly_read_and_hashed_files": 0,
+        "reused_without_body_read_files": 30203,
+        "category_files": {
+          "bad_instruction_or_halt": 2504,
+          "unrecovered_jump_table": 3441,
+          "indirect_jump_as_call": 3441,
+          "unreachable_block": 707,
+          "other_warning": 2588
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 8111,
+          "unrecovered_jump_table": 3573,
+          "indirect_jump_as_call": 3573,
+          "unreachable_block": 2155,
+          "other_warning": 3358
+        },
+        "literal_occurrences": {
+          "bad_instruction": 5307,
+          "halt_baddata": 2804,
+          "unrecovered_jump_table": 3573,
+          "indirect_jump_as_call": 3573,
+          "unreachable_block": 2155
+        }
+      },
+      "after": {
+        "images": 9,
+        "written_files": 30203,
+        "files_with_any_diagnostic": 7983,
+        "files_with_WARNING_records": 7983,
+        "warning_record_occurrences": 17966,
+        "freshly_read_and_hashed_files": 0,
+        "reused_without_body_read_files": 30203,
+        "category_files": {
+          "bad_instruction_or_halt": 2504,
+          "unrecovered_jump_table": 3441,
+          "indirect_jump_as_call": 3441,
+          "unreachable_block": 707,
+          "other_warning": 2588
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 8111,
+          "unrecovered_jump_table": 3573,
+          "indirect_jump_as_call": 3573,
+          "unreachable_block": 2155,
+          "other_warning": 3358
+        },
+        "literal_occurrences": {
+          "bad_instruction": 5307,
+          "halt_baddata": 2804,
+          "unrecovered_jump_table": 3573,
+          "indirect_jump_as_call": 3573,
+          "unreachable_block": 2155
+        }
+      },
+      "delta": {
+        "images": 0,
+        "written_files": 0,
+        "files_with_any_diagnostic": 0,
+        "files_with_WARNING_records": 0,
+        "warning_record_occurrences": 0,
+        "category_files": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "category_occurrences": {
+          "bad_instruction_or_halt": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0,
+          "other_warning": 0
+        },
+        "literal_occurrences": {
+          "bad_instruction": 0,
+          "halt_baddata": 0,
+          "unrecovered_jump_table": 0,
+          "indirect_jump_as_call": 0,
+          "unreachable_block": 0
+        }
+      }
+    }
+  },
+  "native_workers_remaining": [],
+  "outputs": [
+    {
+      "name": "application-progress-20261205T1848Z.json",
+      "sha256": "9850a54bc70d7636bd45374ed1ac6238ca0b47bacb9034aef8cb5bb2f7b67049",
+      "bytes": 16705
+    },
+    {
+      "name": "decompilation-corpus-manifest-20261205T1848Z.json",
+      "sha256": "ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de",
+      "bytes": 97285
+    },
+    {
+      "name": "decompilation-progress-20261205T1848Z.json",
+      "sha256": "b448f51ec55133d607b6d48bd7e8b05ad4f61887521b4167cf739829dac65291",
+      "bytes": 33245
+    },
+    {
+      "name": "pseudocode-new-body-diagnostics-20261205T1848Z.json",
+      "sha256": "a7508dbd6e5793cb39208b302b430381a016e726e3f2e67c6d84ea6828c79099",
+      "bytes": 4165
+    },
+    {
+      "name": "pseudocode-warning-audit-20261205T1848Z.json",
+      "sha256": "add966733fe14af5dcb198c62b94dbf6f0bd6acbd68916e4b3eb67e972285c69",
+      "bytes": 45346
+    },
+    {
+      "name": "pseudocode-warning-audit-delta-20261205T1848Z.json",
+      "sha256": "6d2220ee1fe58f868c28847efe7ee71ad253f163445e5faf5a81c376423459b9",
+      "bytes": 13957
+    },
+    {
+      "name": "pseudocode-warning-preservation-chain-20261205T1848Z.json",
+      "sha256": "89edbf8775a1535e8a2a20d454fd239047e12840d5a81d1cbb3d79bc3f0b74f4",
+      "bytes": 2224
+    },
+    {
+      "name": "remaining-work-ledger-20261205T1848Z.json",
+      "sha256": "0cc1f686b5267fef8f030df246185874c4ed806f227b77981295eff1782fdb6c",
+      "bytes": 43211
+    }
+  ]
+}

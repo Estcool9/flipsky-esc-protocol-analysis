@@ -1,0 +1,50 @@
+{
+  "snapshot_chain_sha256": [
+    "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+    "ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de"
+  ],
+  "validated_transition_count": 4,
+  "transitions": [
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "from_index_sha256": "5cc5b2c9c9740db8fb4ac09aeff1dd8942e3876d6228d2382ac518896441edde",
+      "to_index_sha256": "60ce5cff9dbad03bb2bef8112fab23fd2cfdc2b50d56c3ac9e19056225b1724d",
+      "preserved_written_files": 1772,
+      "resolved_failure_addresses": [
+        "0x4d5910"
+      ],
+      "receipt_sha256": "163940472143650137d01fd6321903444f1850592d23f8a95ff7dd024b509e97"
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "from_index_sha256": "680e7672735d0d0608478940bcce842c5fc0c0cb49441c3f89fd0ce1a0602eb8",
+      "to_index_sha256": "3af2888629ece5f60fd86a4f5b8daff7bd2b468cbb7631e7beb36135d8ec28a8",
+      "preserved_written_files": 1794,
+      "resolved_failure_addresses": [
+        "0x4da290"
+      ],
+      "receipt_sha256": "eb9faacc1b3e66eb8f73acf01abaf14351c2222cd178f9ba6aba5a4ae236bb8c"
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "from_index_sha256": "d6c686ca987e8db6c0c82c9e0f0cd7944215dc02337d48fe207f3c2162b6c4db",
+      "to_index_sha256": "1ed9b09f0c91d526c6cf68d1b779aef3c6d987fa9f6429f79f46a7e3306a28cb",
+      "preserved_written_files": 1806,
+      "resolved_failure_addresses": [
+        "0x4daa00"
+      ],
+      "receipt_sha256": "d74cac88ca4510cd08522c931b007f675b0f26f2295328f72ae48fb343e92e39"
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "from_index_sha256": "2fa71418eca21763509f83f3a7dff9da64b63dc77550bb3dfc78bf0deed891de",
+      "to_index_sha256": "b385c4fa1eb45589a15ce58ac011a76843d3b90136f51829cfcd9bc7708f78f9",
+      "preserved_written_files": 1806,
+      "resolved_failure_addresses": [
+        "0x4daa00"
+      ],
+      "receipt_sha256": "b39c3c0ab1ab514184a389323666efac81536c74ac808a85e408485a9e2a362c"
+    }
+  ],
+  "basis": "Recorded independent preservation checks for accepted cloned exports; unchanged indexes reuse earlier body observations. This chain does not claim cached bodies were freshly reread."
+}
