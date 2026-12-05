@@ -55,11 +55,25 @@ class VescCanCommandTests(unittest.TestCase):
         self.assertEqual(build_rpm(1, 1000).can_id, 0x0301)
         self.assertEqual(build_position(1, 10.0).can_id, 0x0401)
 
-    def test_duty_and_position_range_validation(self):
+    def test_duty_range_validation(self):
         with self.assertRaises(VescCanError):
             build_duty(1, 1.1)
-        with self.assertRaises(VescCanError):
-            build_position(1, 181.0)
+
+    def test_position_supports_documented_full_turn(self):
+        # Upstream comm_can.md documents 0..360 degrees, not -180..180.
+        for degrees, encoded in ((0.0, "00000000"), (270.0, "1017df80"), (360.0, "15752a00")):
+            with self.subTest(degrees=degrees):
+                self.assertEqual(build_position(1, degrees).data.hex(), encoded)
+
+    def test_position_preserves_signed_wire_value_without_normalizing(self):
+        self.assertEqual(build_position(1, -90.0).data.hex(), "faa2b580")
+        self.assertEqual(build_position(1, 720.0).data.hex(), "2aea5400")
+
+    def test_position_rejects_non_numeric_non_finite_and_wire_overflow(self):
+        for degrees in (True, "90", float("nan"), float("inf"), -2148.0, 2148.0, -1e308, 1e308):
+            with self.subTest(degrees=degrees):
+                with self.assertRaises(VescCanError):
+                    build_position(1, degrees)
 
     def test_non_finite_and_overflow_are_rejected(self):
         with self.assertRaises(VescCanError):

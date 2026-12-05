@@ -1,0 +1,1484 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-05",
+  "commits": {
+    "vesc_tool": {
+      "previous": "04614bf50909b78f23716af694bf19ab9745e7df",
+      "current": "0f5324fce4a67e146379db37f7c19729574e8981"
+    },
+    "bldc": {
+      "previous": "6fda11c299a475d5e6a6d1c5f5efd2539643d70b",
+      "current": "636576dbf16f93e3a5f6e12f5d2e3cf38dead899"
+    }
+  },
+  "scope": "11 selected files per snapshot; source-text identity and bounded extraction, not whole-project or runtime equivalence",
+  "summary": {
+    "file_pairs": 11,
+    "byte_identical_file_pairs": 3,
+    "selected_functions": 40,
+    "function_states": {
+      "unchanged": 25,
+      "changed": 8,
+      "added": 7,
+      "removed": 0
+    }
+  },
+  "files": [
+    {
+      "path": "bldc/comm/comm_can.c",
+      "previous": {
+        "size_bytes": 61319,
+        "git_blob_sha1": "49cf723839a26ffa34bc1de1d5f67506b3d49f90",
+        "sha256": "f9baa82a5c4a6f7c5cb5a57a1861eb0ba2378bdbf315f24a1a5a034507e04db7",
+        "url": "https://github.com/vedderb/bldc/blob/6fda11c299a475d5e6a6d1c5f5efd2539643d70b/comm/comm_can.c"
+      },
+      "current": {
+        "size_bytes": 61091,
+        "git_blob_sha1": "424848693458e938e787038a3662d3c34ed5777a",
+        "sha256": "0a5f2dd86e48fcb13cd98a0bb83d903f5cd6b85a1d2d455abf2742fafb30580d",
+        "url": "https://github.com/vedderb/bldc/blob/636576dbf16f93e3a5f6e12f5d2e3cf38dead899/comm/comm_can.c"
+      },
+      "bytes_equal": false
+    },
+    {
+      "path": "bldc/comm/commands.c",
+      "previous": {
+        "size_bytes": 76165,
+        "git_blob_sha1": "28e1b3bf8ce47cfc7ed17c3565b46a9c6fb6da2f",
+        "sha256": "8cbde95fd01d3b629bb00e378056ab9426958a5c6804cee8cbc9a8f513fa1c10",
+        "url": "https://github.com/vedderb/bldc/blob/6fda11c299a475d5e6a6d1c5f5efd2539643d70b/comm/commands.c"
+      },
+      "current": {
+        "size_bytes": 77380,
+        "git_blob_sha1": "fc20fb221a0ed7a63875e6f15e5f9d1ff1e59ce3",
+        "sha256": "80f11727913ce2e9a10b7f169f5460c4220f8d96158204ea13a323dbbd4c9165",
+        "url": "https://github.com/vedderb/bldc/blob/636576dbf16f93e3a5f6e12f5d2e3cf38dead899/comm/commands.c"
+      },
+      "bytes_equal": false
+    },
+    {
+      "path": "bldc/datatypes.h",
+      "previous": {
+        "size_bytes": 33858,
+        "git_blob_sha1": "a2e16325690a26bca3cebed90ffdd77136c8bf43",
+        "sha256": "34568fb94c1c0a2bb681d6f4f3dfb94bfee382db38123de6a8f658dce34af105",
+        "url": "https://github.com/vedderb/bldc/blob/6fda11c299a475d5e6a6d1c5f5efd2539643d70b/datatypes.h"
+      },
+      "current": {
+        "size_bytes": 33918,
+        "git_blob_sha1": "ac10d52596da41b99349e3210cf141655dec87db",
+        "sha256": "44da2c455771b7d8e078aed916560d32ccca0faa55d81c41999d9e82a49551f2",
+        "url": "https://github.com/vedderb/bldc/blob/636576dbf16f93e3a5f6e12f5d2e3cf38dead899/datatypes.h"
+      },
+      "bytes_equal": false
+    },
+    {
+      "path": "bldc/documentation/comm_can.md",
+      "previous": {
+        "size_bytes": 11210,
+        "git_blob_sha1": "7a5b38c46af758d4098f3e7101a4f1d414614140",
+        "sha256": "c7c90f60d91be4b49958caf2e4c5a62cf4e0db2e875a40144c1b1abc394308dd",
+        "url": "https://github.com/vedderb/bldc/blob/6fda11c299a475d5e6a6d1c5f5efd2539643d70b/documentation/comm_can.md"
+      },
+      "current": {
+        "size_bytes": 11210,
+        "git_blob_sha1": "7a5b38c46af758d4098f3e7101a4f1d414614140",
+        "sha256": "c7c90f60d91be4b49958caf2e4c5a62cf4e0db2e875a40144c1b1abc394308dd",
+        "url": "https://github.com/vedderb/bldc/blob/636576dbf16f93e3a5f6e12f5d2e3cf38dead899/documentation/comm_can.md"
+      },
+      "bytes_equal": true
+    },
+    {
+      "path": "vesc_tool/bleuart.cpp",
+      "previous": {
+        "size_bytes": 13896,
+        "git_blob_sha1": "9007b7634dcc46d35fac8a0895820cf706dc58af",
+        "sha256": "67a0d3c98d516e2d0bff1510c72c2b9232e3afdb1e0c9d713251f70a12eae5e0",
+        "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/bleuart.cpp"
+      },
+      "current": {
+        "size_bytes": 17358,
+        "git_blob_sha1": "6543f8da586f2db7f707f089af849eac3de6eaf0",
+        "sha256": "26917c1146e76903b2d2976a6c4ad4238ce1c2ae1ca3d07848a54fbfc4742616",
+        "url": "https://github.com/vedderb/vesc_tool/blob/0f5324fce4a67e146379db37f7c19729574e8981/bleuart.cpp"
+      },
+      "bytes_equal": false
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "previous": {
+        "size_bytes": 78262,
+        "git_blob_sha1": "7dac973739b4864a209909baeae63b53b52d1b33",
+        "sha256": "a7a8bd8835d8aba0ec2005a0215e27b16625c9937cd83d7564e38f5d7c3ffd0f",
+        "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/commands.cpp"
+      },
+      "current": {
+        "size_bytes": 80209,
+        "git_blob_sha1": "fcc6e079dc54b09f38fe55370feb843a63e34e70",
+        "sha256": "e89bf429507e54924d2ed563ea17a95c3688f707805917f2165e5f8d43a4796a",
+        "url": "https://github.com/vedderb/vesc_tool/blob/0f5324fce4a67e146379db37f7c19729574e8981/commands.cpp"
+      },
+      "bytes_equal": false
+    },
+    {
+      "path": "vesc_tool/configparams.cpp",
+      "previous": {
+        "size_bytes": 59686,
+        "git_blob_sha1": "1d556cc22ef805daed5349db3fa7dc783d27258d",
+        "sha256": "2a06f27c9942ac70de82ddb90bbc7d27ac4874fbe27df132a70d648916ed610c",
+        "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/configparams.cpp"
+      },
+      "current": {
+        "size_bytes": 64937,
+        "git_blob_sha1": "0d5e0443f53356064151a32a7eef564a4cd938d3",
+        "sha256": "c6e55c43c86954116b8661f032f6d8824d4648fa3c648921c61998db5559a604",
+        "url": "https://github.com/vedderb/vesc_tool/blob/0f5324fce4a67e146379db37f7c19729574e8981/configparams.cpp"
+      },
+      "bytes_equal": false
+    },
+    {
+      "path": "vesc_tool/datatypes.h",
+      "previous": {
+        "size_bytes": 38787,
+        "git_blob_sha1": "43714d017f799639817e5daaa672accfd38cdf78",
+        "sha256": "fc3ed90ce3ee05528503aa7699dc85e78946fad67d1b53b4efa665ccf7b1aa26",
+        "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/datatypes.h"
+      },
+      "current": {
+        "size_bytes": 38818,
+        "git_blob_sha1": "70abc184cceb291b7317133e48486563ff0e7a64",
+        "sha256": "b40f1cdc75769651d07930e603fc7487c869e29e75dad45007414e8dab3c289b",
+        "url": "https://github.com/vedderb/vesc_tool/blob/0f5324fce4a67e146379db37f7c19729574e8981/datatypes.h"
+      },
+      "bytes_equal": false
+    },
+    {
+      "path": "vesc_tool/packet.cpp",
+      "previous": {
+        "size_bytes": 8626,
+        "git_blob_sha1": "ce2d626f19367d2132c2beaca4f6a0c5a3b065a2",
+        "sha256": "a1f7d6da6e2ef27005a27583dcab837dffadbe68930492f6e171a62bd424badb",
+        "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/packet.cpp"
+      },
+      "current": {
+        "size_bytes": 8626,
+        "git_blob_sha1": "ce2d626f19367d2132c2beaca4f6a0c5a3b065a2",
+        "sha256": "a1f7d6da6e2ef27005a27583dcab837dffadbe68930492f6e171a62bd424badb",
+        "url": "https://github.com/vedderb/vesc_tool/blob/0f5324fce4a67e146379db37f7c19729574e8981/packet.cpp"
+      },
+      "bytes_equal": true
+    },
+    {
+      "path": "vesc_tool/packet.h",
+      "previous": {
+        "size_bytes": 1576,
+        "git_blob_sha1": "9f4110cec159a4bbe61aef516963b129b2bea6e5",
+        "sha256": "417401e05718899f9b6951e481793fb497cf326e5d4df289c174717cc645c0fe",
+        "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/packet.h"
+      },
+      "current": {
+        "size_bytes": 1576,
+        "git_blob_sha1": "9f4110cec159a4bbe61aef516963b129b2bea6e5",
+        "sha256": "417401e05718899f9b6951e481793fb497cf326e5d4df289c174717cc645c0fe",
+        "url": "https://github.com/vedderb/vesc_tool/blob/0f5324fce4a67e146379db37f7c19729574e8981/packet.h"
+      },
+      "bytes_equal": true
+    },
+    {
+      "path": "vesc_tool/vbytearray.cpp",
+      "previous": {
+        "size_bytes": 7614,
+        "git_blob_sha1": "074ddb5ac64d1658848702592aa054ee8fb702d9",
+        "sha256": "eb6e8ab7e7cc3ac12b25c28be3925fc363f16541bbb6aaca839130acf4e0e06b",
+        "url": "https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/vbytearray.cpp"
+      },
+      "current": {
+        "size_bytes": 7678,
+        "git_blob_sha1": "3788cdec2ab4798e3287ef4844d6318b35b24e58",
+        "sha256": "63b8dc8ba5cf9a93d8d5d231117a3e49ffa4ed462ad32bb1f307c23a4ed08653",
+        "url": "https://github.com/vedderb/vesc_tool/blob/0f5324fce4a67e146379db37f7c19729574e8981/vbytearray.cpp"
+      },
+      "bytes_equal": false
+    }
+  ],
+  "functions": [
+    {
+      "path": "bldc/comm/comm_can.c",
+      "name": "comm_can_set_duty",
+      "previous": {
+        "start_line": 507,
+        "end_line": 513,
+        "size_bytes": 295,
+        "sha256": "d63642435b4ee6950cc9660d84ea7d700075c86e9964885ca61895dccaff3807"
+      },
+      "current": {
+        "start_line": 507,
+        "end_line": 513,
+        "size_bytes": 295,
+        "sha256": "d63642435b4ee6950cc9660d84ea7d700075c86e9964885ca61895dccaff3807"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "bldc/comm/comm_can.c",
+      "name": "comm_can_set_current",
+      "previous": {
+        "start_line": 515,
+        "end_line": 521,
+        "size_bytes": 305,
+        "sha256": "cc902cb592b69c7b4353de23b235828aba9ff99a721657d03039fe40359382c7"
+      },
+      "current": {
+        "start_line": 515,
+        "end_line": 521,
+        "size_bytes": 305,
+        "sha256": "cc902cb592b69c7b4353de23b235828aba9ff99a721657d03039fe40359382c7"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "bldc/comm/comm_can.c",
+      "name": "comm_can_set_current_brake",
+      "previous": {
+        "start_line": 532,
+        "end_line": 538,
+        "size_bytes": 317,
+        "sha256": "1d7dec6beeae494b4da3eed2bce2e0bfae2c332b1970eb8cdead3695992131cd"
+      },
+      "current": {
+        "start_line": 532,
+        "end_line": 538,
+        "size_bytes": 317,
+        "sha256": "1d7dec6beeae494b4da3eed2bce2e0bfae2c332b1970eb8cdead3695992131cd"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "bldc/comm/comm_can.c",
+      "name": "comm_can_set_rpm",
+      "previous": {
+        "start_line": 540,
+        "end_line": 546,
+        "size_bytes": 278,
+        "sha256": "e8fa9efcdfe7deedccd487039f856421b5720e9fac240c8514865577e385dfb1"
+      },
+      "current": {
+        "start_line": 540,
+        "end_line": 546,
+        "size_bytes": 278,
+        "sha256": "e8fa9efcdfe7deedccd487039f856421b5720e9fac240c8514865577e385dfb1"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "bldc/comm/comm_can.c",
+      "name": "comm_can_set_pos",
+      "previous": {
+        "start_line": 548,
+        "end_line": 554,
+        "size_bytes": 292,
+        "sha256": "f6ba8b76c533d9d5cb7f02ed8947b2b01156b667d08ec470ef9c6fab51ae3f1d"
+      },
+      "current": {
+        "start_line": 548,
+        "end_line": 554,
+        "size_bytes": 292,
+        "sha256": "f6ba8b76c533d9d5cb7f02ed8947b2b01156b667d08ec470ef9c6fab51ae3f1d"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "bldc/comm/commands.c",
+      "name": "commands_set_battery_cut",
+      "previous": null,
+      "current": {
+        "start_line": 1940,
+        "end_line": 1952,
+        "size_bytes": 454,
+        "sha256": "6f6a0e9925905ec208d6b8d384919b566f2ee937aaba3811ba0d8b2a6d0ab213"
+      },
+      "source_body_state": "added"
+    },
+    {
+      "path": "vesc_tool/bleuart.cpp",
+      "name": "BleUart::writeData",
+      "previous": {
+        "start_line": 184,
+        "end_line": 199,
+        "size_bytes": 619,
+        "sha256": "b6a680c4d5757bd3ba519f4e3cbe77af4f5478140ebaec428f8bcc18acdab017"
+      },
+      "current": {
+        "start_line": 254,
+        "end_line": 273,
+        "size_bytes": 978,
+        "sha256": "9ec9df82d461369d8678d50418eadc7a92bf60ae9a1078ee31b17824e10cc3da"
+      },
+      "source_body_state": "changed"
+    },
+    {
+      "path": "vesc_tool/bleuart.cpp",
+      "name": "BleUart::serviceStateChanged",
+      "previous": {
+        "start_line": 327,
+        "end_line": 376,
+        "size_bytes": 1719,
+        "sha256": "98972e4ca13069c76a8a93577d2d0311d076f4bc17971c02db6b062997f15e4c"
+      },
+      "current": {
+        "start_line": 416,
+        "end_line": 465,
+        "size_bytes": 1719,
+        "sha256": "98972e4ca13069c76a8a93577d2d0311d076f4bc17971c02db6b062997f15e4c"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/bleuart.cpp",
+      "name": "BleUart::startConnect",
+      "previous": {
+        "start_line": 99,
+        "end_line": 151,
+        "size_bytes": 2235,
+        "sha256": "8b1a1e47fae9973c01600be029023794d6c920bf873854f4c7f1d366a15c334d"
+      },
+      "current": {
+        "start_line": 104,
+        "end_line": 163,
+        "size_bytes": 2482,
+        "sha256": "2c6bdb8708d046142dd9cb5e2be4b211caadb2a861bd6939c3f3dc4d999523b3"
+      },
+      "source_body_state": "changed"
+    },
+    {
+      "path": "vesc_tool/bleuart.cpp",
+      "name": "BleUart::updateConnectionPriority",
+      "previous": null,
+      "current": {
+        "start_line": 218,
+        "end_line": 242,
+        "size_bytes": 670,
+        "sha256": "6ed1b094fbdab73ccad9f2ee9660c923df9b97263fbc0032b0502f2f7c539100"
+      },
+      "source_body_state": "added"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::setDutyCycle",
+      "previous": {
+        "start_line": 1328,
+        "end_line": 1334,
+        "size_bytes": 163,
+        "sha256": "fce2465677a54b5b96168a49dd1e7b81190f3025bcec65c0392ab49635f037b4"
+      },
+      "current": {
+        "start_line": 1350,
+        "end_line": 1356,
+        "size_bytes": 163,
+        "sha256": "fce2465677a54b5b96168a49dd1e7b81190f3025bcec65c0392ab49635f037b4"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::setCurrent",
+      "previous": {
+        "start_line": 1336,
+        "end_line": 1342,
+        "size_bytes": 160,
+        "sha256": "9a26545876e19953883c3d90995d7e19ebff0a53a45afda8ca1385c6989e672c"
+      },
+      "current": {
+        "start_line": 1358,
+        "end_line": 1364,
+        "size_bytes": 160,
+        "sha256": "9a26545876e19953883c3d90995d7e19ebff0a53a45afda8ca1385c6989e672c"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::setCurrentBrake",
+      "previous": {
+        "start_line": 1344,
+        "end_line": 1350,
+        "size_bytes": 171,
+        "sha256": "b37cb3f5d38df6cd00695dcd4463cb94fa9b4640aab47e66c6332ff94e435514"
+      },
+      "current": {
+        "start_line": 1366,
+        "end_line": 1372,
+        "size_bytes": 171,
+        "sha256": "b37cb3f5d38df6cd00695dcd4463cb94fa9b4640aab47e66c6332ff94e435514"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::setRpm",
+      "previous": {
+        "start_line": 1352,
+        "end_line": 1358,
+        "size_bytes": 133,
+        "sha256": "30c33c53f17df4d7d8dd70a28bd666153e7419bad374c23f765c5668edca0d27"
+      },
+      "current": {
+        "start_line": 1374,
+        "end_line": 1380,
+        "size_bytes": 133,
+        "sha256": "30c33c53f17df4d7d8dd70a28bd666153e7419bad374c23f765c5668edca0d27"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::setPos",
+      "previous": {
+        "start_line": 1360,
+        "end_line": 1366,
+        "size_bytes": 144,
+        "sha256": "b53a9dcaaad59e726babeaa6424992d90383abea85cdfe45868fd9d6c20c31e0"
+      },
+      "current": {
+        "start_line": 1382,
+        "end_line": 1388,
+        "size_bytes": 144,
+        "sha256": "b53a9dcaaad59e726babeaa6424992d90383abea85cdfe45868fd9d6c20c31e0"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::emitData",
+      "previous": {
+        "start_line": 2382,
+        "end_line": 2407,
+        "size_bytes": 864,
+        "sha256": "23429a54532f033af6a9fecc305a455406cd7ecc22bd7da1c05777b1c7b98361"
+      },
+      "current": {
+        "start_line": 2450,
+        "end_line": 2475,
+        "size_bytes": 864,
+        "sha256": "23429a54532f033af6a9fecc305a455406cd7ecc22bd7da1c05777b1c7b98361"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::eraseNewApp",
+      "previous": {
+        "start_line": 1183,
+        "end_line": 1197,
+        "size_bytes": 485,
+        "sha256": "2d47385eda0c0ae70beec32e59bf236e4937dc4389a9967614975c0d9d907f44"
+      },
+      "current": {
+        "start_line": 1205,
+        "end_line": 1219,
+        "size_bytes": 485,
+        "sha256": "2d47385eda0c0ae70beec32e59bf236e4937dc4389a9967614975c0d9d907f44"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::writeNewAppData",
+      "previous": {
+        "start_line": 1214,
+        "end_line": 1229,
+        "size_bytes": 542,
+        "sha256": "1ec16c97ad4354a82b478a2b193810e4cde92a0dfbd66833ebd56d91e951174c"
+      },
+      "current": {
+        "start_line": 1236,
+        "end_line": 1251,
+        "size_bytes": 542,
+        "sha256": "1ec16c97ad4354a82b478a2b193810e4cde92a0dfbd66833ebd56d91e951174c"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::writeNewAppDataLzo",
+      "previous": {
+        "start_line": 1231,
+        "end_line": 1240,
+        "size_bytes": 363,
+        "sha256": "6c64e61cdcd872e54d5d7c47985c0274827d6e05cd45e29816ead1c2dcb764a9"
+      },
+      "current": {
+        "start_line": 1253,
+        "end_line": 1262,
+        "size_bytes": 363,
+        "sha256": "6c64e61cdcd872e54d5d7c47985c0274827d6e05cd45e29816ead1c2dcb764a9"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::setMcconf",
+      "previous": {
+        "start_line": 1423,
+        "end_line": 1440,
+        "size_bytes": 348,
+        "sha256": "083bb081286f5aef2353fae99c790a3910508ef86a6e045899e64e5781e66ba4"
+      },
+      "current": {
+        "start_line": 1445,
+        "end_line": 1462,
+        "size_bytes": 360,
+        "sha256": "cadfa1ec2c2a1378faa0138cdb29860475f76af024a6e31a597745351b1e5b49"
+      },
+      "source_body_state": "changed"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::setMcconfAck",
+      "previous": null,
+      "current": {
+        "start_line": 1464,
+        "end_line": 1486,
+        "size_bytes": 532,
+        "sha256": "640eb1b7c69f7151dec4a88d8c68f776c694c241c8ce4fdee81b3b3efa2b1a1e"
+      },
+      "source_body_state": "added"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::setAppConf",
+      "previous": {
+        "start_line": 1468,
+        "end_line": 1480,
+        "size_bytes": 241,
+        "sha256": "2784de4e2c94bd7d3140c76222996187f9be64254b8033d07ff11a509714fb26"
+      },
+      "current": {
+        "start_line": 1514,
+        "end_line": 1526,
+        "size_bytes": 254,
+        "sha256": "f292aa7245b9e4ae2dca6ef0b66b90450691b6896867498adad36fb4763807b2"
+      },
+      "source_body_state": "changed"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::setAppConfAck",
+      "previous": null,
+      "current": {
+        "start_line": 1528,
+        "end_line": 1546,
+        "size_bytes": 427,
+        "sha256": "cf14d695f404f3dfbbb90081561eb7be059549ad270bbbcd88959afe24deb944"
+      },
+      "source_body_state": "added"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::setAppConfNoStore",
+      "previous": {
+        "start_line": 1482,
+        "end_line": 1492,
+        "size_bytes": 221,
+        "sha256": "6e3d3ea35e36cc3b144a93c517e64a512533723037e58fe7168bfb22677feece"
+      },
+      "current": {
+        "start_line": 1548,
+        "end_line": 1557,
+        "size_bytes": 199,
+        "sha256": "376f77ade8e1c0acf7244d5e1828c57c1f73c66aaf14f115306a0cdc55d22855"
+      },
+      "source_body_state": "changed"
+    },
+    {
+      "path": "vesc_tool/commands.cpp",
+      "name": "Commands::lispSendReplCmd",
+      "previous": {
+        "start_line": 2264,
+        "end_line": 2270,
+        "size_bytes": 154,
+        "sha256": "35c85cbf6b2770fd17be07a1ea298eab990d4d9f0770760000a966d4bdaee2cc"
+      },
+      "current": {
+        "start_line": 2331,
+        "end_line": 2338,
+        "size_bytes": 179,
+        "sha256": "fff08dcf868ea7dd278f5363186857d00b662c379df2f2a99db19141df42f937"
+      },
+      "source_body_state": "changed"
+    },
+    {
+      "path": "vesc_tool/configparams.cpp",
+      "name": "ConfigParams::serialize",
+      "previous": {
+        "start_line": 986,
+        "end_line": 993,
+        "size_bytes": 198,
+        "sha256": "d5aaf52156290b4e02de084a3a90edb370d2baf98434af42d1eab131a036687a"
+      },
+      "current": {
+        "start_line": 1126,
+        "end_line": 1133,
+        "size_bytes": 198,
+        "sha256": "d5aaf52156290b4e02de084a3a90edb370d2baf98434af42d1eab131a036687a"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/configparams.cpp",
+      "name": "ConfigParams::deSerialize",
+      "previous": {
+        "start_line": 995,
+        "end_line": 1011,
+        "size_bytes": 375,
+        "sha256": "e0cc9803a75aa95fed43d46fb409c1373bb160f8d139d0a7b877c12ffd16e8e4"
+      },
+      "current": {
+        "start_line": 1135,
+        "end_line": 1151,
+        "size_bytes": 375,
+        "sha256": "e0cc9803a75aa95fed43d46fb409c1373bb160f8d139d0a7b877c12ffd16e8e4"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/configparams.cpp",
+      "name": "ConfigParams::getSignature",
+      "previous": {
+        "start_line": 1686,
+        "end_line": 1704,
+        "size_bytes": 512,
+        "sha256": "2c6f2881c69d1567ce7549e2b7af3430862669d36763814f511d2f0710d02cca"
+      },
+      "current": {
+        "start_line": 1848,
+        "end_line": 1866,
+        "size_bytes": 512,
+        "sha256": "2c6f2881c69d1567ce7549e2b7af3430862669d36763814f511d2f0710d02cca"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/configparams.cpp",
+      "name": "ConfigParams::setParamsXML",
+      "previous": {
+        "start_line": 1330,
+        "end_line": 1498,
+        "size_bytes": 8390,
+        "sha256": "d30efbce7d7be5f63300e079303bcb010f8014f765af7ba1ed4e94d22e5965da"
+      },
+      "current": {
+        "start_line": 1480,
+        "end_line": 1648,
+        "size_bytes": 8390,
+        "sha256": "d30efbce7d7be5f63300e079303bcb010f8014f765af7ba1ed4e94d22e5965da"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/configparams.cpp",
+      "name": "ConfigParams::storeReference",
+      "previous": null,
+      "current": {
+        "start_line": 635,
+        "end_line": 648,
+        "size_bytes": 361,
+        "sha256": "53ffd069e1416e0e4d28d09f522ec14b97f47d70b6285ee28b742ff7d77c3a3f"
+      },
+      "source_body_state": "added"
+    },
+    {
+      "path": "vesc_tool/configparams.cpp",
+      "name": "ConfigParams::recordWrite",
+      "previous": null,
+      "current": {
+        "start_line": 650,
+        "end_line": 653,
+        "size_bytes": 66,
+        "sha256": "147cc45ec36b2b877bbe850835d78d5f4de76f05e4effb7b6a8fd8da09d501cf"
+      },
+      "source_body_state": "added"
+    },
+    {
+      "path": "vesc_tool/configparams.cpp",
+      "name": "ConfigParams::confirmWrite",
+      "previous": null,
+      "current": {
+        "start_line": 657,
+        "end_line": 673,
+        "size_bytes": 322,
+        "sha256": "3472f99ab2ac48659ed47a94c8c5df65d4ed616a5bd0187ede51a6cd3c995682"
+      },
+      "source_body_state": "added"
+    },
+    {
+      "path": "vesc_tool/configparams.cpp",
+      "name": "ConfigParams::checkDifference",
+      "previous": {
+        "start_line": 1638,
+        "end_line": 1684,
+        "size_bytes": 1349,
+        "sha256": "f50c792ef3570694dcfbb33b2227c3edf4832b502c179cc679bb8429140ec215"
+      },
+      "current": {
+        "start_line": 1792,
+        "end_line": 1846,
+        "size_bytes": 1732,
+        "sha256": "525a7691f315d260ad2f5974e3ec6da37c1dda83f8e5b510f280e0f0d1e5f60a"
+      },
+      "source_body_state": "changed"
+    },
+    {
+      "path": "vesc_tool/packet.cpp",
+      "name": "Packet::sendPacket",
+      "previous": {
+        "start_line": 72,
+        "end_line": 103,
+        "size_bytes": 916,
+        "sha256": "da8964e7a3006e9442eb0077b93e03a2c2b7941dd8920b8ba575f233bae781bd"
+      },
+      "current": {
+        "start_line": 72,
+        "end_line": 103,
+        "size_bytes": 916,
+        "sha256": "da8964e7a3006e9442eb0077b93e03a2c2b7941dd8920b8ba575f233bae781bd"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/packet.cpp",
+      "name": "Packet::crc16",
+      "previous": {
+        "start_line": 112,
+        "end_line": 119,
+        "size_bytes": 251,
+        "sha256": "587cc49062b904ecbbbfba38d8fd5a9a2910121deed3775a63fc255ed2c602ae"
+      },
+      "current": {
+        "start_line": 112,
+        "end_line": 119,
+        "size_bytes": 251,
+        "sha256": "587cc49062b904ecbbbfba38d8fd5a9a2910121deed3775a63fc255ed2c602ae"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/packet.cpp",
+      "name": "Packet::processData",
+      "previous": {
+        "start_line": 121,
+        "end_line": 184,
+        "size_bytes": 1812,
+        "sha256": "e86ed7322e9ff530e710caff26749d332897a1bfba5cd911d853b30217837a73"
+      },
+      "current": {
+        "start_line": 121,
+        "end_line": 184,
+        "size_bytes": 1812,
+        "sha256": "e86ed7322e9ff530e710caff26749d332897a1bfba5cd911d853b30217837a73"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/packet.cpp",
+      "name": "Packet::try_decode_packet",
+      "previous": {
+        "start_line": 186,
+        "end_line": 266,
+        "size_bytes": 2122,
+        "sha256": "d9e9f9ad7f144f43187326e3872c5b2d4c8969b806ecd567f4a2f390b62931eb"
+      },
+      "current": {
+        "start_line": 186,
+        "end_line": 266,
+        "size_bytes": 2122,
+        "sha256": "d9e9f9ad7f144f43187326e3872c5b2d4c8969b806ecd567f4a2f390b62931eb"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/vbytearray.cpp",
+      "name": "VByteArray::vbPopFrontString",
+      "previous": {
+        "start_line": 330,
+        "end_line": 339,
+        "size_bytes": 169,
+        "sha256": "dc1c24e834a47f9ae72cd71ad3400edbd965253e0817661a890e8517d9eca30d"
+      },
+      "current": {
+        "start_line": 330,
+        "end_line": 340,
+        "size_bytes": 233,
+        "sha256": "20c7e02b5acfe1c9e8a77e9576cda77d320ee7edc5faf633b3830b665edc4ecb"
+      },
+      "source_body_state": "changed"
+    },
+    {
+      "path": "vesc_tool/vbytearray.cpp",
+      "name": "VByteArray::vbAppendDouble32",
+      "previous": {
+        "start_line": 119,
+        "end_line": 122,
+        "size_bytes": 122,
+        "sha256": "9a3b988b8f5b297629ee8c9a1fcb18f650b71b4f0bfd646629b3669aa3f42ca8"
+      },
+      "current": {
+        "start_line": 119,
+        "end_line": 122,
+        "size_bytes": 122,
+        "sha256": "9a3b988b8f5b297629ee8c9a1fcb18f650b71b4f0bfd646629b3669aa3f42ca8"
+      },
+      "source_body_state": "unchanged"
+    },
+    {
+      "path": "vesc_tool/vbytearray.cpp",
+      "name": "VByteArray::vbAppendInt32",
+      "previous": {
+        "start_line": 68,
+        "end_line": 76,
+        "size_bytes": 271,
+        "sha256": "0a342cf33ec78dee98321be0b481c55500753fbade4d8a03def1261fdcff2fe7"
+      },
+      "current": {
+        "start_line": 68,
+        "end_line": 76,
+        "size_bytes": 271,
+        "sha256": "0a342cf33ec78dee98321be0b481c55500753fbade4d8a03def1261fdcff2fe7"
+      },
+      "source_body_state": "unchanged"
+    }
+  ],
+  "enums": [
+    {
+      "path": "vesc_tool/datatypes.h",
+      "name": "COMM_PACKET_ID",
+      "previous_count": 157,
+      "current_count": 157,
+      "current_values": {
+        "COMM_FW_VERSION": 0,
+        "COMM_JUMP_TO_BOOTLOADER": 1,
+        "COMM_ERASE_NEW_APP": 2,
+        "COMM_WRITE_NEW_APP_DATA": 3,
+        "COMM_GET_VALUES": 4,
+        "COMM_SET_DUTY": 5,
+        "COMM_SET_CURRENT": 6,
+        "COMM_SET_CURRENT_BRAKE": 7,
+        "COMM_SET_RPM": 8,
+        "COMM_SET_POS": 9,
+        "COMM_SET_HANDBRAKE": 10,
+        "COMM_SET_DETECT": 11,
+        "COMM_SET_SERVO_POS": 12,
+        "COMM_SET_MCCONF": 13,
+        "COMM_GET_MCCONF": 14,
+        "COMM_GET_MCCONF_DEFAULT": 15,
+        "COMM_SET_APPCONF": 16,
+        "COMM_GET_APPCONF": 17,
+        "COMM_GET_APPCONF_DEFAULT": 18,
+        "COMM_SAMPLE_PRINT": 19,
+        "COMM_TERMINAL_CMD": 20,
+        "COMM_PRINT": 21,
+        "COMM_ROTOR_POSITION": 22,
+        "COMM_EXPERIMENT_SAMPLE": 23,
+        "COMM_DETECT_MOTOR_PARAM": 24,
+        "COMM_DETECT_MOTOR_R_L": 25,
+        "COMM_DETECT_MOTOR_FLUX_LINKAGE": 26,
+        "COMM_DETECT_ENCODER": 27,
+        "COMM_DETECT_HALL_FOC": 28,
+        "COMM_REBOOT": 29,
+        "COMM_ALIVE": 30,
+        "COMM_GET_DECODED_PPM": 31,
+        "COMM_GET_DECODED_ADC": 32,
+        "COMM_GET_DECODED_CHUK": 33,
+        "COMM_FORWARD_CAN": 34,
+        "COMM_SET_CHUCK_DATA": 35,
+        "COMM_CUSTOM_APP_DATA": 36,
+        "COMM_NRF_START_PAIRING": 37,
+        "COMM_GPD_SET_FSW": 38,
+        "COMM_GPD_BUFFER_NOTIFY": 39,
+        "COMM_GPD_BUFFER_SIZE_LEFT": 40,
+        "COMM_GPD_FILL_BUFFER": 41,
+        "COMM_GPD_OUTPUT_SAMPLE": 42,
+        "COMM_GPD_SET_MODE": 43,
+        "COMM_GPD_FILL_BUFFER_INT8": 44,
+        "COMM_GPD_FILL_BUFFER_INT16": 45,
+        "COMM_GPD_SET_BUFFER_INT_SCALE": 46,
+        "COMM_GET_VALUES_SETUP": 47,
+        "COMM_SET_MCCONF_TEMP": 48,
+        "COMM_SET_MCCONF_TEMP_SETUP": 49,
+        "COMM_GET_VALUES_SELECTIVE": 50,
+        "COMM_GET_VALUES_SETUP_SELECTIVE": 51,
+        "COMM_EXT_NRF_PRESENT": 52,
+        "COMM_EXT_NRF_ESB_SET_CH_ADDR": 53,
+        "COMM_EXT_NRF_ESB_SEND_DATA": 54,
+        "COMM_EXT_NRF_ESB_RX_DATA": 55,
+        "COMM_EXT_NRF_SET_ENABLED": 56,
+        "COMM_DETECT_MOTOR_FLUX_LINKAGE_OPENLOOP": 57,
+        "COMM_DETECT_APPLY_ALL_FOC": 58,
+        "COMM_JUMP_TO_BOOTLOADER_ALL_CAN": 59,
+        "COMM_ERASE_NEW_APP_ALL_CAN": 60,
+        "COMM_WRITE_NEW_APP_DATA_ALL_CAN": 61,
+        "COMM_PING_CAN": 62,
+        "COMM_APP_DISABLE_OUTPUT": 63,
+        "COMM_TERMINAL_CMD_SYNC": 64,
+        "COMM_GET_IMU_DATA": 65,
+        "COMM_BM_CONNECT": 66,
+        "COMM_BM_ERASE_FLASH_ALL": 67,
+        "COMM_BM_WRITE_FLASH": 68,
+        "COMM_BM_REBOOT": 69,
+        "COMM_BM_DISCONNECT": 70,
+        "COMM_BM_MAP_PINS_DEFAULT": 71,
+        "COMM_BM_MAP_PINS_NRF5X": 72,
+        "COMM_ERASE_BOOTLOADER": 73,
+        "COMM_ERASE_BOOTLOADER_ALL_CAN": 74,
+        "COMM_PLOT_INIT": 75,
+        "COMM_PLOT_DATA": 76,
+        "COMM_PLOT_ADD_GRAPH": 77,
+        "COMM_PLOT_SET_GRAPH": 78,
+        "COMM_GET_DECODED_BALANCE": 79,
+        "COMM_BM_MEM_READ": 80,
+        "COMM_WRITE_NEW_APP_DATA_LZO": 81,
+        "COMM_WRITE_NEW_APP_DATA_ALL_CAN_LZO": 82,
+        "COMM_BM_WRITE_FLASH_LZO": 83,
+        "COMM_SET_CURRENT_REL": 84,
+        "COMM_CAN_FWD_FRAME": 85,
+        "COMM_SET_BATTERY_CUT": 86,
+        "COMM_SET_BLE_NAME": 87,
+        "COMM_SET_BLE_PIN": 88,
+        "COMM_SET_CAN_MODE": 89,
+        "COMM_GET_IMU_CALIBRATION": 90,
+        "COMM_GET_MCCONF_TEMP": 91,
+        "COMM_GET_CUSTOM_CONFIG_XML": 92,
+        "COMM_GET_CUSTOM_CONFIG": 93,
+        "COMM_GET_CUSTOM_CONFIG_DEFAULT": 94,
+        "COMM_SET_CUSTOM_CONFIG": 95,
+        "COMM_BMS_GET_VALUES": 96,
+        "COMM_BMS_SET_CHARGE_ALLOWED": 97,
+        "COMM_BMS_SET_BALANCE_OVERRIDE": 98,
+        "COMM_BMS_RESET_COUNTERS": 99,
+        "COMM_BMS_FORCE_BALANCE": 100,
+        "COMM_BMS_ZERO_CURRENT_OFFSET": 101,
+        "COMM_JUMP_TO_BOOTLOADER_HW": 102,
+        "COMM_ERASE_NEW_APP_HW": 103,
+        "COMM_WRITE_NEW_APP_DATA_HW": 104,
+        "COMM_ERASE_BOOTLOADER_HW": 105,
+        "COMM_JUMP_TO_BOOTLOADER_ALL_CAN_HW": 106,
+        "COMM_ERASE_NEW_APP_ALL_CAN_HW": 107,
+        "COMM_WRITE_NEW_APP_DATA_ALL_CAN_HW": 108,
+        "COMM_ERASE_BOOTLOADER_ALL_CAN_HW": 109,
+        "COMM_SET_ODOMETER": 110,
+        "COMM_PSW_GET_STATUS": 111,
+        "COMM_PSW_SWITCH": 112,
+        "COMM_BMS_FWD_CAN_RX": 113,
+        "COMM_BMS_HW_DATA": 114,
+        "COMM_GET_BATTERY_CUT": 115,
+        "COMM_BM_HALT_REQ": 116,
+        "COMM_GET_QML_UI_HW": 117,
+        "COMM_GET_QML_UI_APP": 118,
+        "COMM_CUSTOM_HW_DATA": 119,
+        "COMM_QMLUI_ERASE": 120,
+        "COMM_QMLUI_WRITE": 121,
+        "COMM_IO_BOARD_GET_ALL": 122,
+        "COMM_IO_BOARD_SET_PWM": 123,
+        "COMM_IO_BOARD_SET_DIGITAL": 124,
+        "COMM_BM_MEM_WRITE": 125,
+        "COMM_BMS_BLNC_SELFTEST": 126,
+        "COMM_GET_EXT_HUM_TMP": 127,
+        "COMM_GET_STATS": 128,
+        "COMM_RESET_STATS": 129,
+        "COMM_LISP_READ_CODE": 130,
+        "COMM_LISP_WRITE_CODE": 131,
+        "COMM_LISP_ERASE_CODE": 132,
+        "COMM_LISP_SET_RUNNING": 133,
+        "COMM_LISP_GET_STATS": 134,
+        "COMM_LISP_PRINT": 135,
+        "COMM_BMS_SET_BATT_TYPE": 136,
+        "COMM_BMS_GET_BATT_TYPE": 137,
+        "COMM_LISP_REPL_CMD": 138,
+        "COMM_LISP_STREAM_CODE": 139,
+        "COMM_FILE_LIST": 140,
+        "COMM_FILE_READ": 141,
+        "COMM_FILE_WRITE": 142,
+        "COMM_FILE_MKDIR": 143,
+        "COMM_FILE_REMOVE": 144,
+        "COMM_LOG_START": 145,
+        "COMM_LOG_STOP": 146,
+        "COMM_LOG_CONFIG_FIELD": 147,
+        "COMM_LOG_DATA_F32": 148,
+        "COMM_SET_APPCONF_NO_STORE": 149,
+        "COMM_GET_GNSS": 150,
+        "COMM_LOG_DATA_F64": 151,
+        "COMM_LISP_RMSG": 152,
+        "COMM_SHUTDOWN": 156,
+        "COMM_FW_INFO": 157,
+        "COMM_CAN_UPDATE_BAUD_ALL": 158,
+        "COMM_MOTOR_ESTOP": 159
+      },
+      "delta": {
+        "added": {},
+        "removed": {},
+        "changed": {}
+      }
+    },
+    {
+      "path": "vesc_tool/datatypes.h",
+      "name": "CAN_PACKET_ID",
+      "previous_count": 65,
+      "current_count": 65,
+      "current_values": {
+        "CAN_PACKET_SET_DUTY": 0,
+        "CAN_PACKET_SET_CURRENT": 1,
+        "CAN_PACKET_SET_CURRENT_BRAKE": 2,
+        "CAN_PACKET_SET_RPM": 3,
+        "CAN_PACKET_SET_POS": 4,
+        "CAN_PACKET_FILL_RX_BUFFER": 5,
+        "CAN_PACKET_FILL_RX_BUFFER_LONG": 6,
+        "CAN_PACKET_PROCESS_RX_BUFFER": 7,
+        "CAN_PACKET_PROCESS_SHORT_BUFFER": 8,
+        "CAN_PACKET_STATUS": 9,
+        "CAN_PACKET_SET_CURRENT_REL": 10,
+        "CAN_PACKET_SET_CURRENT_BRAKE_REL": 11,
+        "CAN_PACKET_SET_CURRENT_HANDBRAKE": 12,
+        "CAN_PACKET_SET_CURRENT_HANDBRAKE_REL": 13,
+        "CAN_PACKET_STATUS_2": 14,
+        "CAN_PACKET_STATUS_3": 15,
+        "CAN_PACKET_STATUS_4": 16,
+        "CAN_PACKET_PING": 17,
+        "CAN_PACKET_PONG": 18,
+        "CAN_PACKET_DETECT_APPLY_ALL_FOC": 19,
+        "CAN_PACKET_DETECT_APPLY_ALL_FOC_RES": 20,
+        "CAN_PACKET_CONF_CURRENT_LIMITS": 21,
+        "CAN_PACKET_CONF_STORE_CURRENT_LIMITS": 22,
+        "CAN_PACKET_CONF_CURRENT_LIMITS_IN": 23,
+        "CAN_PACKET_CONF_STORE_CURRENT_LIMITS_IN": 24,
+        "CAN_PACKET_CONF_FOC_ERPMS": 25,
+        "CAN_PACKET_CONF_STORE_FOC_ERPMS": 26,
+        "CAN_PACKET_STATUS_5": 27,
+        "CAN_PACKET_POLL_TS5700N8501_STATUS": 28,
+        "CAN_PACKET_CONF_BATTERY_CUT": 29,
+        "CAN_PACKET_CONF_STORE_BATTERY_CUT": 30,
+        "CAN_PACKET_SHUTDOWN": 31,
+        "CAN_PACKET_IO_BOARD_ADC_1_TO_4": 32,
+        "CAN_PACKET_IO_BOARD_ADC_5_TO_8": 33,
+        "CAN_PACKET_IO_BOARD_ADC_9_TO_12": 34,
+        "CAN_PACKET_IO_BOARD_DIGITAL_IN": 35,
+        "CAN_PACKET_IO_BOARD_SET_OUTPUT_DIGITAL": 36,
+        "CAN_PACKET_IO_BOARD_SET_OUTPUT_PWM": 37,
+        "CAN_PACKET_BMS_V_TOT": 38,
+        "CAN_PACKET_BMS_I": 39,
+        "CAN_PACKET_BMS_AH_WH": 40,
+        "CAN_PACKET_BMS_V_CELL": 41,
+        "CAN_PACKET_BMS_BAL": 42,
+        "CAN_PACKET_BMS_TEMPS": 43,
+        "CAN_PACKET_BMS_HUM": 44,
+        "CAN_PACKET_BMS_SOC_SOH_TEMP_STAT": 45,
+        "CAN_PACKET_PSW_STAT": 46,
+        "CAN_PACKET_PSW_SWITCH": 47,
+        "CAN_PACKET_BMS_HW_DATA_1": 48,
+        "CAN_PACKET_BMS_HW_DATA_2": 49,
+        "CAN_PACKET_BMS_HW_DATA_3": 50,
+        "CAN_PACKET_BMS_HW_DATA_4": 51,
+        "CAN_PACKET_BMS_HW_DATA_5": 52,
+        "CAN_PACKET_BMS_AH_WH_CHG_TOTAL": 53,
+        "CAN_PACKET_BMS_AH_WH_DIS_TOTAL": 54,
+        "CAN_PACKET_UPDATE_PID_POS_OFFSET": 55,
+        "CAN_PACKET_POLL_ROTOR_POS": 56,
+        "CAN_PACKET_NOTIFY_BOOT": 57,
+        "CAN_PACKET_STATUS_6": 58,
+        "CAN_PACKET_GNSS_TIME": 59,
+        "CAN_PACKET_GNSS_LAT": 60,
+        "CAN_PACKET_GNSS_LON": 61,
+        "CAN_PACKET_GNSS_ALT_SPEED_HDOP": 62,
+        "CAN_PACKET_UPDATE_BAUD": 63,
+        "CAN_PACKET_MAKE_ENUM_32_BITS": 4294967295
+      },
+      "delta": {
+        "added": {},
+        "removed": {},
+        "changed": {}
+      }
+    },
+    {
+      "path": "vesc_tool/datatypes.h",
+      "name": "mc_fault_code",
+      "previous_count": 34,
+      "current_count": 35,
+      "current_values": {
+        "FAULT_CODE_NONE": 0,
+        "FAULT_CODE_OVER_VOLTAGE": 1,
+        "FAULT_CODE_UNDER_VOLTAGE": 2,
+        "FAULT_CODE_DRV": 3,
+        "FAULT_CODE_ABS_OVER_CURRENT": 4,
+        "FAULT_CODE_OVER_TEMP_FET": 5,
+        "FAULT_CODE_OVER_TEMP_MOTOR": 6,
+        "FAULT_CODE_GATE_DRIVER_OVER_VOLTAGE": 7,
+        "FAULT_CODE_GATE_DRIVER_UNDER_VOLTAGE": 8,
+        "FAULT_CODE_MCU_UNDER_VOLTAGE": 9,
+        "FAULT_CODE_BOOTING_FROM_WATCHDOG_RESET": 10,
+        "FAULT_CODE_ENCODER_SPI": 11,
+        "FAULT_CODE_ENCODER_SINCOS_BELOW_MIN_AMPLITUDE": 12,
+        "FAULT_CODE_ENCODER_SINCOS_ABOVE_MAX_AMPLITUDE": 13,
+        "FAULT_CODE_FLASH_CORRUPTION": 14,
+        "FAULT_CODE_HIGH_OFFSET_CURRENT_SENSOR_1": 15,
+        "FAULT_CODE_HIGH_OFFSET_CURRENT_SENSOR_2": 16,
+        "FAULT_CODE_HIGH_OFFSET_CURRENT_SENSOR_3": 17,
+        "FAULT_CODE_UNBALANCED_CURRENTS": 18,
+        "FAULT_CODE_BRK": 19,
+        "FAULT_CODE_RESOLVER_LOT": 20,
+        "FAULT_CODE_RESOLVER_DOS": 21,
+        "FAULT_CODE_RESOLVER_LOS": 22,
+        "FAULT_CODE_FLASH_CORRUPTION_APP_CFG": 23,
+        "FAULT_CODE_FLASH_CORRUPTION_MC_CFG": 24,
+        "FAULT_CODE_ENCODER_NO_MAGNET": 25,
+        "FAULT_CODE_ENCODER_MAGNET_TOO_STRONG": 26,
+        "FAULT_CODE_PHASE_FILTER": 27,
+        "FAULT_CODE_ENCODER_FAULT": 28,
+        "FAULT_CODE_LV_OUTPUT_FAULT": 29,
+        "FAULT_CODE_ENCODER_SLIP": 30,
+        "FAULT_CODE_OVERSPEED": 31,
+        "FAULT_CODE_UNDERSPEED": 32,
+        "FAULT_CODE_ABS_OVERSPEED": 33,
+        "FAULT_CODE_THROTTLE_RANGE": 34
+      },
+      "delta": {
+        "added": {
+          "FAULT_CODE_THROTTLE_RANGE": 34
+        },
+        "removed": {},
+        "changed": {}
+      }
+    },
+    {
+      "path": "bldc/datatypes.h",
+      "name": "COMM_PACKET_ID",
+      "previous_count": 157,
+      "current_count": 157,
+      "current_values": {
+        "COMM_FW_VERSION": 0,
+        "COMM_JUMP_TO_BOOTLOADER": 1,
+        "COMM_ERASE_NEW_APP": 2,
+        "COMM_WRITE_NEW_APP_DATA": 3,
+        "COMM_GET_VALUES": 4,
+        "COMM_SET_DUTY": 5,
+        "COMM_SET_CURRENT": 6,
+        "COMM_SET_CURRENT_BRAKE": 7,
+        "COMM_SET_RPM": 8,
+        "COMM_SET_POS": 9,
+        "COMM_SET_HANDBRAKE": 10,
+        "COMM_SET_DETECT": 11,
+        "COMM_SET_SERVO_POS": 12,
+        "COMM_SET_MCCONF": 13,
+        "COMM_GET_MCCONF": 14,
+        "COMM_GET_MCCONF_DEFAULT": 15,
+        "COMM_SET_APPCONF": 16,
+        "COMM_GET_APPCONF": 17,
+        "COMM_GET_APPCONF_DEFAULT": 18,
+        "COMM_SAMPLE_PRINT": 19,
+        "COMM_TERMINAL_CMD": 20,
+        "COMM_PRINT": 21,
+        "COMM_ROTOR_POSITION": 22,
+        "COMM_EXPERIMENT_SAMPLE": 23,
+        "COMM_DETECT_MOTOR_PARAM": 24,
+        "COMM_DETECT_MOTOR_R_L": 25,
+        "COMM_DETECT_MOTOR_FLUX_LINKAGE": 26,
+        "COMM_DETECT_ENCODER": 27,
+        "COMM_DETECT_HALL_FOC": 28,
+        "COMM_REBOOT": 29,
+        "COMM_ALIVE": 30,
+        "COMM_GET_DECODED_PPM": 31,
+        "COMM_GET_DECODED_ADC": 32,
+        "COMM_GET_DECODED_CHUK": 33,
+        "COMM_FORWARD_CAN": 34,
+        "COMM_SET_CHUCK_DATA": 35,
+        "COMM_CUSTOM_APP_DATA": 36,
+        "COMM_NRF_START_PAIRING": 37,
+        "COMM_GPD_SET_FSW": 38,
+        "COMM_GPD_BUFFER_NOTIFY": 39,
+        "COMM_GPD_BUFFER_SIZE_LEFT": 40,
+        "COMM_GPD_FILL_BUFFER": 41,
+        "COMM_GPD_OUTPUT_SAMPLE": 42,
+        "COMM_GPD_SET_MODE": 43,
+        "COMM_GPD_FILL_BUFFER_INT8": 44,
+        "COMM_GPD_FILL_BUFFER_INT16": 45,
+        "COMM_GPD_SET_BUFFER_INT_SCALE": 46,
+        "COMM_GET_VALUES_SETUP": 47,
+        "COMM_SET_MCCONF_TEMP": 48,
+        "COMM_SET_MCCONF_TEMP_SETUP": 49,
+        "COMM_GET_VALUES_SELECTIVE": 50,
+        "COMM_GET_VALUES_SETUP_SELECTIVE": 51,
+        "COMM_EXT_NRF_PRESENT": 52,
+        "COMM_EXT_NRF_ESB_SET_CH_ADDR": 53,
+        "COMM_EXT_NRF_ESB_SEND_DATA": 54,
+        "COMM_EXT_NRF_ESB_RX_DATA": 55,
+        "COMM_EXT_NRF_SET_ENABLED": 56,
+        "COMM_DETECT_MOTOR_FLUX_LINKAGE_OPENLOOP": 57,
+        "COMM_DETECT_APPLY_ALL_FOC": 58,
+        "COMM_JUMP_TO_BOOTLOADER_ALL_CAN": 59,
+        "COMM_ERASE_NEW_APP_ALL_CAN": 60,
+        "COMM_WRITE_NEW_APP_DATA_ALL_CAN": 61,
+        "COMM_PING_CAN": 62,
+        "COMM_APP_DISABLE_OUTPUT": 63,
+        "COMM_TERMINAL_CMD_SYNC": 64,
+        "COMM_GET_IMU_DATA": 65,
+        "COMM_BM_CONNECT": 66,
+        "COMM_BM_ERASE_FLASH_ALL": 67,
+        "COMM_BM_WRITE_FLASH": 68,
+        "COMM_BM_REBOOT": 69,
+        "COMM_BM_DISCONNECT": 70,
+        "COMM_BM_MAP_PINS_DEFAULT": 71,
+        "COMM_BM_MAP_PINS_NRF5X": 72,
+        "COMM_ERASE_BOOTLOADER": 73,
+        "COMM_ERASE_BOOTLOADER_ALL_CAN": 74,
+        "COMM_PLOT_INIT": 75,
+        "COMM_PLOT_DATA": 76,
+        "COMM_PLOT_ADD_GRAPH": 77,
+        "COMM_PLOT_SET_GRAPH": 78,
+        "COMM_GET_DECODED_BALANCE": 79,
+        "COMM_BM_MEM_READ": 80,
+        "COMM_WRITE_NEW_APP_DATA_LZO": 81,
+        "COMM_WRITE_NEW_APP_DATA_ALL_CAN_LZO": 82,
+        "COMM_BM_WRITE_FLASH_LZO": 83,
+        "COMM_SET_CURRENT_REL": 84,
+        "COMM_CAN_FWD_FRAME": 85,
+        "COMM_SET_BATTERY_CUT": 86,
+        "COMM_SET_BLE_NAME": 87,
+        "COMM_SET_BLE_PIN": 88,
+        "COMM_SET_CAN_MODE": 89,
+        "COMM_GET_IMU_CALIBRATION": 90,
+        "COMM_GET_MCCONF_TEMP": 91,
+        "COMM_GET_CUSTOM_CONFIG_XML": 92,
+        "COMM_GET_CUSTOM_CONFIG": 93,
+        "COMM_GET_CUSTOM_CONFIG_DEFAULT": 94,
+        "COMM_SET_CUSTOM_CONFIG": 95,
+        "COMM_BMS_GET_VALUES": 96,
+        "COMM_BMS_SET_CHARGE_ALLOWED": 97,
+        "COMM_BMS_SET_BALANCE_OVERRIDE": 98,
+        "COMM_BMS_RESET_COUNTERS": 99,
+        "COMM_BMS_FORCE_BALANCE": 100,
+        "COMM_BMS_ZERO_CURRENT_OFFSET": 101,
+        "COMM_JUMP_TO_BOOTLOADER_HW": 102,
+        "COMM_ERASE_NEW_APP_HW": 103,
+        "COMM_WRITE_NEW_APP_DATA_HW": 104,
+        "COMM_ERASE_BOOTLOADER_HW": 105,
+        "COMM_JUMP_TO_BOOTLOADER_ALL_CAN_HW": 106,
+        "COMM_ERASE_NEW_APP_ALL_CAN_HW": 107,
+        "COMM_WRITE_NEW_APP_DATA_ALL_CAN_HW": 108,
+        "COMM_ERASE_BOOTLOADER_ALL_CAN_HW": 109,
+        "COMM_SET_ODOMETER": 110,
+        "COMM_PSW_GET_STATUS": 111,
+        "COMM_PSW_SWITCH": 112,
+        "COMM_BMS_FWD_CAN_RX": 113,
+        "COMM_BMS_HW_DATA": 114,
+        "COMM_GET_BATTERY_CUT": 115,
+        "COMM_BM_HALT_REQ": 116,
+        "COMM_GET_QML_UI_HW": 117,
+        "COMM_GET_QML_UI_APP": 118,
+        "COMM_CUSTOM_HW_DATA": 119,
+        "COMM_QMLUI_ERASE": 120,
+        "COMM_QMLUI_WRITE": 121,
+        "COMM_IO_BOARD_GET_ALL": 122,
+        "COMM_IO_BOARD_SET_PWM": 123,
+        "COMM_IO_BOARD_SET_DIGITAL": 124,
+        "COMM_BM_MEM_WRITE": 125,
+        "COMM_BMS_BLNC_SELFTEST": 126,
+        "COMM_GET_EXT_HUM_TMP": 127,
+        "COMM_GET_STATS": 128,
+        "COMM_RESET_STATS": 129,
+        "COMM_LISP_READ_CODE": 130,
+        "COMM_LISP_WRITE_CODE": 131,
+        "COMM_LISP_ERASE_CODE": 132,
+        "COMM_LISP_SET_RUNNING": 133,
+        "COMM_LISP_GET_STATS": 134,
+        "COMM_LISP_PRINT": 135,
+        "COMM_BMS_SET_BATT_TYPE": 136,
+        "COMM_BMS_GET_BATT_TYPE": 137,
+        "COMM_LISP_REPL_CMD": 138,
+        "COMM_LISP_STREAM_CODE": 139,
+        "COMM_FILE_LIST": 140,
+        "COMM_FILE_READ": 141,
+        "COMM_FILE_WRITE": 142,
+        "COMM_FILE_MKDIR": 143,
+        "COMM_FILE_REMOVE": 144,
+        "COMM_LOG_START": 145,
+        "COMM_LOG_STOP": 146,
+        "COMM_LOG_CONFIG_FIELD": 147,
+        "COMM_LOG_DATA_F32": 148,
+        "COMM_SET_APPCONF_NO_STORE": 149,
+        "COMM_GET_GNSS": 150,
+        "COMM_LOG_DATA_F64": 151,
+        "COMM_LISP_RMSG": 152,
+        "COMM_SHUTDOWN": 156,
+        "COMM_FW_INFO": 157,
+        "COMM_CAN_UPDATE_BAUD_ALL": 158,
+        "COMM_MOTOR_ESTOP": 159
+      },
+      "delta": {
+        "added": {},
+        "removed": {},
+        "changed": {}
+      }
+    },
+    {
+      "path": "bldc/datatypes.h",
+      "name": "CAN_PACKET_ID",
+      "previous_count": 70,
+      "current_count": 70,
+      "current_values": {
+        "CAN_PACKET_SET_DUTY": 0,
+        "CAN_PACKET_SET_CURRENT": 1,
+        "CAN_PACKET_SET_CURRENT_BRAKE": 2,
+        "CAN_PACKET_SET_RPM": 3,
+        "CAN_PACKET_SET_POS": 4,
+        "CAN_PACKET_FILL_RX_BUFFER": 5,
+        "CAN_PACKET_FILL_RX_BUFFER_LONG": 6,
+        "CAN_PACKET_PROCESS_RX_BUFFER": 7,
+        "CAN_PACKET_PROCESS_SHORT_BUFFER": 8,
+        "CAN_PACKET_STATUS": 9,
+        "CAN_PACKET_SET_CURRENT_REL": 10,
+        "CAN_PACKET_SET_CURRENT_BRAKE_REL": 11,
+        "CAN_PACKET_SET_CURRENT_HANDBRAKE": 12,
+        "CAN_PACKET_SET_CURRENT_HANDBRAKE_REL": 13,
+        "CAN_PACKET_STATUS_2": 14,
+        "CAN_PACKET_STATUS_3": 15,
+        "CAN_PACKET_STATUS_4": 16,
+        "CAN_PACKET_PING": 17,
+        "CAN_PACKET_PONG": 18,
+        "CAN_PACKET_DETECT_APPLY_ALL_FOC": 19,
+        "CAN_PACKET_DETECT_APPLY_ALL_FOC_RES": 20,
+        "CAN_PACKET_CONF_CURRENT_LIMITS": 21,
+        "CAN_PACKET_CONF_STORE_CURRENT_LIMITS": 22,
+        "CAN_PACKET_CONF_CURRENT_LIMITS_IN": 23,
+        "CAN_PACKET_CONF_STORE_CURRENT_LIMITS_IN": 24,
+        "CAN_PACKET_CONF_FOC_ERPMS": 25,
+        "CAN_PACKET_CONF_STORE_FOC_ERPMS": 26,
+        "CAN_PACKET_STATUS_5": 27,
+        "CAN_PACKET_POLL_TS5700N8501_STATUS": 28,
+        "CAN_PACKET_CONF_BATTERY_CUT": 29,
+        "CAN_PACKET_CONF_STORE_BATTERY_CUT": 30,
+        "CAN_PACKET_SHUTDOWN": 31,
+        "CAN_PACKET_IO_BOARD_ADC_1_TO_4": 32,
+        "CAN_PACKET_IO_BOARD_ADC_5_TO_8": 33,
+        "CAN_PACKET_IO_BOARD_ADC_9_TO_12": 34,
+        "CAN_PACKET_IO_BOARD_DIGITAL_IN": 35,
+        "CAN_PACKET_IO_BOARD_SET_OUTPUT_DIGITAL": 36,
+        "CAN_PACKET_IO_BOARD_SET_OUTPUT_PWM": 37,
+        "CAN_PACKET_BMS_V_TOT": 38,
+        "CAN_PACKET_BMS_I": 39,
+        "CAN_PACKET_BMS_AH_WH": 40,
+        "CAN_PACKET_BMS_V_CELL": 41,
+        "CAN_PACKET_BMS_BAL": 42,
+        "CAN_PACKET_BMS_TEMPS": 43,
+        "CAN_PACKET_BMS_HUM": 44,
+        "CAN_PACKET_BMS_SOC_SOH_TEMP_STAT": 45,
+        "CAN_PACKET_PSW_STAT": 46,
+        "CAN_PACKET_PSW_SWITCH": 47,
+        "CAN_PACKET_BMS_HW_DATA_1": 48,
+        "CAN_PACKET_BMS_HW_DATA_2": 49,
+        "CAN_PACKET_BMS_HW_DATA_3": 50,
+        "CAN_PACKET_BMS_HW_DATA_4": 51,
+        "CAN_PACKET_BMS_HW_DATA_5": 52,
+        "CAN_PACKET_BMS_AH_WH_CHG_TOTAL": 53,
+        "CAN_PACKET_BMS_AH_WH_DIS_TOTAL": 54,
+        "CAN_PACKET_UPDATE_PID_POS_OFFSET": 55,
+        "CAN_PACKET_POLL_ROTOR_POS": 56,
+        "CAN_PACKET_NOTIFY_BOOT": 57,
+        "CAN_PACKET_STATUS_6": 58,
+        "CAN_PACKET_GNSS_TIME": 59,
+        "CAN_PACKET_GNSS_LAT": 60,
+        "CAN_PACKET_GNSS_LON": 61,
+        "CAN_PACKET_GNSS_ALT_SPEED_HDOP": 62,
+        "CAN_PACKET_UPDATE_BAUD": 63,
+        "CAN_PACKET_BMS_STATUS_1": 64,
+        "CAN_PACKET_BMS_STATUS_2": 65,
+        "CAN_PACKET_BMS_STATUS_3": 66,
+        "CAN_PACKET_BMS_STATUS_4": 67,
+        "CAN_PACKET_BMS_STATUS_5": 68,
+        "CAN_PACKET_MAKE_ENUM_32_BITS": 4294967295
+      },
+      "delta": {
+        "added": {},
+        "removed": {},
+        "changed": {}
+      }
+    },
+    {
+      "path": "bldc/datatypes.h",
+      "name": "mc_fault_code",
+      "previous_count": 34,
+      "current_count": 35,
+      "current_values": {
+        "FAULT_CODE_NONE": 0,
+        "FAULT_CODE_OVER_VOLTAGE": 1,
+        "FAULT_CODE_UNDER_VOLTAGE": 2,
+        "FAULT_CODE_DRV": 3,
+        "FAULT_CODE_ABS_OVER_CURRENT": 4,
+        "FAULT_CODE_OVER_TEMP_FET": 5,
+        "FAULT_CODE_OVER_TEMP_MOTOR": 6,
+        "FAULT_CODE_GATE_DRIVER_OVER_VOLTAGE": 7,
+        "FAULT_CODE_GATE_DRIVER_UNDER_VOLTAGE": 8,
+        "FAULT_CODE_MCU_UNDER_VOLTAGE": 9,
+        "FAULT_CODE_BOOTING_FROM_WATCHDOG_RESET": 10,
+        "FAULT_CODE_ENCODER_SPI": 11,
+        "FAULT_CODE_ENCODER_SINCOS_BELOW_MIN_AMPLITUDE": 12,
+        "FAULT_CODE_ENCODER_SINCOS_ABOVE_MAX_AMPLITUDE": 13,
+        "FAULT_CODE_FLASH_CORRUPTION": 14,
+        "FAULT_CODE_HIGH_OFFSET_CURRENT_SENSOR_1": 15,
+        "FAULT_CODE_HIGH_OFFSET_CURRENT_SENSOR_2": 16,
+        "FAULT_CODE_HIGH_OFFSET_CURRENT_SENSOR_3": 17,
+        "FAULT_CODE_UNBALANCED_CURRENTS": 18,
+        "FAULT_CODE_BRK": 19,
+        "FAULT_CODE_RESOLVER_LOT": 20,
+        "FAULT_CODE_RESOLVER_DOS": 21,
+        "FAULT_CODE_RESOLVER_LOS": 22,
+        "FAULT_CODE_FLASH_CORRUPTION_APP_CFG": 23,
+        "FAULT_CODE_FLASH_CORRUPTION_MC_CFG": 24,
+        "FAULT_CODE_ENCODER_NO_MAGNET": 25,
+        "FAULT_CODE_ENCODER_MAGNET_TOO_STRONG": 26,
+        "FAULT_CODE_PHASE_FILTER": 27,
+        "FAULT_CODE_ENCODER_FAULT": 28,
+        "FAULT_CODE_LV_OUTPUT_FAULT": 29,
+        "FAULT_CODE_ENCODER_SLIP": 30,
+        "FAULT_CODE_OVERSPEED": 31,
+        "FAULT_CODE_UNDERSPEED": 32,
+        "FAULT_CODE_ABS_OVERSPEED": 33,
+        "FAULT_CODE_THROTTLE_RANGE": 34
+      },
+      "delta": {
+        "added": {
+          "FAULT_CODE_THROTTLE_RANGE": 34
+        },
+        "removed": {},
+        "changed": {}
+      }
+    }
+  ],
+  "current_tool_vs_firmware_enum_deltas": {
+    "COMM_PACKET_ID": {
+      "added": {},
+      "removed": {},
+      "changed": {}
+    },
+    "CAN_PACKET_ID": {
+      "added": {
+        "CAN_PACKET_BMS_STATUS_1": 64,
+        "CAN_PACKET_BMS_STATUS_2": 65,
+        "CAN_PACKET_BMS_STATUS_3": 66,
+        "CAN_PACKET_BMS_STATUS_4": 67,
+        "CAN_PACKET_BMS_STATUS_5": 68
+      },
+      "removed": {},
+      "changed": {}
+    },
+    "mc_fault_code": {
+      "added": {},
+      "removed": {},
+      "changed": {}
+    }
+  },
+  "limitations": [
+    "No compiler, preprocessor, executable, controller or transport was run.",
+    "Equal selected source bodies do not prove equal transitive callees, flags, builds or behavior.",
+    "Missing or ambiguous syntax is an audit error; absence in a selected body is not whole-program absence.",
+    "The full upstream source trees and shipped binaries were not compared.",
+    "Git commit selection is explicit; these results do not describe future moving master heads."
+  ]
+}

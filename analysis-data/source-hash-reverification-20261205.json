@@ -1,0 +1,126 @@
+{
+  "verified_at_utc": "2026-12-05T13:23:15.704102+00:00",
+  "host": "rea-mcp",
+  "artifacts": [
+    {
+      "artifact_id": "android-v1_4",
+      "path": "/data/analysis/incoming/nextcloud-20261204/android-v1_4/Flipsky_ESC_Tool.apk",
+      "bytes": 85801054,
+      "sha256": "81737802180f8e09b2fe71050c4ee307f0020c88d15d6117a5b2eb27e80e7a9f",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.4/Android/Flipsky ESC Tool BLE V1.4/Flipsky ESC Tool.apk"
+    },
+    {
+      "artifact_id": "android-v1_5",
+      "path": "/data/analysis/incoming/nextcloud-20261204/android-v1_5/Flipsky_ESC_Tool.apk",
+      "bytes": 43087806,
+      "sha256": "35e6ec43fddd08071e7ec61fb4be5534cc6fc16ad9aaf431d3723eeda25dffc9",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.5/Android/Flipsky ESC Tool BLE V1.5/Flipsky ESC Tool.apk"
+    },
+    {
+      "artifact_id": "android-v1_6",
+      "path": "/data/analysis/incoming/nextcloud-20261204/android-v1_6/Flipsky_ESC_Tool_V1.6.apk",
+      "bytes": 44167894,
+      "sha256": "26404ff6467971ff7c0fedbe1f326c6b0ccb5722571b7309d9913818960b4d7e",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.6/Android/Flipsky ESC Tool BLE V1.6/Flipsky_ESC_Tool_V1.6.apk"
+    },
+    {
+      "artifact_id": "macos-v1_4-20241113",
+      "path": "/data/analysis/incoming/nextcloud-20261204/macos-v1_4-20241113/Flipsky_ESC_Tool_V1.4_20241113_beta.dmg",
+      "bytes": 21607671,
+      "sha256": "cbbe51f29e3f2736c3a38f4bd785b233e3d57fa5e98d020f576bf5a602d5d549",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.4/Mac/Flipsky_ESC_Tool_V1.4_20241113_beta.dmg"
+    },
+    {
+      "artifact_id": "macos-v1_5-20250511",
+      "path": "/data/analysis/incoming/nextcloud-20261204/macos-v1_5-20250511/Flipsky_ESC_Tool_V1.5_20250511.dmg",
+      "bytes": 23026010,
+      "sha256": "96601fd43e3a4e6e735036a32c21d5bb1c0d635a98b2e5d4bb65d426518b212f",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.5/Mac/tool_V1.5_20250322_mac_release/Flipsky_ESC_Tool_V1.5_20250511.dmg"
+    },
+    {
+      "artifact_id": "macos-v1_6-20251014",
+      "path": "/data/analysis/incoming/nextcloud-20261204/macos-v1_6-20251014/Flipsky_ESC_Tool_V1.6_20251014.dmg",
+      "bytes": 23527248,
+      "sha256": "eb183f54412df2d512f4fc350dcf113f0f80c737026c716045fa320cd36cfadd",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.6/Mac/Flipsky_ESC_Tool_V1.6_20251014.dmg"
+    },
+    {
+      "artifact_id": "windows-v1_1",
+      "path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_1/Flipsky_ESC_Tool_V1.1.exe",
+      "bytes": 25850368,
+      "sha256": "36933cdc24993ccc3386ea30540046b7c0eb4b915280b7d4720f239f072727fc",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.1/Flipsky ESC Tool V1.1.exe"
+    },
+    {
+      "artifact_id": "windows-v1_2",
+      "path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_2/Flipsky_ESC_Tool_V1.2.exe",
+      "bytes": 28235776,
+      "sha256": "646f54ec2a6c7b448920f9327d5bef248afdbe2de9b3c150c16e6df196776236",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.2/Flipsky ESC Tool V1.2.exe"
+    },
+    {
+      "artifact_id": "windows-v1_3",
+      "path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_3/Flipsky_ESC_Tool_V1.3.exe",
+      "bytes": 28941312,
+      "sha256": "a11061dd9ae9e1b4d6ad7680b0881e3fd4ca4609a9abb745137d93e12528fe72",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.3/Flipsky ESC Tool V1.3.exe"
+    },
+    {
+      "artifact_id": "windows-v1_4-20240826",
+      "path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_4-20240826/Flipsky_ESC_Tool_V1.4_20240826.exe",
+      "bytes": 18999808,
+      "sha256": "3c76e4cb9930583563eff1ab12179014a51e0509d49e93949ccb3f3a622f258f",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.4/Windows/Flipsky_ESC_Tool_V1.4_20240826.exe"
+    },
+    {
+      "artifact_id": "windows-v1_5-20250511",
+      "path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_5-20250511/Flipsky_ESC_Tool_V1.5_20250511.exe",
+      "bytes": 97531904,
+      "sha256": "6aff4ac60b4d0ed872b23acb397f53c5942622948f8dbfcbd0bc2a2a919b73b4",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.5/Windows/Flipsky ESC Tool V1.5 20250511.exe"
+    },
+    {
+      "artifact_id": "windows-v1_6-20251014",
+      "path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_6-20251014/Flipsky_ESC_Tool_V1.6_20251014.exe",
+      "bytes": 97949184,
+      "sha256": "1dc93bd84f4dab1a3ee7b3946fa0522c78fc870227523d8d5fe6d6e187ea2b07",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.6/Windows/Flipsky_ESC_Tool_V1.6_20251014.exe"
+    },
+    {
+      "artifact_id": "windows-v1_6-20260806",
+      "path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_6-20260806/Flipsky_ESC_Tool_V1.6_20260806.exe",
+      "bytes": 44867072,
+      "sha256": "94cfd851a5ccce38b8c42c9f154128e10fa2906ce9efc9cddfa39c4a00361a03",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.6/Windows/Flipsky_ESC_Tool_V1.6_20260806.exe"
+    },
+    {
+      "artifact_id": "windows-v1_6-20260912",
+      "path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_6-20260912/Flipsky_ESC_Tool_V1.6_20260912.exe",
+      "bytes": 45582336,
+      "sha256": "051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.6/Windows/Flipsky_ESC_Tool_V1.6_20260912.exe"
+    },
+    {
+      "artifact_id": "windows-v1_7-20261029",
+      "path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_7-20261029/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "bytes": 50611200,
+      "sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38",
+      "matches_manifest": true,
+      "source_path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.7/Windows/Flipsky_ESC_Tool_V1.7_20261029(1).exe"
+    }
+  ]
+}

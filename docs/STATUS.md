@@ -1,5 +1,9 @@
 # Project status
 
+## Current measurement notice — 5 December 2026
+
+The historical **72.6%** work-package estimate below measures replacement readiness. It is not a multi-version decompilation percentage. The newly audited native export snapshot has **67,108 / 67,500 = 99.419259%** verified body-file coverage for its 15 listed native image inventories; 392 failures, pending exports and unsupported images remain explicit. All 67,108 recorded files were hash-reverified today. Application semantics and complete functional equivalence remain unknown; hardware validation remains 0%. See [coverage definitions](RE_COVERAGE_METRICS.md), [current session journal](SESSION_2026-12-05.md) and [source delta against current VESC](VESC_UPSTREAM_DELTA_2026-12-05.md). The integrated offline suite passes **251 tests**. Dated sections below retain their historical results.
+
 > **4 December 2026 update:** the verified acquisition now includes all 15 Windows/Android/macOS distributions in the ESC Tool subtree. See [the current source inventory](NEXTCLOUD_SOFTWARE_INVENTORY.md), [corpus manifest](../analysis-data/corpus-manifest-20261204.json) and [triage method](CORPUS_STATIC_TRIAGE.md). The dated observations and estimates below are historical and do not measure complete multi-version decompilation.
 
 The subsequent [nine-build Windows XML comparison](WINDOWS_PROFILE_CORPUS_2026-12-04.md), [three-build Mac native comparison](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) and [TopFlow Qt binding](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md) are now available. TopFlow resource identity is resolved for V1.7. The named profile map and 25-claim protocol matrix preserve artifact scopes; model/firmware compatibility and live operation remain separate work.

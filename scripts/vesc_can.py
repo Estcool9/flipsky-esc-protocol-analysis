@@ -80,7 +80,10 @@ def _scaled_i32(value: int | float, scale: float, label: str) -> bytes:
         raise VescCanError(f"{label} must be numeric")
     if not math.isfinite(value):
         raise VescCanError(f"{label} must be finite")
-    scaled = int(value * scale)  # C sample casts truncate toward zero.
+    product = value * scale
+    if not math.isfinite(product):
+        raise VescCanError(f"{label} overflows signed 32-bit scaled representation")
+    scaled = int(product)  # C sample casts truncate toward zero.
     if not -(1 << 31) <= scaled < (1 << 31):
         raise VescCanError(f"{label} overflows signed 32-bit scaled representation")
     return scaled.to_bytes(4, "big", signed=True)
@@ -140,7 +143,13 @@ def build_rpm(controller_id: int, erpm: int | float) -> VescCanFrame:
 
 
 def build_position(controller_id: int, degrees: float) -> VescCanFrame:
+    """Encode degrees as signed 32-bit microdegrees, without angle normalization.
+
+    Upstream CAN documentation uses 0..360 degrees; the wire builder itself
+    does not clamp to an angle interval. Preserve representable raw values for
+    offline comparison. Controller-specific operating limits belong to a
+    separately validated profile, not this byte codec.
+    """
     return build_scaled_command(
         controller_id, VescCanCommand.SET_POS, degrees, 1_000_000.0,
-        minimum=-180.0, maximum=180.0,
     )
