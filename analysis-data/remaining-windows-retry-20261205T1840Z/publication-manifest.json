@@ -1,0 +1,156 @@
+{
+  "files": [
+    {
+      "path": "analysis-data/application-progress-20261205T1848Z.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/application-progress-20261205T1848Z.json",
+      "sha256": "9850a54bc70d7636bd45374ed1ac6238ca0b47bacb9034aef8cb5bb2f7b67049",
+      "bytes": 16705
+    },
+    {
+      "path": "analysis-data/decompilation-corpus-manifest-20261205T1848Z.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/decompilation-corpus-manifest-20261205T1848Z.json",
+      "sha256": "ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de",
+      "bytes": 97285
+    },
+    {
+      "path": "analysis-data/decompilation-progress-20261205T1848Z.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/decompilation-progress-20261205T1848Z.json",
+      "sha256": "b448f51ec55133d607b6d48bd7e8b05ad4f61887521b4167cf739829dac65291",
+      "bytes": 33245
+    },
+    {
+      "path": "analysis-data/pseudocode-new-body-diagnostics-20261205T1848Z.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/pseudocode-new-body-diagnostics-20261205T1848Z.json",
+      "sha256": "a7508dbd6e5793cb39208b302b430381a016e726e3f2e67c6d84ea6828c79099",
+      "bytes": 4165
+    },
+    {
+      "path": "analysis-data/pseudocode-warning-audit-20261205T1848Z.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/pseudocode-warning-audit-20261205T1848Z.json",
+      "sha256": "add966733fe14af5dcb198c62b94dbf6f0bd6acbd68916e4b3eb67e972285c69",
+      "bytes": 45346
+    },
+    {
+      "path": "analysis-data/pseudocode-warning-audit-delta-20261205T1848Z.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/pseudocode-warning-audit-delta-20261205T1848Z.json",
+      "sha256": "6d2220ee1fe58f868c28847efe7ee71ad253f163445e5faf5a81c376423459b9",
+      "bytes": 13957
+    },
+    {
+      "path": "analysis-data/pseudocode-warning-preservation-chain-20261205T1848Z.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/pseudocode-warning-preservation-chain-20261205T1848Z.json",
+      "sha256": "89edbf8775a1535e8a2a20d454fd239047e12840d5a81d1cbb3d79bc3f0b74f4",
+      "bytes": 2224
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/campaign-summary.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/campaign-summary.json",
+      "sha256": "d8fb33e9fe94545b395073b5edf1f700e3f731de6e9c41d477aa3edeb45df3ca",
+      "bytes": 27457
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/collection-receipt.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/collection-receipt.json",
+      "sha256": "3f6543e491a4641925d34a4f8e4abecf182f510618d1458f6804109494c81938",
+      "bytes": 8661
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/eligibility.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/eligibility.json",
+      "sha256": "46932d7df01d8c1e051ffd259a0efa572a0dece78e93218d9a47746a46cd1f16",
+      "bytes": 63806
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/preparation-manifest.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/preparation-manifest.json",
+      "sha256": "e6a8cecfc3ac3107276f8ea8e0500c50313d9f42a32a0668ed610660c0094f89",
+      "bytes": 13737
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/retry-queue.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/retry-queue.json",
+      "sha256": "677cc12fe8641ff9368914a2d72c0bc1902de1ade81cbab7b48c3704cd9cc0f2",
+      "bytes": 12011
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/review-and-preparation-notes.json",
+      "source": "/root/work/flipsky-progress-20261205/remaining_native/publication/analysis-data/remaining-windows-retry-20261205T1840Z/review-and-preparation-notes.json",
+      "sha256": "41fd7ac9f4df6ddb7e548f4992e91d618cb3b6bfb9c85914f676b5712e44bb06",
+      "bytes": 4181
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/windows-v1_5-20250511-restored.measurement.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_5-20250511-restored.measurement.json",
+      "sha256": "52dcfb652cdc56cfbefea506b7889ef6dc0796dfd7aa8751523b6b895ef58096",
+      "bytes": 4823
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/windows-v1_5-20250511-restored.receipt.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_5-20250511-restored.receipt.json",
+      "sha256": "163940472143650137d01fd6321903444f1850592d23f8a95ff7dd024b509e97",
+      "bytes": 3247
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/windows-v1_6-20251014-restored.measurement.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20251014-restored.measurement.json",
+      "sha256": "a44cb03437eac0e9b51fe5159ced5bf6f912c688d849e68df9e804502d054e0f",
+      "bytes": 4823
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/windows-v1_6-20251014-restored.receipt.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20251014-restored.receipt.json",
+      "sha256": "eb9faacc1b3e66eb8f73acf01abaf14351c2222cd178f9ba6aba5a4ae236bb8c",
+      "bytes": 3246
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260806-embedded-original.measurement.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20260806-embedded-original.measurement.json",
+      "sha256": "e22cc0132063864ee3659fc4af934695173ea7bfe116e2f2b10070df70deba09",
+      "bytes": 4820
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260806-embedded-original.receipt.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20260806-embedded-original.receipt.json",
+      "sha256": "d74cac88ca4510cd08522c931b007f675b0f26f2295328f72ae48fb343e92e39",
+      "bytes": 3290
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260912-embedded-original.measurement.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20260912-embedded-original.measurement.json",
+      "sha256": "b6a0759273dfeeab4232bd6d3a51eee22bdba1263dc080f8c890d791ed8e626d",
+      "bytes": 4820
+    },
+    {
+      "path": "analysis-data/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260912-embedded-original.receipt.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/campaign/windows-v1_6-20260912-embedded-original.receipt.json",
+      "sha256": "b39c3c0ab1ab514184a389323666efac81536c74ac808a85e408485a9e2a362c",
+      "bytes": 3290
+    },
+    {
+      "path": "analysis-data/remaining-work-ledger-20261205T1848Z.json",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/remaining-work-ledger-20261205T1848Z.json",
+      "sha256": "0cc1f686b5267fef8f030df246185874c4ed806f227b77981295eff1782fdb6c",
+      "bytes": 43211
+    },
+    {
+      "path": "docs/REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md",
+      "source": "/root/work/flipsky-progress-20261205/remaining_native/publication/docs/REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md",
+      "sha256": "dcb19f75e975f523d353b02e2a92726a3440db7e0733ea7003a03f70e8ba317f",
+      "bytes": 10410
+    },
+    {
+      "path": "scripts/collect_remaining_windows_retry.py",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/collect_remaining_windows_retry_v2.py",
+      "sha256": "ccec89c3f53550171bc514dc0bd157586bb56fda682d9a68b615665c4b6bfc5d",
+      "bytes": 11734
+    },
+    {
+      "path": "scripts/qualify_remaining_windows_entries.py",
+      "source": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/qualify_remaining_windows_entries.py",
+      "sha256": "268c14b9f1264143c6a75271780c87ce30e00e897d207920b234d1e317041179",
+      "bytes": 8720
+    }
+  ],
+  "file_count": 25,
+  "total_bytes": 449214
+}

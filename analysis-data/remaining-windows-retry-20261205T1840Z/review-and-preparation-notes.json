@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "target_execution": false,
+  "native_campaign_count": 1,
+  "universe_preparation_correction": {
+    "unused_universe_path": "/data/analysis/reports/application-image-universe-20261205.json",
+    "unused_universe_sha256": "620ffd3e0b748ce0c5ced1861158fca87a299cace666d92eecdcc7c0fe3d8927",
+    "published_universe_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/application-image-universe-published.json",
+    "published_universe_sha256": "7624ad413446a8d0fb8783e27d9941bb6668eb9a0fc472954eea00e14d6c6040",
+    "same_twenty_image_id_and_target_sha256_pairs": true,
+    "differences": [
+      {
+        "id": "windows-v1_1-restored",
+        "field": "distribution_id",
+        "before": null,
+        "published": "windows-v1_1"
+      },
+      {
+        "id": "windows-v1_2-restored",
+        "field": "distribution_id",
+        "before": null,
+        "published": "windows-v1_2"
+      },
+      {
+        "id": "windows-v1_3-restored",
+        "field": "distribution_id",
+        "before": null,
+        "published": "windows-v1_3"
+      },
+      {
+        "id": "windows-v1_4-20240826-restored",
+        "field": "distribution_id",
+        "before": null,
+        "published": "windows-v1_4-20240826"
+      },
+      {
+        "id": "windows-v1_5-20250511-restored",
+        "field": "distribution_id",
+        "before": null,
+        "published": "windows-v1_5-20250511"
+      },
+      {
+        "id": "windows-v1_6-20251014-restored",
+        "field": "distribution_id",
+        "before": null,
+        "published": "windows-v1_6-20251014"
+      },
+      {
+        "id": "windows-v1_6-20260806-embedded-original",
+        "field": "distribution_id",
+        "before": null,
+        "published": "windows-v1_6-20260806"
+      },
+      {
+        "id": "windows-v1_6-20260912-embedded-original",
+        "field": "distribution_id",
+        "before": null,
+        "published": "windows-v1_6-20260912"
+      },
+      {
+        "id": "windows-v1_7-embedded-original",
+        "field": "distribution_id",
+        "before": null,
+        "published": "windows-v1_7-20261029"
+      }
+    ],
+    "unused_preparation_manifest_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation/preparation-manifest.json",
+    "unused_preparation_manifest_sha256": "e2dbe00908b0de4fc61ee5a0cb6623f46833be02118df27a5180da0671a61aeb",
+    "canonical_preparation_manifest_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/preparation-published/preparation-manifest.json",
+    "canonical_preparation_manifest_sha256": "e6a8cecfc3ac3107276f8ea8e0500c50313d9f42a32a0668ed610660c0094f89",
+    "canonical_queue_sha256": "677cc12fe8641ff9368914a2d72c0bc1902de1ade81cbab7b48c3704cd9cc0f2",
+    "unused_queue_was_not_executed": true
+  },
+  "collector_review_correction": {
+    "initial_script_sha256": "f50b4cdf29193abd20cf67d88c1bca5e6fe5d5ec727d279ac0ac2703df1e7560",
+    "reviewed_script_sha256": "ccec89c3f53550171bc514dc0bd157586bb56fda682d9a68b615665c4b6bfc5d",
+    "changes": [
+      "Pin the published prior diagnostic audit SHA256, in addition to its snapshot/universe references.",
+      "Group newly classified bodies by SHA and preserve every image/address reference; do not deduplicate corpus file counters."
+    ],
+    "initial_collection_receipt_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence/collection-receipt.json",
+    "initial_collection_receipt_sha256": "77f0af5eb1d7436a4b7fb76a159bb37619f206de5e65325fc05d85d369886b31",
+    "reviewed_collection_receipt_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/publication-evidence-reviewed/collection-receipt.json",
+    "reviewed_collection_receipt_sha256": "3f6543e491a4641925d34a4f8e4abecf182f510618d1458f6804109494c81938",
+    "aggregate_counts_equal": true,
+    "diagnostic_groups_equal": true,
+    "native_retries_repeated": false,
+    "fresh_classifications": 4
+  },
+  "limitations": [
+    "Only the reviewed collection T1848Z is published as the new canonical snapshot.",
+    "An unused preparation and an intermediate static collection remain preserved at their own paths."
+  ]
+}
