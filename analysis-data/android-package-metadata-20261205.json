@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-05",
+  "evidence_bundle_path": "/data/analysis/reports/android-package-evidence-20261205.json",
+  "artifacts": [
+    {
+      "artifact_id": "android-v1_4",
+      "apk_sha256": "81737802180f8e09b2fe71050c4ee307f0020c88d15d6117a5b2eb27e80e7a9f",
+      "package_evidence_id": "ev_5f0675933cad99207cdb6d55ed20974438cae62404faecb525ffd66c4e42e335",
+      "summary_evidence_id": "ev_50f56929a5db9c105b40e065504975a012d4098348f173e8027f2317e6f30b81",
+      "package_name": "org.qtproject.example",
+      "version_name": "1.4",
+      "version_code": "1",
+      "min_sdk": "21",
+      "target_sdk": "28",
+      "class_count": 41,
+      "resource_count": 290,
+      "components": [
+        {
+          "kind": "activity",
+          "name": "org.qtproject.qt5.android.bindings.QtActivity",
+          "exported": null,
+          "exported_default": true,
+          "enabled": null
+        },
+        {
+          "kind": "service",
+          "name": "com.ftesc.VForegroundService",
+          "exported": true,
+          "exported_default": false,
+          "enabled": true
+        }
+      ],
+      "signature_verification": "not_performed",
+      "limitations": [
+        "Static decompiler observations do not establish runtime behavior; the APK is never executed.",
+        "Method signatures use provider display types; DEX prototypes come from frozen JADX metadata. Display names may be aliases, and overload indices are local to this engine and artifact.",
+        "Class inventories use parsed metadata before code generation, including synthetic members that may be omitted from decompiled source. Source positions remain unknown.",
+        "Incoming reference totals count JADX using nodes. Direct invoke entries within a using method report raw DEX code-unit offsets and method indexes, but coverage is limited to those nodes and directly matched invokes; it does not establish every possible dynamic or reflective call site.",
+        "Manifest summaries are parsed once by REA's bridge from the exact root AndroidManifest.xml resource, using namespace-aware XML attributes; decoded XML is retained. These summaries do not verify APK signatures, split APKs or Android runtime capture."
+      ]
+    },
+    {
+      "artifact_id": "android-v1_5",
+      "apk_sha256": "35e6ec43fddd08071e7ec61fb4be5534cc6fc16ad9aaf431d3723eeda25dffc9",
+      "package_evidence_id": "ev_f3fd8cb452f4ff2cb40ce1537d00cb912c6a1f376ed7f9a07ed976b663f3a7c0",
+      "summary_evidence_id": "ev_580c2165d27a03cc17d44e5f4dec521599b1340bb14be06a33aa99691ddc421d",
+      "package_name": "org.qtproject.example",
+      "version_name": "1.5",
+      "version_code": "1",
+      "min_sdk": "21",
+      "target_sdk": "28",
+      "class_count": 41,
+      "resource_count": 150,
+      "components": [
+        {
+          "kind": "activity",
+          "name": "org.qtproject.qt5.android.bindings.QtActivity",
+          "exported": null,
+          "exported_default": true,
+          "enabled": null
+        },
+        {
+          "kind": "service",
+          "name": "com.ftesc.VForegroundService",
+          "exported": true,
+          "exported_default": false,
+          "enabled": true
+        }
+      ],
+      "signature_verification": "not_performed",
+      "limitations": [
+        "Static decompiler observations do not establish runtime behavior; the APK is never executed.",
+        "Method signatures use provider display types; DEX prototypes come from frozen JADX metadata. Display names may be aliases, and overload indices are local to this engine and artifact.",
+        "Class inventories use parsed metadata before code generation, including synthetic members that may be omitted from decompiled source. Source positions remain unknown.",
+        "Incoming reference totals count JADX using nodes. Direct invoke entries within a using method report raw DEX code-unit offsets and method indexes, but coverage is limited to those nodes and directly matched invokes; it does not establish every possible dynamic or reflective call site.",
+        "Manifest summaries are parsed once by REA's bridge from the exact root AndroidManifest.xml resource, using namespace-aware XML attributes; decoded XML is retained. These summaries do not verify APK signatures, split APKs or Android runtime capture."
+      ]
+    },
+    {
+      "artifact_id": "android-v1_6",
+      "apk_sha256": "26404ff6467971ff7c0fedbe1f326c6b0ccb5722571b7309d9913818960b4d7e",
+      "package_evidence_id": "ev_d3cfdb958d8368f24a8b4dced39886e274a422b913ca44c0bc0d656a2164589a",
+      "summary_evidence_id": "ev_281316843446b9a17383ff091ad04d5e96835c55db09b9a6cec1ee005774c7cd",
+      "package_name": "org.qtproject.example",
+      "version_name": "1.6",
+      "version_code": "1",
+      "min_sdk": "21",
+      "target_sdk": "28",
+      "class_count": 41,
+      "resource_count": 148,
+      "components": [
+        {
+          "kind": "activity",
+          "name": "org.qtproject.qt5.android.bindings.QtActivity",
+          "exported": null,
+          "exported_default": true,
+          "enabled": null
+        },
+        {
+          "kind": "service",
+          "name": "com.ftesc.VForegroundService",
+          "exported": true,
+          "exported_default": false,
+          "enabled": true
+        }
+      ],
+      "signature_verification": "not_performed",
+      "limitations": [
+        "Static decompiler observations do not establish runtime behavior; the APK is never executed.",
+        "Method signatures use provider display types; DEX prototypes come from frozen JADX metadata. Display names may be aliases, and overload indices are local to this engine and artifact.",
+        "Class inventories use parsed metadata before code generation, including synthetic members that may be omitted from decompiled source. Source positions remain unknown.",
+        "Incoming reference totals count JADX using nodes. Direct invoke entries within a using method report raw DEX code-unit offsets and method indexes, but coverage is limited to those nodes and directly matched invokes; it does not establish every possible dynamic or reflective call site.",
+        "Manifest summaries are parsed once by REA's bridge from the exact root AndroidManifest.xml resource, using namespace-aware XML attributes; decoded XML is retained. These summaries do not verify APK signatures, split APKs or Android runtime capture."
+      ]
+    }
+  ]
+}

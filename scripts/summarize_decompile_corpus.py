@@ -49,9 +49,10 @@ def summarize(manifest: dict) -> dict:
             "Warning-marker counts overlap and do not measure the fraction of correct or usable pseudocode.",
         ],
     }
-    if not isinstance(manifest, dict) or manifest.get("schema_version") != 1 or not isinstance(manifest.get("images"), list):
+    if not isinstance(manifest, dict) or manifest.get("schema_version") not in (1, 2) or not isinstance(manifest.get("images"), list):
         result["issues"].append("invalid-corpus-manifest")
         return result
+    result["source_schema_version"] = manifest["schema_version"]
     seen = set()
     totals = Counter()
     for row_number, item in enumerate(manifest["images"]):
@@ -126,9 +127,10 @@ def summarize(manifest: dict) -> dict:
     # Do not silently hide unknown/unmeasured jobs inside a global percentage.
     reviewed = manifest.get("reviewed_job_receipts", [])
     pending = manifest.get("pending_job_receipts", [])
-    if not isinstance(reviewed, list) or not isinstance(pending, list):
+    skipped = manifest.get("skipped_job_receipts", [])
+    if not isinstance(reviewed, list) or not isinstance(pending, list) or not isinstance(skipped, list):
         result["issues"].append("invalid-job-receipts")
-        reviewed, pending = [], []
+        reviewed, pending, skipped = [], [], []
     result["jobs_without_successful_export_observation"] = [
         {"id": row.get("id"), "state": row.get("reviewed_state"), "receipt_sha256": row.get("receipt_sha256")}
         for row in reviewed if isinstance(row, dict) and row.get("reviewed_state") in {"provider_error", "command_failed"}
@@ -136,6 +138,7 @@ def summarize(manifest: dict) -> dict:
     result["pending_job_receipts"] = [
         {"id": row.get("id"), "state": row.get("state")} for row in pending if isinstance(row, dict)
     ]
+    result["skipped_job_receipts"] = [dict(row) for row in skipped if isinstance(row, dict)]
     return result
 
 

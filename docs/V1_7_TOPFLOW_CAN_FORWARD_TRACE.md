@@ -1,5 +1,15 @@
 # V1.7 TopFlow setup selection and CAN-forward request path
 
+> **5 December 2026 supersession:** the common V1.7 TX helper's exact prefix is
+> now statically resolved as `0x10 | canId_u8 | original_INFO`. The two former
+> protected-target values are import hint/name RVAs; the original VFS image
+> resolves their slots to `QByteArray::prepend(char)` and `QMetaObject::activate`.
+> Complete `.text` and `.idata` equality ties that interpretation to this exact
+> wrapper. See [the import-resolution proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
+> The dated protected-code/prefix-unknown statements below record the earlier
+> investigation and are superseded for these two slots. SKU/firmware selection,
+> slave correlation and live behavior remain open.
+
 **Binary:** Flipsky_ESC_Tool_V1.7_20261029.exe  
 **SHA-256:** dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38  
 **Provider:** REA 6.10.1 / Ghidra 12.2  

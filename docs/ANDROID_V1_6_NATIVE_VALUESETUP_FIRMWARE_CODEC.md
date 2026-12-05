@@ -5,6 +5,8 @@
 **ARM64 application library SHA-256:** `7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc`  
 **Method:** static ARM64 disassembly and relocation resolution with Rizin 0.9.1; no binary or firmware execution.
 
+> **5 December 2026 correction:** The firmware CMD 0x22 reply uses `writeEncryptSuccess(bool)` and a timer-based client progression, not the setup-secret integer ACK described in the original checkpoint. The new [instruction-backed state-machine report](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md) also resolves the 200,600-byte common size guard, UUID input construction, image size/CRC trailer and negative-ACK mapping. Earlier addresses below use ELF coordinates; the new report records the current Ghidra bias explicitly.
+
 ## 1. ValueSetup XML parser: the wire order is explicitly ValueSeque
 
 The native parser `ValueSetups::configValueStreamXml(QXmlStreamReader&)` is at `0x002539E8` (7,740 bytes). Its control flow establishes the division between data definitions, serialization order and presentation groups.
@@ -91,7 +93,7 @@ The native helper at `0x24DEBC` rounds scaled values to nearest integer with hal
 
 Thus `+123.5 → +124` and `-123.5 → -124`. The existing Python `_round_away_from_zero` helper matches this. New regression tests now explicitly exercise negative halfway cases and IEEE negative-zero preservation.
 
-## 4. Firmware authorization preflight: TEA and secret-key ACK
+## 4. Firmware authorization preflight: TEA and firmware reply
 
 Native functions:
 
@@ -108,9 +110,9 @@ The `encrypt` function zero-pads to an 8-byte multiple, then applies TEA to 64-b
 
 The result is handed to `UartComm::writeMcuEncrypt(ValueByteArr&)` at `0x0024AFE0`. That method constructs a one-byte `0x22` value prefix, replaces the following 16-byte region with the encrypted buffer, and passes the resulting byte array to `UartComm::uartSendDataToFtesc`. This establishes a distinct authorization/preflight request before the firmware erase/write stages; it is not itself the firmware image block transfer.
 
-The native Qt metaobject contains signal `2ftescMotorSignalSecretKeyCheckAck(int)` and slot `1ValueSecretKeyCheckedSlot(int)`. The preflight path uses a 2,000 ms timer and waits for this ACK. The slot sets its internal secret-valid flag only when the ACK integer equals **0**; `-1` and other non-zero values leave the flag invalid. The UI exposes an `Invalid SecretKey` failure string.
+**Corrected 2026-12-05:** Firmware CMD 0x22 dispatches the first data byte as `writeEncryptSuccess(bool)` (nonzero means true). Its callback stores the boolean and quits the event loop; the inspected caller checks timer activity, without reading that stored boolean before entering the erase/write routine. The 2,000 ms timeout is confirmed. `ftescMotorSignalSecretKeyCheckAck(int)` and `ValueSecretKeyCheckedSlot(int)` instead belong to the combined setup-read CMD 0x1C path; that slot sets the flag on 0, clears it on -1 and does not show a clear for every other integer. It is not the firmware preflight acknowledgement. See the [state-machine report](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md#3-uuid-and-authorization-response-two-distinct-ack-families).
 
-The full challenge generation and device-side validation semantics remain unresolved. In particular, the presence of a static application-side TEA key does not prove the key is universal across ESC models or firmware families.
+The 5 December instruction review identifies the application-side 16-byte input as the first 12 UUID-response bytes followed by four 0x01 bytes. Device-side validation semantics remain unresolved. In particular, the presence of a static application-side TEA key does not prove the key is universal across ESC models or firmware families.
 
 ## 5. Firmware erase and block-write pipeline
 
@@ -145,7 +147,7 @@ The helper makes at most **three total attempts**. It waits for the block respon
 - returns other response codes immediately;
 - returns `-20` once all three attempts have been consumed.
 
-The response flag is exposed through `UartComm::ftescFirmwareWriteBlockSuccessFalg(bool)`. The exact on-wire ACK payload and the semantics of every non-`-10` status are not fully mapped yet.
+The response flag is exposed through `UartComm::ftescFirmwareWriteBlockSuccessFalg(bool)`. The 5 December review resolves its first-data-byte test: nonzero becomes true. The waiting callback maps true to 1 and false to -1; no response retains -10. Negative replies return immediately; only timeouts are retried. Late/duplicate-response correlation and device-side behavior remain unvalidated.
 
 ## 6. Confirmed vs unresolved
 
@@ -153,16 +155,16 @@ The response flag is exposed through `UartComm::ftescFirmwareWriteBlockSuccessFa
 - XML `ValueSeque` is copied into the native ordered QList used by setup serialization/deserialization.
 - Setup blocks use a caller-supplied big-endian U32 marker, which the decoder checks before parsing the ordered values.
 - All nine `valueTET` encodings, their signedness/widths, big-endian order and scaled rounding rule are mapped.
-- Firmware preflight uses TEA with 16-byte input and embedded 128-bit key material, then a `0x22` request and integer ACK validation.
+- Firmware preflight uses TEA with 16-byte input and embedded 128-bit key material, then a `0x22` request and boolean signal; the timer-based client progression is corrected in the 5 December state-machine report.
 - Firmware erase is a separate `0x16` operation with a response wait.
 - The writer uses a `0x18` path with bytewise XOR transform, 240-byte maximum chunks and at most three total attempts per block.
 
 **Still unresolved:**
-- exact plaintext/challenge source and device-side secret-check protocol semantics;
+- device-side secret-check protocol semantics (the client input source is now identified);
 - how the static key is provisioned/selected for each model or firmware generation;
-- complete erase envelope, flash sectors/addressing and success response mapping;
+- bootloader flash sectors/addressing and physical erase behavior (the client sends original image size and maps the boolean reply in the 5 December report);
 - all write envelope fields and the meaning of secondary tags;
-- exact ACK payload correlation, sequence/block numbering and progress accounting;
+- late/duplicate ACK correlation and device block tracking (the client size/CRC trailer and progress accounting are resolved in the 5 December report);
 - whole-image integrity/signature/authentication beyond the static TEA preflight and XOR layer;
 - mapping of the 17 embedded images to exact MCU, ESC model, SKU and board revision;
 - partial-update recovery, resume/rollback and bootloader recovery semantics;

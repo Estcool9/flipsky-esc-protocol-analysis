@@ -1,0 +1,1338 @@
+{
+  "artifacts": [
+    {
+      "apk_sha256": "81737802180f8e09b2fe71050c4ee307f0020c88d15d6117a5b2eb27e80e7a9f",
+      "artifact_id": "android-v1_4",
+      "dex": [
+        {
+          "bytes": 226716,
+          "class_definitions": 130,
+          "class_descriptors": [
+            "Lorg/kde/necessitas/ministro/IMinistro$Stub$Proxy;",
+            "Lorg/kde/necessitas/ministro/IMinistro$Stub;",
+            "Lorg/kde/necessitas/ministro/IMinistro;",
+            "Lorg/kde/necessitas/ministro/IMinistroCallback$Stub$Proxy;",
+            "Lorg/kde/necessitas/ministro/IMinistroCallback$Stub;",
+            "Lorg/kde/necessitas/ministro/IMinistroCallback;",
+            "Lorg/qtproject/example/BuildConfig;",
+            "Lorg/qtproject/example/R$array;",
+            "Lorg/qtproject/example/R$drawable;",
+            "Lorg/qtproject/example/R$layout;",
+            "Lorg/qtproject/example/R$string;",
+            "Lorg/qtproject/example/R;",
+            "Lorg/qtproject/qt5/android/ButtonStruct;",
+            "Lorg/qtproject/qt5/android/CursorHandle;",
+            "Lorg/qtproject/qt5/android/CursorView;",
+            "Lorg/qtproject/qt5/android/EditContextView$ContextButton;",
+            "Lorg/qtproject/qt5/android/EditContextView$OnClickListener;",
+            "Lorg/qtproject/qt5/android/EditContextView;",
+            "Lorg/qtproject/qt5/android/EditPopupMenu;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$DrawableCache;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$FakeCanvas$Size;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$FakeCanvas;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$SimpleJsonWriter;",
+            "Lorg/qtproject/qt5/android/ExtractStyle;",
+            "Lorg/qtproject/qt5/android/HideKeyboardRunnable;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$2$1$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$2$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$2;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$3;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$4;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$5;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$6;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$7;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$8$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$8$2;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$8;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate;",
+            "Lorg/qtproject/qt5/android/QtEditText;",
+            "Lorg/qtproject/qt5/android/QtExtractedText;",
+            "Lorg/qtproject/qt5/android/QtInputConnection;",
+            "Lorg/qtproject/qt5/android/QtLayout$LayoutParams;",
+            "Lorg/qtproject/qt5/android/QtLayout;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$1$1;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$1$2;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$1;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$2;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper;",
+            "Lorg/qtproject/qt5/android/QtNative$10;",
+            "Lorg/qtproject/qt5/android/QtNative$11;",
+            "Lorg/qtproject/qt5/android/QtNative$12;",
+            "Lorg/qtproject/qt5/android/QtNative$13;",
+            "Lorg/qtproject/qt5/android/QtNative$14;",
+            "Lorg/qtproject/qt5/android/QtNative$15$1;",
+            "Lorg/qtproject/qt5/android/QtNative$15;",
+            "Lorg/qtproject/qt5/android/QtNative$16;",
+            "Lorg/qtproject/qt5/android/QtNative$17;",
+            "Lorg/qtproject/qt5/android/QtNative$18;",
+            "Lorg/qtproject/qt5/android/QtNative$19;",
+            "Lorg/qtproject/qt5/android/QtNative$1;",
+            "Lorg/qtproject/qt5/android/QtNative$20;",
+            "Lorg/qtproject/qt5/android/QtNative$21;",
+            "Lorg/qtproject/qt5/android/QtNative$22;",
+            "Lorg/qtproject/qt5/android/QtNative$23;",
+            "Lorg/qtproject/qt5/android/QtNative$24;",
+            "Lorg/qtproject/qt5/android/QtNative$25;",
+            "Lorg/qtproject/qt5/android/QtNative$26;",
+            "Lorg/qtproject/qt5/android/QtNative$27;",
+            "Lorg/qtproject/qt5/android/QtNative$2;",
+            "Lorg/qtproject/qt5/android/QtNative$3;",
+            "Lorg/qtproject/qt5/android/QtNative$4;",
+            "Lorg/qtproject/qt5/android/QtNative$5;",
+            "Lorg/qtproject/qt5/android/QtNative$6;",
+            "Lorg/qtproject/qt5/android/QtNative$7;",
+            "Lorg/qtproject/qt5/android/QtNative$8;",
+            "Lorg/qtproject/qt5/android/QtNative$9;",
+            "Lorg/qtproject/qt5/android/QtNative;",
+            "Lorg/qtproject/qt5/android/QtNativeDialogHelper;",
+            "Lorg/qtproject/qt5/android/QtNativeInputConnection;",
+            "Lorg/qtproject/qt5/android/QtNativeLibrariesDir;",
+            "Lorg/qtproject/qt5/android/QtServiceDelegate;",
+            "Lorg/qtproject/qt5/android/QtSurface$1;",
+            "Lorg/qtproject/qt5/android/QtSurface;",
+            "Lorg/qtproject/qt5/android/QtThread$1;",
+            "Lorg/qtproject/qt5/android/QtThread$2;",
+            "Lorg/qtproject/qt5/android/QtThread;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate$1;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate$AccessibilityManagerListener;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate$HoverEventListener;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate;",
+            "Lorg/qtproject/qt5/android/accessibility/QtNativeAccessibility;",
+            "Lorg/qtproject/qt5/android/bearer/QtNetworkReceiver$1;",
+            "Lorg/qtproject/qt5/android/bearer/QtNetworkReceiver$BroadcastReceiverPrivate;",
+            "Lorg/qtproject/qt5/android/bearer/QtNetworkReceiver;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivity;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivityLoader$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivityLoader$2;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivityLoader;",
+            "Lorg/qtproject/qt5/android/bindings/QtApplication$InvokeResult;",
+            "Lorg/qtproject/qt5/android/bindings/QtApplication;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$2;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$3$1$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$3$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$3;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$4;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader;",
+            "Lorg/qtproject/qt5/android/bindings/QtService;",
+            "Lorg/qtproject/qt5/android/bindings/QtServiceLoader;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothBroadcastReceiver;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothInputStreamThread;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$1;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$2;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$3;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$4;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$GattEntry;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$GattEntryType;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$IoJobType;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$ReadWriteJob;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$TimeoutRunnable;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$1;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$2;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$ClientCharacteristicManager$Entry;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$ClientCharacteristicManager;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothSocketServer;",
+            "Lorg/qtproject/qt5/android/extras/QtAndroidBinder;",
+            "Lorg/qtproject/qt5/android/extras/QtAndroidServiceConnection;",
+            "Lorg/qtproject/qt5/android/extras/QtNative;"
+          ],
+          "declared_foreground_service_defined": false,
+          "header_integrity": {
+            "adler32_matches": true,
+            "computed_adler32": 2110106130,
+            "computed_sha1": "da6f9eb38f2fc76858bdf17fc26670a2275d0903",
+            "declared_adler32": 2110106130,
+            "declared_sha1": "cbe7d41433bc52853bd9bc4fb9cb37a070e3fecf",
+            "sha1_matches": false
+          },
+          "method_ids_including_references": 1771,
+          "name": "classes.dex",
+          "nested_class_descriptors": 89,
+          "sha256": "0fd23da8b52c72f21a430be44d5076092ff39117b46cbe782bbb7a0d978d4c91",
+          "top_level_class_descriptors": 41,
+          "version": "035"
+        }
+      ],
+      "files": [
+        {
+          "bytes": 3486,
+          "path": "sources/org/kde/necessitas/ministro/IMinistro.java",
+          "provenance_normalized_sha256": "47a4201d9f829cc75090ed7c368fcbf3c6da94e58cf7a52d605b0318bb981a86",
+          "sha256": "4cb6bc7db9e2bb6187176c762eb72b32236a535d7a194e6e66211dca840ba78d"
+        },
+        {
+          "bytes": 3114,
+          "path": "sources/org/kde/necessitas/ministro/IMinistroCallback.java",
+          "provenance_normalized_sha256": "3df9b677b55a69cf1b3ed556c6cfe6a1082228604348b65d587bca75a6a0d5a8",
+          "sha256": "da3fe87725d24fd983e00e45e3c8f4912191b84c91fc8f8738252fcdc716c308"
+        },
+        {
+          "bytes": 507,
+          "path": "sources/org/qtproject/example/BuildConfig.java",
+          "provenance_normalized_sha256": "6e46126b61e05c678beccd6f5ea98f1ef0089df90eba148a7166604c90c59ee8",
+          "sha256": "8628de3be4b9d621321b70ee7a08f56d6cad289c34e2acb90e223fff66f64af3"
+        },
+        {
+          "bytes": 950,
+          "path": "sources/org/qtproject/example/R.java",
+          "provenance_normalized_sha256": "7635133d1a4bb49e7fb8456ed9a94a2875cacf90f26f4dd202f37858d047c218",
+          "sha256": "a0d8601a0fb5c77dd2ff74175e0c657b1e1509def4a65911dfa7276ce509cc23"
+        },
+        {
+          "bytes": 787,
+          "path": "sources/org/qtproject/qt5/android/ButtonStruct.java",
+          "provenance_normalized_sha256": "01efa44b4a6a220381c8c21612386a01cf82d502588ab88c28b3755a25c879d1",
+          "sha256": "961bccfe54ff454b1ed3215934f19ade3ebcd66b7c13733c973fe979d71dcbed"
+        },
+        {
+          "bytes": 4373,
+          "path": "sources/org/qtproject/qt5/android/CursorHandle.java",
+          "provenance_normalized_sha256": "627cb11ed479711e277467ec5d2d2358f07392d4733ecd35c95324671d85fa62",
+          "sha256": "ad12918aa9b01db6e61c6cfd5158ba3b00b4c371495af214a55f7ddbac1aa32d"
+        },
+        {
+          "bytes": 1605,
+          "path": "sources/org/qtproject/qt5/android/CursorView.java",
+          "provenance_normalized_sha256": "f97f73803c06008395fd3766549647c92414f96a91445c1c08de084e236d0905",
+          "sha256": "bafe01a1555911f142aef7fa08426bff365ffbcf0a98538985d74b76c450e66e"
+        },
+        {
+          "bytes": 2884,
+          "path": "sources/org/qtproject/qt5/android/EditContextView.java",
+          "provenance_normalized_sha256": "e07c71b4e0a2553fbfb2c271af498aa4655c87509221395fa5aabd037e789084",
+          "sha256": "65a44ce6c9d168c0614cf38e932aa4a5b59dffe5b9baf655e897284f25f01818"
+        },
+        {
+          "bytes": 4703,
+          "path": "sources/org/qtproject/qt5/android/EditPopupMenu.java",
+          "provenance_normalized_sha256": "ad708399b14720defdf299a37bfade3a2b04c47bb7dc91e6b6ee7f5157e6982a",
+          "sha256": "cc2f27fe0b92d54c6f0bcd6b758174f3e08af804e7ce4866d257eeb0e4d257d1"
+        },
+        {
+          "bytes": 140359,
+          "path": "sources/org/qtproject/qt5/android/ExtractStyle.java",
+          "provenance_normalized_sha256": "5a006fc6440ec3618327cb2acbcd22b1cb0fa82ade4ae5d9a61c272af19e221d",
+          "sha256": "54b23df24ef8e1c5aee8f00a777a609136f126785ad9a4c6fb608c96b98a0cf5"
+        },
+        {
+          "bytes": 968,
+          "path": "sources/org/qtproject/qt5/android/HideKeyboardRunnable.java",
+          "provenance_normalized_sha256": "b21136c88fdd9d658b74fc6ed039949dec8e664ab3ba21bb9c5a42381ad4c6c0",
+          "sha256": "e9c118df7d36ad806632b66ff8cbeba94b6a5f0add41d0f8f5ee6281837e13ce"
+        },
+        {
+          "bytes": 50056,
+          "path": "sources/org/qtproject/qt5/android/QtActivityDelegate.java",
+          "provenance_normalized_sha256": "b62d00fc24ecd829a593eceeaee38ab56e8eaeb0ff023dbc95ef2026fa97a12b",
+          "sha256": "17354c88b7fbd142923ee389f45ad17177638a0fc3e50fb3d3b96bda7f8f3d1f"
+        },
+        {
+          "bytes": 1870,
+          "path": "sources/org/qtproject/qt5/android/QtEditText.java",
+          "provenance_normalized_sha256": "1c254c6c74ddb9da74697ca19736ebdc1aa3efc08d0e201af1da9186c40fb4f5",
+          "sha256": "9c1e101431838311293f10354be3ecff70a56b528901aa8a2089e27a0c719cf9"
+        },
+        {
+          "bytes": 429,
+          "path": "sources/org/qtproject/qt5/android/QtExtractedText.java",
+          "provenance_normalized_sha256": "28a911633d4eac3ef55a80465fbd5c9efb1f10634ceca7eb2317ed91e33a995d",
+          "sha256": "529d08831f073e52d4049ace68bbfeabecc4bcc39ee61a523588d4f16a6aaa2f"
+        },
+        {
+          "bytes": 6572,
+          "path": "sources/org/qtproject/qt5/android/QtInputConnection.java",
+          "provenance_normalized_sha256": "9ebad5480baccb024711e5430d82e124c12fc9b219a22832b952c6c593e64427",
+          "sha256": "a84b6db5e5b94b69a681c172d8d2259702262bc818551fb0f0fa10b92077b790"
+        },
+        {
+          "bytes": 4593,
+          "path": "sources/org/qtproject/qt5/android/QtLayout.java",
+          "provenance_normalized_sha256": "e151a48cd72700c6383a2df29f4f521a7c6b78fbc4bbc6c8c701b37ad4cc526d",
+          "sha256": "b4255519f59bc979b9c884ec5379fcb9c59a11747570026c899f281941ad4d3f"
+        },
+        {
+          "bytes": 14337,
+          "path": "sources/org/qtproject/qt5/android/QtMessageDialogHelper.java",
+          "provenance_normalized_sha256": "6cf1cefa735c4f4daa6997ff2fa5d41ff828993352b8a6d05d90cdbc3dc387c2",
+          "sha256": "2bd6b144f8f47e64428378ea6abd16834a618a94ced634e7faa111d5605904a4"
+        },
+        {
+          "bytes": 39816,
+          "path": "sources/org/qtproject/qt5/android/QtNative.java",
+          "provenance_normalized_sha256": "95b9c772a1b504b5f92d3ea29ff85674f6b33eeed8d5c009d8297eee5bacaed4",
+          "sha256": "19a8c5991f3a5bb9bc9541b8f431ed6f9b10779676a3d0e0660fb619dc419941"
+        },
+        {
+          "bytes": 315,
+          "path": "sources/org/qtproject/qt5/android/QtNativeDialogHelper.java",
+          "provenance_normalized_sha256": "984c3568b7af8bba53c923227b15285b9535e9d27de83f226a524fe69952477b",
+          "sha256": "914bc30517121c398ce4f16eaac86e359e9c6f053e5e69c8979ac1eec1e6a437"
+        },
+        {
+          "bytes": 1303,
+          "path": "sources/org/qtproject/qt5/android/QtNativeInputConnection.java",
+          "provenance_normalized_sha256": "36d740a936e90ba673343c57d850547a78bc01e295ce4df2a60061fa2b55c176",
+          "sha256": "2471b519f511f48c5d4447b5e8c25499fb8989c30110cd0dcf90ae49bb9deb3a"
+        },
+        {
+          "bytes": 648,
+          "path": "sources/org/qtproject/qt5/android/QtNativeLibrariesDir.java",
+          "provenance_normalized_sha256": "75de57e96549a0dc6b9913ae6ecc9aeba45aac32814bb8ba57a769fa6541385d",
+          "sha256": "ae46c365b44f07d043c3457b8fba6daf8a15ef725c96984b460b9af359374e8c"
+        },
+        {
+          "bytes": 5180,
+          "path": "sources/org/qtproject/qt5/android/QtServiceDelegate.java",
+          "provenance_normalized_sha256": "a21d34b810bce9a39612c11a956a823bae265874f21122ad26bbd25d193fe342",
+          "sha256": "731b1a974976230aaecdd732b9a8d95b9be4d8b8d23bd6a99a034a73ce29644d"
+        },
+        {
+          "bytes": 2635,
+          "path": "sources/org/qtproject/qt5/android/QtSurface.java",
+          "provenance_normalized_sha256": "2d69621fdfa4a9177a5a44e00cdb630daa0f6ec692e8ca103022fa1505f80df0",
+          "sha256": "ee9f38059bb98d7dc0d731ce5d371728fb11f56c657e2e73bededed5c33b1503"
+        },
+        {
+          "bytes": 2741,
+          "path": "sources/org/qtproject/qt5/android/QtThread.java",
+          "provenance_normalized_sha256": "58efbdfb701c9ea0946a3d3bfcaab559fdf6940b8593ca7c4d3a9a056db1eec3",
+          "sha256": "e7f19ef92649b4543e35568626f23fbd5da675ee588aac82575acee2b9f38a97"
+        },
+        {
+          "bytes": 13785,
+          "path": "sources/org/qtproject/qt5/android/accessibility/QtAccessibilityDelegate.java",
+          "provenance_normalized_sha256": "691c2f32df9803a41ee68147568ef45cb9364f20468c975432b5e8139e8fc62c",
+          "sha256": "e0a32a87f8689bca708f68b3df4a2da243a970deaca2f331134129211626b0a0"
+        },
+        {
+          "bytes": 855,
+          "path": "sources/org/qtproject/qt5/android/accessibility/QtNativeAccessibility.java",
+          "provenance_normalized_sha256": "d21edfefbf36e1d4e824b95db929540dbfd310d9ee5a64a1e671bd3ce93fab5b",
+          "sha256": "a36269ec5286213396b711358aac507b4a75200b918dafb3dc8eb28c92668e96"
+        },
+        {
+          "bytes": 1822,
+          "path": "sources/org/qtproject/qt5/android/bearer/QtNetworkReceiver.java",
+          "provenance_normalized_sha256": "97ec05dca42ee3717f5d4c5e0f176d6c135f14ed39fba571a80ac8a1cea5e19e",
+          "sha256": "cb7901bf5029b8bf346b2fd90b1f8d367358af410303cdfffabd9989e7805eab"
+        },
+        {
+          "bytes": 29539,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtActivity.java",
+          "provenance_normalized_sha256": "a59d9489e54ef54d1d977060c9872119ed11162fdfc99009578999ed6b96b834",
+          "sha256": "af5895f1620e4cd0e9e631ea6d4b4de2a26f31d54e450a550eb5450a8b1fd884"
+        },
+        {
+          "bytes": 5332,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtActivityLoader.java",
+          "provenance_normalized_sha256": "13a41b0383158d4cca4455cdaeee9952e2a9711c33b5642279eb7f5d391e9986",
+          "sha256": "2eb153be2716a2ba6d86d0d4088023e6987ff62edeb37ac78ed22697c8babccc"
+        },
+        {
+          "bytes": 5080,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtApplication.java",
+          "provenance_normalized_sha256": "807c0245df51d662729c175ec115a8c5c188f603b82028fd6bf8bee5ec4e11b0",
+          "sha256": "29dd42924a413eecb234a0bf4998e1108cfc83a9c58bc97411968e411d589454"
+        },
+        {
+          "bytes": 22244,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtLoader.java",
+          "provenance_normalized_sha256": "d5931c01151922883e13fc863eeeb3b2e2ceed255e09dc2a2e77147f3929edf2",
+          "sha256": "24df24ac4d0aabc20242019d576b03278be8e6af7b4a6ad9ca265745f39443cd"
+        },
+        {
+          "bytes": 3239,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtService.java",
+          "provenance_normalized_sha256": "51eecb08524bd31c0fe4a43f1574948917d84413f78900be4f70dc952c515973",
+          "sha256": "30e143b3b4afb93b7e06b5144c790a505fcdfccfc0f9817542d4492c9fbeedee"
+        },
+        {
+          "bytes": 1397,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtServiceLoader.java",
+          "provenance_normalized_sha256": "72319a0fc0e4e4e1b5a0281238f3619d65085eece29fb3939bc4dbd500cdc9e4",
+          "sha256": "dac396325195a1dcd0b422f6e9f42524760e047cd1aba616f10f49ba544491a2"
+        },
+        {
+          "bytes": 4152,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothBroadcastReceiver.java",
+          "provenance_normalized_sha256": "daeebead72dde83006bdd0ad1eaeaa5c53d96bf59ca254e8b596939c37957a64",
+          "sha256": "35c2b704ab5d76ebdcb22e7fadcb4fee723717c6db3ee04330913656ab6c41cc"
+        },
+        {
+          "bytes": 1733,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothInputStreamThread.java",
+          "provenance_normalized_sha256": "8664c23d09c0a5a4a6de8149a3a4663036786c36e429241a3f4df19264c9a6f2",
+          "sha256": "ff0b4b06460a57c5ad9410d52f1d71b5ccb57f86c9d779a22dceca0aa23572d0"
+        },
+        {
+          "bytes": 57621,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothLE.java",
+          "provenance_normalized_sha256": "5d8ffbed685adc94d74d33afbdc8996786b4e3f0bb5d3dc4a25c792e9825726f",
+          "sha256": "91b733d2442f2c95a0e2949b284572a66a65d7bfe68cd285cdf1758b4d2bfe8f"
+        },
+        {
+          "bytes": 21071,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothLEServer.java",
+          "provenance_normalized_sha256": "5b2ecda32dec961aa52ee4bb3b4cdcb905f8dbbadb0cc82f2ddaf9b7e238eebd",
+          "sha256": "09b43c26b83f6b64be6cf324b805d873e1abac0ad970b764f7b5c06473efb1cf"
+        },
+        {
+          "bytes": 3752,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothSocketServer.java",
+          "provenance_normalized_sha256": "b9758d36f22857c23bbcae936a9bcdbc854285bd827ab48a702b3da97bf249b4",
+          "sha256": "a6bf54d695857c8edcb906abc8a1a195d984b7205edfce124b69d1d5fe46641a"
+        },
+        {
+          "bytes": 743,
+          "path": "sources/org/qtproject/qt5/android/extras/QtAndroidBinder.java",
+          "provenance_normalized_sha256": "5acea1a44d3b1af1b4c6b49eeb51fd7b867f879288fe20a6b7e2f2a433681445",
+          "sha256": "a9ba637d3d48f476d5090f1bf1ba53c9d6c2b8db06afe50e4df07503730ff0bf"
+        },
+        {
+          "bytes": 1062,
+          "path": "sources/org/qtproject/qt5/android/extras/QtAndroidServiceConnection.java",
+          "provenance_normalized_sha256": "fd42c3c7010578aebaa80f7ea82bb1760ebe4356b497f3c5f4cd1c6cbcdeb6de",
+          "sha256": "48d121aca1d317c0989ea16afdb651f2c570208b70903cd1def5b1cd2bdbb4eb"
+        },
+        {
+          "bytes": 485,
+          "path": "sources/org/qtproject/qt5/android/extras/QtNative.java",
+          "provenance_normalized_sha256": "76cd73e22cf8a8b9439c1f0a3b89f4acb7f702e74eb6ab2ef3bea5ce1e7ede07",
+          "sha256": "393cc6b6bcbe7867976c713b83a694e6b8457dac65b53f2048d8429732ff7a41"
+        }
+      ],
+      "jadx_exit_code_recorded": 0,
+      "verified_output_files": 41
+    },
+    {
+      "apk_sha256": "35e6ec43fddd08071e7ec61fb4be5534cc6fc16ad9aaf431d3723eeda25dffc9",
+      "artifact_id": "android-v1_5",
+      "dex": [
+        {
+          "bytes": 226716,
+          "class_definitions": 130,
+          "class_descriptors": [
+            "Lorg/kde/necessitas/ministro/IMinistro$Stub$Proxy;",
+            "Lorg/kde/necessitas/ministro/IMinistro$Stub;",
+            "Lorg/kde/necessitas/ministro/IMinistro;",
+            "Lorg/kde/necessitas/ministro/IMinistroCallback$Stub$Proxy;",
+            "Lorg/kde/necessitas/ministro/IMinistroCallback$Stub;",
+            "Lorg/kde/necessitas/ministro/IMinistroCallback;",
+            "Lorg/qtproject/example/BuildConfig;",
+            "Lorg/qtproject/example/R$array;",
+            "Lorg/qtproject/example/R$drawable;",
+            "Lorg/qtproject/example/R$layout;",
+            "Lorg/qtproject/example/R$string;",
+            "Lorg/qtproject/example/R;",
+            "Lorg/qtproject/qt5/android/ButtonStruct;",
+            "Lorg/qtproject/qt5/android/CursorHandle;",
+            "Lorg/qtproject/qt5/android/CursorView;",
+            "Lorg/qtproject/qt5/android/EditContextView$ContextButton;",
+            "Lorg/qtproject/qt5/android/EditContextView$OnClickListener;",
+            "Lorg/qtproject/qt5/android/EditContextView;",
+            "Lorg/qtproject/qt5/android/EditPopupMenu;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$DrawableCache;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$FakeCanvas$Size;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$FakeCanvas;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$SimpleJsonWriter;",
+            "Lorg/qtproject/qt5/android/ExtractStyle;",
+            "Lorg/qtproject/qt5/android/HideKeyboardRunnable;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$2$1$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$2$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$2;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$3;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$4;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$5;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$6;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$7;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$8$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$8$2;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$8;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate;",
+            "Lorg/qtproject/qt5/android/QtEditText;",
+            "Lorg/qtproject/qt5/android/QtExtractedText;",
+            "Lorg/qtproject/qt5/android/QtInputConnection;",
+            "Lorg/qtproject/qt5/android/QtLayout$LayoutParams;",
+            "Lorg/qtproject/qt5/android/QtLayout;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$1$1;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$1$2;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$1;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$2;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper;",
+            "Lorg/qtproject/qt5/android/QtNative$10;",
+            "Lorg/qtproject/qt5/android/QtNative$11;",
+            "Lorg/qtproject/qt5/android/QtNative$12;",
+            "Lorg/qtproject/qt5/android/QtNative$13;",
+            "Lorg/qtproject/qt5/android/QtNative$14;",
+            "Lorg/qtproject/qt5/android/QtNative$15$1;",
+            "Lorg/qtproject/qt5/android/QtNative$15;",
+            "Lorg/qtproject/qt5/android/QtNative$16;",
+            "Lorg/qtproject/qt5/android/QtNative$17;",
+            "Lorg/qtproject/qt5/android/QtNative$18;",
+            "Lorg/qtproject/qt5/android/QtNative$19;",
+            "Lorg/qtproject/qt5/android/QtNative$1;",
+            "Lorg/qtproject/qt5/android/QtNative$20;",
+            "Lorg/qtproject/qt5/android/QtNative$21;",
+            "Lorg/qtproject/qt5/android/QtNative$22;",
+            "Lorg/qtproject/qt5/android/QtNative$23;",
+            "Lorg/qtproject/qt5/android/QtNative$24;",
+            "Lorg/qtproject/qt5/android/QtNative$25;",
+            "Lorg/qtproject/qt5/android/QtNative$26;",
+            "Lorg/qtproject/qt5/android/QtNative$27;",
+            "Lorg/qtproject/qt5/android/QtNative$2;",
+            "Lorg/qtproject/qt5/android/QtNative$3;",
+            "Lorg/qtproject/qt5/android/QtNative$4;",
+            "Lorg/qtproject/qt5/android/QtNative$5;",
+            "Lorg/qtproject/qt5/android/QtNative$6;",
+            "Lorg/qtproject/qt5/android/QtNative$7;",
+            "Lorg/qtproject/qt5/android/QtNative$8;",
+            "Lorg/qtproject/qt5/android/QtNative$9;",
+            "Lorg/qtproject/qt5/android/QtNative;",
+            "Lorg/qtproject/qt5/android/QtNativeDialogHelper;",
+            "Lorg/qtproject/qt5/android/QtNativeInputConnection;",
+            "Lorg/qtproject/qt5/android/QtNativeLibrariesDir;",
+            "Lorg/qtproject/qt5/android/QtServiceDelegate;",
+            "Lorg/qtproject/qt5/android/QtSurface$1;",
+            "Lorg/qtproject/qt5/android/QtSurface;",
+            "Lorg/qtproject/qt5/android/QtThread$1;",
+            "Lorg/qtproject/qt5/android/QtThread$2;",
+            "Lorg/qtproject/qt5/android/QtThread;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate$1;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate$AccessibilityManagerListener;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate$HoverEventListener;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate;",
+            "Lorg/qtproject/qt5/android/accessibility/QtNativeAccessibility;",
+            "Lorg/qtproject/qt5/android/bearer/QtNetworkReceiver$1;",
+            "Lorg/qtproject/qt5/android/bearer/QtNetworkReceiver$BroadcastReceiverPrivate;",
+            "Lorg/qtproject/qt5/android/bearer/QtNetworkReceiver;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivity;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivityLoader$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivityLoader$2;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivityLoader;",
+            "Lorg/qtproject/qt5/android/bindings/QtApplication$InvokeResult;",
+            "Lorg/qtproject/qt5/android/bindings/QtApplication;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$2;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$3$1$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$3$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$3;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$4;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader;",
+            "Lorg/qtproject/qt5/android/bindings/QtService;",
+            "Lorg/qtproject/qt5/android/bindings/QtServiceLoader;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothBroadcastReceiver;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothInputStreamThread;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$1;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$2;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$3;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$4;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$GattEntry;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$GattEntryType;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$IoJobType;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$ReadWriteJob;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$TimeoutRunnable;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$1;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$2;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$ClientCharacteristicManager$Entry;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$ClientCharacteristicManager;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothSocketServer;",
+            "Lorg/qtproject/qt5/android/extras/QtAndroidBinder;",
+            "Lorg/qtproject/qt5/android/extras/QtAndroidServiceConnection;",
+            "Lorg/qtproject/qt5/android/extras/QtNative;"
+          ],
+          "declared_foreground_service_defined": false,
+          "header_integrity": {
+            "adler32_matches": true,
+            "computed_adler32": 4261586830,
+            "computed_sha1": "83c6286fdecd53ddb6131f1c74575acf30830dc9",
+            "declared_adler32": 4261586830,
+            "declared_sha1": "ce4a23ae1a57c78539eeabc9208b864ba384038e",
+            "sha1_matches": false
+          },
+          "method_ids_including_references": 1771,
+          "name": "classes.dex",
+          "nested_class_descriptors": 89,
+          "sha256": "20b2555470a6688165b919faa043c969b1c45e5cf0780b3a326799efd008f91b",
+          "top_level_class_descriptors": 41,
+          "version": "035"
+        }
+      ],
+      "files": [
+        {
+          "bytes": 3486,
+          "path": "sources/org/kde/necessitas/ministro/IMinistro.java",
+          "provenance_normalized_sha256": "47a4201d9f829cc75090ed7c368fcbf3c6da94e58cf7a52d605b0318bb981a86",
+          "sha256": "ac9d3f79ae3bb4b32e83f2180856495efd54f414a7895f469c5be593e07e15f3"
+        },
+        {
+          "bytes": 3114,
+          "path": "sources/org/kde/necessitas/ministro/IMinistroCallback.java",
+          "provenance_normalized_sha256": "3df9b677b55a69cf1b3ed556c6cfe6a1082228604348b65d587bca75a6a0d5a8",
+          "sha256": "0e77a169193e005c765bc0c49c2052f9df5bba71f4d283eb1a4ff60cf80c2b70"
+        },
+        {
+          "bytes": 507,
+          "path": "sources/org/qtproject/example/BuildConfig.java",
+          "provenance_normalized_sha256": "f557e9fba4dc664e66fcf4889cd92a6e769600a4b1114cfe69473a980e5160db",
+          "sha256": "dfec0682d75e40447fc35ddf393edc850fc44fd253ae2c4af8846662d523178d"
+        },
+        {
+          "bytes": 950,
+          "path": "sources/org/qtproject/example/R.java",
+          "provenance_normalized_sha256": "7635133d1a4bb49e7fb8456ed9a94a2875cacf90f26f4dd202f37858d047c218",
+          "sha256": "5bbce6aacc51a07d2b4ce571f34e1785f90c5beca0dafce3b80dbd873627dba0"
+        },
+        {
+          "bytes": 787,
+          "path": "sources/org/qtproject/qt5/android/ButtonStruct.java",
+          "provenance_normalized_sha256": "01efa44b4a6a220381c8c21612386a01cf82d502588ab88c28b3755a25c879d1",
+          "sha256": "4ef8fa6db3881e251c0582770fdaa7bb8fab45911b01c354076ca8b139012ba5"
+        },
+        {
+          "bytes": 4373,
+          "path": "sources/org/qtproject/qt5/android/CursorHandle.java",
+          "provenance_normalized_sha256": "627cb11ed479711e277467ec5d2d2358f07392d4733ecd35c95324671d85fa62",
+          "sha256": "d7b1659e33afbda9388e7ba33eb9e7c409f0e5f80c29b18998919b42442b069f"
+        },
+        {
+          "bytes": 1605,
+          "path": "sources/org/qtproject/qt5/android/CursorView.java",
+          "provenance_normalized_sha256": "f97f73803c06008395fd3766549647c92414f96a91445c1c08de084e236d0905",
+          "sha256": "fd60affdd4b14707939cc1c32d82c8c49749371c3189f9e85b69fce7ce136b2c"
+        },
+        {
+          "bytes": 2884,
+          "path": "sources/org/qtproject/qt5/android/EditContextView.java",
+          "provenance_normalized_sha256": "e07c71b4e0a2553fbfb2c271af498aa4655c87509221395fa5aabd037e789084",
+          "sha256": "19b5e5eb3876313d183e00e554653f87b0c971ac94370dad812a7612c57dad66"
+        },
+        {
+          "bytes": 4703,
+          "path": "sources/org/qtproject/qt5/android/EditPopupMenu.java",
+          "provenance_normalized_sha256": "ad708399b14720defdf299a37bfade3a2b04c47bb7dc91e6b6ee7f5157e6982a",
+          "sha256": "4ab0d0d01847e62392977f322d71aa616859b0dcf110e33e1a5857a820fffacf"
+        },
+        {
+          "bytes": 140359,
+          "path": "sources/org/qtproject/qt5/android/ExtractStyle.java",
+          "provenance_normalized_sha256": "5a006fc6440ec3618327cb2acbcd22b1cb0fa82ade4ae5d9a61c272af19e221d",
+          "sha256": "d4c419cd5d4ca6cedcc7f3092719315edc4c6c6fe04a2b10776632fe4a70b09a"
+        },
+        {
+          "bytes": 968,
+          "path": "sources/org/qtproject/qt5/android/HideKeyboardRunnable.java",
+          "provenance_normalized_sha256": "b21136c88fdd9d658b74fc6ed039949dec8e664ab3ba21bb9c5a42381ad4c6c0",
+          "sha256": "5fb8f4c509c57ce99c1cd5a2c3c7167285f55e98785b236a5aa507d98d8dad62"
+        },
+        {
+          "bytes": 50056,
+          "path": "sources/org/qtproject/qt5/android/QtActivityDelegate.java",
+          "provenance_normalized_sha256": "b62d00fc24ecd829a593eceeaee38ab56e8eaeb0ff023dbc95ef2026fa97a12b",
+          "sha256": "7074bda0b67a5f2c4800bf2620513910d87803cd0871b4589c134a316a871168"
+        },
+        {
+          "bytes": 1870,
+          "path": "sources/org/qtproject/qt5/android/QtEditText.java",
+          "provenance_normalized_sha256": "1c254c6c74ddb9da74697ca19736ebdc1aa3efc08d0e201af1da9186c40fb4f5",
+          "sha256": "9affa9cb234eeecd490ffccb08fec2a0af4d73bcabfb11320e743c6648ce9dd6"
+        },
+        {
+          "bytes": 429,
+          "path": "sources/org/qtproject/qt5/android/QtExtractedText.java",
+          "provenance_normalized_sha256": "28a911633d4eac3ef55a80465fbd5c9efb1f10634ceca7eb2317ed91e33a995d",
+          "sha256": "fa38310a025127e9792d33ea96e63fa9d43890468c49776fe80d9a5bef69396e"
+        },
+        {
+          "bytes": 6572,
+          "path": "sources/org/qtproject/qt5/android/QtInputConnection.java",
+          "provenance_normalized_sha256": "9ebad5480baccb024711e5430d82e124c12fc9b219a22832b952c6c593e64427",
+          "sha256": "3fa5cc2f8b64fd0f9d276d2df3c5b939dd2ffe369f1653d1f0e0317a77f773a5"
+        },
+        {
+          "bytes": 4593,
+          "path": "sources/org/qtproject/qt5/android/QtLayout.java",
+          "provenance_normalized_sha256": "e151a48cd72700c6383a2df29f4f521a7c6b78fbc4bbc6c8c701b37ad4cc526d",
+          "sha256": "5e2e18cc494ffd820f8914f1627ef1a697c467f6501dd3d14874f5165ee629b9"
+        },
+        {
+          "bytes": 14337,
+          "path": "sources/org/qtproject/qt5/android/QtMessageDialogHelper.java",
+          "provenance_normalized_sha256": "6cf1cefa735c4f4daa6997ff2fa5d41ff828993352b8a6d05d90cdbc3dc387c2",
+          "sha256": "a53db57e2e93da1954948333c29ee77b67603df307470112e5d316e117fbeacd"
+        },
+        {
+          "bytes": 39816,
+          "path": "sources/org/qtproject/qt5/android/QtNative.java",
+          "provenance_normalized_sha256": "95b9c772a1b504b5f92d3ea29ff85674f6b33eeed8d5c009d8297eee5bacaed4",
+          "sha256": "59a65b12f935ada448352bb5e2aed51867faae3e6de1b8723a19b4e8294baf1d"
+        },
+        {
+          "bytes": 315,
+          "path": "sources/org/qtproject/qt5/android/QtNativeDialogHelper.java",
+          "provenance_normalized_sha256": "984c3568b7af8bba53c923227b15285b9535e9d27de83f226a524fe69952477b",
+          "sha256": "4ccb0a370abf4007dbd1801a886b1ff08258eca6c65c159c3cfa39553dcfdef2"
+        },
+        {
+          "bytes": 1303,
+          "path": "sources/org/qtproject/qt5/android/QtNativeInputConnection.java",
+          "provenance_normalized_sha256": "36d740a936e90ba673343c57d850547a78bc01e295ce4df2a60061fa2b55c176",
+          "sha256": "2e591314b618919b0b018b3cbab01a4eb72207c4e06d92d9b3148212aaffa1f3"
+        },
+        {
+          "bytes": 648,
+          "path": "sources/org/qtproject/qt5/android/QtNativeLibrariesDir.java",
+          "provenance_normalized_sha256": "75de57e96549a0dc6b9913ae6ecc9aeba45aac32814bb8ba57a769fa6541385d",
+          "sha256": "89f1a0c3a0eee5c6959cbf057d4e2d3b64ca4533b61737238e90c207f62a1ef9"
+        },
+        {
+          "bytes": 5180,
+          "path": "sources/org/qtproject/qt5/android/QtServiceDelegate.java",
+          "provenance_normalized_sha256": "a21d34b810bce9a39612c11a956a823bae265874f21122ad26bbd25d193fe342",
+          "sha256": "b145fc092810e3549e1c945d462e48789069c1dd193ed6459f224e0035f6abf5"
+        },
+        {
+          "bytes": 2635,
+          "path": "sources/org/qtproject/qt5/android/QtSurface.java",
+          "provenance_normalized_sha256": "2d69621fdfa4a9177a5a44e00cdb630daa0f6ec692e8ca103022fa1505f80df0",
+          "sha256": "3ecf3a7945cfe27033d85741d6e70e7a88158aaf5c3c552de2b78b4d87b45f52"
+        },
+        {
+          "bytes": 2741,
+          "path": "sources/org/qtproject/qt5/android/QtThread.java",
+          "provenance_normalized_sha256": "58efbdfb701c9ea0946a3d3bfcaab559fdf6940b8593ca7c4d3a9a056db1eec3",
+          "sha256": "ef47604c34c4f42d8c50728c8f0943de5e37b9ed8df1df6948954335942e9b86"
+        },
+        {
+          "bytes": 13785,
+          "path": "sources/org/qtproject/qt5/android/accessibility/QtAccessibilityDelegate.java",
+          "provenance_normalized_sha256": "691c2f32df9803a41ee68147568ef45cb9364f20468c975432b5e8139e8fc62c",
+          "sha256": "0e381c3cf619cbc11b8fb911d8c0b357b4fbc072c0934014050b74f4b1c5c154"
+        },
+        {
+          "bytes": 855,
+          "path": "sources/org/qtproject/qt5/android/accessibility/QtNativeAccessibility.java",
+          "provenance_normalized_sha256": "d21edfefbf36e1d4e824b95db929540dbfd310d9ee5a64a1e671bd3ce93fab5b",
+          "sha256": "f57b067b73f42924357eb0c304517be8f98ec572200dbdb05cb1c32722f2806c"
+        },
+        {
+          "bytes": 1822,
+          "path": "sources/org/qtproject/qt5/android/bearer/QtNetworkReceiver.java",
+          "provenance_normalized_sha256": "97ec05dca42ee3717f5d4c5e0f176d6c135f14ed39fba571a80ac8a1cea5e19e",
+          "sha256": "3f32eb7e23a5030d7d5909868a0e1bc5c730cae28ad11b91b16aeffab2dc37bd"
+        },
+        {
+          "bytes": 29539,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtActivity.java",
+          "provenance_normalized_sha256": "a59d9489e54ef54d1d977060c9872119ed11162fdfc99009578999ed6b96b834",
+          "sha256": "e7b118647f551e6697e8442da597e2e944d24203b100b4a414223675dfed9b0b"
+        },
+        {
+          "bytes": 5332,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtActivityLoader.java",
+          "provenance_normalized_sha256": "13a41b0383158d4cca4455cdaeee9952e2a9711c33b5642279eb7f5d391e9986",
+          "sha256": "ebb4b6e558f6ec8fa493534552fef1a88fe37dc2e2694cde771e7689b3a7ff3c"
+        },
+        {
+          "bytes": 5080,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtApplication.java",
+          "provenance_normalized_sha256": "807c0245df51d662729c175ec115a8c5c188f603b82028fd6bf8bee5ec4e11b0",
+          "sha256": "8884de4f88c7fa716f304791fe7ecc7e5165914bb30f043f58bc23e2e40f7cdf"
+        },
+        {
+          "bytes": 22244,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtLoader.java",
+          "provenance_normalized_sha256": "d5931c01151922883e13fc863eeeb3b2e2ceed255e09dc2a2e77147f3929edf2",
+          "sha256": "8b501007f880601114002810ba9fad45323667bf945433c522b10508eba6fabb"
+        },
+        {
+          "bytes": 3239,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtService.java",
+          "provenance_normalized_sha256": "51eecb08524bd31c0fe4a43f1574948917d84413f78900be4f70dc952c515973",
+          "sha256": "74bb32e510249c750058876ec7f5a57b42d6c35cc228b2703628a263a66d6b66"
+        },
+        {
+          "bytes": 1397,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtServiceLoader.java",
+          "provenance_normalized_sha256": "72319a0fc0e4e4e1b5a0281238f3619d65085eece29fb3939bc4dbd500cdc9e4",
+          "sha256": "336eb0e4cbd6c385c2a6e00dcb1165724f59841836c7a453acbb9ddce13c53e4"
+        },
+        {
+          "bytes": 4152,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothBroadcastReceiver.java",
+          "provenance_normalized_sha256": "daeebead72dde83006bdd0ad1eaeaa5c53d96bf59ca254e8b596939c37957a64",
+          "sha256": "09bd23cdfa592ae1763b6e4ffeaa1aa89d92c7bbca13c4dd6e8dad6869313021"
+        },
+        {
+          "bytes": 1733,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothInputStreamThread.java",
+          "provenance_normalized_sha256": "8664c23d09c0a5a4a6de8149a3a4663036786c36e429241a3f4df19264c9a6f2",
+          "sha256": "21c39e23c096a15ef13e8063f83f3c42c79b34247e9c34fa27905f0bbdf5f437"
+        },
+        {
+          "bytes": 57621,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothLE.java",
+          "provenance_normalized_sha256": "5d8ffbed685adc94d74d33afbdc8996786b4e3f0bb5d3dc4a25c792e9825726f",
+          "sha256": "cb7243024e0070ca4887c4a54859b132cfb405dce28bd9e5ae2516f8c62eccc5"
+        },
+        {
+          "bytes": 21071,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothLEServer.java",
+          "provenance_normalized_sha256": "5b2ecda32dec961aa52ee4bb3b4cdcb905f8dbbadb0cc82f2ddaf9b7e238eebd",
+          "sha256": "b000f73c3796a49707aff389f35478985ce869bbec73dd5181ff8e54b27b1246"
+        },
+        {
+          "bytes": 3752,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothSocketServer.java",
+          "provenance_normalized_sha256": "b9758d36f22857c23bbcae936a9bcdbc854285bd827ab48a702b3da97bf249b4",
+          "sha256": "f2ba09bab3b2e983aa241c2875489ed877c51449a13d75f08d6538ee81e85ec3"
+        },
+        {
+          "bytes": 743,
+          "path": "sources/org/qtproject/qt5/android/extras/QtAndroidBinder.java",
+          "provenance_normalized_sha256": "5acea1a44d3b1af1b4c6b49eeb51fd7b867f879288fe20a6b7e2f2a433681445",
+          "sha256": "5596e1e19dca74af3320d400cba334c0bc13b053f1db708fc56b8f24922aa916"
+        },
+        {
+          "bytes": 1062,
+          "path": "sources/org/qtproject/qt5/android/extras/QtAndroidServiceConnection.java",
+          "provenance_normalized_sha256": "fd42c3c7010578aebaa80f7ea82bb1760ebe4356b497f3c5f4cd1c6cbcdeb6de",
+          "sha256": "e8b0558cff6ae7a260baf72d228d8031ecbd8c566d0b9e6c9677d3ee79c192e4"
+        },
+        {
+          "bytes": 485,
+          "path": "sources/org/qtproject/qt5/android/extras/QtNative.java",
+          "provenance_normalized_sha256": "76cd73e22cf8a8b9439c1f0a3b89f4acb7f702e74eb6ab2ef3bea5ce1e7ede07",
+          "sha256": "2172171169fc12c92ae63f3ac8f4e4e891b1ff4ff7e059c811270fd511f143fd"
+        }
+      ],
+      "jadx_exit_code_recorded": 0,
+      "verified_output_files": 41
+    },
+    {
+      "apk_sha256": "26404ff6467971ff7c0fedbe1f326c6b0ccb5722571b7309d9913818960b4d7e",
+      "artifact_id": "android-v1_6",
+      "dex": [
+        {
+          "bytes": 226716,
+          "class_definitions": 130,
+          "class_descriptors": [
+            "Lorg/kde/necessitas/ministro/IMinistro$Stub$Proxy;",
+            "Lorg/kde/necessitas/ministro/IMinistro$Stub;",
+            "Lorg/kde/necessitas/ministro/IMinistro;",
+            "Lorg/kde/necessitas/ministro/IMinistroCallback$Stub$Proxy;",
+            "Lorg/kde/necessitas/ministro/IMinistroCallback$Stub;",
+            "Lorg/kde/necessitas/ministro/IMinistroCallback;",
+            "Lorg/qtproject/example/BuildConfig;",
+            "Lorg/qtproject/example/R$array;",
+            "Lorg/qtproject/example/R$drawable;",
+            "Lorg/qtproject/example/R$layout;",
+            "Lorg/qtproject/example/R$string;",
+            "Lorg/qtproject/example/R;",
+            "Lorg/qtproject/qt5/android/ButtonStruct;",
+            "Lorg/qtproject/qt5/android/CursorHandle;",
+            "Lorg/qtproject/qt5/android/CursorView;",
+            "Lorg/qtproject/qt5/android/EditContextView$ContextButton;",
+            "Lorg/qtproject/qt5/android/EditContextView$OnClickListener;",
+            "Lorg/qtproject/qt5/android/EditContextView;",
+            "Lorg/qtproject/qt5/android/EditPopupMenu;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$DrawableCache;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$FakeCanvas$Size;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$FakeCanvas;",
+            "Lorg/qtproject/qt5/android/ExtractStyle$SimpleJsonWriter;",
+            "Lorg/qtproject/qt5/android/ExtractStyle;",
+            "Lorg/qtproject/qt5/android/HideKeyboardRunnable;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$2$1$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$2$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$2;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$3;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$4;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$5;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$6;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$7;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$8$1;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$8$2;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate$8;",
+            "Lorg/qtproject/qt5/android/QtActivityDelegate;",
+            "Lorg/qtproject/qt5/android/QtEditText;",
+            "Lorg/qtproject/qt5/android/QtExtractedText;",
+            "Lorg/qtproject/qt5/android/QtInputConnection;",
+            "Lorg/qtproject/qt5/android/QtLayout$LayoutParams;",
+            "Lorg/qtproject/qt5/android/QtLayout;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$1$1;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$1$2;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$1;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper$2;",
+            "Lorg/qtproject/qt5/android/QtMessageDialogHelper;",
+            "Lorg/qtproject/qt5/android/QtNative$10;",
+            "Lorg/qtproject/qt5/android/QtNative$11;",
+            "Lorg/qtproject/qt5/android/QtNative$12;",
+            "Lorg/qtproject/qt5/android/QtNative$13;",
+            "Lorg/qtproject/qt5/android/QtNative$14;",
+            "Lorg/qtproject/qt5/android/QtNative$15$1;",
+            "Lorg/qtproject/qt5/android/QtNative$15;",
+            "Lorg/qtproject/qt5/android/QtNative$16;",
+            "Lorg/qtproject/qt5/android/QtNative$17;",
+            "Lorg/qtproject/qt5/android/QtNative$18;",
+            "Lorg/qtproject/qt5/android/QtNative$19;",
+            "Lorg/qtproject/qt5/android/QtNative$1;",
+            "Lorg/qtproject/qt5/android/QtNative$20;",
+            "Lorg/qtproject/qt5/android/QtNative$21;",
+            "Lorg/qtproject/qt5/android/QtNative$22;",
+            "Lorg/qtproject/qt5/android/QtNative$23;",
+            "Lorg/qtproject/qt5/android/QtNative$24;",
+            "Lorg/qtproject/qt5/android/QtNative$25;",
+            "Lorg/qtproject/qt5/android/QtNative$26;",
+            "Lorg/qtproject/qt5/android/QtNative$27;",
+            "Lorg/qtproject/qt5/android/QtNative$2;",
+            "Lorg/qtproject/qt5/android/QtNative$3;",
+            "Lorg/qtproject/qt5/android/QtNative$4;",
+            "Lorg/qtproject/qt5/android/QtNative$5;",
+            "Lorg/qtproject/qt5/android/QtNative$6;",
+            "Lorg/qtproject/qt5/android/QtNative$7;",
+            "Lorg/qtproject/qt5/android/QtNative$8;",
+            "Lorg/qtproject/qt5/android/QtNative$9;",
+            "Lorg/qtproject/qt5/android/QtNative;",
+            "Lorg/qtproject/qt5/android/QtNativeDialogHelper;",
+            "Lorg/qtproject/qt5/android/QtNativeInputConnection;",
+            "Lorg/qtproject/qt5/android/QtNativeLibrariesDir;",
+            "Lorg/qtproject/qt5/android/QtServiceDelegate;",
+            "Lorg/qtproject/qt5/android/QtSurface$1;",
+            "Lorg/qtproject/qt5/android/QtSurface;",
+            "Lorg/qtproject/qt5/android/QtThread$1;",
+            "Lorg/qtproject/qt5/android/QtThread$2;",
+            "Lorg/qtproject/qt5/android/QtThread;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate$1;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate$AccessibilityManagerListener;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate$HoverEventListener;",
+            "Lorg/qtproject/qt5/android/accessibility/QtAccessibilityDelegate;",
+            "Lorg/qtproject/qt5/android/accessibility/QtNativeAccessibility;",
+            "Lorg/qtproject/qt5/android/bearer/QtNetworkReceiver$1;",
+            "Lorg/qtproject/qt5/android/bearer/QtNetworkReceiver$BroadcastReceiverPrivate;",
+            "Lorg/qtproject/qt5/android/bearer/QtNetworkReceiver;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivity;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivityLoader$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivityLoader$2;",
+            "Lorg/qtproject/qt5/android/bindings/QtActivityLoader;",
+            "Lorg/qtproject/qt5/android/bindings/QtApplication$InvokeResult;",
+            "Lorg/qtproject/qt5/android/bindings/QtApplication;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$2;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$3$1$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$3$1;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$3;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader$4;",
+            "Lorg/qtproject/qt5/android/bindings/QtLoader;",
+            "Lorg/qtproject/qt5/android/bindings/QtService;",
+            "Lorg/qtproject/qt5/android/bindings/QtServiceLoader;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothBroadcastReceiver;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothInputStreamThread;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$1;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$2;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$3;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$4;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$GattEntry;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$GattEntryType;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$IoJobType;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$ReadWriteJob;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE$TimeoutRunnable;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLE;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$1;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$2;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$ClientCharacteristicManager$Entry;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer$ClientCharacteristicManager;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothLEServer;",
+            "Lorg/qtproject/qt5/android/bluetooth/QtBluetoothSocketServer;",
+            "Lorg/qtproject/qt5/android/extras/QtAndroidBinder;",
+            "Lorg/qtproject/qt5/android/extras/QtAndroidServiceConnection;",
+            "Lorg/qtproject/qt5/android/extras/QtNative;"
+          ],
+          "declared_foreground_service_defined": false,
+          "header_integrity": {
+            "adler32_matches": true,
+            "computed_adler32": 2640357499,
+            "computed_sha1": "5317838a17e8cb512a0aefb28b9ea89156b10b8f",
+            "declared_adler32": 2640357499,
+            "declared_sha1": "5ac86cde3d1cfac8709a2243f7d600d93605fa90",
+            "sha1_matches": false
+          },
+          "method_ids_including_references": 1771,
+          "name": "classes.dex",
+          "nested_class_descriptors": 89,
+          "sha256": "380f0165335e01c17acebc154577bf5baa4aa7548279a76473fdca78d9086df1",
+          "top_level_class_descriptors": 41,
+          "version": "035"
+        }
+      ],
+      "files": [
+        {
+          "bytes": 3486,
+          "path": "sources/org/kde/necessitas/ministro/IMinistro.java",
+          "provenance_normalized_sha256": "47a4201d9f829cc75090ed7c368fcbf3c6da94e58cf7a52d605b0318bb981a86",
+          "sha256": "d34eb99c5356e5c7a9f7076de822f268b97fdd9159ce9d59b4eab3aeca185360"
+        },
+        {
+          "bytes": 3114,
+          "path": "sources/org/kde/necessitas/ministro/IMinistroCallback.java",
+          "provenance_normalized_sha256": "3df9b677b55a69cf1b3ed556c6cfe6a1082228604348b65d587bca75a6a0d5a8",
+          "sha256": "0eee596b18e19b2cfb27abc9a0d367e9f634e39538c42ef35507bea1fde3caa5"
+        },
+        {
+          "bytes": 507,
+          "path": "sources/org/qtproject/example/BuildConfig.java",
+          "provenance_normalized_sha256": "c9b4ab427a89ffa8005d98a3411cc6e86c6842235303ac3110be11241aab9dfa",
+          "sha256": "08cb1f569cab198841502d3810d3dd3d44502b48cad7d97834d7aecf803bcc7b"
+        },
+        {
+          "bytes": 950,
+          "path": "sources/org/qtproject/example/R.java",
+          "provenance_normalized_sha256": "7635133d1a4bb49e7fb8456ed9a94a2875cacf90f26f4dd202f37858d047c218",
+          "sha256": "7dec9c4bf2d68d4c1d56216ed818ee4c1ec714aef4adf94225c526620eba824d"
+        },
+        {
+          "bytes": 787,
+          "path": "sources/org/qtproject/qt5/android/ButtonStruct.java",
+          "provenance_normalized_sha256": "01efa44b4a6a220381c8c21612386a01cf82d502588ab88c28b3755a25c879d1",
+          "sha256": "ad81a01ab049f59ed5f62606cb618b8b9c2646299ceebba668c70844ecb132c5"
+        },
+        {
+          "bytes": 4373,
+          "path": "sources/org/qtproject/qt5/android/CursorHandle.java",
+          "provenance_normalized_sha256": "627cb11ed479711e277467ec5d2d2358f07392d4733ecd35c95324671d85fa62",
+          "sha256": "cb44855f6373ffed479d06d305cf29ee135dc6c1b5ca477cf0d5f30a640e72d3"
+        },
+        {
+          "bytes": 1605,
+          "path": "sources/org/qtproject/qt5/android/CursorView.java",
+          "provenance_normalized_sha256": "f97f73803c06008395fd3766549647c92414f96a91445c1c08de084e236d0905",
+          "sha256": "8e095f7906525dc7616408b52cdf72d76e0c3114c54c803bcf302c1702fed60b"
+        },
+        {
+          "bytes": 2884,
+          "path": "sources/org/qtproject/qt5/android/EditContextView.java",
+          "provenance_normalized_sha256": "e07c71b4e0a2553fbfb2c271af498aa4655c87509221395fa5aabd037e789084",
+          "sha256": "ebf3557e3d74df50a9ab05007826e8b246f11555b112813c9485697179fb0d4d"
+        },
+        {
+          "bytes": 4703,
+          "path": "sources/org/qtproject/qt5/android/EditPopupMenu.java",
+          "provenance_normalized_sha256": "ad708399b14720defdf299a37bfade3a2b04c47bb7dc91e6b6ee7f5157e6982a",
+          "sha256": "0209d82ff9141585c0fc1a6d37a14b1bc530ac3f46426cce2e381816f44a145e"
+        },
+        {
+          "bytes": 140359,
+          "path": "sources/org/qtproject/qt5/android/ExtractStyle.java",
+          "provenance_normalized_sha256": "5a006fc6440ec3618327cb2acbcd22b1cb0fa82ade4ae5d9a61c272af19e221d",
+          "sha256": "2674f3ff9f60a0c4c847b9edeb8821a26cdb91af7e84033bace1d4ce3617f735"
+        },
+        {
+          "bytes": 968,
+          "path": "sources/org/qtproject/qt5/android/HideKeyboardRunnable.java",
+          "provenance_normalized_sha256": "b21136c88fdd9d658b74fc6ed039949dec8e664ab3ba21bb9c5a42381ad4c6c0",
+          "sha256": "c7fdaf486ad7298331d0b9305e1f2f4a6d053562f8480b16f68032ade0918e0e"
+        },
+        {
+          "bytes": 50056,
+          "path": "sources/org/qtproject/qt5/android/QtActivityDelegate.java",
+          "provenance_normalized_sha256": "b62d00fc24ecd829a593eceeaee38ab56e8eaeb0ff023dbc95ef2026fa97a12b",
+          "sha256": "294edf917a30670a1a2e65790b9ff943a10d7b7dc948ba63a28810f09fa86713"
+        },
+        {
+          "bytes": 1870,
+          "path": "sources/org/qtproject/qt5/android/QtEditText.java",
+          "provenance_normalized_sha256": "1c254c6c74ddb9da74697ca19736ebdc1aa3efc08d0e201af1da9186c40fb4f5",
+          "sha256": "6a07180929b46d18ed4809f9a785cd2448e2294ea84f4a44c2a59767f34031da"
+        },
+        {
+          "bytes": 429,
+          "path": "sources/org/qtproject/qt5/android/QtExtractedText.java",
+          "provenance_normalized_sha256": "28a911633d4eac3ef55a80465fbd5c9efb1f10634ceca7eb2317ed91e33a995d",
+          "sha256": "a5916c99ba0520f1c26ba65014360ec2d211073798a2c289d274dddec78e4460"
+        },
+        {
+          "bytes": 6572,
+          "path": "sources/org/qtproject/qt5/android/QtInputConnection.java",
+          "provenance_normalized_sha256": "9ebad5480baccb024711e5430d82e124c12fc9b219a22832b952c6c593e64427",
+          "sha256": "aa2e92831f48a100457d2aba8d9c2bcce6f1c288347a0b1280ecce7245757266"
+        },
+        {
+          "bytes": 4593,
+          "path": "sources/org/qtproject/qt5/android/QtLayout.java",
+          "provenance_normalized_sha256": "e151a48cd72700c6383a2df29f4f521a7c6b78fbc4bbc6c8c701b37ad4cc526d",
+          "sha256": "ca16b0e87a760dcfabbd2d0827feb1ff544ee3ae5139d335eb17620700c07517"
+        },
+        {
+          "bytes": 14337,
+          "path": "sources/org/qtproject/qt5/android/QtMessageDialogHelper.java",
+          "provenance_normalized_sha256": "6cf1cefa735c4f4daa6997ff2fa5d41ff828993352b8a6d05d90cdbc3dc387c2",
+          "sha256": "503fb3d61b238843e051976a1469c92840eb5e70b72b6896de667c930e483d0f"
+        },
+        {
+          "bytes": 39816,
+          "path": "sources/org/qtproject/qt5/android/QtNative.java",
+          "provenance_normalized_sha256": "95b9c772a1b504b5f92d3ea29ff85674f6b33eeed8d5c009d8297eee5bacaed4",
+          "sha256": "4f237b3cfadd55f99fa5d1cc375f49d014c0df91993a781ce5b9af82d5df5749"
+        },
+        {
+          "bytes": 315,
+          "path": "sources/org/qtproject/qt5/android/QtNativeDialogHelper.java",
+          "provenance_normalized_sha256": "984c3568b7af8bba53c923227b15285b9535e9d27de83f226a524fe69952477b",
+          "sha256": "d5ca8f41f370c4bcdf19fa694dab2cc9bd989d008d0e3aec0c442dc54d782310"
+        },
+        {
+          "bytes": 1303,
+          "path": "sources/org/qtproject/qt5/android/QtNativeInputConnection.java",
+          "provenance_normalized_sha256": "36d740a936e90ba673343c57d850547a78bc01e295ce4df2a60061fa2b55c176",
+          "sha256": "c07e400ab6c7a13b57904e79833aee2085ecd87a07aa5b99ec09b2512794df69"
+        },
+        {
+          "bytes": 648,
+          "path": "sources/org/qtproject/qt5/android/QtNativeLibrariesDir.java",
+          "provenance_normalized_sha256": "75de57e96549a0dc6b9913ae6ecc9aeba45aac32814bb8ba57a769fa6541385d",
+          "sha256": "043127908d4817b53878db75f99784d229617281624e4fe0b7086e5590903ca9"
+        },
+        {
+          "bytes": 5180,
+          "path": "sources/org/qtproject/qt5/android/QtServiceDelegate.java",
+          "provenance_normalized_sha256": "a21d34b810bce9a39612c11a956a823bae265874f21122ad26bbd25d193fe342",
+          "sha256": "58b71e65c05927ffc8c078d2337caa9a85b73ff4f5a7b34d18f5773f612dec6d"
+        },
+        {
+          "bytes": 2635,
+          "path": "sources/org/qtproject/qt5/android/QtSurface.java",
+          "provenance_normalized_sha256": "2d69621fdfa4a9177a5a44e00cdb630daa0f6ec692e8ca103022fa1505f80df0",
+          "sha256": "10d2fb3b8bb233e8ad9c7352b16a876da814d7cab28624081665905ead95679c"
+        },
+        {
+          "bytes": 2741,
+          "path": "sources/org/qtproject/qt5/android/QtThread.java",
+          "provenance_normalized_sha256": "58efbdfb701c9ea0946a3d3bfcaab559fdf6940b8593ca7c4d3a9a056db1eec3",
+          "sha256": "fd6e18706813a790052c883455815bb49d9fa59c46155c0b607d2c9a29026ce7"
+        },
+        {
+          "bytes": 13785,
+          "path": "sources/org/qtproject/qt5/android/accessibility/QtAccessibilityDelegate.java",
+          "provenance_normalized_sha256": "691c2f32df9803a41ee68147568ef45cb9364f20468c975432b5e8139e8fc62c",
+          "sha256": "748dcaad6c0a6362cbc3506d83d38ddba6d75022f77966b5b3393fc3c1855d96"
+        },
+        {
+          "bytes": 855,
+          "path": "sources/org/qtproject/qt5/android/accessibility/QtNativeAccessibility.java",
+          "provenance_normalized_sha256": "d21edfefbf36e1d4e824b95db929540dbfd310d9ee5a64a1e671bd3ce93fab5b",
+          "sha256": "058e84913255739f691d2a742b7d4897005dee70d7af5ec2a328304e54e29ef4"
+        },
+        {
+          "bytes": 1822,
+          "path": "sources/org/qtproject/qt5/android/bearer/QtNetworkReceiver.java",
+          "provenance_normalized_sha256": "97ec05dca42ee3717f5d4c5e0f176d6c135f14ed39fba571a80ac8a1cea5e19e",
+          "sha256": "cd499ee110d60d101438086f6cf1fa9499c776d0fde9aa45d83b586cf8cb9e8e"
+        },
+        {
+          "bytes": 29539,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtActivity.java",
+          "provenance_normalized_sha256": "a59d9489e54ef54d1d977060c9872119ed11162fdfc99009578999ed6b96b834",
+          "sha256": "e81fd3f251763e7b6438f81cf82494835cbb92de84c71efee677306a20e2950c"
+        },
+        {
+          "bytes": 5332,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtActivityLoader.java",
+          "provenance_normalized_sha256": "13a41b0383158d4cca4455cdaeee9952e2a9711c33b5642279eb7f5d391e9986",
+          "sha256": "de516334b3611313227f7404f7111eff7f05a1aba5baeff3ad21cfaa38b148bf"
+        },
+        {
+          "bytes": 5080,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtApplication.java",
+          "provenance_normalized_sha256": "807c0245df51d662729c175ec115a8c5c188f603b82028fd6bf8bee5ec4e11b0",
+          "sha256": "88c66360ccecd00fcbb9bb2718701559628d0ddf85e94963660270b23876d761"
+        },
+        {
+          "bytes": 22244,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtLoader.java",
+          "provenance_normalized_sha256": "d5931c01151922883e13fc863eeeb3b2e2ceed255e09dc2a2e77147f3929edf2",
+          "sha256": "30f2f3866b745fb77b21e65bb8c3629e3ade13cb7848f8ded3450a51ed6e89e5"
+        },
+        {
+          "bytes": 3239,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtService.java",
+          "provenance_normalized_sha256": "51eecb08524bd31c0fe4a43f1574948917d84413f78900be4f70dc952c515973",
+          "sha256": "b556225801ef8236d009eaccb5851f5eb4cdab5ec1663bf7b9b681b88fc2d386"
+        },
+        {
+          "bytes": 1397,
+          "path": "sources/org/qtproject/qt5/android/bindings/QtServiceLoader.java",
+          "provenance_normalized_sha256": "72319a0fc0e4e4e1b5a0281238f3619d65085eece29fb3939bc4dbd500cdc9e4",
+          "sha256": "72873a34f5ea72a248410ff9f45d45842f11572382459a5d61ef1c9cb23a7c19"
+        },
+        {
+          "bytes": 4152,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothBroadcastReceiver.java",
+          "provenance_normalized_sha256": "daeebead72dde83006bdd0ad1eaeaa5c53d96bf59ca254e8b596939c37957a64",
+          "sha256": "ad2d72f8feb940450559754304f293b0980c8c1fe80fe3d257a102e35b516edf"
+        },
+        {
+          "bytes": 1733,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothInputStreamThread.java",
+          "provenance_normalized_sha256": "8664c23d09c0a5a4a6de8149a3a4663036786c36e429241a3f4df19264c9a6f2",
+          "sha256": "e6dfd78833a4a864ff7965f614d082d38ef4542b9c186f9d48ee857415e1385c"
+        },
+        {
+          "bytes": 57621,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothLE.java",
+          "provenance_normalized_sha256": "5d8ffbed685adc94d74d33afbdc8996786b4e3f0bb5d3dc4a25c792e9825726f",
+          "sha256": "59b29fc27ffb231929b3d55e9d70f5678b8875a5b2d1478cbf6ec95ddea86d1e"
+        },
+        {
+          "bytes": 21071,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothLEServer.java",
+          "provenance_normalized_sha256": "5b2ecda32dec961aa52ee4bb3b4cdcb905f8dbbadb0cc82f2ddaf9b7e238eebd",
+          "sha256": "5b5c9bd324e8075a5ac6c426bc1f91ba20ee83e3e95073f902f14a93d9c2ccc3"
+        },
+        {
+          "bytes": 3752,
+          "path": "sources/org/qtproject/qt5/android/bluetooth/QtBluetoothSocketServer.java",
+          "provenance_normalized_sha256": "b9758d36f22857c23bbcae936a9bcdbc854285bd827ab48a702b3da97bf249b4",
+          "sha256": "e357e78355185f88a59b9a359c84e57914918b69a4017ae02f5f942f73271458"
+        },
+        {
+          "bytes": 743,
+          "path": "sources/org/qtproject/qt5/android/extras/QtAndroidBinder.java",
+          "provenance_normalized_sha256": "5acea1a44d3b1af1b4c6b49eeb51fd7b867f879288fe20a6b7e2f2a433681445",
+          "sha256": "9eb2f9174504577117c776aff21590968d973d0e0971216b51e3910ba34b0dae"
+        },
+        {
+          "bytes": 1062,
+          "path": "sources/org/qtproject/qt5/android/extras/QtAndroidServiceConnection.java",
+          "provenance_normalized_sha256": "fd42c3c7010578aebaa80f7ea82bb1760ebe4356b497f3c5f4cd1c6cbcdeb6de",
+          "sha256": "d311097667486a3c1d3cb80b14e8a7a95ac30926e6e80fba5a4f7e50e51c13ee"
+        },
+        {
+          "bytes": 485,
+          "path": "sources/org/qtproject/qt5/android/extras/QtNative.java",
+          "provenance_normalized_sha256": "76cd73e22cf8a8b9439c1f0a3b89f4acb7f702e74eb6ab2ef3bea5ce1e7ede07",
+          "sha256": "a6b0286aa972293f1ca1635945e6120a35df761e0c8577c855bb4ee22904f5e7"
+        }
+      ],
+      "jadx_exit_code_recorded": 0,
+      "verified_output_files": 41
+    }
+  ],
+  "comparisons": [
+    {
+      "left": "android-v1_4",
+      "provenance_normalized_changed_files": [
+        "sources/org/qtproject/example/BuildConfig.java"
+      ],
+      "provenance_normalized_unchanged_files": 40,
+      "raw_dex_differences": {
+        "classes.dex": {
+          "differing_byte_positions": 24,
+          "range_count": 3,
+          "ranges": [
+            {
+              "end_offset_exclusive": 19,
+              "left_hex": "12aac57dcbe7d41433bc52",
+              "right_hex": "8ea702fece4a23ae1a57c7",
+              "start_offset": 8
+            },
+            {
+              "end_offset_exclusive": 32,
+              "left_hex": "3bd9bc4fb9cb37a070e3fecf",
+              "right_hex": "39eeabc9208b864ba384038e",
+              "start_offset": 20
+            },
+            {
+              "end_offset_exclusive": 155155,
+              "left_hex": "34",
+              "right_hex": "35",
+              "start_offset": 155154
+            }
+          ],
+          "ranges_truncated": false,
+          "same_size": true
+        }
+      },
+      "right": "android-v1_5",
+      "same_source_paths": true
+    },
+    {
+      "left": "android-v1_4",
+      "provenance_normalized_changed_files": [
+        "sources/org/qtproject/example/BuildConfig.java"
+      ],
+      "provenance_normalized_unchanged_files": 40,
+      "raw_dex_differences": {
+        "classes.dex": {
+          "differing_byte_positions": 25,
+          "range_count": 2,
+          "ranges": [
+            {
+              "end_offset_exclusive": 32,
+              "left_hex": "12aac57dcbe7d41433bc52853bd9bc4fb9cb37a070e3fecf",
+              "right_hex": "7ba8609d5ac86cde3d1cfac8709a2243f7d600d93605fa90",
+              "start_offset": 8
+            },
+            {
+              "end_offset_exclusive": 155155,
+              "left_hex": "34",
+              "right_hex": "36",
+              "start_offset": 155154
+            }
+          ],
+          "ranges_truncated": false,
+          "same_size": true
+        }
+      },
+      "right": "android-v1_6",
+      "same_source_paths": true
+    },
+    {
+      "left": "android-v1_5",
+      "provenance_normalized_changed_files": [
+        "sources/org/qtproject/example/BuildConfig.java"
+      ],
+      "provenance_normalized_unchanged_files": 40,
+      "raw_dex_differences": {
+        "classes.dex": {
+          "differing_byte_positions": 25,
+          "range_count": 2,
+          "ranges": [
+            {
+              "end_offset_exclusive": 32,
+              "left_hex": "8ea702fece4a23ae1a57c78539eeabc9208b864ba384038e",
+              "right_hex": "7ba8609d5ac86cde3d1cfac8709a2243f7d600d93605fa90",
+              "start_offset": 8
+            },
+            {
+              "end_offset_exclusive": 155155,
+              "left_hex": "35",
+              "right_hex": "36",
+              "start_offset": 155154
+            }
+          ],
+          "ranges_truncated": false,
+          "same_size": true
+        }
+      },
+      "right": "android-v1_6",
+      "same_source_paths": true
+    }
+  ],
+  "limitations": [
+    "Source-file equality is not a method-level correctness or runtime-equivalence proof.",
+    "DEX method_ids count includes references; it is not the number of implemented methods.",
+    "Standard root classes*.dex members are checked; dynamically loaded code remains unmeasured.",
+    "Native libraries, QML, firmware assets and hardware behavior are outside this comparison.",
+    "Missing foreground-service class is scoped to these DEX class definitions.",
+    "DEX SHA-1/Adler-32 mismatches are preserved; structural reads do not certify a valid DEX."
+  ],
+  "normalization": "Replace only exact JADX loaded-from comment paths for verified DEX inputs.",
+  "schema_version": 1,
+  "source_report_sha256": "ddb7d0ebb66e328a22aa0ece7d1ce3a7530789a50f9f98b22e9aedd491b1dd59",
+  "tool_sha256": "5a7c57e7d600306762fa705310c5c4da5ee5a5fa0c38b660095ac8354cc6e6b5"
+}

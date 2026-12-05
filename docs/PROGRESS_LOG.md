@@ -183,3 +183,11 @@ No binary sample was executed and no device command was sent. The historical rep
 - Identified Qt 5, C++, QML, QtSerialPort and QtBluetooth components.
 - Mapped the first UART signal/slot connections in the FtescLowLevelFace initialization path.
 - Published the project reports, analysis scripts, catalogs and all 13 extracted XML resources to GitHub. Larger text files are stored as gzip/base64 payloads; [the restoration guide](PAYLOAD_FORMAT.md) explains how to reconstruct them.
+
+## 2026-12-05 — verified native cohorts, CAN import resolution and firmware-state correction
+
+- Reverified the 15 acquired distributions and all 67,108 previously recorded pseudocode bodies; retained every failed export. Resumed two interrupted restored Windows exports and established an explicit 20-image application cohort separate from wrappers. See [session journal](SESSION_2026-12-05.md) and [generated dashboard](DECOMPILATION_PROGRESS.md).
+- Resolved Windows V1.7 CAN prefix through exact preserved imports and instruction arguments; corrected the former RVA-as-code interpretation. See [CAN proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
+- Reconstructed Android V1.6 firmware trailer, size gate, result mapping and timeout retry; corrected the firmware/configuration ACK confusion with an independent binary review. See [state machine](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md).
+- Reverified and compared all three Android DEX/Java output sets with explicit integrity anomalies and source/container identities. See [DEX comparison](ANDROID_DEX_COMPARISON_2026-12-05.md).
+- Rechecked current VESC source pins, BLE chunking and configuration behavior, and corrected the offline CAN position encoder. The historical 72.6% readiness estimate remains separate from measured export fractions and unmeasured semantic completeness.

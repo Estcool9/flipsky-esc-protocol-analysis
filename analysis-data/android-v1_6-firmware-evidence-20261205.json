@@ -1,0 +1,3006 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "scope": "Android V1.6 BLE APK ARM64; static client behavior only",
+  "library": {
+    "path": "/data/analysis/extracted/v1.6_ble_native/lib/arm64-v8a/libFilpsky_ESC_Tool_V1.6_20251014_arm64-v8a.so",
+    "sha256": "7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc",
+    "size_bytes": 8998672
+  },
+  "container": {
+    "sha256": "26404ff6467971ff7c0fedbe1f326c6b0ccb5722571b7309d9913818960b4d7e",
+    "relationship": "APK member digest verified in corpus manifest; not re-extracted by this collector"
+  },
+  "coordinate_system": {
+    "ghidra_bias_from_elf": 1048576,
+    "rule": "Ghidra address = ELF symbol value + 0x100000 for this indexed image",
+    "verified_symbols": [
+      {
+        "mangled_symbol": "_ZN17FtescLowLevelFace17firmwareUpdateProEiib7QStringS0_",
+        "elf_value": "0x23316c",
+        "elf_size": 2868,
+        "ghidra_address": "0x33316c"
+      },
+      {
+        "mangled_symbol": "_ZN8UartComm19writeEncryptSuccessEb",
+        "elf_value": "0x28117c",
+        "elf_size": 136,
+        "ghidra_address": "0x38117c"
+      },
+      {
+        "mangled_symbol": "_ZN17FtescLowLevelFace20firmwareWriteToFtescER10QByteArray",
+        "elf_value": "0x2310b4",
+        "elf_size": 1396,
+        "ghidra_address": "0x3310b4"
+      }
+    ],
+    "load_segments": [
+      {
+        "file_offset": 0,
+        "elf_va": 0,
+        "file_size": 8860676,
+        "memory_size": 8860676,
+        "flags": 5
+      },
+      {
+        "file_offset": 8863112,
+        "elf_va": 8867208,
+        "file_size": 133464,
+        "memory_size": 133920,
+        "flags": 6
+      }
+    ]
+  },
+  "index": {
+    "path": "/data/analysis/reports/android-v1_6-arm64-decompile-20261204/decompile-index.json",
+    "sha256": "2f705f4d242115b33f05f351b6972ed7745e0ef489b8624fe6e825219b5497ff",
+    "provider": {
+      "id": "ghidra",
+      "name": "Ghidra",
+      "version": "12.2"
+    },
+    "analysis_profile_digest": "6ad470d97abeee2ee20271a9343b98b6e3f48331a6ea9f26503f91e9fac8fbbf"
+  },
+  "qml": {
+    "path": "/data/analysis/extracted/v1.6_ble_embedded_resources/qml/CustomChartViewPas.qml/FirmwareUpdate.qml",
+    "sha256": "d530458be25182927880336041b344bae08fb1702a487e2a22e1f1a6c36775af",
+    "size_bytes": 34134,
+    "anchors": {
+      "firmwareUpdatePro(": [
+        612
+      ],
+      "onFtescFirmwareVerRecType(": [
+        725
+      ],
+      "onSendUpdateFwStatus(": [
+        758
+      ],
+      "enterBootMode()": [
+        710
+      ],
+      "obtainCanForwardSendFlag()": [
+        486
+      ],
+      "delayWithTimeout(": [
+        626,
+        714,
+        718
+      ],
+      "case -5:": [
+        649
+      ],
+      "esc_status_type == 0XAC": [
+        728,
+        729,
+        749
+      ],
+      "esc_status_type == 0XEF": [
+        734,
+        735,
+        751
+      ]
+    }
+  },
+  "functions": [
+    {
+      "ghidra_address": "0x33316c",
+      "elf_symbol_coordinate": "0x23316c",
+      "name": "FtescLowLevelFace::firmwareUpdatePro",
+      "relative_path": "functions/0x33316c.c",
+      "sha256": "30052098e407fd03d8a1739735d46c881f93d1b830d82cb89554ab308c836430",
+      "size_bytes": 15446,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x33316c",
+            "end": "0x3332df"
+          },
+          {
+            "start": "0x33332c",
+            "end": "0x333417"
+          },
+          {
+            "start": "0x333470",
+            "end": "0x33352b"
+          },
+          {
+            "start": "0x333558",
+            "end": "0x3335b7"
+          },
+          {
+            "start": "0x3335d0",
+            "end": "0x33367f"
+          },
+          {
+            "start": "0x333694",
+            "end": "0x3338b3"
+          },
+          {
+            "start": "0x333908",
+            "end": "0x3339c7"
+          },
+          {
+            "start": "0x3339ec",
+            "end": "0x333b5f"
+          },
+          {
+            "start": "0x333b8c",
+            "end": "0x333bff"
+          },
+          {
+            "start": "0x333c18",
+            "end": "0x333c37"
+          },
+          {
+            "start": "0x333c44",
+            "end": "0x333c53"
+          },
+          {
+            "start": "0x333c60",
+            "end": "0x333c93"
+          },
+          {
+            "start": "0x333c9c",
+            "end": "0x333c9f"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x3310b4",
+      "elf_symbol_coordinate": "0x2310b4",
+      "name": "FtescLowLevelFace::firmwareWriteToFtesc",
+      "relative_path": "functions/0x3310b4.c",
+      "sha256": "6690f41b20276d957486b4a07279653f3ccae41a15b44122174786932ae1c066",
+      "size_bytes": 7877,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x3310b4",
+            "end": "0x331393"
+          },
+          {
+            "start": "0x3313ac",
+            "end": "0x33143b"
+          },
+          {
+            "start": "0x33145c",
+            "end": "0x331527"
+          },
+          {
+            "start": "0x331548",
+            "end": "0x33156b"
+          },
+          {
+            "start": "0x331578",
+            "end": "0x3315d7"
+          },
+          {
+            "start": "0x3315e4",
+            "end": "0x33161b"
+          },
+          {
+            "start": "0x331624",
+            "end": "0x331627"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x330bf0",
+      "elf_symbol_coordinate": "0x230bf0",
+      "name": "FtescLowLevelFace::eraseFirmware",
+      "relative_path": "functions/0x330bf0.c",
+      "sha256": "41df420c5c766bd80d6a96bdafda1728178e24edd8274e8dd4e3cdd6858a50f7",
+      "size_bytes": 5685,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x330bf0",
+            "end": "0x330d1b"
+          },
+          {
+            "start": "0x330d50",
+            "end": "0x330deb"
+          },
+          {
+            "start": "0x330e0c",
+            "end": "0x330e4f"
+          },
+          {
+            "start": "0x330e64",
+            "end": "0x330e97"
+          },
+          {
+            "start": "0x330ea0",
+            "end": "0x330ea3"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x330ea4",
+      "elf_symbol_coordinate": "0x230ea4",
+      "name": "FUN_00330ea4",
+      "relative_path": "functions/0x330ea4.c",
+      "sha256": "24d1745ad699ff4e3548c49d5fd4ffdd8b26d0d6f55f940ad2c3fdba12513dca",
+      "size_bytes": 4834,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x330ea4",
+            "end": "0x33103b"
+          },
+          {
+            "start": "0x331088",
+            "end": "0x33108b"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x331628",
+      "elf_symbol_coordinate": "0x231628",
+      "name": "FUN_00331628",
+      "relative_path": "functions/0x331628.c",
+      "sha256": "d34b46d6d5a8486aa802b4a2dc129aed20e50d561b6ffb07f38ace54a7b53dde",
+      "size_bytes": 3194,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x331628",
+            "end": "0x3316c7"
+          }
+        ],
+        "non_contiguous": false
+      }
+    },
+    {
+      "ghidra_address": "0x334cfc",
+      "elf_symbol_coordinate": "0x234cfc",
+      "name": "FUN_00334cfc",
+      "relative_path": "functions/0x334cfc.c",
+      "sha256": "892663b59763e6b8984190b939ef4a47ada304f32afc600b1e0dfabb6446a270",
+      "size_bytes": 4838,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x334cfc",
+            "end": "0x334e93"
+          },
+          {
+            "start": "0x334ee0",
+            "end": "0x334ee3"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x334cb0",
+      "elf_symbol_coordinate": "0x234cb0",
+      "name": "FUN_00334cb0",
+      "relative_path": "functions/0x334cb0.c",
+      "sha256": "4c6a61bc7649541146bf00b5f7908da22b56cdc5c5e70d4bd3631d05e8757c53",
+      "size_bytes": 3015,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x334cb0",
+            "end": "0x334cfb"
+          }
+        ],
+        "non_contiguous": false
+      }
+    },
+    {
+      "ghidra_address": "0x335320",
+      "elf_symbol_coordinate": "0x235320",
+      "name": "FUN_00335320",
+      "relative_path": "functions/0x335320.c",
+      "sha256": "873777a1a49d16cc349a5b742c2854a290627e1feccbf633b485f9d05c6a0cb3",
+      "size_bytes": 3015,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x335320",
+            "end": "0x33536b"
+          }
+        ],
+        "non_contiguous": false
+      }
+    },
+    {
+      "ghidra_address": "0x3362bc",
+      "elf_symbol_coordinate": "0x2362bc",
+      "name": "FUN_003362bc",
+      "relative_path": "functions/0x3362bc.c",
+      "sha256": "06cec72e1ec81c732d528449717f1ca645a50966c1e0614c36f8541fb7e1d8b5",
+      "size_bytes": 2923,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x3362bc",
+            "end": "0x3362ff"
+          }
+        ],
+        "non_contiguous": false
+      }
+    },
+    {
+      "ghidra_address": "0x333ca0",
+      "elf_symbol_coordinate": "0x233ca0",
+      "name": "FUN_00333ca0",
+      "relative_path": "functions/0x333ca0.c",
+      "sha256": "621f246e95dfafdd9cef46aba7b01fc2e127787398c1fc21465a8c302a953389",
+      "size_bytes": 3728,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x333ca0",
+            "end": "0x333d6b"
+          }
+        ],
+        "non_contiguous": false
+      }
+    },
+    {
+      "ghidra_address": "0x333d6c",
+      "elf_symbol_coordinate": "0x233d6c",
+      "name": "FUN_00333d6c",
+      "relative_path": "functions/0x333d6c.c",
+      "sha256": "56e6e1fb230e899062858592a26ca7792cbf50dacba80268709ff1a50c051a4a",
+      "size_bytes": 3728,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x333d6c",
+            "end": "0x333e37"
+          }
+        ],
+        "non_contiguous": false
+      }
+    },
+    {
+      "ghidra_address": "0x335ee4",
+      "elf_symbol_coordinate": "0x235ee4",
+      "name": "FUN_00335ee4",
+      "relative_path": "functions/0x335ee4.c",
+      "sha256": "4d08887f965b6ffc71c6b56ffbf3f56e8d8546288147e121686d4edb2501ece1",
+      "size_bytes": 3041,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x335ee4",
+            "end": "0x335f4b"
+          }
+        ],
+        "non_contiguous": false
+      }
+    },
+    {
+      "ghidra_address": "0x34a558",
+      "elf_symbol_coordinate": "0x24a558",
+      "name": "UartComm::ftescEraseFirmware",
+      "relative_path": "functions/0x34a558.c",
+      "sha256": "aea7b39f89fba55714ed70bf5fcf5687121bdc38c91c3019336b6a102bdb4782",
+      "size_bytes": 4136,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x34a558",
+            "end": "0x34a607"
+          },
+          {
+            "start": "0x34a63c",
+            "end": "0x34a63f"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x34a640",
+      "elf_symbol_coordinate": "0x24a640",
+      "name": "UartComm::ftescWriteFirmware",
+      "relative_path": "functions/0x34a640.c",
+      "sha256": "57a4cd35a48b75b99b3eb32947c4a2df0bdf6564737f892d7b2ba86943283cec",
+      "size_bytes": 4710,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x34a640",
+            "end": "0x34a6e7"
+          },
+          {
+            "start": "0x34a6f4",
+            "end": "0x34a833"
+          },
+          {
+            "start": "0x34a85c",
+            "end": "0x34a85f"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x34a860",
+      "elf_symbol_coordinate": "0x24a860",
+      "name": "UartComm::ftescJPMBootMode",
+      "relative_path": "functions/0x34a860.c",
+      "sha256": "6e545d17f13d1139a677f52bc8d58cea6957279f9bb210804f09b1c84cde5a3c",
+      "size_bytes": 4063,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x34a860",
+            "end": "0x34a8fb"
+          },
+          {
+            "start": "0x34a930",
+            "end": "0x34a933"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x349380",
+      "elf_symbol_coordinate": "0x249380",
+      "name": "UartComm::uartPackHandle",
+      "relative_path": "functions/0x349380.c",
+      "sha256": "42c823156f50be0e6d76e9a333cc9a46163e5893a33899cc6555b15575c02cdd",
+      "size_bytes": 19258,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x349380",
+            "end": "0x349407"
+          },
+          {
+            "start": "0x349414",
+            "end": "0x34945f"
+          },
+          {
+            "start": "0x349474",
+            "end": "0x34959b"
+          },
+          {
+            "start": "0x3495a8",
+            "end": "0x34967f"
+          },
+          {
+            "start": "0x3496b4",
+            "end": "0x349b97"
+          },
+          {
+            "start": "0x349bac",
+            "end": "0x349bdb"
+          },
+          {
+            "start": "0x349bf0",
+            "end": "0x349c7f"
+          },
+          {
+            "start": "0x349c94",
+            "end": "0x349d5f"
+          },
+          {
+            "start": "0x349d74",
+            "end": "0x349f7b"
+          },
+          {
+            "start": "0x349fa4",
+            "end": "0x34a13f"
+          },
+          {
+            "start": "0x34a154",
+            "end": "0x34a1e7"
+          },
+          {
+            "start": "0x34a1fc",
+            "end": "0x34a263"
+          },
+          {
+            "start": "0x34a270",
+            "end": "0x34a2b3"
+          },
+          {
+            "start": "0x34a2d4",
+            "end": "0x34a33b"
+          },
+          {
+            "start": "0x34a348",
+            "end": "0x34a38b"
+          },
+          {
+            "start": "0x34a3ac",
+            "end": "0x34a3df"
+          },
+          {
+            "start": "0x34a3f4",
+            "end": "0x34a3f7"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x33428c",
+      "elf_symbol_coordinate": "0x23428c",
+      "name": "FtescLowLevelFace::ValueSecretKeyCheckedSlot",
+      "relative_path": "functions/0x33428c.c",
+      "sha256": "6e31d6065c48f941621e935c4451d90dbc5ba0a442bd99d644f6e9711fd147db",
+      "size_bytes": 3139,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x33428c",
+            "end": "0x3342df"
+          }
+        ],
+        "non_contiguous": false
+      }
+    },
+    {
+      "ghidra_address": "0x34dc18",
+      "elf_symbol_coordinate": "0x24dc18",
+      "name": "ValueByteArr::valueDecomposeU16",
+      "relative_path": "functions/0x34dc18.c",
+      "sha256": "14eb49d5eb5ff99e99f151540516be8b8347bf7fc5ddf4eb64832363cc992c10",
+      "size_bytes": 3884,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x34dc18",
+            "end": "0x34dcab"
+          },
+          {
+            "start": "0x34dcc8",
+            "end": "0x34dccb"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x34dccc",
+      "elf_symbol_coordinate": "0x24dccc",
+      "name": "ValueByteArr::valueDecomposeI32",
+      "relative_path": "functions/0x34dccc.c",
+      "sha256": "157b9b005edcbec794556c80c1d64f31393e403e39f54b1e835cdc44226c4c62",
+      "size_bytes": 3965,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x34dccc",
+            "end": "0x34dd7f"
+          },
+          {
+            "start": "0x34dd9c",
+            "end": "0x34dd9f"
+          }
+        ],
+        "non_contiguous": true
+      }
+    },
+    {
+      "ghidra_address": "0x34c734",
+      "elf_symbol_coordinate": "0x24c734",
+      "name": "uartPackData::packCrc16",
+      "relative_path": "functions/0x34c734.c",
+      "sha256": "601b248562930cc4a5328c2eeafeb3930de8e3fad363cd076322ef68d162adcb",
+      "size_bytes": 3342,
+      "body": {
+        "available": true,
+        "ranges": [
+          {
+            "start": "0x34c734",
+            "end": "0x34c7d7"
+          }
+        ],
+        "non_contiguous": false
+      }
+    }
+  ],
+  "instruction_windows": [
+    {
+      "id": "common_size_gate",
+      "ghidra_start": "0x333640",
+      "elf_va_start": "0x233640",
+      "file_offset": 2307648,
+      "size_bytes": 64,
+      "sha256": "1e857dd25e433fe41d056596d3ec246687c4028c527fb32627634dc7e8f39dce",
+      "instructions": [
+        {
+          "address": "0x333640",
+          "mnemonic": "bl",
+          "operands": "#0x1f9e90",
+          "callee_index_name": "<EXTERNAL>::QDebug::~QDebug"
+        },
+        {
+          "address": "0x333644",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x88"
+        },
+        {
+          "address": "0x333648",
+          "mnemonic": "bl",
+          "operands": "#0x1f4a30",
+          "callee_index_name": "QByteArray::size"
+        },
+        {
+          "address": "0x33364c",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0x80]"
+        },
+        {
+          "address": "0x333650",
+          "mnemonic": "b",
+          "operands": "#0x333654"
+        },
+        {
+          "address": "0x333654",
+          "mnemonic": "mov",
+          "operands": "w8, #0xf99"
+        },
+        {
+          "address": "0x333658",
+          "mnemonic": "movk",
+          "operands": "w8, #3, lsl #16"
+        },
+        {
+          "address": "0x33365c",
+          "mnemonic": "ldr",
+          "operands": "w9, [sp, #0x80]"
+        },
+        {
+          "address": "0x333660",
+          "mnemonic": "subs",
+          "operands": "w8, w9, w8"
+        },
+        {
+          "address": "0x333664",
+          "mnemonic": "b.lt",
+          "operands": "#0x333694"
+        },
+        {
+          "address": "0x333668",
+          "mnemonic": "b",
+          "operands": "#0x33366c"
+        },
+        {
+          "address": "0x33366c",
+          "mnemonic": "mov",
+          "operands": "w8, #-5"
+        },
+        {
+          "address": "0x333670",
+          "mnemonic": "str",
+          "operands": "w8, [sp, #0x144]"
+        },
+        {
+          "address": "0x333674",
+          "mnemonic": "mov",
+          "operands": "w8, #1"
+        },
+        {
+          "address": "0x333678",
+          "mnemonic": "str",
+          "operands": "w8, [sp, #0x128]"
+        },
+        {
+          "address": "0x33367c",
+          "mnemonic": "b",
+          "operands": "#0x333c48"
+        }
+      ]
+    },
+    {
+      "id": "uuid_timer",
+      "ghidra_start": "0x333774",
+      "elf_va_start": "0x233774",
+      "file_offset": 2307956,
+      "size_bytes": 32,
+      "sha256": "4205b5af8d6eb9de31afa03e3befd90a5be1cc7c9163889905b9d0a0a2e4996c",
+      "instructions": [
+        {
+          "address": "0x333774",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x60"
+        },
+        {
+          "address": "0x333778",
+          "mnemonic": "mov",
+          "operands": "w1, #1"
+        },
+        {
+          "address": "0x33377c",
+          "mnemonic": "bl",
+          "operands": "#0x1e7e30",
+          "callee_index_name": "QTimer::setSingleShot"
+        },
+        {
+          "address": "0x333780",
+          "mnemonic": "b",
+          "operands": "#0x333784"
+        },
+        {
+          "address": "0x333784",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x60"
+        },
+        {
+          "address": "0x333788",
+          "mnemonic": "mov",
+          "operands": "w1, #0x7d0"
+        },
+        {
+          "address": "0x33378c",
+          "mnemonic": "bl",
+          "operands": "#0x1ef190",
+          "callee_index_name": "<EXTERNAL>::QTimer::start"
+        },
+        {
+          "address": "0x333790",
+          "mnemonic": "b",
+          "operands": "#0x333794"
+        }
+      ]
+    },
+    {
+      "id": "authorization_timer",
+      "ghidra_start": "0x333a34",
+      "elf_va_start": "0x233a34",
+      "file_offset": 2308660,
+      "size_bytes": 32,
+      "sha256": "a780725909cb6f21d0ef9490b2f975c8ce12e26c720d8caaff6291de0e7787cb",
+      "instructions": [
+        {
+          "address": "0x333a34",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x80"
+        },
+        {
+          "address": "0x333a38",
+          "mnemonic": "mov",
+          "operands": "w1, #1"
+        },
+        {
+          "address": "0x333a3c",
+          "mnemonic": "bl",
+          "operands": "#0x1e7e30",
+          "callee_index_name": "QTimer::setSingleShot"
+        },
+        {
+          "address": "0x333a40",
+          "mnemonic": "b",
+          "operands": "#0x333a44"
+        },
+        {
+          "address": "0x333a44",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x80"
+        },
+        {
+          "address": "0x333a48",
+          "mnemonic": "mov",
+          "operands": "w1, #0x7d0"
+        },
+        {
+          "address": "0x333a4c",
+          "mnemonic": "bl",
+          "operands": "#0x1ef190",
+          "callee_index_name": "<EXTERNAL>::QTimer::start"
+        },
+        {
+          "address": "0x333a50",
+          "mnemonic": "b",
+          "operands": "#0x333a54"
+        }
+      ]
+    },
+    {
+      "id": "authorization_result_gate",
+      "ghidra_start": "0x333b40",
+      "elf_va_start": "0x233b40",
+      "file_offset": 2308928,
+      "size_bytes": 160,
+      "sha256": "4ecdb6ab077af0cd0e8f20fa7f657c04fa9988c97f8b92111db9b17a135243a1",
+      "instructions": [
+        {
+          "address": "0x333b40",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x80"
+        },
+        {
+          "address": "0x333b44",
+          "mnemonic": "bl",
+          "operands": "#0x1f7d60",
+          "callee_index_name": "QTimer::isActive"
+        },
+        {
+          "address": "0x333b48",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0x10]"
+        },
+        {
+          "address": "0x333b4c",
+          "mnemonic": "b",
+          "operands": "#0x333b50"
+        },
+        {
+          "address": "0x333b50",
+          "mnemonic": "ldr",
+          "operands": "w8, [sp, #0x10]"
+        },
+        {
+          "address": "0x333b54",
+          "mnemonic": "tbz",
+          "operands": "w8, #0, #0x333b8c"
+        },
+        {
+          "address": "0x333b58",
+          "mnemonic": "b",
+          "operands": "#0x333b5c"
+        },
+        {
+          "address": "0x333b5c",
+          "mnemonic": "b",
+          "operands": "#0x333ba0"
+        },
+        {
+          "address": "0x333b60",
+          "mnemonic": "stur",
+          "operands": "x0, [x29, #-0xb0]"
+        },
+        {
+          "address": "0x333b64",
+          "mnemonic": "stur",
+          "operands": "w1, [x29, #-0xb4]"
+        },
+        {
+          "address": "0x333b68",
+          "mnemonic": "b",
+          "operands": "#0x333c0c"
+        },
+        {
+          "address": "0x333b6c",
+          "mnemonic": "stur",
+          "operands": "x0, [x29, #-0xb0]"
+        },
+        {
+          "address": "0x333b70",
+          "mnemonic": "stur",
+          "operands": "w1, [x29, #-0xb4]"
+        },
+        {
+          "address": "0x333b74",
+          "mnemonic": "b",
+          "operands": "#0x333c00"
+        },
+        {
+          "address": "0x333b78",
+          "mnemonic": "stur",
+          "operands": "x0, [x29, #-0xb0]"
+        },
+        {
+          "address": "0x333b7c",
+          "mnemonic": "stur",
+          "operands": "w1, [x29, #-0xb4]"
+        },
+        {
+          "address": "0x333b80",
+          "mnemonic": "add",
+          "operands": "x0, sp, #0x158"
+        },
+        {
+          "address": "0x333b84",
+          "mnemonic": "bl",
+          "operands": "#0x1e7cd0",
+          "callee_index_name": "<EXTERNAL>::QMetaObject::Connection::~Connection"
+        },
+        {
+          "address": "0x333b88",
+          "mnemonic": "b",
+          "operands": "#0x333c00"
+        },
+        {
+          "address": "0x333b8c",
+          "mnemonic": "mov",
+          "operands": "w8, #-7"
+        },
+        {
+          "address": "0x333b90",
+          "mnemonic": "str",
+          "operands": "w8, [sp, #0x144]"
+        },
+        {
+          "address": "0x333b94",
+          "mnemonic": "mov",
+          "operands": "w8, #1"
+        },
+        {
+          "address": "0x333b98",
+          "mnemonic": "str",
+          "operands": "w8, [sp, #0x128]"
+        },
+        {
+          "address": "0x333b9c",
+          "mnemonic": "b",
+          "operands": "#0x333bac"
+        },
+        {
+          "address": "0x333ba0",
+          "mnemonic": "mov",
+          "operands": "w8, wzr"
+        },
+        {
+          "address": "0x333ba4",
+          "mnemonic": "str",
+          "operands": "w8, [sp, #0x128]"
+        },
+        {
+          "address": "0x333ba8",
+          "mnemonic": "b",
+          "operands": "#0x333bac"
+        },
+        {
+          "address": "0x333bac",
+          "mnemonic": "add",
+          "operands": "x0, sp, #0x158"
+        },
+        {
+          "address": "0x333bb0",
+          "mnemonic": "bl",
+          "operands": "#0x1e7cd0",
+          "callee_index_name": "<EXTERNAL>::QMetaObject::Connection::~Connection"
+        },
+        {
+          "address": "0x333bb4",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x80"
+        },
+        {
+          "address": "0x333bb8",
+          "mnemonic": "bl",
+          "operands": "#0x1f6e50",
+          "callee_index_name": "<EXTERNAL>::QTimer::~QTimer"
+        },
+        {
+          "address": "0x333bbc",
+          "mnemonic": "add",
+          "operands": "x0, sp, #0x160"
+        },
+        {
+          "address": "0x333bc0",
+          "mnemonic": "bl",
+          "operands": "#0x1f7f70",
+          "callee_index_name": "<EXTERNAL>::QEventLoop::~QEventLoop"
+        },
+        {
+          "address": "0x333bc4",
+          "mnemonic": "ldr",
+          "operands": "w8, [sp, #0x128]"
+        },
+        {
+          "address": "0x333bc8",
+          "mnemonic": "cbnz",
+          "operands": "w8, #0x333c2c"
+        },
+        {
+          "address": "0x333bcc",
+          "mnemonic": "b",
+          "operands": "#0x333bd0"
+        },
+        {
+          "address": "0x333bd0",
+          "mnemonic": "sub",
+          "operands": "x1, x29, #0x88"
+        },
+        {
+          "address": "0x333bd4",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp, #0xd8]"
+        },
+        {
+          "address": "0x333bd8",
+          "mnemonic": "bl",
+          "operands": "#0x3310b4",
+          "callee_index_name": "FtescLowLevelFace::firmwareWriteToFtesc"
+        },
+        {
+          "address": "0x333bdc",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0xc]"
+        }
+      ]
+    },
+    {
+      "id": "authorization_dispatch",
+      "ghidra_start": "0x349480",
+      "elf_va_start": "0x249480",
+      "file_offset": 2397312,
+      "size_bytes": 56,
+      "sha256": "830bbc8b62a4e132a2b7fb073f2b3ea645c593c68152e9171ba15e5e7e90ec42",
+      "instructions": [
+        {
+          "address": "0x349480",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x60"
+        },
+        {
+          "address": "0x349484",
+          "mnemonic": "bl",
+          "operands": "#0x1e64a0",
+          "callee_index_name": "ValueByteArr::valueComposeU8"
+        },
+        {
+          "address": "0x349488",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0x1c4]"
+        },
+        {
+          "address": "0x34948c",
+          "mnemonic": "b",
+          "operands": "#0x349490"
+        },
+        {
+          "address": "0x349490",
+          "mnemonic": "ldr",
+          "operands": "w8, [sp, #0x1c4]"
+        },
+        {
+          "address": "0x349494",
+          "mnemonic": "ands",
+          "operands": "w9, w8, #0xff"
+        },
+        {
+          "address": "0x349498",
+          "mnemonic": "cset",
+          "operands": "w10, ne"
+        },
+        {
+          "address": "0x34949c",
+          "mnemonic": "strb",
+          "operands": "w10, [sp, #0x230]"
+        },
+        {
+          "address": "0x3494a0",
+          "mnemonic": "ldrb",
+          "operands": "w10, [sp, #0x230]"
+        },
+        {
+          "address": "0x3494a4",
+          "mnemonic": "and",
+          "operands": "w1, w10, #1"
+        },
+        {
+          "address": "0x3494a8",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp, #0x1e0]"
+        },
+        {
+          "address": "0x3494ac",
+          "mnemonic": "str",
+          "operands": "w9, [sp, #0x1c0]"
+        },
+        {
+          "address": "0x3494b0",
+          "mnemonic": "bl",
+          "operands": "#0x1e6330",
+          "callee_index_name": "UartComm::writeEncryptSuccess"
+        },
+        {
+          "address": "0x3494b4",
+          "mnemonic": "b",
+          "operands": "#0x3494b8"
+        }
+      ]
+    },
+    {
+      "id": "authorization_bool_initialization",
+      "ghidra_start": "0x3339fc",
+      "elf_va_start": "0x2339fc",
+      "file_offset": 2308604,
+      "size_bytes": 36,
+      "sha256": "794c4df5c8bc57edd5990b26e2767e4046819684916eb1e0be7eb156df7c824a",
+      "instructions": [
+        {
+          "address": "0x3339fc",
+          "mnemonic": "add",
+          "operands": "x1, sp, #0x178"
+        },
+        {
+          "address": "0x333a00",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp, #0x40]"
+        },
+        {
+          "address": "0x333a04",
+          "mnemonic": "bl",
+          "operands": "#0x1f6bc0",
+          "callee_index_name": "UartComm::writeMcuEncrypt"
+        },
+        {
+          "address": "0x333a08",
+          "mnemonic": "b",
+          "operands": "#0x333a0c"
+        },
+        {
+          "address": "0x333a0c",
+          "mnemonic": "mov",
+          "operands": "w8, wzr"
+        },
+        {
+          "address": "0x333a10",
+          "mnemonic": "strb",
+          "operands": "w8, [sp, #0x174]"
+        },
+        {
+          "address": "0x333a14",
+          "mnemonic": "add",
+          "operands": "x0, sp, #0x160"
+        },
+        {
+          "address": "0x333a18",
+          "mnemonic": "mov",
+          "operands": "x1, xzr"
+        },
+        {
+          "address": "0x333a1c",
+          "mnemonic": "bl",
+          "operands": "#0x1e5cd0",
+          "callee_index_name": "<EXTERNAL>::QEventLoop::QEventLoop"
+        }
+      ]
+    },
+    {
+      "id": "authorization_callback_binding",
+      "ghidra_start": "0x333a64",
+      "elf_va_start": "0x233a64",
+      "file_offset": 2308708,
+      "size_bytes": 64,
+      "sha256": "921d29114e52d03ba8fbd846803a661aa308be7ebfe62a06df286acb91653139",
+      "instructions": [
+        {
+          "address": "0x333a64",
+          "mnemonic": "add",
+          "operands": "x8, sp, #0x174"
+        },
+        {
+          "address": "0x333a68",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #0xf0]"
+        },
+        {
+          "address": "0x333a6c",
+          "mnemonic": "add",
+          "operands": "x8, sp, #0x160"
+        },
+        {
+          "address": "0x333a70",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #0xf8]"
+        },
+        {
+          "address": "0x333a74",
+          "mnemonic": "mov",
+          "operands": "x8, xzr"
+        },
+        {
+          "address": "0x333a78",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #0xe8]"
+        },
+        {
+          "address": "0x333a7c",
+          "mnemonic": "adrp",
+          "operands": "x8, #0x987000"
+        },
+        {
+          "address": "0x333a80",
+          "mnemonic": "ldr",
+          "operands": "x8, [x8, #0xe38]"
+        },
+        {
+          "address": "0x333a84",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #0xe0]"
+        },
+        {
+          "address": "0x333a88",
+          "mnemonic": "ldr",
+          "operands": "x2, [sp, #0xe8]"
+        },
+        {
+          "address": "0x333a8c",
+          "mnemonic": "ldr",
+          "operands": "x1, [sp, #0xe0]"
+        },
+        {
+          "address": "0x333a90",
+          "mnemonic": "ldr",
+          "operands": "x4, [sp, #0xf8]"
+        },
+        {
+          "address": "0x333a94",
+          "mnemonic": "ldr",
+          "operands": "x3, [sp, #0xf0]"
+        },
+        {
+          "address": "0x333a98",
+          "mnemonic": "add",
+          "operands": "x8, sp, #0x158"
+        },
+        {
+          "address": "0x333a9c",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp, #0x38]"
+        },
+        {
+          "address": "0x333aa0",
+          "mnemonic": "bl",
+          "operands": "#0x333d6c",
+          "callee_index_name": "FUN_00333d6c"
+        }
+      ]
+    },
+    {
+      "id": "authorization_callback",
+      "ghidra_start": "0x3362bc",
+      "elf_va_start": "0x2362bc",
+      "file_offset": 2319036,
+      "size_bytes": 68,
+      "sha256": "0e96fe6f581ceb2e443d39d3343db03524f07a2445e58d5d017b481e87b61cad",
+      "instructions": [
+        {
+          "address": "0x3362bc",
+          "mnemonic": "sub",
+          "operands": "sp, sp, #0x20"
+        },
+        {
+          "address": "0x3362c0",
+          "mnemonic": "stp",
+          "operands": "x29, x30, [sp, #0x10]"
+        },
+        {
+          "address": "0x3362c4",
+          "mnemonic": "add",
+          "operands": "x29, sp, #0x10"
+        },
+        {
+          "address": "0x3362c8",
+          "mnemonic": "str",
+          "operands": "x0, [sp, #8]"
+        },
+        {
+          "address": "0x3362cc",
+          "mnemonic": "mov",
+          "operands": "w8, #1"
+        },
+        {
+          "address": "0x3362d0",
+          "mnemonic": "and",
+          "operands": "w9, w1, w8"
+        },
+        {
+          "address": "0x3362d4",
+          "mnemonic": "strb",
+          "operands": "w9, [sp, #7]"
+        },
+        {
+          "address": "0x3362d8",
+          "mnemonic": "ldr",
+          "operands": "x10, [sp, #8]"
+        },
+        {
+          "address": "0x3362dc",
+          "mnemonic": "ldrb",
+          "operands": "w9, [sp, #7]"
+        },
+        {
+          "address": "0x3362e0",
+          "mnemonic": "ldr",
+          "operands": "x11, [x10]"
+        },
+        {
+          "address": "0x3362e4",
+          "mnemonic": "and",
+          "operands": "w8, w9, w8"
+        },
+        {
+          "address": "0x3362e8",
+          "mnemonic": "strb",
+          "operands": "w8, [x11]"
+        },
+        {
+          "address": "0x3362ec",
+          "mnemonic": "ldr",
+          "operands": "x0, [x10, #8]"
+        },
+        {
+          "address": "0x3362f0",
+          "mnemonic": "bl",
+          "operands": "#0x1e95d0",
+          "callee_index_name": "<EXTERNAL>::QEventLoop::quit"
+        },
+        {
+          "address": "0x3362f4",
+          "mnemonic": "ldp",
+          "operands": "x29, x30, [sp, #0x10]"
+        },
+        {
+          "address": "0x3362f8",
+          "mnemonic": "add",
+          "operands": "sp, sp, #0x20"
+        },
+        {
+          "address": "0x3362fc",
+          "mnemonic": "ret",
+          "operands": ""
+        }
+      ]
+    },
+    {
+      "id": "uuid_reply_copy",
+      "ghidra_start": "0x335ee4",
+      "elf_va_start": "0x235ee4",
+      "file_offset": 2318052,
+      "size_bytes": 104,
+      "sha256": "f9708971a4f247b3592d8aecd4727c38de6029a55e9927e8231be8b9e10fea47",
+      "instructions": [
+        {
+          "address": "0x335ee4",
+          "mnemonic": "sub",
+          "operands": "sp, sp, #0x40"
+        },
+        {
+          "address": "0x335ee8",
+          "mnemonic": "stp",
+          "operands": "x29, x30, [sp, #0x30]"
+        },
+        {
+          "address": "0x335eec",
+          "mnemonic": "add",
+          "operands": "x29, sp, #0x30"
+        },
+        {
+          "address": "0x335ef0",
+          "mnemonic": "mov",
+          "operands": "x2, #0xc"
+        },
+        {
+          "address": "0x335ef4",
+          "mnemonic": "stur",
+          "operands": "x0, [x29, #-8]"
+        },
+        {
+          "address": "0x335ef8",
+          "mnemonic": "stur",
+          "operands": "x1, [x29, #-0x10]"
+        },
+        {
+          "address": "0x335efc",
+          "mnemonic": "ldur",
+          "operands": "x8, [x29, #-8]"
+        },
+        {
+          "address": "0x335f00",
+          "mnemonic": "ldr",
+          "operands": "x0, [x8]"
+        },
+        {
+          "address": "0x335f04",
+          "mnemonic": "ldur",
+          "operands": "x9, [x29, #-0x10]"
+        },
+        {
+          "address": "0x335f08",
+          "mnemonic": "str",
+          "operands": "x0, [sp, #0x18]"
+        },
+        {
+          "address": "0x335f0c",
+          "mnemonic": "mov",
+          "operands": "x0, x9"
+        },
+        {
+          "address": "0x335f10",
+          "mnemonic": "str",
+          "operands": "x2, [sp, #0x10]"
+        },
+        {
+          "address": "0x335f14",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #8]"
+        },
+        {
+          "address": "0x335f18",
+          "mnemonic": "bl",
+          "operands": "#0x1f4960",
+          "callee_index_name": "QByteArray::operator.cast.to.void*"
+        },
+        {
+          "address": "0x335f1c",
+          "mnemonic": "ldr",
+          "operands": "x8, [sp, #0x18]"
+        },
+        {
+          "address": "0x335f20",
+          "mnemonic": "str",
+          "operands": "x0, [sp]"
+        },
+        {
+          "address": "0x335f24",
+          "mnemonic": "mov",
+          "operands": "x0, x8"
+        },
+        {
+          "address": "0x335f28",
+          "mnemonic": "ldr",
+          "operands": "x1, [sp]"
+        },
+        {
+          "address": "0x335f2c",
+          "mnemonic": "ldr",
+          "operands": "x2, [sp, #0x10]"
+        },
+        {
+          "address": "0x335f30",
+          "mnemonic": "bl",
+          "operands": "#0x1f80e0",
+          "callee_index_name": "<EXTERNAL>::memcpy"
+        },
+        {
+          "address": "0x335f34",
+          "mnemonic": "ldr",
+          "operands": "x8, [sp, #8]"
+        },
+        {
+          "address": "0x335f38",
+          "mnemonic": "ldr",
+          "operands": "x0, [x8, #8]"
+        },
+        {
+          "address": "0x335f3c",
+          "mnemonic": "bl",
+          "operands": "#0x1e95d0",
+          "callee_index_name": "<EXTERNAL>::QEventLoop::quit"
+        },
+        {
+          "address": "0x335f40",
+          "mnemonic": "ldp",
+          "operands": "x29, x30, [sp, #0x30]"
+        },
+        {
+          "address": "0x335f44",
+          "mnemonic": "add",
+          "operands": "sp, sp, #0x40"
+        },
+        {
+          "address": "0x335f48",
+          "mnemonic": "ret",
+          "operands": ""
+        }
+      ]
+    },
+    {
+      "id": "uuid_padding",
+      "ghidra_start": "0x333880",
+      "elf_va_start": "0x233880",
+      "file_offset": 2308224,
+      "size_bytes": 52,
+      "sha256": "7cd199794b9e7402cbcf42b96ee4ab07be440740b94bafc93e10a16da4e42aa2",
+      "instructions": [
+        {
+          "address": "0x333880",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x60"
+        },
+        {
+          "address": "0x333884",
+          "mnemonic": "bl",
+          "operands": "#0x1f7d60",
+          "callee_index_name": "QTimer::isActive"
+        },
+        {
+          "address": "0x333888",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0x48]"
+        },
+        {
+          "address": "0x33388c",
+          "mnemonic": "b",
+          "operands": "#0x333890"
+        },
+        {
+          "address": "0x333890",
+          "mnemonic": "ldr",
+          "operands": "w8, [sp, #0x48]"
+        },
+        {
+          "address": "0x333894",
+          "mnemonic": "tbz",
+          "operands": "w8, #0, #0x333908"
+        },
+        {
+          "address": "0x333898",
+          "mnemonic": "b",
+          "operands": "#0x33389c"
+        },
+        {
+          "address": "0x33389c",
+          "mnemonic": "mov",
+          "operands": "w8, #1"
+        },
+        {
+          "address": "0x3338a0",
+          "mnemonic": "sturb",
+          "operands": "w8, [x29, #-0x1c]"
+        },
+        {
+          "address": "0x3338a4",
+          "mnemonic": "sturb",
+          "operands": "w8, [x29, #-0x1b]"
+        },
+        {
+          "address": "0x3338a8",
+          "mnemonic": "sturb",
+          "operands": "w8, [x29, #-0x1a]"
+        },
+        {
+          "address": "0x3338ac",
+          "mnemonic": "sturb",
+          "operands": "w8, [x29, #-0x19]"
+        },
+        {
+          "address": "0x3338b0",
+          "mnemonic": "b",
+          "operands": "#0x33391c"
+        }
+      ]
+    },
+    {
+      "id": "erase_timer",
+      "ghidra_start": "0x330ef4",
+      "elf_va_start": "0x230ef4",
+      "file_offset": 2297588,
+      "size_bytes": 32,
+      "sha256": "ab6cdc159fed84cc9a71efb0087e70b83d09d509a3a828ab05619e162e26de1d",
+      "instructions": [
+        {
+          "address": "0x330ef4",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x28"
+        },
+        {
+          "address": "0x330ef8",
+          "mnemonic": "mov",
+          "operands": "w1, #1"
+        },
+        {
+          "address": "0x330efc",
+          "mnemonic": "bl",
+          "operands": "#0x1e7e30",
+          "callee_index_name": "QTimer::setSingleShot"
+        },
+        {
+          "address": "0x330f00",
+          "mnemonic": "b",
+          "operands": "#0x330f04"
+        },
+        {
+          "address": "0x330f04",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x28"
+        },
+        {
+          "address": "0x330f08",
+          "mnemonic": "mov",
+          "operands": "w1, #0x4e20"
+        },
+        {
+          "address": "0x330f0c",
+          "mnemonic": "bl",
+          "operands": "#0x1ef190",
+          "callee_index_name": "<EXTERNAL>::QTimer::start"
+        },
+        {
+          "address": "0x330f10",
+          "mnemonic": "b",
+          "operands": "#0x330f14"
+        }
+      ]
+    },
+    {
+      "id": "block_timer",
+      "ghidra_start": "0x334d4c",
+      "elf_va_start": "0x234d4c",
+      "file_offset": 2313548,
+      "size_bytes": 32,
+      "sha256": "b6004d8c2032af55b0d2a0a9e3810401821078d46eb3e42b1c777bdca65bc3de",
+      "instructions": [
+        {
+          "address": "0x334d4c",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x28"
+        },
+        {
+          "address": "0x334d50",
+          "mnemonic": "mov",
+          "operands": "w1, #1"
+        },
+        {
+          "address": "0x334d54",
+          "mnemonic": "bl",
+          "operands": "#0x1e7e30",
+          "callee_index_name": "QTimer::setSingleShot"
+        },
+        {
+          "address": "0x334d58",
+          "mnemonic": "b",
+          "operands": "#0x334d5c"
+        },
+        {
+          "address": "0x334d5c",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x28"
+        },
+        {
+          "address": "0x334d60",
+          "mnemonic": "mov",
+          "operands": "w1, #0x7d0"
+        },
+        {
+          "address": "0x334d64",
+          "mnemonic": "bl",
+          "operands": "#0x1ef190",
+          "callee_index_name": "<EXTERNAL>::QTimer::start"
+        },
+        {
+          "address": "0x334d68",
+          "mnemonic": "b",
+          "operands": "#0x334d6c"
+        }
+      ]
+    },
+    {
+      "id": "original_size_crc_and_append",
+      "ghidra_start": "0x3311cc",
+      "elf_va_start": "0x2311cc",
+      "file_offset": 2298316,
+      "size_bytes": 124,
+      "sha256": "e06d4ded816eb43467c9a0d0452f3908726bc87c0cb4f809adad3db218185dae",
+      "instructions": [
+        {
+          "address": "0x3311cc",
+          "mnemonic": "ldur",
+          "operands": "x0, [x29, #-0x80]"
+        },
+        {
+          "address": "0x3311d0",
+          "mnemonic": "bl",
+          "operands": "#0x1f4a30",
+          "callee_index_name": "QByteArray::size"
+        },
+        {
+          "address": "0x3311d4",
+          "mnemonic": "stur",
+          "operands": "w0, [x29, #-0x8c]"
+        },
+        {
+          "address": "0x3311d8",
+          "mnemonic": "ldur",
+          "operands": "x0, [x29, #-0x80]"
+        },
+        {
+          "address": "0x3311dc",
+          "mnemonic": "bl",
+          "operands": "#0x1eb3c0",
+          "callee_index_name": "QByteArray::constData"
+        },
+        {
+          "address": "0x3311e0",
+          "mnemonic": "ldur",
+          "operands": "x8, [x29, #-0x80]"
+        },
+        {
+          "address": "0x3311e4",
+          "mnemonic": "str",
+          "operands": "x0, [sp, #0x50]"
+        },
+        {
+          "address": "0x3311e8",
+          "mnemonic": "mov",
+          "operands": "x0, x8"
+        },
+        {
+          "address": "0x3311ec",
+          "mnemonic": "bl",
+          "operands": "#0x1f4a30",
+          "callee_index_name": "QByteArray::size"
+        },
+        {
+          "address": "0x3311f0",
+          "mnemonic": "ldr",
+          "operands": "x1, [sp, #0x50]"
+        },
+        {
+          "address": "0x3311f4",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0x4c]"
+        },
+        {
+          "address": "0x3311f8",
+          "mnemonic": "mov",
+          "operands": "x0, x1"
+        },
+        {
+          "address": "0x3311fc",
+          "mnemonic": "ldr",
+          "operands": "w1, [sp, #0x4c]"
+        },
+        {
+          "address": "0x331200",
+          "mnemonic": "bl",
+          "operands": "#0x1f9de0",
+          "callee_index_name": "uartPackData::packCrc16"
+        },
+        {
+          "address": "0x331204",
+          "mnemonic": "sturh",
+          "operands": "w0, [x29, #-0x90]"
+        },
+        {
+          "address": "0x331208",
+          "mnemonic": "sub",
+          "operands": "x8, x29, #0x38"
+        },
+        {
+          "address": "0x33120c",
+          "mnemonic": "mov",
+          "operands": "x0, x8"
+        },
+        {
+          "address": "0x331210",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #0x40]"
+        },
+        {
+          "address": "0x331214",
+          "mnemonic": "bl",
+          "operands": "#0x1ebd70",
+          "callee_index_name": "ValueByteArr::ValueByteArr"
+        },
+        {
+          "address": "0x331218",
+          "mnemonic": "ldur",
+          "operands": "w1, [x29, #-0x8c]"
+        },
+        {
+          "address": "0x33121c",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp, #0x40]"
+        },
+        {
+          "address": "0x331220",
+          "mnemonic": "bl",
+          "operands": "#0x1f3d90",
+          "callee_index_name": "ValueByteArr::valueDecomposeI32"
+        },
+        {
+          "address": "0x331224",
+          "mnemonic": "b",
+          "operands": "#0x331228"
+        },
+        {
+          "address": "0x331228",
+          "mnemonic": "ldurh",
+          "operands": "w1, [x29, #-0x90]"
+        },
+        {
+          "address": "0x33122c",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x38"
+        },
+        {
+          "address": "0x331230",
+          "mnemonic": "bl",
+          "operands": "#0x1ea280",
+          "callee_index_name": "ValueByteArr::valueDecomposeU16"
+        },
+        {
+          "address": "0x331234",
+          "mnemonic": "b",
+          "operands": "#0x331238"
+        },
+        {
+          "address": "0x331238",
+          "mnemonic": "ldur",
+          "operands": "x0, [x29, #-0x80]"
+        },
+        {
+          "address": "0x33123c",
+          "mnemonic": "sub",
+          "operands": "x1, x29, #0x38"
+        },
+        {
+          "address": "0x331240",
+          "mnemonic": "bl",
+          "operands": "#0x1f5ab0",
+          "callee_index_name": "<EXTERNAL>::QByteArray::append"
+        },
+        {
+          "address": "0x331244",
+          "mnemonic": "b",
+          "operands": "#0x331248"
+        }
+      ]
+    },
+    {
+      "id": "chunk_size_and_slice",
+      "ghidra_start": "0x33126c",
+      "elf_va_start": "0x23126c",
+      "file_offset": 2298476,
+      "size_bytes": 112,
+      "sha256": "d43fcd10e5ad6b5b585948195350b27916a2afd7a2ca5fc35c91856ad300e6c2",
+      "instructions": [
+        {
+          "address": "0x33126c",
+          "mnemonic": "mov",
+          "operands": "w8, #0xf0"
+        },
+        {
+          "address": "0x331270",
+          "mnemonic": "stur",
+          "operands": "w8, [x29, #-0xa0]"
+        },
+        {
+          "address": "0x331274",
+          "mnemonic": "ldur",
+          "operands": "x0, [x29, #-0x80]"
+        },
+        {
+          "address": "0x331278",
+          "mnemonic": "bl",
+          "operands": "#0x1f4a30",
+          "callee_index_name": "QByteArray::size"
+        },
+        {
+          "address": "0x33127c",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0x38]"
+        },
+        {
+          "address": "0x331280",
+          "mnemonic": "b",
+          "operands": "#0x331284"
+        },
+        {
+          "address": "0x331284",
+          "mnemonic": "ldr",
+          "operands": "w8, [sp, #0x38]"
+        },
+        {
+          "address": "0x331288",
+          "mnemonic": "subs",
+          "operands": "w9, w8, #0xf1"
+        },
+        {
+          "address": "0x33128c",
+          "mnemonic": "b.lt",
+          "operands": "#0x3312a0"
+        },
+        {
+          "address": "0x331290",
+          "mnemonic": "b",
+          "operands": "#0x331294"
+        },
+        {
+          "address": "0x331294",
+          "mnemonic": "mov",
+          "operands": "w8, #0xf0"
+        },
+        {
+          "address": "0x331298",
+          "mnemonic": "str",
+          "operands": "w8, [sp, #0x34]"
+        },
+        {
+          "address": "0x33129c",
+          "mnemonic": "b",
+          "operands": "#0x3312bc"
+        },
+        {
+          "address": "0x3312a0",
+          "mnemonic": "ldur",
+          "operands": "x0, [x29, #-0x80]"
+        },
+        {
+          "address": "0x3312a4",
+          "mnemonic": "bl",
+          "operands": "#0x1f4a30",
+          "callee_index_name": "QByteArray::size"
+        },
+        {
+          "address": "0x3312a8",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0x30]"
+        },
+        {
+          "address": "0x3312ac",
+          "mnemonic": "b",
+          "operands": "#0x3312b0"
+        },
+        {
+          "address": "0x3312b0",
+          "mnemonic": "ldr",
+          "operands": "w0, [sp, #0x30]"
+        },
+        {
+          "address": "0x3312b4",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0x34]"
+        },
+        {
+          "address": "0x3312b8",
+          "mnemonic": "b",
+          "operands": "#0x3312bc"
+        },
+        {
+          "address": "0x3312bc",
+          "mnemonic": "ldr",
+          "operands": "w8, [sp, #0x34]"
+        },
+        {
+          "address": "0x3312c0",
+          "mnemonic": "stur",
+          "operands": "w8, [x29, #-0xa4]"
+        },
+        {
+          "address": "0x3312c4",
+          "mnemonic": "ldur",
+          "operands": "x0, [x29, #-0x80]"
+        },
+        {
+          "address": "0x3312c8",
+          "mnemonic": "ldur",
+          "operands": "w2, [x29, #-0xa4]"
+        },
+        {
+          "address": "0x3312cc",
+          "mnemonic": "sub",
+          "operands": "x8, x29, #0x40"
+        },
+        {
+          "address": "0x3312d0",
+          "mnemonic": "mov",
+          "operands": "w1, wzr"
+        },
+        {
+          "address": "0x3312d4",
+          "mnemonic": "bl",
+          "operands": "#0x1e89d0",
+          "callee_index_name": "<EXTERNAL>::QByteArray::mid"
+        },
+        {
+          "address": "0x3312d8",
+          "mnemonic": "b",
+          "operands": "#0x3312dc"
+        }
+      ]
+    },
+    {
+      "id": "consume_and_progress",
+      "ghidra_start": "0x3312e4",
+      "elf_va_start": "0x2312e4",
+      "file_offset": 2298596,
+      "size_bytes": 172,
+      "sha256": "464c30d0bc36e3345be8a7658128d1d296867d5d137e930e184f6c021ec03bfe",
+      "instructions": [
+        {
+          "address": "0x3312e4",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x30"
+        },
+        {
+          "address": "0x3312e8",
+          "mnemonic": "sub",
+          "operands": "x1, x29, #0x40"
+        },
+        {
+          "address": "0x3312ec",
+          "mnemonic": "bl",
+          "operands": "#0x331628",
+          "callee_index_name": "FUN_00331628"
+        },
+        {
+          "address": "0x3312f0",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0x2c]"
+        },
+        {
+          "address": "0x3312f4",
+          "mnemonic": "b",
+          "operands": "#0x3312f8"
+        },
+        {
+          "address": "0x3312f8",
+          "mnemonic": "ldr",
+          "operands": "w8, [sp, #0x2c]"
+        },
+        {
+          "address": "0x3312fc",
+          "mnemonic": "str",
+          "operands": "w8, [sp, #0xa8]"
+        },
+        {
+          "address": "0x331300",
+          "mnemonic": "ldur",
+          "operands": "x0, [x29, #-0x80]"
+        },
+        {
+          "address": "0x331304",
+          "mnemonic": "ldur",
+          "operands": "w2, [x29, #-0xa4]"
+        },
+        {
+          "address": "0x331308",
+          "mnemonic": "mov",
+          "operands": "w1, wzr"
+        },
+        {
+          "address": "0x33130c",
+          "mnemonic": "bl",
+          "operands": "#0x1ec8b0",
+          "callee_index_name": "<EXTERNAL>::QByteArray::remove"
+        },
+        {
+          "address": "0x331310",
+          "mnemonic": "b",
+          "operands": "#0x331314"
+        },
+        {
+          "address": "0x331314",
+          "mnemonic": "ldur",
+          "operands": "w8, [x29, #-0xa4]"
+        },
+        {
+          "address": "0x331318",
+          "mnemonic": "ldur",
+          "operands": "w9, [x29, #-0x84]"
+        },
+        {
+          "address": "0x33131c",
+          "mnemonic": "add",
+          "operands": "w8, w9, w8"
+        },
+        {
+          "address": "0x331320",
+          "mnemonic": "stur",
+          "operands": "w8, [x29, #-0x84]"
+        },
+        {
+          "address": "0x331324",
+          "mnemonic": "ldr",
+          "operands": "w8, [sp, #0xa8]"
+        },
+        {
+          "address": "0x331328",
+          "mnemonic": "subs",
+          "operands": "w8, w8, #1"
+        },
+        {
+          "address": "0x33132c",
+          "mnemonic": "b.ne",
+          "operands": "#0x3313ac"
+        },
+        {
+          "address": "0x331330",
+          "mnemonic": "b",
+          "operands": "#0x331334"
+        },
+        {
+          "address": "0x331334",
+          "mnemonic": "ldur",
+          "operands": "w8, [x29, #-0x84]"
+        },
+        {
+          "address": "0x331338",
+          "mnemonic": "ldur",
+          "operands": "w9, [x29, #-0x88]"
+        },
+        {
+          "address": "0x33133c",
+          "mnemonic": "subs",
+          "operands": "w8, w8, w9"
+        },
+        {
+          "address": "0x331340",
+          "mnemonic": "scvtf",
+          "operands": "d0, w8"
+        },
+        {
+          "address": "0x331344",
+          "mnemonic": "ldur",
+          "operands": "s1, [x29, #-0x8c]"
+        },
+        {
+          "address": "0x331348",
+          "mnemonic": "mov",
+          "operands": "v2.16b, v1.16b"
+        },
+        {
+          "address": "0x33134c",
+          "mnemonic": "sshll",
+          "operands": "v3.2d, v2.2s, #0"
+        },
+        {
+          "address": "0x331350",
+          "mnemonic": "scvtf",
+          "operands": "d2, d3"
+        },
+        {
+          "address": "0x331354",
+          "mnemonic": "fdiv",
+          "operands": "d0, d0, d2"
+        },
+        {
+          "address": "0x331358",
+          "mnemonic": "ldr",
+          "operands": "x10, [sp, #0x88]"
+        },
+        {
+          "address": "0x33135c",
+          "mnemonic": "str",
+          "operands": "d0, [x10, #0x50]"
+        },
+        {
+          "address": "0x331360",
+          "mnemonic": "add",
+          "operands": "x0, x10, #0x58"
+        },
+        {
+          "address": "0x331364",
+          "mnemonic": "adrp",
+          "operands": "x1, #0x392000"
+        },
+        {
+          "address": "0x331368",
+          "mnemonic": "add",
+          "operands": "x1, x1, #0x1cf"
+        },
+        {
+          "address": "0x33136c",
+          "mnemonic": "bl",
+          "operands": "#0x1f1550",
+          "callee_index_name": "QString::operator="
+        },
+        {
+          "address": "0x331370",
+          "mnemonic": "b",
+          "operands": "#0x331374"
+        },
+        {
+          "address": "0x331374",
+          "mnemonic": "ldr",
+          "operands": "x8, [sp, #0x88]"
+        },
+        {
+          "address": "0x331378",
+          "mnemonic": "add",
+          "operands": "x1, x8, #0x58"
+        },
+        {
+          "address": "0x33137c",
+          "mnemonic": "ldr",
+          "operands": "d0, [x8, #0x50]"
+        },
+        {
+          "address": "0x331380",
+          "mnemonic": "mov",
+          "operands": "w2, #1"
+        },
+        {
+          "address": "0x331384",
+          "mnemonic": "mov",
+          "operands": "x0, x8"
+        },
+        {
+          "address": "0x331388",
+          "mnemonic": "bl",
+          "operands": "#0x1ef1d0",
+          "callee_index_name": "FtescLowLevelFace::sendUpdateFwStatus"
+        },
+        {
+          "address": "0x33138c",
+          "mnemonic": "b",
+          "operands": "#0x331390"
+        }
+      ]
+    },
+    {
+      "id": "writer_erase_argument",
+      "ghidra_start": "0x33112c",
+      "elf_va_start": "0x23112c",
+      "file_offset": 2298156,
+      "size_bytes": 56,
+      "sha256": "eba8c5699e7baa26cffc968871f693db690887fce5d145958b1be10601f6d1ea",
+      "instructions": [
+        {
+          "address": "0x33112c",
+          "mnemonic": "ldur",
+          "operands": "x0, [x29, #-0x80]"
+        },
+        {
+          "address": "0x331130",
+          "mnemonic": "bl",
+          "operands": "#0x1f4a30",
+          "callee_index_name": "QByteArray::size"
+        },
+        {
+          "address": "0x331134",
+          "mnemonic": "ldr",
+          "operands": "x8, [sp, #0x90]"
+        },
+        {
+          "address": "0x331138",
+          "mnemonic": "str",
+          "operands": "w0, [sp, #0x74]"
+        },
+        {
+          "address": "0x33113c",
+          "mnemonic": "mov",
+          "operands": "x0, x8"
+        },
+        {
+          "address": "0x331140",
+          "mnemonic": "ldr",
+          "operands": "w1, [sp, #0x74]"
+        },
+        {
+          "address": "0x331144",
+          "mnemonic": "bl",
+          "operands": "#0x330bf0",
+          "callee_index_name": "FtescLowLevelFace::eraseFirmware"
+        },
+        {
+          "address": "0x331148",
+          "mnemonic": "tbnz",
+          "operands": "w0, #0, #0x3311a4"
+        },
+        {
+          "address": "0x33114c",
+          "mnemonic": "b",
+          "operands": "#0x331150"
+        },
+        {
+          "address": "0x331150",
+          "mnemonic": "ldr",
+          "operands": "x8, [sp, #0x88]"
+        },
+        {
+          "address": "0x331154",
+          "mnemonic": "add",
+          "operands": "x9, x8, #0x58"
+        },
+        {
+          "address": "0x331158",
+          "mnemonic": "adrp",
+          "operands": "x1, #0x392000"
+        },
+        {
+          "address": "0x33115c",
+          "mnemonic": "add",
+          "operands": "x1, x1, #0x1bf"
+        },
+        {
+          "address": "0x331160",
+          "mnemonic": "mov",
+          "operands": "x0, x9"
+        }
+      ]
+    },
+    {
+      "id": "erase_method_forward_argument",
+      "ghidra_start": "0x330bf0",
+      "elf_va_start": "0x230bf0",
+      "file_offset": 2296816,
+      "size_bytes": 88,
+      "sha256": "99730938437b39e40a341bb296f5bae6d42ab2725b108da981b2076dcc6f8b7a",
+      "instructions": [
+        {
+          "address": "0x330bf0",
+          "mnemonic": "sub",
+          "operands": "sp, sp, #0xc0"
+        },
+        {
+          "address": "0x330bf4",
+          "mnemonic": "stp",
+          "operands": "x29, x30, [sp, #0xb0]"
+        },
+        {
+          "address": "0x330bf8",
+          "mnemonic": "add",
+          "operands": "x29, sp, #0xb0"
+        },
+        {
+          "address": "0x330bfc",
+          "mnemonic": "mrs",
+          "operands": "x8, tpidr_el0"
+        },
+        {
+          "address": "0x330c00",
+          "mnemonic": "ldr",
+          "operands": "x8, [x8, #0x28]"
+        },
+        {
+          "address": "0x330c04",
+          "mnemonic": "stur",
+          "operands": "x8, [x29, #-8]"
+        },
+        {
+          "address": "0x330c08",
+          "mnemonic": "str",
+          "operands": "x0, [sp, #0x58]"
+        },
+        {
+          "address": "0x330c0c",
+          "mnemonic": "str",
+          "operands": "w1, [sp, #0x54]"
+        },
+        {
+          "address": "0x330c10",
+          "mnemonic": "ldr",
+          "operands": "x8, [sp, #0x58]"
+        },
+        {
+          "address": "0x330c14",
+          "mnemonic": "mov",
+          "operands": "x0, x8"
+        },
+        {
+          "address": "0x330c18",
+          "mnemonic": "stur",
+          "operands": "x8, [x29, #-0x10]"
+        },
+        {
+          "address": "0x330c1c",
+          "mnemonic": "ldr",
+          "operands": "x9, [x8, #0x38]"
+        },
+        {
+          "address": "0x330c20",
+          "mnemonic": "ldr",
+          "operands": "w1, [sp, #0x54]"
+        },
+        {
+          "address": "0x330c24",
+          "mnemonic": "str",
+          "operands": "x0, [sp, #0x38]"
+        },
+        {
+          "address": "0x330c28",
+          "mnemonic": "mov",
+          "operands": "x0, x9"
+        },
+        {
+          "address": "0x330c2c",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #0x30]"
+        },
+        {
+          "address": "0x330c30",
+          "mnemonic": "bl",
+          "operands": "#0x1f6950",
+          "callee_index_name": "UartComm::ftescEraseFirmware"
+        },
+        {
+          "address": "0x330c34",
+          "mnemonic": "adrp",
+          "operands": "x1, #0x392000"
+        },
+        {
+          "address": "0x330c38",
+          "mnemonic": "add",
+          "operands": "x1, x1, #0x13c"
+        },
+        {
+          "address": "0x330c3c",
+          "mnemonic": "sub",
+          "operands": "x8, x29, #0x18"
+        },
+        {
+          "address": "0x330c40",
+          "mnemonic": "mov",
+          "operands": "x0, x8"
+        },
+        {
+          "address": "0x330c44",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #0x28]"
+        }
+      ]
+    },
+    {
+      "id": "erase_info_builder",
+      "ghidra_start": "0x34a558",
+      "elf_va_start": "0x24a558",
+      "file_offset": 2401624,
+      "size_bytes": 128,
+      "sha256": "bf7188aadd13d527fff0321c69dc47776b30aaef301bd9c224a5a67f89bc0bad",
+      "instructions": [
+        {
+          "address": "0x34a558",
+          "mnemonic": "sub",
+          "operands": "sp, sp, #0x60"
+        },
+        {
+          "address": "0x34a55c",
+          "mnemonic": "stp",
+          "operands": "x29, x30, [sp, #0x50]"
+        },
+        {
+          "address": "0x34a560",
+          "mnemonic": "add",
+          "operands": "x29, sp, #0x50"
+        },
+        {
+          "address": "0x34a564",
+          "mnemonic": "mrs",
+          "operands": "x8, tpidr_el0"
+        },
+        {
+          "address": "0x34a568",
+          "mnemonic": "ldr",
+          "operands": "x8, [x8, #0x28]"
+        },
+        {
+          "address": "0x34a56c",
+          "mnemonic": "stur",
+          "operands": "x8, [x29, #-8]"
+        },
+        {
+          "address": "0x34a570",
+          "mnemonic": "stur",
+          "operands": "x0, [x29, #-0x20]"
+        },
+        {
+          "address": "0x34a574",
+          "mnemonic": "stur",
+          "operands": "w1, [x29, #-0x24]"
+        },
+        {
+          "address": "0x34a578",
+          "mnemonic": "ldur",
+          "operands": "x8, [x29, #-0x20]"
+        },
+        {
+          "address": "0x34a57c",
+          "mnemonic": "sub",
+          "operands": "x9, x29, #0x10"
+        },
+        {
+          "address": "0x34a580",
+          "mnemonic": "mov",
+          "operands": "x0, x9"
+        },
+        {
+          "address": "0x34a584",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #0x10]"
+        },
+        {
+          "address": "0x34a588",
+          "mnemonic": "str",
+          "operands": "x9, [sp, #8]"
+        },
+        {
+          "address": "0x34a58c",
+          "mnemonic": "bl",
+          "operands": "#0x1ebd70",
+          "callee_index_name": "ValueByteArr::ValueByteArr"
+        },
+        {
+          "address": "0x34a590",
+          "mnemonic": "mov",
+          "operands": "w1, #0x16"
+        },
+        {
+          "address": "0x34a594",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp, #8]"
+        },
+        {
+          "address": "0x34a598",
+          "mnemonic": "bl",
+          "operands": "#0x1e73b0",
+          "callee_index_name": "ValueByteArr::valueDecomposeI8"
+        },
+        {
+          "address": "0x34a59c",
+          "mnemonic": "b",
+          "operands": "#0x34a5a0"
+        },
+        {
+          "address": "0x34a5a0",
+          "mnemonic": "ldur",
+          "operands": "w1, [x29, #-0x24]"
+        },
+        {
+          "address": "0x34a5a4",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x10"
+        },
+        {
+          "address": "0x34a5a8",
+          "mnemonic": "bl",
+          "operands": "#0x1fc4a0",
+          "callee_index_name": "ValueByteArr::valueDecomposeU32"
+        },
+        {
+          "address": "0x34a5ac",
+          "mnemonic": "b",
+          "operands": "#0x34a5b0"
+        },
+        {
+          "address": "0x34a5b0",
+          "mnemonic": "sub",
+          "operands": "x8, x29, #0x18"
+        },
+        {
+          "address": "0x34a5b4",
+          "mnemonic": "sub",
+          "operands": "x1, x29, #0x10"
+        },
+        {
+          "address": "0x34a5b8",
+          "mnemonic": "mov",
+          "operands": "x0, x8"
+        },
+        {
+          "address": "0x34a5bc",
+          "mnemonic": "str",
+          "operands": "x8, [sp]"
+        },
+        {
+          "address": "0x34a5c0",
+          "mnemonic": "bl",
+          "operands": "#0x1ea080",
+          "callee_index_name": "QByteArray::QByteArray"
+        },
+        {
+          "address": "0x34a5c4",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp, #0x10]"
+        },
+        {
+          "address": "0x34a5c8",
+          "mnemonic": "ldr",
+          "operands": "x1, [sp]"
+        },
+        {
+          "address": "0x34a5cc",
+          "mnemonic": "bl",
+          "operands": "#0x34a4f4",
+          "callee_index_name": "UartComm::uartSendDataToFtesc"
+        },
+        {
+          "address": "0x34a5d0",
+          "mnemonic": "b",
+          "operands": "#0x34a5d4"
+        },
+        {
+          "address": "0x34a5d4",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x18"
+        }
+      ]
+    },
+    {
+      "id": "u16_byte_order",
+      "ghidra_start": "0x34dc18",
+      "elf_va_start": "0x24dc18",
+      "file_offset": 2415640,
+      "size_bytes": 104,
+      "sha256": "5ca190baff631d4f64f92aa8209df642425a65140327d22ed39aa1998858023d",
+      "instructions": [
+        {
+          "address": "0x34dc18",
+          "mnemonic": "sub",
+          "operands": "sp, sp, #0x50"
+        },
+        {
+          "address": "0x34dc1c",
+          "mnemonic": "stp",
+          "operands": "x29, x30, [sp, #0x40]"
+        },
+        {
+          "address": "0x34dc20",
+          "mnemonic": "add",
+          "operands": "x29, sp, #0x40"
+        },
+        {
+          "address": "0x34dc24",
+          "mnemonic": "mrs",
+          "operands": "x8, tpidr_el0"
+        },
+        {
+          "address": "0x34dc28",
+          "mnemonic": "ldr",
+          "operands": "x8, [x8, #0x28]"
+        },
+        {
+          "address": "0x34dc2c",
+          "mnemonic": "stur",
+          "operands": "x8, [x29, #-8]"
+        },
+        {
+          "address": "0x34dc30",
+          "mnemonic": "stur",
+          "operands": "x0, [x29, #-0x18]"
+        },
+        {
+          "address": "0x34dc34",
+          "mnemonic": "sturh",
+          "operands": "w1, [x29, #-0x1c]"
+        },
+        {
+          "address": "0x34dc38",
+          "mnemonic": "ldur",
+          "operands": "x8, [x29, #-0x18]"
+        },
+        {
+          "address": "0x34dc3c",
+          "mnemonic": "sub",
+          "operands": "x9, x29, #0x10"
+        },
+        {
+          "address": "0x34dc40",
+          "mnemonic": "mov",
+          "operands": "x0, x9"
+        },
+        {
+          "address": "0x34dc44",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #8]"
+        },
+        {
+          "address": "0x34dc48",
+          "mnemonic": "str",
+          "operands": "x9, [sp]"
+        },
+        {
+          "address": "0x34dc4c",
+          "mnemonic": "bl",
+          "operands": "#0x1f8270",
+          "callee_index_name": "QByteArray::QByteArray"
+        },
+        {
+          "address": "0x34dc50",
+          "mnemonic": "ldurb",
+          "operands": "w1, [x29, #-0x1b]"
+        },
+        {
+          "address": "0x34dc54",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp]"
+        },
+        {
+          "address": "0x34dc58",
+          "mnemonic": "bl",
+          "operands": "#0x1e5a20",
+          "callee_index_name": "<EXTERNAL>::QByteArray::append"
+        },
+        {
+          "address": "0x34dc5c",
+          "mnemonic": "b",
+          "operands": "#0x34dc60"
+        },
+        {
+          "address": "0x34dc60",
+          "mnemonic": "ldurb",
+          "operands": "w1, [x29, #-0x1c]"
+        },
+        {
+          "address": "0x34dc64",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x10"
+        },
+        {
+          "address": "0x34dc68",
+          "mnemonic": "bl",
+          "operands": "#0x1e5a20",
+          "callee_index_name": "<EXTERNAL>::QByteArray::append"
+        },
+        {
+          "address": "0x34dc6c",
+          "mnemonic": "b",
+          "operands": "#0x34dc70"
+        },
+        {
+          "address": "0x34dc70",
+          "mnemonic": "sub",
+          "operands": "x1, x29, #0x10"
+        },
+        {
+          "address": "0x34dc74",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp, #8]"
+        },
+        {
+          "address": "0x34dc78",
+          "mnemonic": "bl",
+          "operands": "#0x1f5ab0",
+          "callee_index_name": "<EXTERNAL>::QByteArray::append"
+        },
+        {
+          "address": "0x34dc7c",
+          "mnemonic": "b",
+          "operands": "#0x34dc80"
+        }
+      ]
+    },
+    {
+      "id": "i32_byte_order",
+      "ghidra_start": "0x34dccc",
+      "elf_va_start": "0x24dccc",
+      "file_offset": 2415820,
+      "size_bytes": 136,
+      "sha256": "c1f9a943f869bdd159cc15e20b70f437d0d958b70d5b07ebb85b569fd348f77b",
+      "instructions": [
+        {
+          "address": "0x34dccc",
+          "mnemonic": "sub",
+          "operands": "sp, sp, #0x50"
+        },
+        {
+          "address": "0x34dcd0",
+          "mnemonic": "stp",
+          "operands": "x29, x30, [sp, #0x40]"
+        },
+        {
+          "address": "0x34dcd4",
+          "mnemonic": "add",
+          "operands": "x29, sp, #0x40"
+        },
+        {
+          "address": "0x34dcd8",
+          "mnemonic": "mrs",
+          "operands": "x8, tpidr_el0"
+        },
+        {
+          "address": "0x34dcdc",
+          "mnemonic": "ldr",
+          "operands": "x8, [x8, #0x28]"
+        },
+        {
+          "address": "0x34dce0",
+          "mnemonic": "stur",
+          "operands": "x8, [x29, #-8]"
+        },
+        {
+          "address": "0x34dce4",
+          "mnemonic": "stur",
+          "operands": "x0, [x29, #-0x18]"
+        },
+        {
+          "address": "0x34dce8",
+          "mnemonic": "stur",
+          "operands": "w1, [x29, #-0x1c]"
+        },
+        {
+          "address": "0x34dcec",
+          "mnemonic": "ldur",
+          "operands": "x8, [x29, #-0x18]"
+        },
+        {
+          "address": "0x34dcf0",
+          "mnemonic": "sub",
+          "operands": "x9, x29, #0x10"
+        },
+        {
+          "address": "0x34dcf4",
+          "mnemonic": "mov",
+          "operands": "x0, x9"
+        },
+        {
+          "address": "0x34dcf8",
+          "mnemonic": "str",
+          "operands": "x8, [sp, #8]"
+        },
+        {
+          "address": "0x34dcfc",
+          "mnemonic": "str",
+          "operands": "x9, [sp]"
+        },
+        {
+          "address": "0x34dd00",
+          "mnemonic": "bl",
+          "operands": "#0x1f8270",
+          "callee_index_name": "QByteArray::QByteArray"
+        },
+        {
+          "address": "0x34dd04",
+          "mnemonic": "ldurb",
+          "operands": "w1, [x29, #-0x19]"
+        },
+        {
+          "address": "0x34dd08",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp]"
+        },
+        {
+          "address": "0x34dd0c",
+          "mnemonic": "bl",
+          "operands": "#0x1e5a20",
+          "callee_index_name": "<EXTERNAL>::QByteArray::append"
+        },
+        {
+          "address": "0x34dd10",
+          "mnemonic": "b",
+          "operands": "#0x34dd14"
+        },
+        {
+          "address": "0x34dd14",
+          "mnemonic": "ldurb",
+          "operands": "w1, [x29, #-0x1a]"
+        },
+        {
+          "address": "0x34dd18",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x10"
+        },
+        {
+          "address": "0x34dd1c",
+          "mnemonic": "bl",
+          "operands": "#0x1e5a20",
+          "callee_index_name": "<EXTERNAL>::QByteArray::append"
+        },
+        {
+          "address": "0x34dd20",
+          "mnemonic": "b",
+          "operands": "#0x34dd24"
+        },
+        {
+          "address": "0x34dd24",
+          "mnemonic": "ldurb",
+          "operands": "w1, [x29, #-0x1b]"
+        },
+        {
+          "address": "0x34dd28",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x10"
+        },
+        {
+          "address": "0x34dd2c",
+          "mnemonic": "bl",
+          "operands": "#0x1e5a20",
+          "callee_index_name": "<EXTERNAL>::QByteArray::append"
+        },
+        {
+          "address": "0x34dd30",
+          "mnemonic": "b",
+          "operands": "#0x34dd34"
+        },
+        {
+          "address": "0x34dd34",
+          "mnemonic": "ldurb",
+          "operands": "w1, [x29, #-0x1c]"
+        },
+        {
+          "address": "0x34dd38",
+          "mnemonic": "sub",
+          "operands": "x0, x29, #0x10"
+        },
+        {
+          "address": "0x34dd3c",
+          "mnemonic": "bl",
+          "operands": "#0x1e5a20",
+          "callee_index_name": "<EXTERNAL>::QByteArray::append"
+        },
+        {
+          "address": "0x34dd40",
+          "mnemonic": "b",
+          "operands": "#0x34dd44"
+        },
+        {
+          "address": "0x34dd44",
+          "mnemonic": "sub",
+          "operands": "x1, x29, #0x10"
+        },
+        {
+          "address": "0x34dd48",
+          "mnemonic": "ldr",
+          "operands": "x0, [sp, #8]"
+        },
+        {
+          "address": "0x34dd4c",
+          "mnemonic": "bl",
+          "operands": "#0x1f5ab0",
+          "callee_index_name": "<EXTERNAL>::QByteArray::append"
+        },
+        {
+          "address": "0x34dd50",
+          "mnemonic": "b",
+          "operands": "#0x34dd54"
+        }
+      ]
+    }
+  ],
+  "crc_table_check": {
+    "low_table_sha256": "c26b35ee14bf756c17e0a0caba50b801479044d77439f5657c90d41d00a7a1d3",
+    "high_table_sha256": "2f1ee281848602f6204161d2571044c5ef136c0d6e609643b9a8074bca4f1b44",
+    "matches_reflected_0xa001_all_256_entries": true,
+    "initial": 65535,
+    "check_123456789": "0x4b37"
+  },
+  "authorization_local_bool_operand_references": [
+    {
+      "address": "0x333a10",
+      "mnemonic": "strb",
+      "operands": "w8, [sp, #0x174]"
+    },
+    {
+      "address": "0x333a64",
+      "mnemonic": "add",
+      "operands": "x8, sp, #0x174"
+    }
+  ],
+  "tools": {
+    "collector": "inspect_android_firmware_evidence.py",
+    "capstone": "5.0.7"
+  },
+  "limitations": [
+    "No executable or device was run; no transfer was performed.",
+    "The retained decompiler output is not original source and has incomplete C++ call prototypes; selected arguments were checked from instructions.",
+    "Instruction windows are selected evidence, not proof of global source equivalence.",
+    "No key bytes, XOR-table bytes, firmware images or full application function bodies are emitted.",
+    "This report does not transfer Android facts to Windows V1.7 or another binary digest."
+  ]
+}

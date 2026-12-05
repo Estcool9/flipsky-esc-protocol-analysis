@@ -1,7 +1,7 @@
 # Technical roadmap — open-source Flipsky client
 
-**Current resource/corpus update:** 2026-12-04. The dated milestones below retain their original scope; the percentage is the historical replacement-readiness estimate.
-**Overall project progress: 72.6% unrounded (73% rounded)** (weighted whole-product estimate; scoring table in [STATUS.md](STATUS.md); 79.9 / 110 = 72.64%).
+**Current resource/corpus update:** 2026-12-05. The dated milestones below retain their original scope; the percentage is the historical replacement-readiness estimate.
+**Historical replacement-readiness estimate: 72.6% displayed (79.9 / 110 = 72.636…%; 73% to a whole percent)** (weighted whole-product estimate; scoring table in [STATUS.md](STATUS.md); 79.9 / 110 = 72.64%).
 
 ## Phase A — Artifact intake and static reverse engineering
 
@@ -10,7 +10,7 @@
 - [x] Inventory Ghidra 12.2 and Rizin 0.9.1 tools on REA.
 - [x] Map key Qt meta-objects, signals/slots and static meta-call indexes.
 - [x] Map the main UART receive and transmit paths.
-- [x] Trace the UartComm transmit path and correct the older CMD 0x10 negative finding: V1.7 invokes the helper with canId then 0x10; exact helper output remains separate evidence.
+- [x] Trace the UartComm transmit path and correct the older CMD 0x10 negative finding: the exact V1.7 original import table proves `QByteArray::prepend(canId)` then `prepend(0x10)`, producing `10 | canId | INFO`.
 - [x] Add a generic bounded Zlib/XML resource scanner and regression tests.
 - [ ] Finish QML resource tree and all remaining UI/property dynamic behaviour.
 - [x] Inventory the complete Nextcloud Software tree and identify three dated V1.6 Windows builds plus Android BLE and macOS V1.6 packages.
@@ -18,7 +18,7 @@
 - [x] Acquire all 15 supplied Windows/Android/macOS distributions, verify their full identities after transfer and record the duplicate root-level V1.7 occurrence.
 - [x] Compare all nine Windows XML sets and all three Mac executables with per-build identities and explicit semantic limits.
 - [x] Perform first-pass PE32 identity and BLE/FTESC marker comparison across all V1.6 EXEs and V1.7.
-- [ ] Complete function-level V1.6-to-V1.7 comparison; import tables are partial due Enigma/virtual-span mapping.
+- [ ] Complete function-level V1.6-to-V1.7 comparison with per-build import provenance. The selected V1.7 CAN/BLE slots are resolved; their former protected-function interpretation was an import-name RVA error.
 
 ## Phase B — FTESC protocol reconstruction
 
@@ -40,16 +40,18 @@
 - [x] Map the V1.7 CAN target UI state, ID discovery and request call sites.
 - [x] Trace the standard V1.7 UartComm helper calls with canId then 0x10; the older unchanged-INFO claim is superseded.
 - [x] Prove `[0x10, slave_id, INFO]` through native Qt prepend calls on macOS V1.4, V1.5 and V1.6.
-- [ ] Resolve the V1.7 helper's exact emitted bytes and the subsequent Gateway/slave response path.
+- [x] Prove the V1.7 native prefix `10 | canId | INFO` through the preserved import table and both prepend branches.
+- [ ] Validate the subsequent Gateway/slave response path and correlation.
 - [ ] Recover slave response correlation and error/time-out mapping.
 - [x] Recover the V1.7 BLE UART service, TX and RX UUIDs from the native `BleUart` constructor.
 - [x] Map BLE controller/service signal registration, service discovery, characteristic-change callback and missing-characteristic paths.
 - [x] Confirm constructor connection from BleUart::bleDataRx(QByteArray) to app-level dataRx(QByteArray) receiver.
 - [x] Locate the CCCD descriptor UUID `0x2902` lookup in the service-state handler.
 - [x] Prove FFF0/FFF2/FFF1 roles, WriteWithoutResponse, CCCD 0100 and 20-byte application chunks on all three macOS artifacts; preserve V1.6's changed sendNextPacket path.
-- [ ] Finish the native `writeData` / `sendNextPacket` → `QLowEnergyService::writeCharacteristic` chain and identify response/no-response mode.
-- [ ] Confirm the exact CCCD value, negotiated MTU, packet chunk size and receive reassembly from native code and passive captures.
-- [ ] Implement FTESC BLE transport only after the wire path is established.
+- [x] Resolve the Windows V1.7 native `writeData` / `sendNextPacket` → `QLowEnergyService::writeCharacteristic` import and its `WriteWithoutResponse` argument, independently of Android/macOS.
+- [x] Resolve the Windows V1.7 RX FFF1 CCCD `0x2902` write of bytes `01 00`, and reverify the at-most-20-byte application slices. See [the original-import proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md).
+- [ ] Measure negotiated ATT MTU, effective queue timing, notification outcomes, reconnect and error recovery with authorized captures; application slice size is not an MTU measurement.
+- [ ] Implement the version-scoped FTESC BLE transport using the recovered GATT and framing contracts, then validate its behavior against captures.
 
 ## Phase D — VESC/FSESC parallel protocol profile
 
@@ -67,11 +69,13 @@
 
 ## Phase E — Firmware update and security state machine
 
-- [x] Recover V1.7 UUID response path and TEA challenge/request usage.
+- [x] Record the V1.7 UUID/TEA preflight trace and its remaining key-direction/device-validation questions; keep Android findings scoped separately.
 - [x] Recover the 240-byte block payload builder and XOR transform.
-- [x] Implement offline firmware authorization/block helpers.
-- [ ] Complete all bootloader entry, erase, write, ACK, retry and timeout transitions.
-- [ ] Identify exact firmware image container/metadata and checksum/signature.
+- [x] Implement offline firmware erase/write and block helpers; these do not perform authorization or transport.
+- [x] Resolve the Windows V1.7 image suffix `LEN_BE32 || CRC16_MODBUS(IMAGE)_BE16`, appended before 240-byte chunking and XOR; erase uses the original size.
+- [x] Resolve Windows V1.7 erase/write boolean ACK mapping, the 20-second erase wait and 2-second block wait, with three total attempts only on timeout. See [the independent Windows proof](WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md).
+- [ ] Complete the remaining bootloader entry, preflight/device-validation, failure recovery and resume transitions.
+- [ ] Identify the firmware image container/model mapping and device-side integrity/authentication checks; the client upload size/CRC footer is now resolved.
 - [ ] Complete static analysis of device-side firmware challenge semantics, key provisioning, full write/ACK frame fields, integrity checks and recovery; keep TEA/XOR secrets out of public artifacts.
 - [ ] Validate against an authorized firmware image in a safe, isolated test plan; do not flash during protocol discovery.
 - [ ] Add safe recovery/abort states to the replacement application before any firmware UI is enabled.
@@ -84,7 +88,7 @@
 - [ ] Implement passive receive/telemetry display with raw-frame logging and replay.
 - [ ] Implement configuration views backed by FTESC ValueSetup metadata and explicit ValueSeque ordering.
 - [ ] Implement CAN topology / slave list after gateway routing is resolved.
-- [ ] Implement BLE only after write mode, CCCD value, MTU/chunking and notification/reassembly behavior are verified.
+- [ ] Implement BLE against each supported build's established write mode, CCCD request, application slicing and stream parser; validate runtime MTU, notification/reassembly and recovery behavior separately.
 - [ ] Implement firmware update UI only after the full state machine and recovery path are validated.
 - [ ] Match the essential Flipsky ESC Tool V1.7 functionality without copying proprietary UI assets or source.
 
@@ -113,12 +117,12 @@
 ## Current blockers
 
 1. **TopFlow:** Qt name-to-XML binding is complete for V1.7. Exact SKU, target firmware and marker behavior remain open.
-2. **CAN target path:** the V1.7 send path invokes the helper with canId then 0x10. The final bytes and response correlation remain open in that wrapper-image analysis. All three Mac artifacts independently prove the expected envelope.
-3. **Firmware update:** the authorization and block codec are partially recovered; image container/recovery state is incomplete.
+2. **CAN target path:** the V1.7 prefix bytes are now statically proven through original Qt imports. Gateway behavior, response correlation and runtime validation remain open. See [the Windows proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
+3. **Firmware update:** Windows V1.7's upload suffix and erase/write ACK/retry path are resolved. Preflight/device-side validation, image-container compatibility and recovery remain incomplete.
 4. **Desktop application:** no serial/BLE UI or device integration has been implemented yet.
-5. **BLE:** Windows V1.7's final protected write edge remains open. Android V1.6 and all three Mac artifacts establish their own write mode/CCCD; negotiated ATT MTU, retries and live behavior remain unverified. The static application-level chunk stride is 20 bytes.
+5. **BLE:** Windows V1.7's final write import, `WriteWithoutResponse` mode, RX CCCD `01 00` request and 20-byte application slicing are independently established. Android V1.6 and the three Mac artifacts retain their own evidence. Negotiated ATT MTU, effective timing, retry/reconnect and live outcomes remain unverified.
 6. **Hardware:** no live controller validation has occurred.
-7. **V1.6 binary comparison / Android BLE cross-check:** all four artifacts are staged and hash-verified; Android QML/FTESC/firmware resource collections are extracted; both Android ABIs prove 20-byte chunking, WriteWithoutResponse and shared parser routing. Windows marker-level comparison is complete, but function-level PE diffs and the protected Windows write edge remain open.
+7. **V1.6 binary comparison / Android BLE cross-check:** all four artifacts are staged and hash-verified; Android QML/FTESC/firmware resource collections are extracted; both Android ABIs prove 20-byte chunking, WriteWithoutResponse and shared parser routing. Windows marker-level comparison is complete, but full function-level PE diffs remain open. The selected V1.7 import proofs do not establish another build's behavior.
 
 ## Safety boundary
 
@@ -130,7 +134,7 @@ All current protocol encoders and decoders are offline. No UART, CAN or BLE inte
 - [x] Confirmed the native `bleDataRx` callback calls the common AA/BB receive stream handler `FUN_0049CA30`.
 - [x] Confirmed the shared lower-level sender routes the same framed byte array into the BLE branch when BLE is connected.
 - [x] Recovered the BLE branch's fixed 20-byte application chunk stride and asynchronous queue pump.
-- [ ] Resolve the final `writeCharacteristic` call, exact write mode, CCCD value, negotiated ATT MTU and passive trace.
+- [x] The then-open Windows V1.7 final `writeCharacteristic` call, write mode and CCCD value were resolved on 2026-12-05 through the original import table; negotiated ATT MTU and passive trace remain outstanding.
 - Static BLE workstream: 60% → 80%; whole-product score remains 72.6%.
 
 
@@ -146,7 +150,7 @@ All current protocol encoders and decoders are offline. No UART, CAN or BLE inte
 ### BLE final-write narrowing — 2026-11-22
 
 - [x] Identify an indirect call candidate at `0x00404FEC` with arguments shaped like `QLowEnergyService::writeCharacteristic(characteristic, QByteArray, WriteMode)`.
-- [ ] Prove the computed target `0x00B5A1D0` in the Enigma-protected region maps to the Qt symbol, and decode the observed third argument `1` to its actual WriteMode.
+- [x] **Historical premise superseded 2026-12-05:** `0x00B5A1D0` is an unbound import-name RVA, not the protected function previously assumed. IAT `0x00F590E0` resolves the Qt call and argument `1` establishes `WriteWithoutResponse`; see [the Windows BLE proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md).
 - Static BLE workstream: 75% → 80%; this does not increase the whole-product score because no live transport or desktop feature was implemented.
 
 
@@ -161,7 +165,7 @@ All current protocol encoders and decoders are offline. No UART, CAN or BLE inte
 - [x] Decode Android application-owned Qt QML/FTESC/firmware/icon RCC resources; recover screens, setup tables and firmware UI flow.
 - [x] Recover app-selected BLE write mode, CCCD notifications and shared parser on both Android ABIs.
 - [ ] Resolve the exact Qt signal/slot connection edge and all remaining QML/native UI bindings.
-- [ ] Complete function-level Windows V1.6/V1.7 diffs; PE import descriptors are currently unreadable in the import workflow.
+- [ ] Complete function-level Windows V1.6/V1.7 diffs. The import-workflow limitation recorded at this checkpoint was later overcome for the selected V1.7 CAN/BLE calls through its exact original PE; other builds require their own checks.
 - BLE static sub-workstream: 80% → 95% (Android V1.6 ARM64/ARMv7 exact write mode and shared parser); V1.6 EXE marker comparison: 0% → 25%; whole-product score remains **72.6%**.
 - Detailed reports: [ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md](ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md), [BLE_TRANSPORT_SHARED_PARSER_AND_CHUNKING.md](BLE_TRANSPORT_SHARED_PARSER_AND_CHUNKING.md).
 
@@ -174,7 +178,7 @@ All current protocol encoders and decoders are offline. No UART, CAN or BLE inte
 - [x] Resolve BLE receive event to `BleUart::dataRx` signal and the `FtescLowLevelFace::bleDataRx` slot body to `uartPackData::uartPackDataHandle`, the shared FTESC stream parser.
 - [ ] Resolve the exact QObject signal/slot connect call site.
 - [ ] Determine negotiated ATT MTU and runtime behavior from an authorized passive capture/device; no runtime BLE operation has been performed.
-- [ ] Confirm whether Windows V1.7's protected indirect target is the same Qt write mode. Android V1.6 strongly corroborates but does not prove the protected Windows edge.
+- [x] The Windows V1.7 write-mode question was resolved independently on 2026-12-05 from its original IAT and native argument flow; Android corroboration was not used as proof of that edge.
 - Android/BLE static sub-workstream: 85% → 95% after ARMv7 independently confirms the 20-byte chunk stride, direct WriteWithoutResponse call and common FTESC parser route. Whole-project score remains 72.6%.
 
 
@@ -215,7 +219,7 @@ All current protocol encoders and decoders are offline. No UART, CAN or BLE inte
 - [x] Prove valueArralize and valueDeArralize use that same list for ordered serialization and marker-validated response parsing.
 - [x] Map all nine native valueTET codecs, big-endian integer/binary32 encodings and ties-away-from-zero scaled rounding.
 - [x] Add negative-halfway and IEEE negative-zero regression tests; run CI #199: 162 tests, 0 failures.
-- [x] Map Android V1.6 TEA preflight, 0x22 request, ACK=0 validity rule, erase 0x16 response wait, write 0x18 XOR transform, 240-byte blocks and three total attempts.
+- [x] Map Android V1.6 TEA preflight, 0x22 request, erase 0x16 response wait, write 0x18 XOR transform, 240-byte blocks and three total attempts. **Historical correction, 2026-12-05:** the former firmware ACK=0 validity claim was incorrect; CMD0x22 emits a boolean and the caller checks timer activity, while the integer ACK=0 rule belongs to configuration CMD0x1C. See [the independent Android state machine](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md).
 - [ ] Recover device-side key/challenge selection, entire firmware frame/ACK schema, integrity/authentication and recovery/resume.
 - [ ] Compare equivalent auth/erase/write paths in Windows V1.6/V1.7 to establish version parity or differences.
 - Firmware static reverse-engineering sub-workstream: 75%; weighted firmware package stays 55%, overall weighted score remains 72.6% (79.9 / 110).
@@ -228,7 +232,7 @@ All current protocol encoders and decoders are offline. No UART, CAN or BLE inte
 - [x] Record common BLE UART, FTESC erase/write/bootloader, CAN, uartPackData and Qt BLE writeCharacteristic markers with per-build addresses and SHA-256.
 - [x] Cross-check the latest V1.6 and V1.7 uartPackData string-loading stubs with Rizin and decompile their generic indirect thunks with Ghidra.
 - [ ] Continue from the Qt static-metacall tables into actual V1.6 firmware/BLE function bodies; the stubs and generic thunks are not the transport implementation.
-- [ ] Resolve the protected Windows BLE write target and compare its call arguments with the proven Android V1.6 WriteWithoutResponse path.
+- [x] The Windows V1.7 BLE target and arguments were resolved through the original PE IAT on 2026-12-05; preserve the distinction from the independently proven Android V1.6 path and unexamined Windows builds.
 - Detailed report: [WINDOWS_V1_6_V1_7_STATIC_COMPARISON.md](WINDOWS_V1_6_V1_7_STATIC_COMPARISON.md).
 - Overall weighted progress remains **72.6%**; marker-only comparison does not complete a functional replacement milestone.
 
@@ -240,7 +244,7 @@ All current protocol encoders and decoders are offline. No UART, CAN or BLE inte
 - [x] Match V1.6 function roles to the V1.7 frame builder/parser/stream-handler roles.
 - [x] Align Python frame error precedence with the native terminator-before-CRC order and add a regression test.
 - [ ] Resolve the V1.6 per-instance maximum payload initializer and exact Qt method-index/string-table mapping.
-- [ ] Complete the full V1.6/V1.7 function-level diff, including firmware and protected Windows BLE write path.
+- [ ] Complete the full V1.6/V1.7 function-level diff, including firmware and each build's BLE implementation. The selected V1.7 write-call import is now resolved; the earlier protected-target description is superseded for that call.
 - Detailed report: [WINDOWS_V1_6_UART_FRAME_PARSER.md](WINDOWS_V1_6_UART_FRAME_PARSER.md).
 - The V1.6 comparison sub-workstream moves from 25% to 45%; overall weighted project progress remains **72.6%**.
 

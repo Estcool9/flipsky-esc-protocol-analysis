@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-05T13:23:15.704102+00:00",
+  "source_root": "/Projet Perso/Revolt-Engine/Software",
+  "entries": 92,
+  "files": 55,
+  "truncated": false,
+  "suffix_counts": {
+    ".exe": 11,
+    ".md": 1,
+    ".pdf": 27,
+    ".c": 2,
+    ".bin": 2,
+    ".inf": 3,
+    ".sys": 3,
+    ".dmg": 3,
+    ".apk": 3
+  },
+  "scoped_application_distributions": 15,
+  "core_file_sizes_matching_live_tree": 15,
+  "size_differences": [],
+  "outside_primary_distribution_manifest": [
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky_ESC_Tool_V1.7_20261029(1).exe",
+      "size": 50611200,
+      "mime": "application/x-ms-dos-executable"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/flipsky Project.md",
+      "size": 77,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky TFT V2.0/FS-VX_Remote_Update_Tool_V1.4.exe",
+      "size": 13544960,
+      "mime": "application/x-ms-dos-executable"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/VESC Protocol/VESC CAN Protocol V1.0.pdf",
+      "size": 515319,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/VESC Protocol/VESC CAN 协议 V1.0.pdf",
+      "size": 501963,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/VESC Protocol/VESC UART Protocol V1.0.pdf",
+      "size": 466634,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/VESC Protocol/VESC UART 协议 V1.0.pdf",
+      "size": 306249,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.1/Flipsky ESC Tool V1.1 User Manual.pdf",
+      "size": 4940886,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.2/Flipsky ESC Tool V1.2 User Manual.pdf",
+      "size": 5060930,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.3/Flipsky ESC Tool V1.3 User Manual.pdf",
+      "size": 5443007,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.4/FLIPSKY FTESC CAN Protocol V1.4 English.pdf",
+      "size": 618754,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.4/FLIPSKY FTESC UART Protocol V1.4 English.pdf",
+      "size": 510037,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.4/Flipsky ESC Tool V1.4 User Manual.pdf",
+      "size": 5791325,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.5/Flipsky ESC Tool V1.5 User Manual.pdf",
+      "size": 6766813,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.5/Flipsky ESC Tool V1.5 用户手册.pdf",
+      "size": 6607278,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.5/ftesc_v1.4_1.5_uart_handle.c",
+      "size": 12690,
+      "mime": "text/x-c"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.6/FLIPSKY FTESC UART Protocol V1.6 English.pdf",
+      "size": 534546,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.6/FLIPSKY FTESC UART 通信协议 V1.6 中文.pdf",
+      "size": 520303,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.6/Flipsky ESC Tool V1.6 User Manual.pdf",
+      "size": 7387878,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.6/Flipsky ESC Tool V1.6 用户手册.pdf",
+      "size": 7181943,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.6/ftesc_v1.4_1.5_1.6_uart_handle.c",
+      "size": 12314,
+      "mime": "text/x-c"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky TFT V2.0/V2.0/20250428_Ebike_TFT_APP_V2_0.bin",
+      "size": 492096,
+      "mime": "application/x-bin"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky TFT V2.0/V2.0/Ebike TFT Color Display User Manual V2.0.pdf",
+      "size": 1357671,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky TFT V2.0/V2.0/Ebike码表TFT屏用户手册V2.0.pdf",
+      "size": 1130040,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky TFT V2.0/V2.1/20251126_Ebike_TFT_APP_V2_1.bin",
+      "size": 494548,
+      "mime": "application/x-bin"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.3/Win7_or_Win8 CDC Driver/usbser.inf",
+      "size": 3350,
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.3/Win7_or_Win8 CDC Driver/usbser.sys",
+      "size": 79360,
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.4/Mac/Flipsky ESC Tool V1.4 macOS serial port usage instructions.pdf",
+      "size": 251385,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky FTESC Products Specification/V1.5/FT60BD Manual V1.5.pdf",
+      "size": 2912321,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky FTESC Products Specification/V1.5/FT85BD Manual V1.5.pdf",
+      "size": 3014829,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky FTESC Products Specification/V1.5/FT85BS Manual V1.5.pdf",
+      "size": 1792844,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky FTESC Products Specification/V1.5/FT85BS V2.0 Manual V1.5.pdf",
+      "size": 1970232,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky FTESC Products Specification/V1.5/FT85GS Manual V1.5.pdf",
+      "size": 783184,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky FTESC Products Specification/V1.5/FT85KS Manual V1.5.pdf",
+      "size": 4461556,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky FTESC Products Specification/V1.5/FT85RS With Enclosure V1.5.pdf",
+      "size": 896614,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky FTESC Products Specification/V1.5/FT85RS With Water Cooling V1.5.pdf",
+      "size": 1952323,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.4/Windows/Win7_or_Win8 CDC Driver/usbser.inf",
+      "size": 3350,
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.4/Windows/Win7_or_Win8 CDC Driver/usbser.sys",
+      "size": 79360,
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.5/Windows/Win7_or_Win8 CDC Driver/usbser.inf",
+      "size": 3350,
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "/Projet Perso/Revolt-Engine/Software/Flipsky ESC Tool/Flipsky ESC Tool V1.5/Windows/Win7_or_Win8 CDC Driver/usbser.sys",
+      "size": 79360,
+      "mime": "application/octet-stream"
+    }
+  ],
+  "limitations": [
+    "Core source files were rehashed on REA and matched their 2026-12-04 acquisition manifest; current Nextcloud content was not downloaded again.",
+    "Nextcloud listing sizes agree, but size alone does not establish unchanged live file content.",
+    "The parent Software folder also includes the TFT updater and TFT firmware; these are adjacent artifacts, not ESC Tool releases."
+  ]
+}

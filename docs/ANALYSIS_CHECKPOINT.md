@@ -1,20 +1,31 @@
-# Analysis checkpoint — 2026-12-04
+# Analysis checkpoint — 2026-12-05
 
 **Repository:** `Estcool9/flipsky-esc-protocol-analysis`  
-**Overall project progress: 72.6% unrounded (73% rounded)** (weighted full open-source desktop replacement; 79.9 / 110 points; authoritative weights in [STATUS.md](STATUS.md)).  
+**Historical replacement-readiness estimate: 72.6% displayed (79.9 / 110 = 72.636…%; 73% to a whole percent)** (weighted full open-source desktop replacement; 79.9 / 110 points; authoritative weights in [STATUS.md](STATUS.md)).
 **Executable SHA-256 (V1.7):** `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`  
 **Executable SHA-256 (V1.6 2026-09-12 active):** `051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968`
 
-This is the authoritative hand-off note. Update it at every significant milestone. The latest V1.7 findings below supersede the earlier V1.7 CAN-wrapper negative conclusion.
+This is the authoritative hand-off note. Update it at every significant milestone. The latest V1.7 findings below supersede the earlier CAN-wrapper negative conclusion, the selected CAN/BLE protected-target interpretations, and the unknown firmware size/CRC-buffer consumer.
 
-## Latest milestone: TopFlow Qt name-to-XML binding established (2026-12-04)
+## Current milestone — 5 December 2026
+
+- Exact application-image universe: 20 images across 15 supplied distributions; wrapper exports are separate. At 13:49:48 UTC, 12/20 images are measured (60.0%), with 98,321 verified bodies and 11 failures in the observed application inventories; eight image inventories remain unknown. All 21 application-plus-wrapper observations contain 128,524 verified bodies and 398 failures. The integrated offline suite passes 272 tests. See [measured progress](DECOMPILATION_PROGRESS.md) and [coverage definitions](RE_COVERAGE_METRICS.md). The historical 72.6% estimate below is not a decompilation percentage.
+- V1.7 CAN prefix resolved: `0x10 | canId | INFO`. Two supposed protected function addresses were import hint/name RVAs; original `.text` and `.idata` bytes are preserved in the exact VFS application. See [reproducible proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
+- V1.7 BLE independently resolved: IAT `0xF590E0` names `writeCharacteristic`, with argument `1` / `WriteWithoutResponse` at `0x404FEC`; RX FFF1's CCCD `0x2902` receives bytes `01 00`. Application slicing is at most 20 bytes. The old `0xB5A1D0` protected-code hypothesis was an import-name RVA error. See [the Windows BLE proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md); negotiated ATT MTU and live outcomes remain unknown.
+- V1.7 firmware independently resolved: imported `QByteArray::append` at `0x485226` constructs `IMAGE || LEN_BE32 || CRC16_MODBUS(IMAGE)_BE16` before 240-byte chunking/XOR. Erase uses original size and waits 20 seconds once; write waits 2 seconds per attempt, with three total attempts only on timeout. Both ACK families convert nonzero data to true / `+1`, zero to false / `-1`. See [the Windows firmware proof](WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md); preflight/device-side validation, image compatibility and recovery remain open.
+- Android V1.6 firmware trace establishes the common 200,600-byte limit, appended length/CRC trailer, boolean ACK families and timeout-only retry. It corrects the former integer firmware-ACK interpretation. See [state machine](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md).
+- All three Android Java-shell outputs are hash-reverified and compared; header SHA-1 inconsistencies remain explicit. See [DEX comparison](ANDROID_DEX_COMPARISON_2026-12-05.md).
+- Current VESC source deltas and offline codec correction are recorded against immutable pins. See [comparison](VESC_UPSTREAM_DELTA_2026-12-05.md).
+- The 5 December [session journal](SESSION_2026-12-05.md) records bounded campaigns and subsequent measurements. Dated sections below retain their chronology and are superseded where explicitly corrected.
+
+## Previous milestone: TopFlow Qt name-to-XML binding established (2026-12-04)
 
 - Source identity remains V1.7 SHA `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`.
 - Static registration routines pass format version 3 and tree/name/data VAs `0x5e4d20`, `0x5e50c0`, `0x5e52e0`, corresponding to file offsets `0x1e2720`, `0x1e2ac0`, `0x1e2ce0`.
 - A bounded, hash-validated walk resolves all 42 nodes and 32 named files. `:/ftesc/1.7/TopFlowSetupValueTable.xml` maps through node 10 to record `0x20fe77`, zlib `0x20fe7f`, and XML SHA `0e3f2d99e64222b9cfdcb6dbb7446ea21cae4824d8f90977220ca88a688bcf57`.
 - That 100,744-byte XML has 62 ordered parameters, none omitted, and was already catalogued under the `encoder_setup` heuristic. Its resource identity is now resolved; the body also contains GPS/IMU/magnetometer/anchoring/thruster fields.
 - An internal `ftesc/1.6/TopFlowSetupValueTable.xml` alias in this same V1.7 executable has identical bytes. It does not prove presence in a separate V1.6 binary.
-- [Complete binding evidence and named-profile API data](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md). Exact SKU, target firmware, configuration-marker compatibility, CAN bytes and live behavior remain open.
+- [Complete binding evidence and named-profile API data](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md). At this checkpoint CAN bytes were still open; the 5 December import proof resolves the outgoing prefix. Exact SKU, target firmware, configuration-marker compatibility, slave-response correlation and live behavior remain open.
 - No sample execution, hardware access or active Ghidra session change was required.
 
 ## Previous milestone: V1.6 CMD 0x10 CAN wrapper confirmed in TX helper (2026-11-25)
@@ -22,7 +33,7 @@ This is the authoritative hand-off note. Update it at every significant mileston
 - REA/Ghidra 12.2 decompiled `FUN_00492ab0` (V1.6 2026-09-12 common TX send helper).
 - **CONFIRMED:** UartComm offset `+0x0C` = CAN-forward enable (byte). UartComm offset `+0x10` = CAN slave target ID (byte).
 - **CONFIRMED:** When canForward active, V1.6 TX helper calls UUID helper `PTR_FUN_00c53314` twice — first with the slave ID (from `+0x10`), then with the value `0x10` (CMD byte). This is the inline CAN-forward wrapper insertion.
-- **CONFIRMED ARCHITECTURAL DIFFERENCE:** V1.6 inserts CMD 0x10 inline in its TX helper. V1.7's equivalent (`FUN_00495910`) does NOT insert any CAN envelope in the normal transmit chain.
+- **Historical conclusion, superseded:** the earlier claim that V1.7 did not insert a CAN envelope was incorrect. The 5 December import proof establishes its exact `10 | canId | INFO` prefix.
 - 229 evidence records, 148 MB retained in Ghidra checkpoint.
 - Evidence IDs: `ev_9407521b152a83ed0c9eb9e261cdfff4faea8a455c2c11d9a5c1fbe5020ed0ca` (analyze_function summary), pseudocode in `ev_8bdacaa9c6eb4c4e31b3c9da89f2389f5dd77756f2f86b4b36a1d7f7cd97ca07` context.
 - Commit: `7464055983d5de47cf25ea54f1e884b118c0e2fe`
@@ -53,7 +64,7 @@ This is the authoritative hand-off note. Update it at every significant mileston
 - Re-analysis of FUN_00495910 shows that when the UartComm CAN-forward flag at this+0x0C is non-zero, the function calls PTR_FUN_00f591c0 first with the CAN target ID at this+0x10 and then with literal 0x10 before calling FUN_004bbc20(param_1).
 - This branch is present on the shared V1.7 TX helper used by the TopFlow 0x3B request. The function has 29 callers. The debug branch recognizes command-byte ranges 0x1B–0x1D and 0x3A–0x3D; 0x3B is in the latter range.
 - The previous conclusion that V1.7 FUN_00495910 simply passed the QByteArray unchanged was too broad and is superseded by this direct re-analysis. The helper calls are visible in pseudocode; do not keep the old “no CAN wrapper in the V1.7 common helper” conclusion.
-- Exact byte-level output is not yet established: PTR_FUN_00f591c0 resolves to 0x00b5aadc and the lower send pointer PTR_FUN_00f591f0 resolves to 0x00b5ac7c, both in the Enigma-protected region where Ghidra reports invalid/truncated instructions. The order of helper calls (canId, then 0x10) is observed, but the actual resulting byte sequence and wire capture remain unknown.
+- **Historical interpretation superseded 2026-12-05:** the raw values `0x00B5AADC` and `0x00B5AC7C` were treated as protected function addresses. They are unbound import-name RVAs. IAT `0x00F591C0` names `QByteArray::prepend(char)` and `0x00F591F0` names `QMetaObject::activate`. The resulting prefix is therefore `10 | canId | INFO`; a wire capture and slave-response correlation remain unverified. See [the original-import proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
 
 ### Bounded Qt/RCC and raw-resource scan (2026-11-25)
 
@@ -73,25 +84,25 @@ This is the authoritative hand-off note. Update it at every significant mileston
 - Manual preflight FUN_004880c0: ev_e2339b727737a8cf52ceb8d17ddf62e09389d75d6b92163a67a1e95d688a4b60.
 - Automatic TopFlow request FUN_004972f0: ev_3459543a9785d2fb17b4791c0aa3d262101352745b8df0e697175642abe9b634.
 - V1.7 TX helper FUN_00495910: ev_5577ccc5290ab681440823555f6ab93ba5406f09896f8c684001c6f96e6b6b4b.
-- Protected pointer target at 0x00b5aadc: ev_f1e0c84aed38e694a28b7b208a1650f038ce257411ee5d7d2b28186525799143; lower send target at 0x00b5ac7c: ev_8accd59be9997c704d43f6deae64be031d3ad4dec78ae3a9964b4ab8ef4cc14a.
+- Historical invalid-decompilation attempts at raw import-name RVAs `0x00b5aadc` and `0x00b5ac7c`: ev_f1e0c84aed38e694a28b7b208a1650f038ce257411ee5d7d2b28186525799143 and ev_8accd59be9997c704d43f6deae64be031d3ad4dec78ae3a9964b4ab8ef4cc14a. These records are preserved as analysis history, not evidence of protected native helper bodies.
 
 Detailed report: [V1.7 TopFlow selection and CAN-forward trace](V1_7_TOPFLOW_CAN_FORWARD_TRACE.md).
 
 ### Next probes
 
-1. Determine the Enigma-protected helper semantics and exact serialized CAN envelope without assuming the two calls equal a particular byte layout.
+1. **Closed for this V1.7 pair on 2026-12-05:** resolve the selected imports and exact serialized CAN envelope. The former protected-helper premise was incorrect; remaining work concerns gateway behavior and slave-response correlation.
 2. Use the confirmed named TopFlow profile to resolve configuration-marker/response schema details and map product/SKU selector values.
 3. Trace TopFlow response parsing, ACK correlation and slave response routing.
-4. Continue the V1.7 CMD 0x02 and firmware/bootloader paths, then update tests/docs only when supported by evidence.
+4. Continue the V1.7 CMD 0x02 and remaining firmware preflight/bootloader/recovery paths. The later Windows proof independently resolves the upload footer and erase/write ACK/retry loop.
 
 ## Previous milestone: 177 passing tests, V1.6/V1.7 cross-build comparison
 
 - Fresh REA clone: 177 tests passed, zero failures; compileall passed. CI run #301.
 - Flipsky VESC V1.0 UART/CAN codecs added and tested.
 - Full bounded XML scan found 19 unique ValueSetup resources; catalog now has 1,152 rows, 286 distinct XML IDs, 1,135 ValueSeque entries and 17 omissions.
-- The initial V1.7 negative finding on CMD 0x10 was superseded on 2026-11-25: FUN_00495910 calls its CAN helper with canId then 0x10 when canForward is active. Exact emitted bytes remain obscured by Enigma; see the latest milestone and CAN_FORWARDING_STATE.md.
+- The initial V1.7 negative finding on CMD 0x10 was superseded on 2026-11-25: FUN_00495910 calls its CAN helper with canId then 0x10 when canForward is active. The subsequent claim that Enigma obscured those bytes was superseded on 2026-12-05: original imports prove the outgoing `10 | canId | INFO` prefix. See the latest milestone and CAN_FORWARDING_STATE.md.
 - V1.6/V1.7 static marker comparison published, three-build UUID helper trace, VirtualProtect call mapping.
-- At this earlier milestone TopFlow metadata was unbound. The 2026-12-04 result resolves its resource identity; full firmware state machine, protected V1.7 transport behavior and desktop client remain incomplete.
+- At this earlier milestone TopFlow metadata was unbound. The 2026-12-04 result resolves its resource identity, and the 2026-12-05 proofs resolve selected V1.7 CAN/BLE imports and the firmware footer/ACK/retry path. Remaining bootloader/recovery states, live transport behavior and the desktop client remain incomplete.
 
 ## Outer framing and CRC
 
@@ -137,15 +148,15 @@ The handler dispatch is `0x0049CA30`; it calls `0x0049C830`. The framing/parser 
 | Hardware validation | 5 | 0 | 0.0 |
 | **Total** | **110** | | **79.9 / 110 = 72.64% (72.6%)** |
 
-Reconciliation note (2026-11-25): an earlier version of this table showed CAN/gateway at 65% and CI at 95% on a 100-point scale (the two changes offset, giving the same total). STATUS.md is the authoritative scoring source (weights sum to 110), so this table mirrors it. No extra CAN progress is credited until the emitted V1.7 CAN-forward bytes are verified.
+Reconciliation note (2026-11-25): an earlier version of this table showed CAN/gateway at 65% and CI at 95% on a 100-point scale (the two changes offset, giving the same total). STATUS.md is the authoritative scoring source (weights sum to 110), so this table mirrors it. The then-open condition of verifying emitted V1.7 CAN-forward bytes was satisfied by the 2026-12-05 import proof; this historical table is not recalculated by the editorial correction.
 
 ## Next tasks
 
 1. Use the confirmed V1.7 TopFlow resource binding and retained selector evidence to resolve the remaining model/firmware and configuration-marker questions.
-2. Resolve the V1.7 CAN wrapper insertion path (may be in a Qt slot not in the normal transmit chain).
-3. Complete firmware image/container, retries, bootloader transitions and recovery state machine.
+2. Resolve CAN gateway/slave response routing, correlation and runtime errors; the normal V1.7 transmit helper's exact outgoing prefix is now proven.
+3. Complete firmware image-container/model mapping, preflight/device validation, bootloader transitions and recovery/resume; the Windows V1.7 size/CRC footer and erase/write ACK/retry loop are now proven statically.
 4. Implement the desktop UI shell and safe read-only serial session/telemetry workflow.
-5. Recover FTESC BLE UUIDs, MTU/chunk and write/notify behaviour; then implement transport.
+5. Implement the supported-build BLE transport using the recovered UUIDs, application slicing, write mode and notification request; measure negotiated ATT MTU, effective timing and successful link behavior separately.
 6. Add authorized passive capture replay and controlled bench validation before enabling any writes or firmware operations.
 
 ## Tooling and constraints

@@ -5,6 +5,8 @@
 **Native ARM64 library:** `libFilpsky_ESC_Tool_V1.6_20251014_arm64-v8a.so`, SHA-256 `7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc`  
 **Scope:** static resource extraction and source-level analysis only. No APK execution, BLE/GATT operation, ESC command or firmware transfer.
 
+> **5 December 2026 correction:** The native firmware paths converge on a common 200,600-byte image bound; the 150 Kbyte string is UI wording. The [instruction-backed firmware state machine](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md) resolves the appended size/CRC trailer, UUID/authorization response path, erase and block result mapping. The master-only guard below is located specifically in the boot-entry action; it is not proof of a universal upload guard.
+
 ## 1. Four application-owned Qt resource collections recovered
 
 The generic APK `assets/android_rcc_bundle.rcc` contains Qt library resources, not the Flipsky application screens. The actual application resources are registered by four native Qt resource initializer functions in the ARM64 application library:
@@ -162,7 +164,7 @@ The QML update screen:
 - lists bundled firmware names through `FtescLf.qmlfirmwareList()`;
 - accepts custom `.bin` selection separately;
 - warns that the selected firmware must be correct because an incorrect image may damage the ESC;
-- states that the update must be performed with the target as master (the UI blocks updating a slave through the current master route);
+- states that the update must be performed with the target as master; the observed CAN-forwarding check is in the boot-entry button, not a proven universal guard on every flash path;
 - calls `FtescLf.firmwareUpdatePro(mode, statusType, confirmed, bundledVersion, customFile)` only after user confirmation;
 - exposes an explicit `Enter bootloader` action and warns that entering bootloader clears settings;
 - after success, waits five seconds, disconnects and instructs the user to reconnect.
@@ -183,9 +185,11 @@ The QML result codes map to:
 | -7 | encrypted-data write timeout |
 | -8 | firmware update failed; reconnect and retry |
 
-The 150 Kbyte UI limit is associated with the custom-file validation path. It must not be naively applied to the separate bundled-firmware path: the embedded bundled images are 165,880 bytes. The difference is recorded for further source tracing, not treated as evidence that the bundled images are rejected.
+**Corrected 2026-12-05:** The 150 Kbyte value is the error-message text. Direct native instruction review shows both bundled and custom-file paths converge before a common check `size < 200601`, accepting at most 200,600 original image bytes. The 165,880-byte bundled images fit that bound. The size/CRC trailer is appended after the size check. See the [firmware state-machine report](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md#2-source-selection-and-common-size-guard).
 
-### Firmware protocol still unresolved
+### Firmware protocol residual scope
+
+The list below preserves the original resource-only checkpoint. The 5 December state-machine report supersedes the block size/retry, client erase-size envelope, UUID-input and size/CRC-consumer gaps; device-side layout, integrity, recovery and hardware mapping remain open.
 
 - exact bootloader entry command and bootloader response;
 - exact erase layout and region boundaries;

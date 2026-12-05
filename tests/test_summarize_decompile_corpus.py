@@ -83,6 +83,18 @@ class CorpusSummaryTests(unittest.TestCase):
         self.assertEqual(got["semantic_coverage"], "unknown")
         self.assertEqual(got["images"][0]["written_files_with_text_markers"]["halt_baddata"], 8)
 
+    def test_version_two_preserves_skipped_jobs_without_export_credit(self):
+        manifest = self.manifest()
+        manifest["schema_version"] = 2
+        manifest["skipped_job_receipts"] = [{"id": "arm32-other", "state": "dependency-not-validated", "reason": "ARM32 startup not yet verified"}]
+        got = summarize(manifest)
+        self.assertEqual(got["issues"], [])
+        self.assertEqual(got["source_schema_version"], 2)
+        self.assertEqual(got["totals"]["image_count"], 1)
+        self.assertEqual(got["skipped_job_receipts"], manifest["skipped_job_receipts"])
+        self.assertEqual(got["totals"]["export_inventory_fraction"]["denominator"], 10)
+        self.assertIn("invalid-corpus-manifest", summarize(dict(manifest, schema_version=3))["issues"])
+
     def test_empty_or_invalid_manifest_has_no_percentage(self):
         for value in (None, [], {}, {"schema_version": 1, "images": None}):
             self.assertEqual(summarize(value)["issues"], ["invalid-corpus-manifest"])

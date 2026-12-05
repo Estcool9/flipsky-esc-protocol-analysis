@@ -11,6 +11,7 @@ from scripts.ftesc_frame import crc16_modbus, encode_frame
 CMD_ERASE_FIRMWARE = 0x16
 CMD_WRITE_FIRMWARE = 0x18
 FIRMWARE_BLOCK_SIZE = 0xF0  # 240 bytes, observed in the V1.7 update loop
+FIRMWARE_FOOTER_SIZE = 6  # original image length BE32 + original image CRC BE16
 MAX_NATIVE_IMAGE_SIZE = 0x30F98  # 200,600 bytes, caller-side V1.7 bound
 UI_WARNING_IMAGE_SIZE = 150 * 1024  # UI text says "150Kbyte"; differs from native bound
 
@@ -52,12 +53,12 @@ def build_write_info(block: bytes | bytearray | memoryview) -> bytes:
 def iter_firmware_write_info(
     image: bytes | bytearray | memoryview,
 ) -> Iterator[bytes]:
-    """Yield sequential CMD 0x18 INFO payloads, splitting at 240 bytes."""
-    data = bytes(image)
-    if not data:
-        raise ValueError("firmware image must not be empty")
-    if len(data) > MAX_NATIVE_IMAGE_SIZE:
-        raise ValueError(f"image exceeds V1.7 native bound of {MAX_NATIVE_IMAGE_SIZE} bytes")
+    """Yield CMD 0x18 blocks for image + size/CRC footer, split at 240 bytes.
+
+    The six-byte footer is appended before chunking and receives the same
+    per-block XOR transform. A footer may straddle a block boundary.
+    """
+    data = build_firmware_upload_stream(image)
     for offset in range(0, len(data), FIRMWARE_BLOCK_SIZE):
         yield build_write_info(data[offset:offset + FIRMWARE_BLOCK_SIZE])
 
@@ -73,8 +74,23 @@ def iter_firmware_write_frames(
 def firmware_image_crc16(image: bytes | bytearray | memoryview) -> int:
     """Return the CRC16 computed over the complete image by the V1.7 updater.
 
-    The native updater builds a size+CRC buffer after erase; its exact downstream
-    consumer is not yet resolved, so this helper does not assign that CRC to a
-    transmitted field.
+    This covers the original image, before the size/CRC footer or block XOR.
+    The footer stores this value big endian, independently of outer-frame CRC.
     """
     return crc16_modbus(bytes(image))
+
+
+def build_firmware_upload_stream(image: bytes | bytearray | memoryview) -> bytes:
+    """Return IMAGE || N_BE32 || CRC16_MODBUS(IMAGE)_BE16 before block XOR.
+
+    Windows V1.7 appends this footer via QByteArray::append at 0x00485226.
+    Erase uses N, while the subsequent upload stream contains N + 6 bytes.
+    The native upper bound applies to N, before the footer. The retained
+    nonempty guard is an offline API policy, not a proven native lower bound.
+    """
+    data = bytes(image)
+    if not data:
+        raise ValueError("firmware image must not be empty")
+    if len(data) > MAX_NATIVE_IMAGE_SIZE:
+        raise ValueError(f"image exceeds V1.7 native bound of {MAX_NATIVE_IMAGE_SIZE} bytes")
+    return data + len(data).to_bytes(4, "big") + firmware_image_crc16(data).to_bytes(2, "big")

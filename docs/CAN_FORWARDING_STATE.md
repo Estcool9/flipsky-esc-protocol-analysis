@@ -1,5 +1,15 @@
 # V1.7 CAN target selection and forwarding state
 
+> **Current result — 5 December 2026:** V1.7's static INFO prefix is now resolved
+> as `0x10 | canId_u8 | original_INFO`. The original VFS application's import
+> table identifies `0xF591C0` as `QByteArray::prepend(char)` and `0xF591F0` as
+> `QMetaObject::activate`; the wrapper and original `.text`/`.idata` bytes match
+> exactly. The former values `0xB5AADC`/`0xB5AC7C` were import-name **RVAs**, not
+> absolute protected-function addresses. Historical unchanged-payload and
+> unresolved-helper statements below are superseded for this exact V1.7 pair.
+> See [the full import/address proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md)
+> and section 13. Slave correlation and runtime behavior remain separate unknowns.
+
 **Binary:** `Flipsky_ESC_Tool_V1.7_20261029.exe`  
 **SHA-256:** `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`  
 **Analysis date:** 2026-11-25
@@ -199,3 +209,29 @@ void FUN_00492ab0(undefined4 param_1)  // param_1 = QByteArray* payload
 - FUN_004972F0 creates the TopFlow setup read command using 0x3B, guards pending response/factory-restore state, logs CAN state, and forwards through FUN_00495910.
 - This establishes TopFlow request selection and that CMD 0x3B uses the shared CAN-forward helper when enabled. The exact model/SKU represented by selector 1 and the XML bytes remain unknown.
 - The file is staged and open in REA at `/data/analysis/pe/v1.7_20261029/`; SHA-256 matches the inventory. The V1.6 Evidence bundle was exported and its checkpoint saved before switching targets.
+
+## 13. Current correction: exact V1.7 prefix and Qt helpers resolved (2026-12-05)
+
+The exact VFS-extracted V1.7 application has SHA-256
+`e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c`.
+Its complete `.text` and `.idata` sections are byte-identical to those in the
+supplied wrapper `dba48a24…`, with the same preferred image base and section
+addresses. The original import directory resolves slot `0xF591C0` to
+`Qt5Core.dll!QByteArray::prepend(char)`, and slot `0xF591F0` to
+`QMetaObject::activate`. Their stored U32 values are hint/name RVAs.
+
+Both branches of `FUN_00495910` call prepend with the target byte and then
+`0x10` on the same QByteArray. The final unframed INFO order is therefore
+`0x10 | canId_u8 | original_INFO`. `FUN_004BBC20` activates UartComm send
+signal zero. This removes the prior helper-identity and prefix-order blocker;
+it does not imply execution or hardware validation.
+
+The response dispatch table at `0x530E68` sends command `0x10` to cleanup at
+`0x499C70`, while the mapped receive slot passes INFO to the dispatcher without
+unwrapping a CAN envelope. This agrees with the existing slave-command-first
+response codec but does not close slave identity correlation or gateway firmware
+behavior. Earlier V1.6 helper classifications also require their own artifact
+inspection; this V1.7 result is not automatically transferred to them.
+
+Full proof, SHA-256 values, code windows, reproducible command and limitations:
+[V1.7 CAN import resolution](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).

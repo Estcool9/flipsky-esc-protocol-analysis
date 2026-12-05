@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "purpose": "Evidence-indexed offline adapter specification for an independent replacement application.",
   "verification": {
     "vesc": "Pinned official source re-read.",
@@ -54,6 +54,12 @@
       "artifact_type": "Mach-O x86-64 application executable",
       "sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
       "inventory": "analysis-data/macos-build-comparison-2026-12-04.json"
+    },
+    "ftesc-windows-v17-embedded-original": {
+      "artifact": "VFS-extracted original Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "derived_from": "ftesc-windows-v17",
+      "extraction_manifest_sha256": "74b030e5fa9e8505269912a58f8bc428bb5ef56cbf0fb089798201018a2a5b3a"
     }
   },
   "sources": {
@@ -272,6 +278,70 @@
       "locators": [
         "tree node 10: :/ftesc/1.7/TopFlowSetupValueTable.xml",
         "tree node 16: :/ftesc/1.6/TopFlowSetupValueTable.xml"
+      ]
+    },
+    "ftesc-v17-can-import-proof": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "analysis-data/windows-v1_7-can-import-proof-20261205.json",
+      "sha256": "cc3dcc71b5b0a33c4a9fd6cf22f40a288bd4a7bee414fff536dff8564d0fa934",
+      "blob_sha": "ef6516f4e0e1c7ec7bc4d073d9bddc2cc716f848",
+      "locators": [
+        "imports: IAT 0xF591C0 and 0xF591F0",
+        "identical_sections: complete .text and .idata",
+        "code_windows: diagnostic_prepend_pair and ordinary_prepend_pair",
+        "static_contract"
+      ],
+      "report_path": "docs/WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md"
+    },
+    "qt5-qbytearray-prepend": {
+      "kind": "official-source",
+      "repository": "https://github.com/qt/qtbase",
+      "commit": "40143c189b7c1bf3c2058b77d00ea5c4e3be8b28",
+      "path": "src/corelib/text/qbytearray.cpp",
+      "blob_sha": "9a72df58d36777236f1ce4141235ddf90df83bc5",
+      "url": "https://github.com/qt/qtbase/blob/40143c189b7c1bf3c2058b77d00ea5c4e3be8b28/src/corelib/text/qbytearray.cpp",
+      "locators": [
+        "QByteArray::prepend(char)"
+      ],
+      "limitations": [
+        "Documents Qt API semantics; this source pin is not asserted to identify the packaged DLL build."
+      ]
+    },
+    "ftesc-v17-ble-import-proof": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "analysis-data/windows-v1_7-ble-import-proof-20261205.json",
+      "sha256": "6349de852a7feb9b004243ef5db0415bfaab92e38b0a20e7f265f51611662e01",
+      "blob_sha": "1a15a53c8eeab0303b4c92b3e29443926bb6253d",
+      "locators": [
+        "imports:0xf590e0",
+        "code_windows:tx_write_and_queue_timer",
+        "code_windows:rx_cccd_lookup_and_validity",
+        "code_windows:cccd_literal_fromhex_write",
+        "literals:notification_hex"
+      ]
+    },
+    "qt-ble-write-mode-v5152": {
+      "kind": "official-source",
+      "repository": "https://github.com/qt/qtconnectivity",
+      "commit": "ca6cc606d9fc0947ea6c27738a1ca8f12f3258ea",
+      "path": "src/bluetooth/qlowenergyservice.h",
+      "blob_sha": "a271547195339c2d3c474d749a808faff578cb0a",
+      "url": "https://github.com/qt/qtconnectivity/blob/ca6cc606d9fc0947ea6c27738a1ca8f12f3258ea/src/bluetooth/qlowenergyservice.h",
+      "locators": [
+        "QLowEnergyService::WriteMode"
+      ]
+    },
+    "qt-ble-notify-example-v5152": {
+      "kind": "official-source",
+      "repository": "https://github.com/qt/qtconnectivity",
+      "commit": "ca6cc606d9fc0947ea6c27738a1ca8f12f3258ea",
+      "path": "src/bluetooth/doc/snippets/doc_src_qtbluetooth.cpp",
+      "blob_sha": "a2c4d8b1d507a50938967ace9118565a20139fba",
+      "url": "https://github.com/qt/qtconnectivity/blob/ca6cc606d9fc0947ea6c27738a1ca8f12f3258ea/src/bluetooth/doc/snippets/doc_src_qtbluetooth.cpp",
+      "locators": [
+        "enable_btle_notifications"
       ]
     }
   },
@@ -551,18 +621,38 @@
     {
       "id": "ftesc-v17-can-insertion",
       "applies_to": [
-        "ftesc-windows-v17"
+        "ftesc-windows-v17",
+        "ftesc-windows-v17-embedded-original"
       ],
       "layer": "uart-can",
       "property": "native_wrapper_insertion",
-      "value": null,
-      "confidence": "UNKNOWN",
+      "value": {
+        "command": 16,
+        "field_order": [
+          "command_u8",
+          "slave_id_u8",
+          "inner_info"
+        ],
+        "insertion_address": "0x495910",
+        "flag_member_offset": 12,
+        "id_member_offset": 16,
+        "operation_order": [
+          "QByteArray::prepend(canId)",
+          "QByteArray::prepend(0x10)"
+        ],
+        "prepend_iat_va": "0xf591c0",
+        "send_signal_address": "0x4bbc20",
+        "send_signal_index": 0
+      },
+      "confidence": "CONFIRMED",
       "source_refs": [
-        "ftesc-v17-forward"
+        "ftesc-v17-can-import-proof",
+        "qt5-qbytearray-prepend"
       ],
       "limitations": [
-        "FUN_00495910 invokes the preserved helper slot with canId then 0x10 when forwarding is active. The earlier unchanged-INFO claim was superseded on 2026-11-25.",
-        "The final emitted byte sequence and helper API identity remain unresolved in this wrapper-image evidence; native Mac proof is scoped separately."
+        "Static application contract for this exact wrapper/original-image pair; no live transmission or runtime import binding was observed.",
+        "The two previously unresolved values are unbound import-name RVAs, not absolute protected-function addresses.",
+        "The field order is an INFO envelope, not a physical direct-CAN frame. Slave identity correlation, gateway firmware behavior and retries remain unresolved."
       ]
     },
     {
@@ -666,7 +756,8 @@
     {
       "id": "ftesc-v17-gatt-identifiers",
       "applies_to": [
-        "ftesc-windows-v17"
+        "ftesc-windows-v17",
+        "ftesc-windows-v17-embedded-original"
       ],
       "layer": "ble",
       "property": "configured_uuids",
@@ -677,43 +768,47 @@
       },
       "confidence": "CONFIRMED",
       "source_refs": [
-        "ftesc-v17-ble"
+        "ftesc-v17-ble-import-proof"
       ],
       "limitations": [
-        "Source member names are retained; the final protected write-call mapping remains unresolved.",
+        "Exact original/wrapper pair with identical .text, .rdata and .idata; other builds are not covered.",
         "No live GATT discovery or successful operation is claimed."
       ]
     },
     {
       "id": "ftesc-v17-ble-chunk",
       "applies_to": [
-        "ftesc-windows-v17"
+        "ftesc-windows-v17",
+        "ftesc-windows-v17-embedded-original"
       ],
       "layer": "ble",
       "property": "application_chunk_bytes",
       "value": 20,
       "confidence": "CONFIRMED",
       "source_refs": [
-        "ftesc-v17-ble"
+        "ftesc-v17-ble-import-proof"
       ],
       "limitations": [
-        "Not a negotiated ATT MTU."
+        "Application slicing is at most 20 bytes; negotiated ATT MTU and effective scheduling remain unobserved."
       ]
     },
     {
       "id": "ftesc-v17-ble-write-mode",
       "applies_to": [
-        "ftesc-windows-v17"
+        "ftesc-windows-v17",
+        "ftesc-windows-v17-embedded-original"
       ],
       "layer": "ble",
       "property": "write_mode",
-      "value": null,
-      "confidence": "UNKNOWN",
+      "value": "WriteWithoutResponse",
+      "confidence": "CONFIRMED",
       "source_refs": [
-        "ftesc-v17-ble"
+        "ftesc-v17-ble-import-proof",
+        "qt-ble-write-mode-v5152"
       ],
       "limitations": [
-        "Argument 1 observed at indirect call 0x00404FEC; target-to-Qt-symbol edge not proven."
+        "Native call 0x404FEC resolves through IAT 0xF590E0; its third explicit argument is 1.",
+        "The public Qt API enum interprets the recovered value; no particular packaged DLL build or successful operation is established."
       ]
     },
     {
@@ -960,6 +1055,26 @@
       "limitations": [
         "An internal /1.6/ path in this same V1.7 executable is not evidence for a distributed V1.6 build.",
         "Exact device/SKU selection, firmware compatibility and marker behavior remain separate unknowns."
+      ]
+    },
+    {
+      "id": "ftesc-v17-ble-cccd",
+      "applies_to": [
+        "ftesc-windows-v17",
+        "ftesc-windows-v17-embedded-original"
+      ],
+      "layer": "ble",
+      "property": "notification_cccd_hex",
+      "value": "0100",
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-v17-ble-import-proof",
+        "qt-ble-notify-example-v5152"
+      ],
+      "limitations": [
+        "CCCD UUID 0x2902 is selected from the RX FFF1 characteristic; native writeDescriptor call is at 0x401D4C.",
+        "This is a static request to enable notifications, not a received notification or successful descriptor write.",
+        "Full enable/disable sequencing, negotiated ATT MTU and other builds remain outside this claim."
       ]
     }
   ],

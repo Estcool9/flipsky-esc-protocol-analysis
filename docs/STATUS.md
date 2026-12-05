@@ -2,14 +2,23 @@
 
 ## Current measurement notice — 5 December 2026
 
-The historical **72.6%** work-package estimate below measures replacement readiness. It is not a multi-version decompilation percentage. The newly audited native export snapshot has **67,108 / 67,500 = 99.419259%** verified body-file coverage for its 15 listed native image inventories; 392 failures, pending exports and unsupported images remain explicit. All 67,108 recorded files were hash-reverified today. Application semantics and complete functional equivalence remain unknown; hardware validation remains 0%. See [coverage definitions](RE_COVERAGE_METRICS.md), [current session journal](SESSION_2026-12-05.md) and [source delta against current VESC](VESC_UPSTREAM_DELTA_2026-12-05.md). The integrated offline suite passes **251 tests**. Dated sections below retain their historical results.
+The historical **72.6%** work-package estimate below measures replacement readiness. It is not a multi-version decompilation percentage. At **13:49:48 UTC on 5 December**, the explicit application cohort has **12 / 20 measured images (60.0%)**, with **98,321 / 98,332 verified body files** and 11 failures in those observed inventories. Across all **21 application-plus-wrapper observations**, the snapshot contains **128,524 / 128,922 verified body files (99.691286%)**, 398 failures and 16,179 external rows. The eight missing application inventories have unknown function counts. All counted written files were hash-verified. Application semantics and complete functional equivalence remain unknown; hardware validation remains 0%. See the [application dashboard](DECOMPILATION_PROGRESS.md), [coverage definitions](RE_COVERAGE_METRICS.md), [current session journal](SESSION_2026-12-05.md) and [source delta against current VESC](VESC_UPSTREAM_DELTA_2026-12-05.md). The integrated offline suite passes **272 tests**. Dated sections below retain their historical results.
 
 > **4 December 2026 update:** the verified acquisition now includes all 15 Windows/Android/macOS distributions in the ESC Tool subtree. See [the current source inventory](NEXTCLOUD_SOFTWARE_INVENTORY.md), [corpus manifest](../analysis-data/corpus-manifest-20261204.json) and [triage method](CORPUS_STATIC_TRIAGE.md). The dated observations and estimates below are historical and do not measure complete multi-version decompilation.
 
-The subsequent [nine-build Windows XML comparison](WINDOWS_PROFILE_CORPUS_2026-12-04.md), [three-build Mac native comparison](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) and [TopFlow Qt binding](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md) are now available. TopFlow resource identity is resolved for V1.7. The named profile map and 25-claim protocol matrix preserve artifact scopes; model/firmware compatibility and live operation remain separate work.
+The subsequent [nine-build Windows XML comparison](WINDOWS_PROFILE_CORPUS_2026-12-04.md), [three-build Mac native comparison](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) and [TopFlow Qt binding](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md) are now available. TopFlow resource identity is resolved for V1.7. The named profile map and 26-claim protocol matrix preserve artifact scopes; model/firmware compatibility and live operation remain separate work.
+
+**Native contract corrections, 5 December:** the exact Windows V1.7 VFS
+application independently proves the [CAN prefix](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md),
+[BLE WriteWithoutResponse and CCCD notification request](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md),
+and [firmware size/CRC footer and erase/write ACK/retry path](WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md).
+The selected CAN/BLE values previously treated as protected function
+addresses were unbound PE import-name RVAs. Historical statements to that
+effect below are superseded for these exact calls, without extending the
+finding to other builds or to hardware behavior.
 
 **Reference date:** 2026-11-25  
-**Overall project progress: 72.6% unrounded (73% rounded)** toward a reusable open-source Flipsky client with explicitly separated FTESC and VESC/FSESC protocol adapters.
+**Historical replacement-readiness estimate: 79.9 / 110 = 72.636…%, displayed as 72.6% (73% to a whole percent)** toward a reusable open-source Flipsky client with explicitly separated FTESC and VESC/FSESC protocol adapters.
 
 This is a weighted estimate for the complete desktop replacement, not an offline-codec-only score. The previous 90–92% figures overstated readiness because the desktop UI, serial/BLE integration and hardware validation remain incomplete.
 
@@ -37,12 +46,13 @@ The score does not mean safe or hardware-validated operation. All encoders are o
 - Field-name heuristic families: 7 control, 6 motor, 5 motor-signal/FOC and 1 encoder-labelled profile. The last profile is now statically bound to `TopFlowSetupValueTable.xml`; see [Qt resource bindings](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md).
 - Only 1 of 19 profiles has the same order in `Values` and `ValueSeque`; use the explicit sequence.
 - Earlier REA baseline before the VESC stream addition: **148 tests passed, 0 failed**; `compileall` passed.
-- Latest GitHub Actions run #301 verifies the complete suite: **177 tests passed, 0 failed**; research-payload restoration, catalog/profile regeneration and `compileall` passed. Run #301 is a docs-only follow-on to the tested #298 code head.
+- Historical GitHub Actions run #301 verified the then-current suite: **177 tests passed, 0 failed**; research-payload restoration, catalog/profile regeneration and `compileall` passed. Run #301 is a docs-only follow-on to the tested #298 code head.
 - V1.7 TopFlow selection traced: selector at object offset `+0x40`, value 1 selects `TopFlowMainController` and `ftesc/1.7/TopFlowSetupValueTable.xml`; the Read Setup manual path and TopFlow read command `0x3B` are mapped. SKU meaning remains unresolved. The XML payload is now bound by the Qt resource tree to SHA-256 `0e3f2d99e64222b9cfdcb6dbb7446ea21cae4824d8f90977220ca88a688bcf57` (62 ordered parameters).
 - V1.7 Qt resource binding completed on 2026-12-04: 42 verified nodes resolve 32 named files, including 24 setup-profile occurrences backed by the 19 existing XML identities. `:/ftesc/1.7/TopFlowSetupValueTable.xml` resolves to zlib file offset `0x20fe7f`; absence of the filename inside XML was not evidence that the resource was missing.
-- V1.7 CAN-forward helper re-analysis: `FUN_00495910` invokes the protected helper with `canId` then `0x10` when `canForward` is active, before the common send signal. This supersedes the earlier no-wrapper negative finding; emitted bytes remain unverified because the helper target is Enigma-protected.
+- V1.7 CAN-forward helper resolved: `FUN_00495910` calls imported `QByteArray::prepend(char)` with `canId` then `0x10` when `canForward` is active, producing `10 | canId | INFO` before the common send signal. The former protected-target interpretation is superseded by the original PE import table. Slave-response correlation and gateway behavior remain unverified.
 - The generic PE resource parser rejects V1.7 with `PE section raw bytes overlap headers`; Ghidra loads the PE successfully. The bounded alternate Qt tree/name/data parser now resolves TopFlow without relying on the generic PE resource parser.
-- V1.7 BLE GATT service/TX/RX UUIDs and controller/service lifecycle statically identified; the native bleDataRx callback forwards its QByteArray to the shared AA/BB stream parser, and the outbound shared send path segments the framed byte array into 20-byte application chunks. Exact GATT write mode, CCCD value, negotiated MTU and live BLE behavior remain unverified.
+- V1.7 BLE GATT service/TX/RX roles are FFF0/FFF2/FFF1. The native bleDataRx callback forwards its QByteArray to the shared AA/BB stream parser, and the outbound path slices the framed byte array into at most 20-byte application chunks. The original IAT now proves `WriteWithoutResponse` at `0x404FEC` and the RX CCCD `0x2902` write of `01 00` at `0x401D4C`. Negotiated MTU, effective timing, retry/reconnect behavior and successful GATT operations remain unverified.
+- V1.7 firmware upload appends `LEN_BE32 || CRC16_MODBUS(IMAGE)_BE16` to the original image before chunking/XOR; erase receives original size `N`, while upload contains `N + 6` bytes. Erase waits once for 20 seconds; each block waits 2 seconds and retries only timeout, with three total attempts. Nonzero response data becomes true / `+1`, zero becomes false / `-1`. Device-side acceptance, preflight validation and recovery remain separate questions.
 - No physical controller connected and no serial, BLE or CAN command transmitted.
 
 ## Source intake and tooling
@@ -79,10 +89,12 @@ The score does not mean safe or hardware-validated operation. All encoders are o
 ## Confirmed evidence
 
 ### V1.7 BLE GATT static reconstruction
+
+- **First-pass gaps superseded on 2026-12-05:** the final characteristic-write import, enum value and exact notification payload are independently resolved in [the Windows BLE proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md). The historical sub-workstream estimate below is retained.
 - Identified service UUID `0000fff0-0000-1000-8000-00805f9b34fb`, TX UUID `0000fff2-0000-1000-8000-00805f9b34fb` and RX UUID `0000fff1-0000-1000-8000-00805f9b34fb` in `FUN_004051C0`; fields are `this+0x28`, `this+0x2C` and `this+0x30` respectively.
 - Mapped controller/service setup, service discovery, service-state checks, characteristic-change callback and disconnect/error handlers across `FUN_00402ED0`, `FUN_004016B0`, `FUN_004023D0`, `FUN_00401920`, `FUN_00402000`, `FUN_00401810`, `FUN_00402120`, `FUN_00401EB0` and `FUN_00402A30`.
-- Located lookup of descriptor UUID `0x2902` in the service-state path. The precise descriptor value and write mode remain unknown pending instruction-level completion/passive capture.
-- The `BleUart` metadata includes `writeData`, `sendNextPacket` and `dataRx(QByteArray)`. Their full caller-to-`writeCharacteristic` and receive-parser paths are not yet closed.
+- Located lookup of descriptor UUID `0x2902` in the service-state path. The later instruction/import proof resolves the descriptor payload to `01 00` on RX FFF1 and the characteristic write mode to `WriteWithoutResponse` on TX FFF2; successful peripheral operations still require runtime evidence.
+- The `BleUart` metadata includes `writeData`, `sendNextPacket` and `dataRx(QByteArray)`. The later transport trace closes the shared receive-parser route, and the original-import proof closes the final Windows `writeCharacteristic` call edge.
 - Updated BLE reverse-engineering sub-workstream from 40% to 55%; no change to whole-product weighted progress (72.2% ≈ 72%) because no live transport or desktop functionality was implemented.
 - See [BLE_GATT_V1_7_REVERSE_ENGINEERED.md](BLE_GATT_V1_7_REVERSE_ENGINEERED.md).
 
@@ -151,15 +163,15 @@ See FTESC_UART_PROTOCOL_V1.6.md, V1_4_TO_V1_6_PROTOCOL_CHANGES.md, V1_7_BINARY_C
 ## Open technical questions
 - Map V1.7 outbound command builders and response handlers to numeric command IDs.
 - Confirm V1.7's implementation of the V1.6 CMD 02 offset order and PAS alias.
-- Trace CAN forwarding payloads and acknowledgements.
+- Trace CAN gateway/slave response correlation and acknowledgements; the Windows V1.7 outgoing `10 | canId | INFO` prefix is resolved.
 - Trace periodic telemetry 0x1A and keepalive 0x19 scheduling.
 - Compare actual V1.6 Windows executables with V1.7 after staging a V1.6 build on REA.
-- Confirm BLE `writeCharacteristic` write mode, MTU/chunk size, `sendNextPacket` behavior and the exact CCCD 0x2902 value. See [BLE_GATT_V1_7_REVERSE_ENGINEERED.md](BLE_GATT_V1_7_REVERSE_ENGINEERED.md).
-- Trace firmware-update block format and precise TEA usage.
+- Determine negotiated BLE ATT MTU, effective queue timing, retry/reconnect and notification outcomes. Windows V1.7's static write mode, CCCD payload and application slice size are resolved in [the BLE proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md).
+- Complete firmware preflight/TEA interpretation, image-container compatibility and bootloader recovery; the Windows V1.7 upload suffix and erase/write ACK/retry contract are resolved in [the firmware proof](WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md).
 - Validate across actual ESC hardware revisions only when a safe, isolated test setup is available.
 
 ## Tooling and safety
-Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 executables are staged under `/data/analysis/pe/`; marker-level Ghidra comparison against V1.7 is complete, while function-level PE diffing and protected Windows BLE write-target resolution remain open. No physical ESC has been tested and no firmware has been flashed. Do not treat software defaults or limits as safe operating recommendations; do not transmit unknown frames to a motor-connected ESC.
+Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 executables are staged under `/data/analysis/pe/`; marker-level Ghidra comparison against V1.7 is complete, while the full function-level PE comparison remains open. The selected Windows V1.7 CAN/BLE import edges are now resolved; this does not establish their equivalents in every V1.6 build. No physical ESC has been tested and no firmware has been flashed. Do not treat software defaults or limits as safe operating recommendations; do not transmit unknown frames to a motor-connected ESC.
 
 
 ### V1.7 Qt API string map
@@ -172,7 +184,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 ### V1.7 CAN target-state mapping
 - UartComm fields at +0x0C and +0x10 hold CAN-forward enabled and target ID; accessors and setter are mapped.
 - UI target selection/clear flows, ID discovery request 0x01, per-target setup reads 0x1C and TopFlow reads 0x3B are traced.
-- The generic V1.7 CMD 0x10 wrapper insertion and slave response routing remain unresolved. See [CAN_FORWARDING_STATE.md](CAN_FORWARDING_STATE.md).
+- **Corrected 2026-12-05:** the V1.7 CMD 0x10 prefix is statically proven as `10 | canId | INFO` through the preserved Qt prepend import. Slave response correlation remains unresolved. See [CAN_FORWARDING_STATE.md](CAN_FORWARDING_STATE.md).
 
 
 ### V1.7 CMD 0x02 one-shot path
@@ -186,9 +198,10 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 ### V1.7 firmware erase/write pipeline
 - Corrected earlier function classification: `0x00485130` is the erase-and-block-write orchestrator, not an image validator.
 - Confirmed erase CMD 0x16 carries 32-bit BE image size.
-- Confirmed CMD 0x18 blocks are at most 240 bytes, XOR-masked with a per-block reset, retried up to 3 times on 2-second timeouts.
+- Confirmed CMD 0x18 blocks are at most 240 bytes, XOR-masked with a per-block reset, with up to 3 total attempts on 2-second timeouts only; a false ACK is not retried.
+- **Resolved 2026-12-05:** the previously unassigned size/CRC buffer is appended to the image by imported `QByteArray::append` at `0x485226`. Erase uses original size `N`; the block stream is `IMAGE || LEN_BE32 || CRC16_MODBUS(IMAGE)_BE16`. Both erase and write callbacks map nonzero response data to `+1`, zero to `-1`; erase waits 20 seconds once. See [the independent Windows proof](WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md).
 - Recovered the 239-byte XOR mask and implemented an offline-only block codec.
-- The app's 150-Kbyte UI warning differs from its native 0x30F98-byte bound; exact intended limit remains unresolved.
+- The app's 150-Kbyte UI warning differs from its native 0x30F98-byte original-image bound. The checked client path applies that upper bound before adding the footer; the reason for the UI mismatch and model-specific acceptance remain unresolved.
 - See [FIRMWARE_UPDATE_FLOW.md](FIRMWARE_UPDATE_FLOW.md).
 
 
@@ -258,7 +271,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 - Decompiled `FUN_004A10C0` marker validation and `FUN_004A0B70` per-value decode.
 - Added inverse ValueSeque decoder supporting float32, scaled signed16/32, signed/unsigned byte, signed/unsigned16 and signed/unsigned32.
 - Decoder supports sequential marker blocks via `next_offset`, including the optional second CMD 0x1B block.
-- The setup decoder's U32 marker mismatch is a separate validation path. Firmware authorization independently emits ftescMotorSignalSecretKeyCheckAck(int) and accepts only ACK value 0; the V1.6 UI contains a distinct Invalid SecretKey failure string. Do not conflate these errors.
+- The setup decoder's U32 marker mismatch is a separate validation path. **Corrected 2026-12-05:** firmware CMD 0x22 emits writeEncryptSuccess(bool); its callback stores the value and quits, while the caller checks timer activity without re-reading it. The integer ACK-equals-zero check belongs to configuration CMD 0x1C; the V1.6 UI contains a distinct Invalid SecretKey failure string. Do not conflate these errors.
 - See [V1_7_SETUP_RESPONSE_DECODER.md](V1_7_SETUP_RESPONSE_DECODER.md).
 
 
@@ -302,10 +315,10 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 ## Remaining blockers
 
 1. The V1.7 TopFlow resource identity is resolved; exact device/SKU mapping and target firmware/configuration-marker compatibility remain open.
-2. V1.7 invokes the CAN helper with canId then 0x10, but its final emitted byte sequence, gateway behavior and response correlation still need independent evidence.
-3. Firmware image layout, full retry/rollback flow and complete bootloader state machine remain open.
+2. The V1.7 native CAN prefix is now proven as `10 | canId | INFO`. Gateway behavior and response correlation still need independent evidence; see [import-resolution proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
+3. Firmware image-container/model compatibility, preflight/device validation, rollback/resume and remaining bootloader transitions remain open. The Windows V1.7 upload size/CRC footer and erase/write ACK/retry loop are independently resolved.
 4. The desktop UI, actual serial/BLE transports, read-only session discovery and passive capture replay are not implemented.
-5. Windows V1.7 protected GATT write target/runtime MTU, function-level V1.6 PE diff and controlled hardware validation remain open. Android V1.6 app-selected mode/CCCD and ARM64/ARMv7 receive parser are statically established.
+5. Runtime BLE MTU, effective timing and recovery, full function-level V1.6 PE comparison and hardware validation remain open. Windows V1.7's final GATT call, write mode and notification request are now independently resolved; Android V1.6 retains its separately scoped mode/CCCD and parser evidence.
 
 
 ## VESC UART stream decoder — 2026-11-22
@@ -331,7 +344,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 - Static callback `FUN_004828D0` (Qt method `bleDataRx`) calls the shared UART receive stream handler `FUN_0049CA30`. BLE therefore reuses the same AA/BB frame parser as UART.
 - Shared send slot `FUN_00481850` routes the same framed byte array into `FUN_004050C0` when BLE is connected; `FUN_004050C0` slices at a fixed 20-byte stride and feeds an asynchronous queue.
 - This advances only the BLE static reverse-engineering sub-workstream from 60% to 75%. Whole-product score remains **72.2%**; the UI/live transport work package remains 20% and hardware validation remains 0%.
-- The mangled Qt `writeCharacteristic` symbol is present, but final dispatch, write mode, CCCD value and negotiated ATT MTU are still unresolved.
+- At this historical checkpoint the final Qt dispatch, write mode and CCCD value were unresolved. The [2026-12-05 Windows import proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md) closes those three gaps independently; negotiated ATT MTU remains unmeasured.
 - See [BLE_TRANSPORT_SHARED_PARSER_AND_CHUNKING.md](BLE_TRANSPORT_SHARED_PARSER_AND_CHUNKING.md).
 
 
@@ -348,8 +361,8 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 ### BLE GATT write-call narrowing — 2026-11-22
 
 - Recovered the queue-pump indirect call at `0x00404FEC`: BLE service object in ECX, characteristic-like object, queued QByteArray and third argument integer `1`.
-- Ghidra resolves the computed call to `0x00B5A1D0` in protected Enigma code. The argument shape strongly matches Qt `writeCharacteristic(..., WriteMode)`, and its mangled symbol string is present, but the target-to-symbol edge is not proven because target decompilation is invalid.
-- BLE static sub-workstream advances 75% → 80%; the whole-product score remains 72.6%. The exact write mode remains unresolved.
+- **Historical interpretation superseded 2026-12-05:** `0x00B5A1D0` was treated as protected Enigma code. It is an unbound import-name RVA, naming Qt `writeCharacteristic(..., WriteMode)` through IAT `0x00F590E0`. The observed argument `1` therefore establishes `WriteWithoutResponse` in this exact Windows V1.7 client; see [the corrected proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md).
+- BLE static sub-workstream advances 75% → 80%; the whole-product score remains 72.6%. These historical estimates are retained; the then-open write-mode question was resolved by the later import proof.
 - Evidence: `ev_c6c574f4a7ccf94925be53eafce0df3c280bdcd98d789a023f7cbfe863da9949`, `ev_090dc82edec65beddd376fa5846a60d42657cb3321d854ee86984a3165050b51`, `ev_7a13690a90241ef5b49b36e0b1b571472b9aa6f90edb1f4d180a109a5eaaf10b`.
 
 
@@ -372,7 +385,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 - Direct call site `BleUart::sendNextPacket` places C++ `QLowEnergyService::WriteMode=1` in the third argument and calls `writeCharacteristic`; for Qt 5.15 this is `WriteWithoutResponse`.
 - Direct service-state code resolves CCCD UUID `0x2902`, converts literal `0100` into bytes `01 00`, and writes that descriptor. This enables notifications, not indications.
 - RX callback `BleUart::updateData` routes to `BleUart::dataRx` signal; `FtescLowLevelFace::bleDataRx` copies input and invokes `uartPackData::uartPackDataHandle(QByteArray)`, the shared FTESC stream parser. Exact QObject constructor connect edge is still open.
-- Android/BLE static sub-workstream: 90% → 95% after ARM64 and ARMv7 independently confirm 20-byte chunking, WriteWithoutResponse and common parser routing. Windows V1.7 final write target remains protected/unresolved; Android V1.6 provides strong cross-platform corroboration but is not a substitute for the Windows call edge.
+- Android/BLE static sub-workstream: 90% → 95% after ARM64 and ARMv7 independently confirm 20-byte chunking, WriteWithoutResponse and common parser routing. The Windows V1.7 final write target was still unresolved at this checkpoint; the 2026-12-05 original-import proof now establishes it independently, without using Android as a substitute.
 - Whole-product score stays **72.6%** (79.9 / 110). Negotiated MTU, live notification behavior, retries/reconnect, app-version differences and hardware validation remain unverified.
 
 
@@ -382,7 +395,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 - ARMv7 `BleUart::sendNextPacket` sets C++ `WriteMode=1` and directly calls Qt `writeCharacteristic`; this is `WriteWithoutResponse`.
 - ARMv7 `serviceStateChanged` constructs descriptor `0x2902`, calls `QByteArray::fromHex` and then `writeDescriptor`. A unique `0100` literal exists in the ARMv7 image, but its direct cross-reference to the method was not recovered; ARM64 already directly proves the `01 00` payload.
 - ARMv7 `FtescLowLevelFace::bleDataRx` resolves to `QByteArray` copy then `uartPackData::uartPackDataHandle`, independently confirming the common parser route.
-- Android/BLE static workstream: 90% → 95%. Exact QObject signal/slot connection, runtime MTU/link outcomes, Windows V1.7 protected write edge, and hardware validation remain open.
+- Android/BLE static workstream: 90% → 95%. Exact Android QObject signal/slot connection, runtime MTU/link outcomes and hardware validation remain open. The Windows V1.7 write-edge gap listed here historically was independently closed on 2026-12-05.
 - Whole-product score remains **72.6%** (79.9 / 110).
 
 
@@ -394,7 +407,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 - `ValueSetters.qml` maps metadata types to double, integer, enum, long-enum and short-enum editor components.
 - FTESC control setup resource grows 24 → 69 sequence entries from version 1.0 to 1.6. V1.6 motor official table has 94 metadata values but 93 ordered serialized values; `motor_rated_current` is not in `ValueSeque`. Do not serialize metadata-only fields automatically.
 - Firmware resource group has 31 entries / 17 unique images, each 165,880 bytes. All 17 have a first vector word in SRAM and a reset vector `0x08009019`, consistent with a Cortex-M flash image near `0x08009000`; exact MCU/model and protection format remain unknown.
-- Static firmware UI/API map: `qmlfirmwareList`, `qmlfirmwareData`, master-only update restriction, bootloader warning, erase-before-write call, custom-file 150 KiB limit and result codes -1..-8. The 150 KiB note is on the custom-file UI path; embedded images are larger and use a separate bundled path.
+- Static firmware UI/API map: `qmlfirmwareList`, `qmlfirmwareData`, master-only update restriction, bootloader warning, erase-before-write call, 150 Kbyte error-message wording and result codes -1..-8. **Corrected 2026-12-05:** both file-selection paths converge on a native limit of 200,600 bytes; see the instruction-backed Android firmware state-machine report.
 - Android static UI/resource reconstruction sub-workstream: **80%**. Remaining: resolve every QML/native binding, runtime editor behavior, full firmware image mapping/protection, Qt signal-slot edge and compare against Windows desktop.
 - Overall weighted product estimate unchanged: **72.6%** (79.9 / 110). No desktop UI implementation or hardware validation is claimed.
 - Detailed report: [ANDROID_V1_6_QML_VALUESETUPS_AND_FIRMWARE_RESOURCES.md](ANDROID_V1_6_QML_VALUESETUPS_AND_FIRMWARE_RESOURCES.md).
@@ -421,7 +434,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 - Native ValueSetups::configValueStreamXml explicitly compares XML ValueSeque, clears the native list at object+0x28, reads each child seque and appends the ID to QList<QString>. Clustering is parsed into a different list at +0x30.
 - valueArralize appends the caller-selected big-endian U32 marker and iterates the ValueSeque list; valueDeArralize validates the marker then iterates the same list. This closes the native XML-order → wire-order proof.
 - All nine valueTET encodings and both directions are mapped: U8/I8/U16/I16/U32/I32, scaled signed16/32 and IEEE-754 binary32. Native helpers use big-endian order; scaled values round ties away from zero. Python codec already matches; three new boundary test methods were added.
-- Android V1.6 firmware preflight uses 32-round TEA over a 16-byte input/key block, sends a 0x22 request through UartComm::writeMcuEncrypt, and waits for ftescMotorSignalSecretKeyCheckAck(int); only integer ACK 0 marks the secret valid. The key bytes are not published.
+- **Historical ACK interpretation superseded 2026-12-05:** the Android V1.6 preflight sends TEA-derived data through CMD `0x22`, but its response is `writeEncryptSuccess(bool)`, not `ftescMotorSignalSecretKeyCheckAck(int)`. The callback stores the boolean and quits; the caller checks timer activity without re-reading it. The integer ACK-equals-zero rule belongs to configuration CMD `0x1C`. See [the corrected Android state machine](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md); no device-acceptance conclusion or key material is added.
 - Separate firmware erase 0x16 waits up to 20 s for its response; write 0x18 applies a repeating 256-byte XOR lookup transform and sends 240-byte max chunks. A per-block helper makes three total attempts, retrying on -10 and returning -20 after exhaustion. The XOR table and TEA key values are intentionally not reproduced.
 - Android V1.6 firmware static reverse-engineering sub-workstream: 75%. Exact device-side challenge semantics, key provisioning/model compatibility, complete write/ACK schema, integrity/recovery and hardware behavior remain open. Firmware package score in the weighted product table remains 55%; overall project estimate remains 72.6% (79.9 / 110).
 - Detailed report: [ANDROID_V1_6_NATIVE_VALUESETUP_FIRMWARE_CODEC.md](ANDROID_V1_6_NATIVE_VALUESETUP_FIRMWARE_CODEC.md).
