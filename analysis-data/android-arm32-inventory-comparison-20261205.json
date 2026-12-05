@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-05T14:08:28.063377+00:00",
+  "readelf_version": "GNU readelf (GNU Binutils for Debian) 2.44",
+  "target_execution": false,
+  "images": [
+    {
+      "id": "android-v1_4-arm32",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.4_20240826_armeabi-v7a.so",
+      "target_sha256": "21d7e584b0835f0039df65be8468ff8042dc882a0b255f0dd7eb927efda468e4",
+      "size_bytes": 3893804,
+      "function_symbol_rows": {
+        ".dynsym": 5411
+      },
+      "defined_function_symbol_rows": {
+        ".dynsym": 4503
+      },
+      "undefined_function_symbol_rows": {
+        ".dynsym": 908
+      },
+      "readelf_text_section_row": "[13] .text             PROGBITS        0008fc88 08fc88 0d31dc 00  AX  0   0  8",
+      "provider_inventory_rows": 10500,
+      "index_sha256": "a0e107cd1ff2b924faf66d9b34b5b7ed7ec0bf556a28724a25e6252d32f75fde",
+      "analysis_profile_digest": "95fe89ea26b971dfcf4a48e3a70138324a49feefcc4054c094cc9a686b155ea3",
+      "receipt_counts": {
+        "selected": 10500,
+        "excluded": 0,
+        "requested": 10500,
+        "written": 9591,
+        "failed": 1,
+        "external": 908,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "receipt_path": "/data/analysis/reports/native-campaign-20261205/android-v1_4-arm32.receipt.json",
+      "receipt_sha256": "f744dbbd54fb1e4ec5e95f0c47c3b81d76a669518b526e582b63b6243a8d0a10"
+    },
+    {
+      "id": "android-v1_5-arm32",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_5/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.5_20250511_armeabi-v7a.so",
+      "target_sha256": "72a6f981215928ee5dd881d598271904d2e08f5ba83ba18761163458924faddc",
+      "size_bytes": 7000012,
+      "function_symbol_rows": {
+        ".dynsym": 5460
+      },
+      "defined_function_symbol_rows": {
+        ".dynsym": 4537
+      },
+      "undefined_function_symbol_rows": {
+        ".dynsym": 923
+      },
+      "readelf_text_section_row": "[13] .text             PROGBITS        00091010 091010 0e2b04 00  AX  0   0  8",
+      "provider_inventory_rows": 10591,
+      "index_sha256": "7f51636de5cd8b8f7783da1aa3f188a7502d3d8d5ec049671381481c2c54c21e",
+      "analysis_profile_digest": "b325d38bfc2fb267b8eed381de91ee252fa86105e0ec123fece48a97ce09b108",
+      "receipt_counts": {
+        "selected": 10591,
+        "excluded": 0,
+        "requested": 10591,
+        "written": 9665,
+        "failed": 3,
+        "external": 923,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "receipt_path": "/data/analysis/reports/native-campaign-20261205/android-v1_5-arm32.receipt.json",
+      "receipt_sha256": "48c60d1792abb00de8b9a0b10702c5f742538b9241bd50615aec1701b9146d81"
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_6/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.6_20251014_armeabi-v7a.so",
+      "target_sha256": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+      "size_bytes": 8491756,
+      "function_symbol_rows": {
+        ".dynsym": 7695
+      },
+      "defined_function_symbol_rows": {
+        ".dynsym": 6774
+      },
+      "undefined_function_symbol_rows": {
+        ".dynsym": 921
+      },
+      "readelf_text_section_row": "[13] .text             PROGBITS        000c5de0 0c5de0 18faac 00  AX  0   0  8",
+      "provider_inventory_rows": 26254,
+      "index_sha256": "cc3483969e202aad3f15f4556ec1a2ba64ea544ee6fba5ad3e87d8d23115a946",
+      "analysis_profile_digest": "ca00d673a642aaf27dc75f6bf6f9684f6955a9ed5daf46605ffd1798a727e35c",
+      "receipt_counts": {
+        "selected": 26254,
+        "excluded": 0,
+        "requested": 26254,
+        "written": 25332,
+        "failed": 1,
+        "external": 921,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "receipt_path": "/data/analysis/reports/native-campaign-20261205/android-v1_6-arm32.receipt.json",
+      "receipt_sha256": "75f361096a96829b7b05967919936da12b27291c9b556644cccc06994a7ac91f"
+    }
+  ],
+  "limitations": [
+    "ELF function-symbol rows and provider-discovered function inventories are distinct denominators.",
+    "Provider function totals can differ due to source layout, contents, analysis and boundary recognition; this report does not determine the full cause.",
+    "Zero remaining/excluded rows and staying below the32768 call limit establish exhaustion of this provider inventory only."
+  ]
+}

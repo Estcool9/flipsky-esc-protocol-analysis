@@ -17,6 +17,8 @@ The repository describes itself as an implementation of Flipsky FTESC UART V1.4 
 
 ## Cross-check results
 
+The table records the **22 November 2026 source comparison**, with the Windows CAN row explicitly updated on **5 December 2026** using the [independent native import proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md). The external repository pin and its hardware claims are unchanged; this follow-up establishes the outgoing V1.7 envelope, not a physical gateway transaction.
+
 | Feature | Public implementation | V1.7 executable | Result |
 |---|---|---|---|
 | Short frame start | `0xAA` | `0xAA` | Match |
@@ -28,7 +30,7 @@ The repository describes itself as an implementation of Flipsky FTESC UART V1.4 
 | Extended frame | Not implemented in this small driver | `0xBB` + 16-bit BE length | V1.7 adds capability |
 | Telemetry base DATA | 28 bytes | 28-byte base layout | Match |
 | Base telemetry fields | ID, error, voltage, currents, eRPM, duty, temperatures, CPU, encoder angle | Same field order/scales | Match |
-| CAN wrapper | CMD `0x10`, CAN ID, nested command/data | V1.7 has CAN-forward state and command paths; offline envelope builder/response parser added, native insertion point still unresolved | Protocol codec match; V1.7 path partial |
+| CAN wrapper | CMD `0x10`, CAN ID, nested command/data | Exact V1.7 imports prove prepend ID, then prepend `0x10`, producing command, ID and original INFO in that order | Outgoing envelope corroborated on 5 December; slave-response correlation and hardware behavior remain open |
 | Keepalive | CMD `0x19`, claimed ≤500 ms | V1.7 API/response maps contain CMD `0x19` | Command match; scheduling not yet confirmed |
 | Speed command | CMD `0x27`, signed 32-bit BE eRPM | V1.7 request method emits CMD `0x27`, signed 32-bit BE | Match |
 

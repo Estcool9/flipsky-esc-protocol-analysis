@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "analysis-only formula predictions; not target execution",
+  "reference_model_sha256": "933c58920e2e8df1727a947b58c55ce6135c4b4470bfcd2c5bd08fe16c9e6a5c",
+  "native_evidence": "analysis-data/da32-contract-proof-20261205.json",
+  "assumptions": [
+    "nearest-even binary32 narrowing",
+    "gradual underflow rather than flush-to-zero",
+    "standard frexp/ldexp behavior for modeled finite values"
+  ],
+  "encode_predictions": [
+    {
+      "input_binary32_bits": "00000000",
+      "input_as_double_hex": "0x0.0p+0",
+      "predicted_da32_word": "00000000"
+    },
+    {
+      "input_binary32_bits": "80000000",
+      "input_as_double_hex": "-0x0.0p+0",
+      "predicted_da32_word": "00000000"
+    },
+    {
+      "input_binary32_bits": "3fc00000",
+      "input_as_double_hex": "0x1.8000000000000p+0",
+      "predicted_da32_word": "3fc00000"
+    },
+    {
+      "input_binary32_bits": "00800000",
+      "input_as_double_hex": "0x1.0000000000000p-126",
+      "predicted_da32_word": "00800000"
+    },
+    {
+      "input_binary32_bits": "7f7fffff",
+      "input_as_double_hex": "0x1.fffffe0000000p+127",
+      "predicted_da32_word": "7f7fffff"
+    },
+    {
+      "input_binary32_bits": "00000001",
+      "input_as_double_hex": "0x1.0000000000000p-149",
+      "predicted_da32_word": "75000000"
+    },
+    {
+      "input_binary32_bits": "007fffff",
+      "input_as_double_hex": "0x1.fffffc0000000p-127",
+      "predicted_da32_word": "007ffffe"
+    }
+  ],
+  "decode_predictions": [
+    {
+      "input_da32_word": "00000000",
+      "predicted_result_binary32_bits": "00000000",
+      "predicted_value_hex": "0x0.0p+0"
+    },
+    {
+      "input_da32_word": "80000000",
+      "predicted_result_binary32_bits": "80000000",
+      "predicted_value_hex": "-0x0.0p+0"
+    },
+    {
+      "input_da32_word": "3fc00000",
+      "predicted_result_binary32_bits": "3fc00000",
+      "predicted_value_hex": "0x1.8000000000000p+0"
+    },
+    {
+      "input_da32_word": "00800000",
+      "predicted_result_binary32_bits": "00800000",
+      "predicted_value_hex": "0x1.0000000000000p-126"
+    },
+    {
+      "input_da32_word": "7f7fffff",
+      "predicted_result_binary32_bits": "7f7fffff",
+      "predicted_value_hex": "0x1.fffffe0000000p+127"
+    },
+    {
+      "input_da32_word": "00000001",
+      "predicted_result_binary32_bits": "00400000",
+      "predicted_value_hex": "0x1.0000000000000p-127"
+    },
+    {
+      "input_da32_word": "007fffff",
+      "predicted_result_binary32_bits": "00800000",
+      "predicted_value_hex": "0x1.0000000000000p-126"
+    },
+    {
+      "input_da32_word": "7f800000",
+      "predicted_result_binary32_bits": "7f800000",
+      "predicted_value_hex": "inf"
+    },
+    {
+      "input_da32_word": "7fc00000",
+      "predicted_result_binary32_bits": "7f800000",
+      "predicted_value_hex": "inf"
+    },
+    {
+      "input_da32_word": "ffc00000",
+      "predicted_result_binary32_bits": "ff800000",
+      "predicted_value_hex": "-inf"
+    }
+  ],
+  "not_modeled": [
+    "native encoding of NaN or infinity",
+    "target-process FPU state",
+    "hardware or firmware handling of these fields"
+  ]
+}

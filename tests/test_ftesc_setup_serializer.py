@@ -27,13 +27,22 @@ class SetupValueSerializerTests(unittest.TestCase):
         self.assertEqual(encode_setup_value(val_type=1, value_tet=8, value_dou=12.5, eval_scl=1000),
                          struct.pack(">i", 12500))
 
-    def test_float_tet_9_ieee754_big_endian(self):
+    def test_float_tet_9_normal_value_big_endian(self):
         self.assertEqual(encode_setup_value(val_type=1, value_tet=9, value_dou=1.5),
                          struct.pack(">f", 1.5))
 
-    def test_float_tet_9_preserves_negative_zero_sign_bit(self):
+    def test_float_tet_9_canonicalizes_negative_zero_as_native(self):
         self.assertEqual(encode_setup_value(val_type=1, value_tet=9, value_dou=-0.0),
-                         bytes.fromhex("80 00 00 00"))
+                         bytes.fromhex("00 00 00 00"))
+
+    def test_float_tet_9_rejects_unestablished_native_classes(self):
+        for value in (float("inf"), float("nan"), 2.0**-149):
+            with self.subTest(value=value), self.assertRaises(SetupValueError):
+                encode_setup_value(val_type=1, value_tet=9, value_dou=value)
+        metadata = {"x": {"valType": 1, "valueTET": 9}}
+        for word in (0x00000001, 0x7F800000, 0x7FC00000):
+            with self.subTest(word=hex(word)), self.assertRaises(SetupValueError):
+                decode_profile_block(bytes(4) + word.to_bytes(4, "big"), 0, ["x"], metadata)
 
     def test_integer_tet_widths(self):
         self.assertEqual(encode_setup_value(val_type=2, value_tet=1, value_int=0xAB), b"\xAB")

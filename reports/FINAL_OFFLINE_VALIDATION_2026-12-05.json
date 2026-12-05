@@ -1,0 +1,82 @@
+{
+  "steps": [
+    {
+      "command": [
+        "python3",
+        "scripts/restore_payloads.py",
+        "--root",
+        "."
+      ],
+      "exit_code": 0,
+      "log_path": "/root/work/flipsky-final-validation-20261205/step-1.log",
+      "log_sha256": "1f4d451d876a9509595f55564607d83e74b86e9908246623429b7e78fd399cc0"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/build_parameter_catalog.py",
+        "embedded-xml/original",
+        "--out",
+        "/root/work/flipsky-final-validation-20261205/catalog"
+      ],
+      "exit_code": 0,
+      "log_path": "/root/work/flipsky-final-validation-20261205/step-2.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/ftesc_profiles.py",
+        "embedded-xml/original",
+        "--out",
+        "/root/work/flipsky-final-validation-20261205/profiles"
+      ],
+      "exit_code": 0,
+      "log_path": "/root/work/flipsky-final-validation-20261205/step-3.log",
+      "log_sha256": "6aabf14a4c02c2f322000efde8c0df4640bb56f3512229c30b799f06c62bae82"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-q"
+      ],
+      "exit_code": 0,
+      "log_path": "/root/work/flipsky-final-validation-20261205/step-4.log",
+      "log_sha256": "fef6059a0b1860752332e2f08e419de44207382b9f95eb4474246f72c0699fb0"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "compileall",
+        "-q",
+        "scripts",
+        "tests"
+      ],
+      "exit_code": 0,
+      "log_path": "/root/work/flipsky-final-validation-20261205/step-5.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "regenerated_outputs_byte_identical": 5,
+  "profiles": 19,
+  "sequence_entries": 1135,
+  "omitted_entries": 17,
+  "schema_version": 1,
+  "repository_base_commit": "f61d7aaf1c12f1fe98dd2d7a25f6865721d83fa6",
+  "final_snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+  "offline_tests_passed": 286,
+  "offline_tests_elapsed_seconds": 1.64,
+  "final_compileall_passed": true,
+  "git_diff_check_passed": true,
+  "relative_links_checked": 317,
+  "missing_links": [],
+  "current_local_matrix_sources_hash_checked": 11,
+  "matrix_source_mismatches": [],
+  "scope": "Validation of recovered publication checkout; no target execution or hardware validation."
+}

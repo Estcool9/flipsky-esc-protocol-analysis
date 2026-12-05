@@ -184,3 +184,14 @@ Script SHA-256:
 No binary or DLL was executed. No key material, firmware body, source application
 body or device secret is included in this report. Native sessions were not
 opened or replaced, and no UART, BLE, CAN or firmware operation was transmitted.
+
+
+## Shipped Qt dependency follow-up
+
+The [QtCore dependency audit](QTCORE_DEPENDENCY_IDENTITY_2026-12-05.md)
+resolves the selected delivered QtCore versions to 5.14.2. The selected
+QByteArray bodies and QLowEnergyService source/header used to interpret these
+imports are unchanged between the pinned 5.14.2 and 5.15.2 sources. This
+supports the API interpretation without claiming that every packaged Qt
+component is an unmodified upstream build or identifying a runtime-loaded
+library.

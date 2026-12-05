@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-05",
+  "local_checks": {
+    "all_catalog_rows": 1152,
+    "catalog_sha256": "e5c9642782a6befe1d50d1be12995b20c661b068e43d62b26ea3066b99448bdf",
+    "classifications": {
+      "maximum_dou": {
+        "normal": 679,
+        "positive_zero": 38
+      },
+      "minimum_dou": {
+        "normal": 229,
+        "positive_zero": 488
+      },
+      "value_dou": {
+        "normal": 695,
+        "positive_zero": 22
+      }
+    },
+    "da32_rows": 717,
+    "existing_tests_run": 27,
+    "formula_vector_file_consistent": true,
+    "independent_arithmetic_mismatches": 0,
+    "initializer_output_differences": 0,
+    "reviewed_file_sha256": {
+      "analysis-data/da32-catalog-impact-20261205.json": "47479c9311fb8f5259194150f17b7b6e7b85be0572ae4bae4197f0ec28152750",
+      "analysis-data/da32-contract-proof-20261205.json": "43674c228b84b67c9db406a705cda6d07daa3c5b4ca84205001c6713352807b0",
+      "analysis-data/da32-reference-vectors-20261205.json": "75b560bf1fb64782c56641f11d1ab0c22df4bc08daba96137ab17681016c0281",
+      "docs/DA32_NATIVE_CONTRACT_2026-12-05.md": "a3bcf9d3aa512e20eee8330005cb2bf7927934db54316e380848bf8aa202362b",
+      "scripts/audit_da32_catalog.py": "47aab526556faea4ad67450d82b8335ad2da2d87ca80df0f724c1cc80508b003",
+      "scripts/ftesc_da32.py": "b9ca935fcf80e4ed086ce07f538927bde01fad087db5b8c65eeaf6b58750d75f",
+      "scripts/ftesc_setup_serializer.py": "a4aac9a72f9cfbb6fe0da8c9d1e55a6a19932477b89e5af89e7cd9734ae76849",
+      "scripts/inspect_da32_contract.py": "cec7e6bd2b39bdc119c71e4ee617599c8d254b2c990ab2d49c3d93d1d3c45aeb",
+      "scripts/model_da32_reference.py": "933c58920e2e8df1727a947b58c55ce6135c4b4470bfcd2c5bd08fe16c9e6a5c",
+      "tests/test_ftesc_da32.py": "b171374915a1c49cdd5d652fdb07efe3d5dfd491895155fa6fcfe231a3a17270",
+      "tests/test_ftesc_setup_serializer.py": "f6de6321a4fa471f8984b76ba1d22bc6d68611df8e84271bc873973c4c106514"
+    },
+    "tests_passed": 27
+  },
+  "native_checks": {
+    "additional_instruction_ranges": [
+      {
+        "end_va_exclusive": "0x49d133",
+        "export_sha256": "5e881dbd511f1fce71489bbb13ffc9bb4f0f9eaa1e5b09056508e1923b24753c",
+        "platform": "windows",
+        "sha256": "4e2000e2757a1056255db15fc23ef2965380583a677947189ae26f77f9324b05",
+        "start_va": "0x49d080"
+      },
+      {
+        "end_va_exclusive": "0x49d504",
+        "export_sha256": "f4f5ff8fba212d264981a834b7c7d74256d0be49af02e1b042d9c6ea5b3f8d47",
+        "platform": "windows",
+        "sha256": "50c38173d3a637766cdcdbda2dde2ff59edaf2ccf8ff1e764349ee7df271f76c",
+        "start_va": "0x49d4b0"
+      },
+      {
+        "end_va_exclusive": "0x4a0ae6",
+        "export_sha256": "2f409de79c2871183132614d8eda3a3844dc2556abe619ab91f8bb67cc8899bb",
+        "platform": "windows",
+        "sha256": "4506688c0ed5900a80a59a04ff55a23684a8177a3746fe3ff7db2a2e5076223b",
+        "start_va": "0x4a0790"
+      },
+      {
+        "end_va_exclusive": "0x4a108b",
+        "export_sha256": "2e6f9c79582f2da002207ef484adab9d4690558f1409133e987f668a765c1791",
+        "platform": "windows",
+        "sha256": "e0160b6b5e93ea2a219d0a3d1de6ea8c9e810b780622cb7bad980a820d5f7c40",
+        "start_va": "0x4a0b70"
+      },
+      {
+        "end_va_exclusive": "0x34de74",
+        "export_sha256": "5460a3e9bcc3b9c6dd84ba0f96044407466d284950415b9b8591a160b5fde1e3",
+        "platform": "android",
+        "sha256": "2bfd56019f63627721f1c6a984e04ce5297626cbeba9e9989ecf8917982f6699",
+        "start_va": "0x34dda0"
+      },
+      {
+        "end_va_exclusive": "0x34e478",
+        "export_sha256": "72a9dc9958cf55796a788e58e1857eef6111a392348ca784a46d61f5da29702a",
+        "platform": "android",
+        "sha256": "ca763747d8b663894e5e6b8954517974143877a020187bc04327f029bbe5a4e2",
+        "start_va": "0x34e38c"
+      },
+      {
+        "end_va_exclusive": "0x34e5e4",
+        "export_sha256": "70d0eb318a320077d31466ce669215286b8a93240e789e8f4e4d4afbd8e7f05f",
+        "platform": "android",
+        "sha256": "12a22f95ba6bdd5f3a2aaf86adba40640cfc9dadfb6ea8c22e36356c617f8963",
+        "start_va": "0x34e4e8"
+      }
+    ],
+    "additional_mapping_observations": [
+      {
+        "branch_va": "0x4a0908",
+        "helper_call_va": "0x4a0a19",
+        "helper_va": "0x49d270",
+        "platform": "windows",
+        "selector": "cmp edx, 9",
+        "selector_va": "0x4a0905",
+        "target_va": "0x4a0a10"
+      },
+      {
+        "branch_va": "0x4a0e19",
+        "helper_call_va": "0x4a0f53",
+        "helper_va": "0x49d570",
+        "platform": "windows",
+        "selector": "cmp eax, 9",
+        "selector_va": "0x4a0e16",
+        "target_va": "0x4a0f50"
+      }
+    ],
+    "android_bindings": [
+      {
+        "got_elf_va": "0x883010",
+        "plt_ghidra_va": "0x1f3390",
+        "symbol": "frexpf",
+        "symbol_elf_va": "0x0"
+      },
+      {
+        "got_elf_va": "0x8847d0",
+        "plt_ghidra_va": "0x1f6310",
+        "symbol": "ldexpf",
+        "symbol_elf_va": "0x0"
+      },
+      {
+        "got_elf_va": "0x880700",
+        "plt_ghidra_va": "0x1ee170",
+        "symbol": "_ZN12ValueByteArr18valueDecomposeDA32Ed",
+        "symbol_elf_va": "0x24df5c"
+      },
+      {
+        "got_elf_va": "0x885bb0",
+        "plt_ghidra_va": "0x1f8ad0",
+        "symbol": "_ZN12ValueByteArr16valueComposeDA32Ev",
+        "symbol_elf_va": "0x24e4e8"
+      }
+    ],
+    "byte_order": "U32 encoder/decoder instruction ranges for both exact builds implement big-endian byte order.",
+    "exports_verified": 10,
+    "input_files_verified": 5,
+    "limitations": [
+      "No native target execution or hardware validation.",
+      "Replayed existing tests are offline code checks, not observations of native special-value behavior.",
+      "Runtime FPU configuration and NaN/infinity encoding remain unestablished."
+    ],
+    "method": "Independent Python PE/ELF parsing and Capstone verification, without importing inspect_da32_contract.py; existing artifacts only.",
+    "proof_sha256": "43674c228b84b67c9db406a705cda6d07daa3c5b4ca84205001c6713352807b0",
+    "review_date": "2026-12-05",
+    "status": "all_checks_passed",
+    "windows_frexp": [
+      "msvcrt.dll",
+      "frexp"
+    ],
+    "windows_sections_verified": 3,
+    "windows_verified": 12
+  },
+  "reviewer_native_verifier_sha256": "4ec2ac07ad8f05084613c1c2110f84287e0fb82d442cf953630f6aa37ef03d0a",
+  "schema_version": 1,
+  "scope_note": "74 tests are reported by the author; this independent review reran only the 27 DA32 and setup serializer tests.",
+  "verdict": "no_blocker_identified"
+}

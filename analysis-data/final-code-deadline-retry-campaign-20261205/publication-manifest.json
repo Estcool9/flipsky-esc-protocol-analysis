@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-05T14:47:50.645613+00:00",
+  "scope": "Final bounded qualified-code deadline retry; metadata and reproduction scripts only.",
+  "provenance": "Reconstructed publication manifest on the REA host after the transient local workspace disconnected. The 23 source artifacts retain their original bytes; this transport manifest itself is newly created.",
+  "snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+  "file_count": 23,
+  "total_size_bytes": 325629,
+  "files": [
+    {
+      "source_path": "/data/analysis/reports/decompilation-corpus-manifest-20261205T1442Z.json",
+      "relative_source": "decompilation-corpus-manifest-20261205T1442Z.json",
+      "repository_path": "analysis-data/decompilation-corpus-manifest-20261205T1442Z.json",
+      "size_bytes": 93528,
+      "sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774"
+    },
+    {
+      "source_path": "/data/analysis/reports/remaining-work-ledger-20261205T1442Z.json",
+      "relative_source": "remaining-work-ledger-20261205T1442Z.json",
+      "repository_path": "analysis-data/remaining-work-ledger-20261205T1442Z.json",
+      "size_bytes": 44868,
+      "sha256": "61ee839398d4db72066a5d1992a5fc9d4723252c976aba8b22a86837921d3080"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_4-x86.measurement.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/android-v1_4-x86.measurement.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/android-v1_4-x86.measurement.json",
+      "size_bytes": 2329,
+      "sha256": "45209f8e3e6a318ffd63c80f8a04fde39c564565c13a1d324aba17f3042e1532"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_4-x86.receipt.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/android-v1_4-x86.receipt.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/android-v1_4-x86.receipt.json",
+      "size_bytes": 2982,
+      "sha256": "08dfbd415e5891253bee6814515c32210d8da5b6bb8a9d9662eb550801389dcc"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.measurement.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.measurement.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.measurement.json",
+      "size_bytes": 2344,
+      "sha256": "cc5aa1eb634eb7ce5657a659e78d72c5cb06b04928c0d1d8a632389599846890"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.receipt.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.receipt.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.receipt.json",
+      "size_bytes": 3027,
+      "sha256": "962c4ab924b0d675ff2d335b1c74c21b6d343103b9474b73784e9c2b81d5ba40"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_6-arm32.measurement.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/android-v1_6-arm32.measurement.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/android-v1_6-arm32.measurement.json",
+      "size_bytes": 2348,
+      "sha256": "94f59992029e8fb47fa31dfd46d4145a114f86198a4eb835b19d93e49e4a8964"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_6-arm32.receipt.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/android-v1_6-arm32.receipt.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/android-v1_6-arm32.receipt.json",
+      "size_bytes": 3030,
+      "sha256": "49b2ff85a0d324315d2bdae9fe969d87dc3b52707b2b9f7252f167dcdac88b02"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/campaign-summary.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/campaign-summary.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/campaign-summary.json",
+      "size_bytes": 38096,
+      "sha256": "e3271168b613a6cf547164668fccfe39918c81ed727d8f1f10319df4caa4ef3d"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/macos-v1_6.measurement.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/macos-v1_6.measurement.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/macos-v1_6.measurement.json",
+      "size_bytes": 2449,
+      "sha256": "95c59a702fc887ecc147ba87f2f822ab286c91287636e10a65dc968179edd1c0"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/macos-v1_6.receipt.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/macos-v1_6.receipt.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/macos-v1_6.receipt.json",
+      "size_bytes": 3188,
+      "sha256": "abe25c6c7856f7a702777afce4752a61dac777223594477f682d64674f3e274c"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.measurement.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.measurement.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.measurement.json",
+      "size_bytes": 4768,
+      "sha256": "a5b367dc6bad37d7e9874b88c5663dcfcc788d38db44fc7682fb11d20d0bfe82"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.receipt.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.receipt.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.receipt.json",
+      "size_bytes": 3106,
+      "sha256": "a55c580be6d8439d2ecaf4394e6edb36096dfe79856658e533347164525a106f"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/windows-v1_7-embedded-original.measurement.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/windows-v1_7-embedded-original.measurement.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/windows-v1_7-embedded-original.measurement.json",
+      "size_bytes": 4758,
+      "sha256": "0fb93fc5b54034182994e399b3487a5c41265ff9dc2d743aa586b72ddff6dd31"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/windows-v1_7-embedded-original.receipt.json",
+      "relative_source": "final-code-deadline-retry-campaign-20261205/windows-v1_7-embedded-original.receipt.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-campaign-20261205/windows-v1_7-embedded-original.receipt.json",
+      "size_bytes": 3059,
+      "sha256": "925648da009021d8d41d953d3bd42d4bfaeb9041be213bca15fd81dda4c8e7bc"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/preparation-manifest.json",
+      "relative_source": "final-code-deadline-retry-preparation-20261205/preparation-manifest.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-preparation-20261205/preparation-manifest.json",
+      "size_bytes": 18396,
+      "sha256": "48cdc345206a39729c0f3875570294f4a11f653bc85a6a0a68ffe5d2748a9c39"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/retry-queue.json",
+      "relative_source": "final-code-deadline-retry-preparation-20261205/retry-queue.json",
+      "repository_path": "analysis-data/final-code-deadline-retry-preparation-20261205/retry-queue.json",
+      "size_bytes": 16573,
+      "sha256": "d416f04f266dc46f23727ee9569630eeb820b0886a58dd2f3b4d8a5ebd64594e"
+    },
+    {
+      "source_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+      "relative_source": "final-code-retry-eligibility-20261205.json",
+      "repository_path": "analysis-data/final-code-retry-eligibility-20261205.json",
+      "size_bytes": 18426,
+      "sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048"
+    },
+    {
+      "source_path": "/data/analysis/reports/prepare_final_code_deadline_retry.py",
+      "relative_source": "prepare_final_code_deadline_retry.py",
+      "repository_path": "scripts/prepare_final_code_deadline_retry.py",
+      "size_bytes": 10171,
+      "sha256": "f7bf8887628e6a101feb166adf5520bc984ced9814d2d59b9ad41aa18794dc4c"
+    },
+    {
+      "source_path": "/data/analysis/reports/run_rea_final_code_retry_reviewed.py",
+      "relative_source": "run_rea_final_code_retry_reviewed.py",
+      "repository_path": "scripts/run_rea_final_code_retry_reviewed.py",
+      "size_bytes": 19529,
+      "sha256": "364d91b3cf21e7ad8fd57b4f0639595ec15c05ef33e0344439e3a29d7a410bef"
+    },
+    {
+      "source_path": "/data/analysis/reports/run_final_code_retry_queue_20261205.py",
+      "relative_source": "run_final_code_retry_queue_20261205.py",
+      "repository_path": "scripts/run_final_code_retry_queue_20261205.py",
+      "size_bytes": 7724,
+      "sha256": "727afd12d60de2881a42bbfe78807ed64e53baf03d5ea880ef5258152bbfa5eb"
+    },
+    {
+      "source_path": "/data/analysis/reports/consolidate_corpus_snapshot_final_retry.py",
+      "relative_source": "consolidate_corpus_snapshot_final_retry.py",
+      "repository_path": "scripts/consolidate_corpus_snapshot_final_retry.py",
+      "size_bytes": 9974,
+      "sha256": "b47d178d2b0e031cd57601b8a66069dcb8d4586862b1dd110f3a1e704a305eb7"
+    },
+    {
+      "source_path": "/data/analysis/reports/build_remaining_work_ledger.py",
+      "relative_source": "build_remaining_work_ledger.py",
+      "repository_path": "scripts/build_remaining_work_ledger.py",
+      "size_bytes": 10956,
+      "sha256": "a63cf1f0e0c9dc15422fb778d892086bb6a853efa85df081134f0c899e262176"
+    }
+  ],
+  "excluded": [
+    "raw pseudocode bodies",
+    "full procedure indexes",
+    "sample binaries",
+    "large stdout/stderr logs",
+    "host instructions",
+    "account or credential material"
+  ],
+  "history": "The 60-second cancelled and unstarted receipts remain in their already-published historical campaign. No historical snapshot, index, journal, measurement, receipt or pseudocode file was overwritten."
+}

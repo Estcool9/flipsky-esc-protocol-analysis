@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "source_directory": "/workspace/scratch/4cf0cd64bb45/agent_inventory/application-deadline-retry-campaign-20261205",
+  "files": [
+    {
+      "path": "android-v1_4-arm32.measurement.json",
+      "size_bytes": 2339,
+      "sha256": "e81eda9808637d611ad4159efad271f5f252a288ce58bc768b4ab01ce87532da"
+    },
+    {
+      "path": "android-v1_4-arm32.receipt.json",
+      "size_bytes": 2626,
+      "sha256": "cfb0d8be4628f4ba12500d734c70d1ff34df3145a19f32db723cd5e85bc307e2"
+    },
+    {
+      "path": "android-v1_4-arm64.measurement.json",
+      "size_bytes": 2337,
+      "sha256": "ab3984809fd7c1d2addba933e3e08ecc4eead2770b781dc3268e3e4f6a89c200"
+    },
+    {
+      "path": "android-v1_4-arm64.receipt.json",
+      "size_bytes": 2621,
+      "sha256": "cfc017e1afa76dab8b6a766c7c547d23e3d16f034dc200917ee8cc1dac5a8c7f"
+    },
+    {
+      "path": "android-v1_4-x86.measurement.json",
+      "size_bytes": 2561,
+      "sha256": "659d379973cbcac6d73e9d196dcf109e49e5b5d6f53efebf4c168a83dd46c656"
+    },
+    {
+      "path": "android-v1_4-x86.receipt.json",
+      "size_bytes": 2582,
+      "sha256": "6dd7e8982bf33a9180bb4c32fd4c4ada2361dd6165d40464042dde444c276795"
+    },
+    {
+      "path": "android-v1_4-x86_64.measurement.json",
+      "size_bytes": 2333,
+      "sha256": "ef313f30cdaac4723422df8cc150cf14553e8aa607c6fbacc04a1827747811d0"
+    },
+    {
+      "path": "android-v1_4-x86_64.receipt.json",
+      "size_bytes": 2617,
+      "sha256": "4d307c06cbf7bdf152ceefb78485f71022d01e683c5f529774d0fc8c79812a29"
+    },
+    {
+      "path": "android-v1_5-arm32.measurement.json",
+      "size_bytes": 2576,
+      "sha256": "6fa5001f9edf5d4d8a3766a45801b9fe9b24e6b503c6fc3430b76057c82bd526"
+    },
+    {
+      "path": "android-v1_5-arm32.receipt.json",
+      "size_bytes": 2669,
+      "sha256": "a8246787792fb334510a665e961892b1fca2fc5e36e4bfeba18f1803c35a4dde"
+    },
+    {
+      "path": "android-v1_5-arm64.measurement.json",
+      "size_bytes": 2337,
+      "sha256": "6fe3490d0654ac94c999d14a16b7ecff25e208f475b2fc44b5e4a972cb5f7d6c"
+    },
+    {
+      "path": "android-v1_5-arm64.receipt.json",
+      "size_bytes": 2621,
+      "sha256": "6238a4a88a9d93171334349d1ec7f5bfba141838a49f464b2ebc8c6065168bdf"
+    },
+    {
+      "path": "android-v1_6-arm32.measurement.json",
+      "size_bytes": 2580,
+      "sha256": "6200af420e2222649871c59b84cd0c797615ce934165b8a5fd9335bd3bd18451"
+    },
+    {
+      "path": "android-v1_6-arm32.receipt.json",
+      "size_bytes": 2631,
+      "sha256": "633bcafa08b091415d945e8b24bd0fb04379a61313b8383483547e35aa3c2303"
+    },
+    {
+      "path": "android-v1_6-arm64.measurement.json",
+      "size_bytes": 2320,
+      "sha256": "990d00fbdac8cfcb2ce9df3fb06cf5b1362fd307684322627edeb9218c012991"
+    },
+    {
+      "path": "android-v1_6-arm64.receipt.json",
+      "size_bytes": 2587,
+      "sha256": "5b45afe95f3d9df8ad923cdceecb11bf2c210f12a78bab78f7edfdcdd289bd8f"
+    },
+    {
+      "path": "campaign-summary.json",
+      "size_bytes": 96527,
+      "sha256": "aefa0e7a9b97f89fd0d9cb198e97a0636e045c88df4751902dfb0f9b414d8e23"
+    },
+    {
+      "path": "macos-v1_6.measurement.json",
+      "size_bytes": 2685,
+      "sha256": "f307f7d0db78edee9302185deafc2a1a3f0c659743f526e76d6e4de29502abf4"
+    },
+    {
+      "path": "macos-v1_6.receipt.json",
+      "size_bytes": 2780,
+      "sha256": "44274583a56f2ce0c64f245f381bac47f4c7a2aece800a1511c05f81cf829a7f"
+    },
+    {
+      "path": "windows-v1_1-restored.measurement.json",
+      "size_bytes": 4734,
+      "sha256": "ff6c5c65b8277c017c62ef93edce577988148ad44d2bc78737b3dc5b0a9e1127"
+    },
+    {
+      "path": "windows-v1_1-restored.receipt.json",
+      "size_bytes": 2595,
+      "sha256": "14756e70ae9c966fa460f569acc0912a30e4dcf8ddeee8b400f11d962c788b10"
+    },
+    {
+      "path": "windows-v1_2-restored.measurement.json",
+      "size_bytes": 4734,
+      "sha256": "3097fca8cce2e780c129385f6dbe91742068d1cede8ab11adb07126937d06044"
+    },
+    {
+      "path": "windows-v1_2-restored.receipt.json",
+      "size_bytes": 2595,
+      "sha256": "846b22a0046564ef3cf0bba327e503bc2e0fc908e867ceb000e611f48d1af92f"
+    },
+    {
+      "path": "windows-v1_3-restored.measurement.json",
+      "size_bytes": 4736,
+      "sha256": "17d30c97700d38fdf6fd3766e79ea0d51949b80e8a28192114bfb650ca16b09c"
+    },
+    {
+      "path": "windows-v1_3-restored.receipt.json",
+      "size_bytes": 2595,
+      "sha256": "28ecf86da007ede04a914f94db1a03eba72e3f714cf1c11f8c2dab1251136a8a"
+    },
+    {
+      "path": "windows-v1_4-20240826-restored.measurement.json",
+      "size_bytes": 5012,
+      "sha256": "a704996f097f72afc47ea79856a57a15f67f4e16af39c329404dc2ca22bdd3ed"
+    },
+    {
+      "path": "windows-v1_4-20240826-restored.receipt.json",
+      "size_bytes": 2704,
+      "sha256": "ff0a8b74d5ed1b136518e9f0453d089caaa9c1a99084cc0705aefd643a86e981"
+    },
+    {
+      "path": "windows-v1_5-20250511-restored.measurement.json",
+      "size_bytes": 5016,
+      "sha256": "92008644644e7cb4861aeccc6c3a5211d7abca186c35053027c09a4e462ee8a5"
+    },
+    {
+      "path": "windows-v1_5-20250511-restored.receipt.json",
+      "size_bytes": 2704,
+      "sha256": "8570d6bbe88e53143d00d124e4d9604ba2582f705d27abafe32e9285b435d5b9"
+    },
+    {
+      "path": "windows-v1_6-20251014-restored.measurement.json",
+      "size_bytes": 5016,
+      "sha256": "ded91c9035e743d04e9c1094ad43642e18e01d160d8726bc096ffb9f52de7465"
+    },
+    {
+      "path": "windows-v1_6-20251014-restored.receipt.json",
+      "size_bytes": 2726,
+      "sha256": "a3810a3b9f8146e6f92f39ee5cd9d5010935e3cf41540ae5b4a468a769d0ed3a"
+    },
+    {
+      "path": "windows-v1_6-20260806-embedded-original.measurement.json",
+      "size_bytes": 5013,
+      "sha256": "f8bd957ba31b9208218b2297b82e1a052435167ddd446b4763a1812e56f1c9c3"
+    },
+    {
+      "path": "windows-v1_6-20260806-embedded-original.rea.json",
+      "size_bytes": 557,
+      "sha256": "8a9db456837ea890f04c87a0250f064f4c0c5bc90b8ed73ba27876de476fdaf2"
+    },
+    {
+      "path": "windows-v1_6-20260806-embedded-original.receipt.json",
+      "size_bytes": 2561,
+      "sha256": "746ab97d4d8b077671fd0f1baf77bd15f40f079f1e3c892efe4683b31e0ecdae"
+    },
+    {
+      "path": "windows-v1_6-20260912-embedded-original.measurement.json",
+      "size_bytes": 5013,
+      "sha256": "be6a89d284716a792910b3802d56bba7c3e2133b5c0b74ef814e6ffcdfbd956c"
+    },
+    {
+      "path": "windows-v1_6-20260912-embedded-original.rea.json",
+      "size_bytes": 557,
+      "sha256": "12e0dc1e2736b1642f3234384e947cc2d03ca9be7bad3d1da4e3e16bd2faf3f1"
+    },
+    {
+      "path": "windows-v1_6-20260912-embedded-original.receipt.json",
+      "size_bytes": 2561,
+      "sha256": "df0d5d0006ebe012e07e638e2d69affa281224c9a66fa579c8a25d83e1745b38"
+    },
+    {
+      "path": "windows-v1_7-embedded-original.receipt.json",
+      "size_bytes": 502,
+      "sha256": "ac6524895c8a36a5582ccf1694197530e634571b53579dc62cf5eef39c26caa5"
+    }
+  ],
+  "scope": "Campaign summary, receipts, measurements and two cancellation envelopes; no raw pseudocode."
+}

@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-05",
+  "repository": "qt/qtbase",
+  "versions": [
+    {
+      "version": "5.14.2",
+      "tag": "v5.14.2",
+      "commit": "3a6d8df5219653b043bd642668cee193f563ec84",
+      "files": [
+        {
+          "path": "src/corelib/text/qbytearray.cpp",
+          "git_blob": "e89caabdb0a99efb1fbad13ed59b54d61649f998"
+        },
+        {
+          "path": "src/corelib/text/qbytearray.h",
+          "git_blob": "5d8ccbfb1a5be31544393258ddecf894fe9910b0"
+        }
+      ]
+    },
+    {
+      "version": "5.15.2",
+      "tag": "v5.15.2",
+      "commit": "40143c189b7c1bf3c2058b77d00ea5c4e3be8b28",
+      "files": [
+        {
+          "path": "src/corelib/text/qbytearray.cpp",
+          "git_blob": "9a72df58d36777236f1ce4141235ddf90df83bc5"
+        },
+        {
+          "path": "src/corelib/text/qbytearray.h",
+          "git_blob": "f4c335ca93465e2021f8d0f53f29dabb76e0656e"
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "file": "cpp",
+      "signature": "QByteArray &QByteArray::replace(int pos, int len, const QByteArray &after)",
+      "older": {
+        "start_line": 2247,
+        "bytes": 383,
+        "sha256": "bc6eabe2d6f6f880ca6b53ea6be0432590160aa2c9a65805cd7960518c1ec4be"
+      },
+      "newer": {
+        "start_line": 2255,
+        "bytes": 383,
+        "sha256": "bc6eabe2d6f6f880ca6b53ea6be0432590160aa2c9a65805cd7960518c1ec4be"
+      },
+      "exact_equal": true
+    },
+    {
+      "file": "cpp",
+      "signature": "QByteArray &QByteArray::remove(int pos, int len)",
+      "older": {
+        "start_line": 2223,
+        "bytes": 336,
+        "sha256": "3c04ee75e79e2f148300389e23b983f25272811cab8dca02439f932e78c4bc33"
+      },
+      "newer": {
+        "start_line": 2231,
+        "bytes": 336,
+        "sha256": "3c04ee75e79e2f148300389e23b983f25272811cab8dca02439f932e78c4bc33"
+      },
+      "exact_equal": true
+    },
+    {
+      "file": "cpp",
+      "signature": "QByteArray &QByteArray::insert(int i, const QByteArray &ba)",
+      "older": {
+        "start_line": 2115,
+        "bytes": 157,
+        "sha256": "b07873038aa5d554bf1c421fa7c022e3164be5ecbd23c5d7a5fac6ac6c3f1459"
+      },
+      "newer": {
+        "start_line": 2122,
+        "bytes": 157,
+        "sha256": "b07873038aa5d554bf1c421fa7c022e3164be5ecbd23c5d7a5fac6ac6c3f1459"
+      },
+      "exact_equal": true
+    },
+    {
+      "file": "cpp",
+      "signature": "static inline QByteArray &qbytearray_insert(",
+      "older": {
+        "start_line": 2086,
+        "bytes": 532,
+        "sha256": "9e0d7dbb8f57fdd614b768d11f4039a7674cbde78290f6f0cd43dbe2c3cdb98f"
+      },
+      "newer": {
+        "start_line": 2093,
+        "bytes": 532,
+        "sha256": "9e0d7dbb8f57fdd614b768d11f4039a7674cbde78290f6f0cd43dbe2c3cdb98f"
+      },
+      "exact_equal": true
+    },
+    {
+      "file": "cpp",
+      "signature": "QByteArray &QByteArray::prepend(char ch)",
+      "older": {
+        "start_line": 1949,
+        "bytes": 309,
+        "sha256": "a24f58532dfab69850439c6a530198e03bc1e4bed7d17ac20ddbee1a57c1a616"
+      },
+      "newer": {
+        "start_line": 1955,
+        "bytes": 309,
+        "sha256": "a24f58532dfab69850439c6a530198e03bc1e4bed7d17ac20ddbee1a57c1a616"
+      },
+      "exact_equal": true
+    },
+    {
+      "file": "cpp",
+      "signature": "QByteArray &QByteArray::append(const QByteArray &ba)",
+      "older": {
+        "start_line": 1984,
+        "bytes": 496,
+        "sha256": "346ed91d7281a703fa665f2556cb77274f90758ee116bb9786457fa6622fc892"
+      },
+      "newer": {
+        "start_line": 1990,
+        "bytes": 496,
+        "sha256": "346ed91d7281a703fa665f2556cb77274f90758ee116bb9786457fa6622fc892"
+      },
+      "exact_equal": true
+    },
+    {
+      "file": "h",
+      "signature": "inline QByteArray::QByteArray()",
+      "older": {
+        "start_line": 473,
+        "bytes": 68,
+        "sha256": "bbd1c2b6bd4573b030a538bc99f3b6b5fb7ff44664f4440082a31e9b10451159"
+      },
+      "newer": {
+        "start_line": 494,
+        "bytes": 68,
+        "sha256": "bbd1c2b6bd4573b030a538bc99f3b6b5fb7ff44664f4440082a31e9b10451159"
+      },
+      "exact_equal": true
+    },
+    {
+      "file": "cpp",
+      "signature": "QByteArray& QByteArray::append(char ch)",
+      "older": {
+        "start_line": 2072,
+        "bytes": 255,
+        "sha256": "9929729df212cb47937144491b00eaab1bbd988512ced692b791aa9a5d9d0e19"
+      },
+      "newer": {
+        "start_line": 2079,
+        "bytes": 255,
+        "sha256": "9929729df212cb47937144491b00eaab1bbd988512ced692b791aa9a5d9d0e19"
+      },
+      "exact_equal": true
+    },
+    {
+      "file": "h",
+      "signature": "inline QByteArray::QByteArray(const QByteArray &a)",
+      "older": {
+        "start_line": 503,
+        "bytes": 86,
+        "sha256": "83c7de0aedc246bfb7121a7d54145cb643a48c84bdb26989b30f55863f4c0227"
+      },
+      "newer": {
+        "start_line": 524,
+        "bytes": 86,
+        "sha256": "83c7de0aedc246bfb7121a7d54145cb643a48c84bdb26989b30f55863f4c0227"
+      },
+      "exact_equal": true
+    }
+  ],
+  "limits": [
+    "Selected function-body source equality only; not whole-Qt equivalence.",
+    "Does not establish the packaged Qt DLL build identity or execute its imports.",
+    "No hardware or authentication outcome follows from these API contracts."
+  ]
+}

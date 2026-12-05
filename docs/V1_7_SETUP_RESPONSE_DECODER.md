@@ -1,5 +1,7 @@
 # V1.7 typed setup-response decoding
 
+> **DA32 correction — 2026-12-05:** Type `valueTET=9` is a manual four-byte DA32 codec, with IEEE binary32 bits for finite normal values. Native encoding canonicalizes −0 to +0; subnormal and exponent-255 classes do not have generic IEEE semantics. The offline configuration codec now supports finite normal values and zero explicitly, rejecting the other classes. See [the Windows/Android DA32 proof and catalog impact](DA32_NATIVE_CONTRACT_2026-12-05.md). Older percentage/row counts below remain their dated checkpoints.
+
 **Binary:** `Flipsky_ESC_Tool_V1.7_20261029.exe`  
 **Marker validator / block iterator:** `FUN_004A10C0`  
 **Per-value decoder:** `FUN_004A0B70`  
@@ -34,7 +36,7 @@ This marker validation is distinct from firmware authorization, which uses a UUI
 |---:|---:|---|---|
 | 1 | 7 | `FUN_0049D540(evalScl)` | signed int16 ÷ scale |
 | 1 | 8 | `FUN_0049D510(evalScl)` | signed int32 ÷ scale |
-| 1 | 9 | `FUN_0049D570()` | IEEE-754 float32 BE |
+| 1 | 9 | `FUN_0049D570()` | DA32 BE; finite normal/zero domain validated by the offline decoder |
 | 2 | 1 | `FUN_0049D370()` | unsigned byte |
 | 2 | 2 | `FUN_0049D330()` | signed byte |
 | 2 | 3 | `FUN_0049D400()` | unsigned int16 BE |

@@ -1,0 +1,1157 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-05T14:44:26.952975+00:00",
+  "snapshot_path": "/data/analysis/reports/decompilation-corpus-manifest-20261205T1442Z.json",
+  "snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+  "universe_path": "/data/analysis/reports/warning-audit-application-universe-20261205.json",
+  "universe_sha256": "7624ad413446a8d0fb8783e27d9941bb6668eb9a0fc472954eea00e14d6c6040",
+  "collector_sha256": "f0ac4c9407925e60a2448ad00568c1f1ba16043dd7a018d2e79c5ae2d3922990",
+  "scanner_spec": {
+    "version": 1,
+    "patterns": {
+      "bad_instruction": "\\bBad\\s+instruction\\b",
+      "halt_baddata": "\\bhalt_baddata\\s*\\(",
+      "unrecovered_jump_table": "\\bCould\\s+not\\s+recover\\s+jump\\s*table\\b",
+      "indirect_jump_as_call": "\\bTreating\\s+indirect\\s+jump\\s+as\\s+call\\b",
+      "unreachable_block": "\\b(?:Removing\\s+)?unreachable\\s+block\\b"
+    },
+    "warning_record": "WARNING\\s*:(.*?)(?=\\*/|WARNING\\s*:|\\Z)",
+    "encoding": "UTF-8 with replacement",
+    "flags": "case-insensitive; warning records DOTALL"
+  },
+  "scanner_spec_sha256": "f70521eb89b74f30523ac026164c2df4c5c14ce27712347ebfebfba373876141",
+  "groups": {
+    "principal_applications": {
+      "images": 20,
+      "written_files": 154022,
+      "files_with_any_diagnostic": 41327,
+      "files_with_WARNING_records": 41327,
+      "warning_record_occurrences": 70895,
+      "freshly_read_and_hashed_files": 17,
+      "reused_without_body_read_files": 154005,
+      "category_files": {
+        "bad_instruction_or_halt": 7648,
+        "unrecovered_jump_table": 7571,
+        "indirect_jump_as_call": 7571,
+        "unreachable_block": 1098,
+        "other_warning": 35294
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 22956,
+        "unrecovered_jump_table": 7862,
+        "indirect_jump_as_call": 7862,
+        "unreachable_block": 3197,
+        "other_warning": 36672
+      },
+      "literal_occurrences": {
+        "bad_instruction": 15302,
+        "halt_baddata": 7654,
+        "unrecovered_jump_table": 7862,
+        "indirect_jump_as_call": 7862,
+        "unreachable_block": 3197
+      }
+    },
+    "wrappers": {
+      "images": 9,
+      "written_files": 30203,
+      "files_with_any_diagnostic": 7983,
+      "files_with_WARNING_records": 7983,
+      "warning_record_occurrences": 17966,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 30203,
+      "category_files": {
+        "bad_instruction_or_halt": 2504,
+        "unrecovered_jump_table": 3441,
+        "indirect_jump_as_call": 3441,
+        "unreachable_block": 707,
+        "other_warning": 2588
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 8111,
+        "unrecovered_jump_table": 3573,
+        "indirect_jump_as_call": 3573,
+        "unreachable_block": 2155,
+        "other_warning": 3358
+      },
+      "literal_occurrences": {
+        "bad_instruction": 5307,
+        "halt_baddata": 2804,
+        "unrecovered_jump_table": 3573,
+        "indirect_jump_as_call": 3573,
+        "unreachable_block": 2155
+      }
+    }
+  },
+  "images": [
+    {
+      "images": 1,
+      "written_files": 9592,
+      "files_with_any_diagnostic": 2844,
+      "files_with_WARNING_records": 2844,
+      "warning_record_occurrences": 4949,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 9591,
+      "category_files": {
+        "bad_instruction_or_halt": 915,
+        "unrecovered_jump_table": 17,
+        "indirect_jump_as_call": 17,
+        "unreachable_block": 52,
+        "other_warning": 2498
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 2751,
+        "unrecovered_jump_table": 29,
+        "indirect_jump_as_call": 29,
+        "unreachable_block": 287,
+        "other_warning": 2771
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1833,
+        "halt_baddata": 918,
+        "unrecovered_jump_table": 29,
+        "indirect_jump_as_call": 29,
+        "unreachable_block": 287
+      },
+      "id": "android-v1_4-arm32",
+      "group": "principal_applications",
+      "target_sha256": "21d7e584b0835f0039df65be8468ff8042dc882a0b255f0dd7eb927efda468e4",
+      "index_path": "/data/analysis/reports/android-v1_4-arm32-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "3694ea419b6ff26e6d4b3a610b1a8365c4153cdea1f58a3a506b272940115ab4",
+      "analysis_profile_digest": "95fe89ea26b971dfcf4a48e3a70138324a49feefcc4054c094cc9a686b155ea3"
+    },
+    {
+      "images": 1,
+      "written_files": 14215,
+      "files_with_any_diagnostic": 3572,
+      "files_with_WARNING_records": 3572,
+      "warning_record_occurrences": 5272,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 14214,
+      "category_files": {
+        "bad_instruction_or_halt": 891,
+        "unrecovered_jump_table": 6,
+        "indirect_jump_as_call": 6,
+        "unreachable_block": 92,
+        "other_warning": 3243
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 2673,
+        "unrecovered_jump_table": 6,
+        "indirect_jump_as_call": 6,
+        "unreachable_block": 217,
+        "other_warning": 3261
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1782,
+        "halt_baddata": 891,
+        "unrecovered_jump_table": 6,
+        "indirect_jump_as_call": 6,
+        "unreachable_block": 217
+      },
+      "id": "android-v1_4-arm64",
+      "group": "principal_applications",
+      "target_sha256": "c6d00c07c85fdb8e57ac039f7b7354f6bfaa4cbdc10fd63cfc2e99b2abdd83c0",
+      "index_path": "/data/analysis/reports/android-v1_4-arm64-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "82a3a2178b1f86f426b3af6d4bad21e35a503e581acf4f87dbeca8c1e55dbd73",
+      "analysis_profile_digest": "b181bc925542db24a14639aca46a0065e484272efb66d3d135a248d8f7f72d44"
+    },
+    {
+      "images": 1,
+      "written_files": 14592,
+      "files_with_any_diagnostic": 3381,
+      "files_with_WARNING_records": 3381,
+      "warning_record_occurrences": 5087,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 14591,
+      "category_files": {
+        "bad_instruction_or_halt": 893,
+        "unrecovered_jump_table": 22,
+        "indirect_jump_as_call": 22,
+        "unreachable_block": 74,
+        "other_warning": 3052
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 2679,
+        "unrecovered_jump_table": 23,
+        "indirect_jump_as_call": 23,
+        "unreachable_block": 183,
+        "other_warning": 3072
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1786,
+        "halt_baddata": 893,
+        "unrecovered_jump_table": 23,
+        "indirect_jump_as_call": 23,
+        "unreachable_block": 183
+      },
+      "id": "android-v1_4-x86",
+      "group": "principal_applications",
+      "target_sha256": "2ac39d1ee972f7e81e7165c842bfa701713709c17f3a5316675b1433e48c48c6",
+      "index_path": "/data/analysis/reports/android-v1_4-x86-code-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "ce8950f0faa20b1c06f1303fd60e11cebb555f56bff59bfae0bd7ca596b1250d",
+      "analysis_profile_digest": "5241e7b1cc561161a2be68359c2b172e5a353968422e6afd54ca81b69141a6e7"
+    },
+    {
+      "images": 1,
+      "written_files": 15315,
+      "files_with_any_diagnostic": 3583,
+      "files_with_WARNING_records": 3583,
+      "warning_record_occurrences": 5309,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 15314,
+      "category_files": {
+        "bad_instruction_or_halt": 891,
+        "unrecovered_jump_table": 29,
+        "indirect_jump_as_call": 29,
+        "unreachable_block": 96,
+        "other_warning": 3248
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 2673,
+        "unrecovered_jump_table": 32,
+        "indirect_jump_as_call": 32,
+        "unreachable_block": 209,
+        "other_warning": 3254
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1782,
+        "halt_baddata": 891,
+        "unrecovered_jump_table": 32,
+        "indirect_jump_as_call": 32,
+        "unreachable_block": 209
+      },
+      "id": "android-v1_4-x86_64",
+      "group": "principal_applications",
+      "target_sha256": "2067ac6127b440b15173e75b7ff59d622b1409f410d0c5db153684930d949fcc",
+      "index_path": "/data/analysis/reports/android-v1_4-x86_64-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "44a7a79fd7bf6708f5d13415d358f8a91c7efde7d81cbc8ff980aca32e92fe4c",
+      "analysis_profile_digest": "6ffc8ae540a9ad67079e5284dee1db863c2b32d8fe5482268cba1b2acd41f16e"
+    },
+    {
+      "images": 1,
+      "written_files": 9668,
+      "files_with_any_diagnostic": 2896,
+      "files_with_WARNING_records": 2896,
+      "warning_record_occurrences": 5256,
+      "freshly_read_and_hashed_files": 3,
+      "reused_without_body_read_files": 9665,
+      "category_files": {
+        "bad_instruction_or_halt": 931,
+        "unrecovered_jump_table": 27,
+        "indirect_jump_as_call": 27,
+        "unreachable_block": 52,
+        "other_warning": 2542
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 2799,
+        "unrecovered_jump_table": 143,
+        "indirect_jump_as_call": 143,
+        "unreachable_block": 288,
+        "other_warning": 2817
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1865,
+        "halt_baddata": 934,
+        "unrecovered_jump_table": 143,
+        "indirect_jump_as_call": 143,
+        "unreachable_block": 288
+      },
+      "id": "android-v1_5-arm32",
+      "group": "principal_applications",
+      "target_sha256": "72a6f981215928ee5dd881d598271904d2e08f5ba83ba18761163458924faddc",
+      "index_path": "/data/analysis/reports/android-v1_5-arm32-code-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "80b3a3c2f8ba962ab512f2294431b88f164d7b7c5bc460a50a22a681a1e8ea57",
+      "analysis_profile_digest": "b325d38bfc2fb267b8eed381de91ee252fa86105e0ec123fece48a97ce09b108"
+    },
+    {
+      "images": 1,
+      "written_files": 14303,
+      "files_with_any_diagnostic": 3620,
+      "files_with_WARNING_records": 3620,
+      "warning_record_occurrences": 5345,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 14302,
+      "category_files": {
+        "bad_instruction_or_halt": 906,
+        "unrecovered_jump_table": 6,
+        "indirect_jump_as_call": 6,
+        "unreachable_block": 92,
+        "other_warning": 3285
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 2718,
+        "unrecovered_jump_table": 6,
+        "indirect_jump_as_call": 6,
+        "unreachable_block": 217,
+        "other_warning": 3304
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1812,
+        "halt_baddata": 906,
+        "unrecovered_jump_table": 6,
+        "indirect_jump_as_call": 6,
+        "unreachable_block": 217
+      },
+      "id": "android-v1_5-arm64",
+      "group": "principal_applications",
+      "target_sha256": "01b1c2f643cb72481b077b3d4888b2b9aa5399112fb67fd3c3bec755c6a17397",
+      "index_path": "/data/analysis/reports/android-v1_5-arm64-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "dc38a20f7f6c7c7dddc47b3000c25852eab9f0866023179803c3bfcc0591ed0e",
+      "analysis_profile_digest": "692ec1b2a884a69e67f2bd6edf963903714615c08e39a1eb1e5d8f85004a18e0"
+    },
+    {
+      "images": 1,
+      "written_files": 25333,
+      "files_with_any_diagnostic": 8576,
+      "files_with_WARNING_records": 8576,
+      "warning_record_occurrences": 11659,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 25332,
+      "category_files": {
+        "bad_instruction_or_halt": 921,
+        "unrecovered_jump_table": 103,
+        "indirect_jump_as_call": 103,
+        "unreachable_block": 337,
+        "other_warning": 8066
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 2763,
+        "unrecovered_jump_table": 134,
+        "indirect_jump_as_call": 134,
+        "unreachable_block": 1125,
+        "other_warning": 8424
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1842,
+        "halt_baddata": 921,
+        "unrecovered_jump_table": 134,
+        "indirect_jump_as_call": 134,
+        "unreachable_block": 1125
+      },
+      "id": "android-v1_6-arm32",
+      "group": "principal_applications",
+      "target_sha256": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+      "index_path": "/data/analysis/reports/android-v1_6-arm32-code-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "7ef6360c380f4cd4160d94f7435550be7b21fbdcdcac3995175964953de3e591",
+      "analysis_profile_digest": "ca00d673a642aaf27dc75f6bf6f9684f6955a9ed5daf46605ffd1798a727e35c"
+    },
+    {
+      "images": 1,
+      "written_files": 14374,
+      "files_with_any_diagnostic": 3636,
+      "files_with_WARNING_records": 3636,
+      "warning_record_occurrences": 5363,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 14373,
+      "category_files": {
+        "bad_instruction_or_halt": 909,
+        "unrecovered_jump_table": 6,
+        "indirect_jump_as_call": 6,
+        "unreachable_block": 93,
+        "other_warning": 3297
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 2727,
+        "unrecovered_jump_table": 6,
+        "indirect_jump_as_call": 6,
+        "unreachable_block": 218,
+        "other_warning": 3315
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1818,
+        "halt_baddata": 909,
+        "unrecovered_jump_table": 6,
+        "indirect_jump_as_call": 6,
+        "unreachable_block": 218
+      },
+      "id": "android-v1_6-arm64",
+      "group": "principal_applications",
+      "target_sha256": "7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc",
+      "index_path": "/data/analysis/reports/android-v1_6-arm64-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "613e1a3cdd63ced732502a7d1ffefdd5fef855cab7090709f13fc25bb99bc4c6",
+      "analysis_profile_digest": "6ad470d97abeee2ee20271a9343b98b6e3f48331a6ea9f26503f91e9fac8fbbf"
+    },
+    {
+      "images": 1,
+      "written_files": 3980,
+      "files_with_any_diagnostic": 1092,
+      "files_with_WARNING_records": 1092,
+      "warning_record_occurrences": 2577,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 3980,
+      "category_files": {
+        "bad_instruction_or_halt": 130,
+        "unrecovered_jump_table": 784,
+        "indirect_jump_as_call": 784,
+        "unreachable_block": 3,
+        "other_warning": 736
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 390,
+        "unrecovered_jump_table": 785,
+        "indirect_jump_as_call": 785,
+        "unreachable_block": 3,
+        "other_warning": 744
+      },
+      "literal_occurrences": {
+        "bad_instruction": 260,
+        "halt_baddata": 130,
+        "unrecovered_jump_table": 785,
+        "indirect_jump_as_call": 785,
+        "unreachable_block": 3
+      },
+      "id": "macos-v1_4",
+      "group": "principal_applications",
+      "target_sha256": "db439b3f3a5ac0da6ff75b6a05ca514ffe5cc5ac84b4b78a2f901d1353a64f65",
+      "index_path": "/data/analysis/reports/macos-v1_4-decompile-20261204/decompile-index.json",
+      "index_sha256": "887d199b723cac8303ec501d29a0060334ba45a8a62002ed382f85948f17622e",
+      "analysis_profile_digest": "295391861e583f45fb7cf7b90e800f2b645b14da549800ad51352601a59d1a01"
+    },
+    {
+      "images": 1,
+      "written_files": 4003,
+      "files_with_any_diagnostic": 1099,
+      "files_with_WARNING_records": 1099,
+      "warning_record_occurrences": 2583,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 4003,
+      "category_files": {
+        "bad_instruction_or_halt": 130,
+        "unrecovered_jump_table": 784,
+        "indirect_jump_as_call": 784,
+        "unreachable_block": 3,
+        "other_warning": 742
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 390,
+        "unrecovered_jump_table": 785,
+        "indirect_jump_as_call": 785,
+        "unreachable_block": 3,
+        "other_warning": 750
+      },
+      "literal_occurrences": {
+        "bad_instruction": 260,
+        "halt_baddata": 130,
+        "unrecovered_jump_table": 785,
+        "indirect_jump_as_call": 785,
+        "unreachable_block": 3
+      },
+      "id": "macos-v1_5",
+      "group": "principal_applications",
+      "target_sha256": "4bdc81625e193adffa86b1453abb7b28bbafed22153116fa25febe4a5262b566",
+      "index_path": "/data/analysis/reports/macos-v1_5-decompile-20261205/decompile-index.json",
+      "index_sha256": "80063df0f5cb2f49c2c3f2cc7584e443b046ddb8be16f5a33060c35b23a79d5d",
+      "analysis_profile_digest": "80499edc7bd98019efcbe87098da8db4f5f1874d755dc2228276d1ff0eda13c9"
+    },
+    {
+      "images": 1,
+      "written_files": 13113,
+      "files_with_any_diagnostic": 4704,
+      "files_with_WARNING_records": 4704,
+      "warning_record_occurrences": 12738,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 13112,
+      "category_files": {
+        "bad_instruction_or_halt": 131,
+        "unrecovered_jump_table": 4241,
+        "indirect_jump_as_call": 4241,
+        "unreachable_block": 99,
+        "other_warning": 3781
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 393,
+        "unrecovered_jump_table": 4244,
+        "indirect_jump_as_call": 4244,
+        "unreachable_block": 207,
+        "other_warning": 3781
+      },
+      "literal_occurrences": {
+        "bad_instruction": 262,
+        "halt_baddata": 131,
+        "unrecovered_jump_table": 4244,
+        "indirect_jump_as_call": 4244,
+        "unreachable_block": 207
+      },
+      "id": "macos-v1_6",
+      "group": "principal_applications",
+      "target_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+      "index_path": "/data/analysis/reports/macos-v1_6-code-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "4c1998b3f66c3c4061e16086fd66a7bc3c19f38d6459bcfafeba1437868eb880",
+      "analysis_profile_digest": "35dc08a05e81b95a2aa3caae57b1b50a471ae6e6534909655d77768db17141a0"
+    },
+    {
+      "images": 1,
+      "written_files": 3721,
+      "files_with_any_diagnostic": 1173,
+      "files_with_WARNING_records": 1173,
+      "warning_record_occurrences": 2874,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 3721,
+      "category_files": {
+        "bad_instruction_or_halt": 515,
+        "unrecovered_jump_table": 393,
+        "indirect_jump_as_call": 393,
+        "unreachable_block": 126,
+        "other_warning": 385
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 1681,
+        "unrecovered_jump_table": 408,
+        "indirect_jump_as_call": 408,
+        "unreachable_block": 435,
+        "other_warning": 526
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1097,
+        "halt_baddata": 584,
+        "unrecovered_jump_table": 408,
+        "indirect_jump_as_call": 408,
+        "unreachable_block": 435
+      },
+      "id": "v16-20251014",
+      "group": "wrappers",
+      "target_sha256": "1dc93bd84f4dab1a3ee7b3946fa0522c78fc870227523d8d5fe6d6e187ea2b07",
+      "index_path": "/data/analysis/reports/v16-20251014-decompile-20261204/decompile-index.json",
+      "index_sha256": "77be04e8bc19940168f25f304c1341fb960d061dbaa4b4707c2ec4df3e8d48d5",
+      "analysis_profile_digest": "bd2929b01a3229824f5a8932dceefe71f2bdf87b1eb7be8b1c6765bf39d4df57"
+    },
+    {
+      "images": 1,
+      "written_files": 3736,
+      "files_with_any_diagnostic": 1160,
+      "files_with_WARNING_records": 1160,
+      "warning_record_occurrences": 2689,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 3736,
+      "category_files": {
+        "bad_instruction_or_halt": 485,
+        "unrecovered_jump_table": 389,
+        "indirect_jump_as_call": 389,
+        "unreachable_block": 117,
+        "other_warning": 384
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 1565,
+        "unrecovered_jump_table": 404,
+        "indirect_jump_as_call": 404,
+        "unreachable_block": 353,
+        "other_warning": 503
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1025,
+        "halt_baddata": 540,
+        "unrecovered_jump_table": 404,
+        "indirect_jump_as_call": 404,
+        "unreachable_block": 353
+      },
+      "id": "v16-20260806",
+      "group": "wrappers",
+      "target_sha256": "94cfd851a5ccce38b8c42c9f154128e10fa2906ce9efc9cddfa39c4a00361a03",
+      "index_path": "/data/analysis/reports/v16-20260806-decompile-20261204/decompile-index.json",
+      "index_sha256": "4984574f4aed9a90fe36e69e74b88ab765db1c335b30b6f0b2f83dc6c49a17bf",
+      "analysis_profile_digest": "0335e77c4362c2e10d0c9465e8014b4b6d5df53d4e60cea6ac45be5c03a364e6"
+    },
+    {
+      "images": 1,
+      "written_files": 3743,
+      "files_with_any_diagnostic": 1175,
+      "files_with_WARNING_records": 1175,
+      "warning_record_occurrences": 2740,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 3743,
+      "category_files": {
+        "bad_instruction_or_halt": 509,
+        "unrecovered_jump_table": 386,
+        "indirect_jump_as_call": 386,
+        "unreachable_block": 110,
+        "other_warning": 383
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 1653,
+        "unrecovered_jump_table": 401,
+        "indirect_jump_as_call": 401,
+        "unreachable_block": 350,
+        "other_warning": 508
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1080,
+        "halt_baddata": 573,
+        "unrecovered_jump_table": 401,
+        "indirect_jump_as_call": 401,
+        "unreachable_block": 350
+      },
+      "id": "v16-20260912",
+      "group": "wrappers",
+      "target_sha256": "051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968",
+      "index_path": "/data/analysis/reports/v16-20260912-decompile-20261204/decompile-index.json",
+      "index_sha256": "51df4fe82ce55df2f1099d020a9234589506820006cb344303dd5fb33634cf34",
+      "analysis_profile_digest": "7707445c2417d46b91472df971c6fbf3392e3718da43fb9fa1e35dcfa72acfbb"
+    },
+    {
+      "images": 1,
+      "written_files": 3756,
+      "files_with_any_diagnostic": 1166,
+      "files_with_WARNING_records": 1166,
+      "warning_record_occurrences": 2700,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 3756,
+      "category_files": {
+        "bad_instruction_or_halt": 497,
+        "unrecovered_jump_table": 404,
+        "indirect_jump_as_call": 404,
+        "unreachable_block": 97,
+        "other_warning": 371
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 1632,
+        "unrecovered_jump_table": 419,
+        "indirect_jump_as_call": 419,
+        "unreachable_block": 332,
+        "other_warning": 464
+      },
+      "literal_occurrences": {
+        "bad_instruction": 1066,
+        "halt_baddata": 566,
+        "unrecovered_jump_table": 419,
+        "indirect_jump_as_call": 419,
+        "unreachable_block": 332
+      },
+      "id": "v17",
+      "group": "wrappers",
+      "target_sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38",
+      "index_path": "/data/analysis/reports/v17-decompile-20261204/decompile-index.json",
+      "index_sha256": "05f28400cb8f90888f60ee72d6c707d77882471c2f3b77ef4df5421bf38190e6",
+      "analysis_profile_digest": "794b661d9302b9aaf4da524f36a83ecae620c565622da4e1919640fb90489151"
+    },
+    {
+      "images": 1,
+      "written_files": 2870,
+      "files_with_any_diagnostic": 554,
+      "files_with_WARNING_records": 554,
+      "warning_record_occurrences": 1164,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 2870,
+      "category_files": {
+        "bad_instruction_or_halt": 26,
+        "unrecovered_jump_table": 369,
+        "indirect_jump_as_call": 369,
+        "unreachable_block": 42,
+        "other_warning": 175
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 78,
+        "unrecovered_jump_table": 385,
+        "indirect_jump_as_call": 385,
+        "unreachable_block": 117,
+        "other_warning": 225
+      },
+      "literal_occurrences": {
+        "bad_instruction": 52,
+        "halt_baddata": 26,
+        "unrecovered_jump_table": 385,
+        "indirect_jump_as_call": 385,
+        "unreachable_block": 117
+      },
+      "id": "windows-v1_1",
+      "group": "wrappers",
+      "target_sha256": "36933cdc24993ccc3386ea30540046b7c0eb4b915280b7d4720f239f072727fc",
+      "index_path": "/data/analysis/reports/windows-v1_1-decompile-20261204/decompile-index.json",
+      "index_sha256": "e7c03dc4a45929a6b9b5d222d01699ff0be83b121f4cef2de314cc015d2c82ec",
+      "analysis_profile_digest": "981951ed6893b372d9b0fd84cc972f63dee96b5112f47276ac9cf830df5a5c36"
+    },
+    {
+      "images": 1,
+      "written_files": 1601,
+      "files_with_any_diagnostic": 243,
+      "files_with_WARNING_records": 243,
+      "warning_record_occurrences": 510,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 1600,
+      "category_files": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 168,
+        "indirect_jump_as_call": 168,
+        "unreachable_block": 10,
+        "other_warning": 80
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 183,
+        "indirect_jump_as_call": 183,
+        "unreachable_block": 25,
+        "other_warning": 119
+      },
+      "literal_occurrences": {
+        "bad_instruction": 0,
+        "halt_baddata": 0,
+        "unrecovered_jump_table": 183,
+        "indirect_jump_as_call": 183,
+        "unreachable_block": 25
+      },
+      "id": "windows-v1_1-restored",
+      "group": "principal_applications",
+      "target_sha256": "5f3512274900bf66c97269cebe4e8b94eee417bb4204f35db3db47012a94fd22",
+      "index_path": "/data/analysis/reports/windows-v1_1-restored-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "94b5c76bd545a515634286429b46d67675169a875167919140ea904a7ea54ebe",
+      "analysis_profile_digest": "8c6e2fdeb120b4a8034f28ec2ad5e340b49deb1b433a68f3ca59db142817f859"
+    },
+    {
+      "images": 1,
+      "written_files": 2903,
+      "files_with_any_diagnostic": 562,
+      "files_with_WARNING_records": 562,
+      "warning_record_occurrences": 1169,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 2903,
+      "category_files": {
+        "bad_instruction_or_halt": 26,
+        "unrecovered_jump_table": 368,
+        "indirect_jump_as_call": 368,
+        "unreachable_block": 45,
+        "other_warning": 180
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 78,
+        "unrecovered_jump_table": 382,
+        "indirect_jump_as_call": 382,
+        "unreachable_block": 120,
+        "other_warning": 233
+      },
+      "literal_occurrences": {
+        "bad_instruction": 52,
+        "halt_baddata": 26,
+        "unrecovered_jump_table": 382,
+        "indirect_jump_as_call": 382,
+        "unreachable_block": 120
+      },
+      "id": "windows-v1_2",
+      "group": "wrappers",
+      "target_sha256": "646f54ec2a6c7b448920f9327d5bef248afdbe2de9b3c150c16e6df196776236",
+      "index_path": "/data/analysis/reports/windows-v1_2-decompile-20261204/decompile-index.json",
+      "index_sha256": "7dc715ba33623d8f1826a5022988af139698f3bc29e6163cd93e30152601e968",
+      "analysis_profile_digest": "03bcb8865abe8bbe9d4d1af6e7919896c2a870cf5420d755b84e9c84a0a147fb"
+    },
+    {
+      "images": 1,
+      "written_files": 1633,
+      "files_with_any_diagnostic": 249,
+      "files_with_WARNING_records": 249,
+      "warning_record_occurrences": 512,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 1632,
+      "category_files": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 166,
+        "indirect_jump_as_call": 166,
+        "unreachable_block": 11,
+        "other_warning": 86
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 179,
+        "indirect_jump_as_call": 179,
+        "unreachable_block": 26,
+        "other_warning": 128
+      },
+      "literal_occurrences": {
+        "bad_instruction": 0,
+        "halt_baddata": 0,
+        "unrecovered_jump_table": 179,
+        "indirect_jump_as_call": 179,
+        "unreachable_block": 26
+      },
+      "id": "windows-v1_2-restored",
+      "group": "principal_applications",
+      "target_sha256": "4e3f044bd9cabbd3188999bd3442aac5f47b97698ddbd04cbd1162467e062161",
+      "index_path": "/data/analysis/reports/windows-v1_2-restored-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "21a21e5656c0f6ae322cc2f69edbdfe21046e94b9e8b06bec667440060feecfc",
+      "analysis_profile_digest": "e4ef5c922e5d349ed279e94089139a4d2bddd22c54fbd5dc5c3ece8f6b02b975"
+    },
+    {
+      "images": 1,
+      "written_files": 2910,
+      "files_with_any_diagnostic": 545,
+      "files_with_WARNING_records": 545,
+      "warning_record_occurrences": 1110,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 2910,
+      "category_files": {
+        "bad_instruction_or_halt": 1,
+        "unrecovered_jump_table": 374,
+        "indirect_jump_as_call": 374,
+        "unreachable_block": 40,
+        "other_warning": 175
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 3,
+        "unrecovered_jump_table": 388,
+        "indirect_jump_as_call": 388,
+        "unreachable_block": 115,
+        "other_warning": 217
+      },
+      "literal_occurrences": {
+        "bad_instruction": 2,
+        "halt_baddata": 1,
+        "unrecovered_jump_table": 388,
+        "indirect_jump_as_call": 388,
+        "unreachable_block": 115
+      },
+      "id": "windows-v1_3",
+      "group": "wrappers",
+      "target_sha256": "a11061dd9ae9e1b4d6ad7680b0881e3fd4ca4609a9abb745137d93e12528fe72",
+      "index_path": "/data/analysis/reports/windows-v1_3-decompile-20261204/decompile-index.json",
+      "index_sha256": "f050dd9cdd082fed1c61419c946c1ad2085ef35336e625e82ff52cac24fd72d5",
+      "analysis_profile_digest": "9a8653096c2a67f196cb29ffbe0f999cf4ce07cbea294d86491b59526a6c29b2"
+    },
+    {
+      "images": 1,
+      "written_files": 1643,
+      "files_with_any_diagnostic": 253,
+      "files_with_WARNING_records": 253,
+      "warning_record_occurrences": 518,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 1642,
+      "category_files": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 168,
+        "indirect_jump_as_call": 168,
+        "unreachable_block": 12,
+        "other_warning": 87
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 181,
+        "indirect_jump_as_call": 181,
+        "unreachable_block": 27,
+        "other_warning": 129
+      },
+      "literal_occurrences": {
+        "bad_instruction": 0,
+        "halt_baddata": 0,
+        "unrecovered_jump_table": 181,
+        "indirect_jump_as_call": 181,
+        "unreachable_block": 27
+      },
+      "id": "windows-v1_3-restored",
+      "group": "principal_applications",
+      "target_sha256": "3122a17b01e5ecbaf664df61031874d1a20e0e06501c2e6b2bbdfed7ba881bab",
+      "index_path": "/data/analysis/reports/windows-v1_3-restored-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "6d76e88e91ea5d254628181771f12f191ee4e091f970e9b98d1d1941d02937f5",
+      "analysis_profile_digest": "6f35211e8ffb4c6cc5e221c37fe4be492b932470b50d40fe97533718dec6e631"
+    },
+    {
+      "images": 1,
+      "written_files": 2905,
+      "files_with_any_diagnostic": 547,
+      "files_with_WARNING_records": 547,
+      "warning_record_occurrences": 1118,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 2905,
+      "category_files": {
+        "bad_instruction_or_halt": 2,
+        "unrecovered_jump_table": 377,
+        "indirect_jump_as_call": 377,
+        "unreachable_block": 46,
+        "other_warning": 169
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 6,
+        "unrecovered_jump_table": 391,
+        "indirect_jump_as_call": 391,
+        "unreachable_block": 121,
+        "other_warning": 211
+      },
+      "literal_occurrences": {
+        "bad_instruction": 4,
+        "halt_baddata": 2,
+        "unrecovered_jump_table": 391,
+        "indirect_jump_as_call": 391,
+        "unreachable_block": 121
+      },
+      "id": "windows-v1_4-20240826",
+      "group": "wrappers",
+      "target_sha256": "3c76e4cb9930583563eff1ab12179014a51e0509d49e93949ccb3f3a622f258f",
+      "index_path": "/data/analysis/reports/windows-v1_4-20240826-decompile-20261204/decompile-index.json",
+      "index_sha256": "dbde5dd21621cb2f157545de7d4382dc017769060d309344427efd4b47278785",
+      "analysis_profile_digest": "dc76f0e2f89ccc5a17931788f19a17dae4ac9fcb307908718820cb5e3feb24f8"
+    },
+    {
+      "images": 1,
+      "written_files": 1650,
+      "files_with_any_diagnostic": 253,
+      "files_with_WARNING_records": 253,
+      "warning_record_occurrences": 519,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 1649,
+      "category_files": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 169,
+        "indirect_jump_as_call": 169,
+        "unreachable_block": 12,
+        "other_warning": 86
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 182,
+        "indirect_jump_as_call": 182,
+        "unreachable_block": 27,
+        "other_warning": 128
+      },
+      "literal_occurrences": {
+        "bad_instruction": 0,
+        "halt_baddata": 0,
+        "unrecovered_jump_table": 182,
+        "indirect_jump_as_call": 182,
+        "unreachable_block": 27
+      },
+      "id": "windows-v1_4-20240826-restored",
+      "group": "principal_applications",
+      "target_sha256": "43c25db8fd504438eda5c5d5c95250c1fbbc10ec3b3e2dd13a77295195df342e",
+      "index_path": "/data/analysis/reports/windows-v1_4-20240826-restored-code-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "8466b44faefa5c654f5ffedb98d16047b293bac7dc205564053b93b9d39aa4c3",
+      "analysis_profile_digest": "c9b57c817c0074211060b71476e70615979a2297a3f86d1271ebfd97626da5e7"
+    },
+    {
+      "images": 1,
+      "written_files": 3659,
+      "files_with_any_diagnostic": 1101,
+      "files_with_WARNING_records": 1101,
+      "warning_record_occurrences": 2402,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 3659,
+      "category_files": {
+        "bad_instruction_or_halt": 443,
+        "unrecovered_jump_table": 381,
+        "indirect_jump_as_call": 381,
+        "unreachable_block": 84,
+        "other_warning": 366
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 1415,
+        "unrecovered_jump_table": 395,
+        "indirect_jump_as_call": 395,
+        "unreachable_block": 212,
+        "other_warning": 471
+      },
+      "literal_occurrences": {
+        "bad_instruction": 929,
+        "halt_baddata": 486,
+        "unrecovered_jump_table": 395,
+        "indirect_jump_as_call": 395,
+        "unreachable_block": 212
+      },
+      "id": "windows-v1_5-20250511",
+      "group": "wrappers",
+      "target_sha256": "6aff4ac60b4d0ed872b23acb397f53c5942622948f8dbfcbd0bc2a2a919b73b4",
+      "index_path": "/data/analysis/reports/windows-v1_5-20250511-decompile-20261204/decompile-index.json",
+      "index_sha256": "e636829cdd725f92fe710f251d6cf2714ca81e91f35bc5215ff78bf97be3be9d",
+      "analysis_profile_digest": "d1f791896889215f94144058cc82a2b0f775274d069217160427245bb65d85b1"
+    },
+    {
+      "images": 1,
+      "written_files": 1772,
+      "files_with_any_diagnostic": 261,
+      "files_with_WARNING_records": 261,
+      "warning_record_occurrences": 528,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 1772,
+      "category_files": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 170,
+        "indirect_jump_as_call": 170,
+        "unreachable_block": 12,
+        "other_warning": 93
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 183,
+        "indirect_jump_as_call": 183,
+        "unreachable_block": 27,
+        "other_warning": 135
+      },
+      "literal_occurrences": {
+        "bad_instruction": 0,
+        "halt_baddata": 0,
+        "unrecovered_jump_table": 183,
+        "indirect_jump_as_call": 183,
+        "unreachable_block": 27
+      },
+      "id": "windows-v1_5-20250511-restored",
+      "group": "principal_applications",
+      "target_sha256": "2db71ada2b39a76b819fb6d6a3a4cbebee7fe01e7b029b09b7d658d2f75ab059",
+      "index_path": "/data/analysis/reports/windows-v1_5-20250511-restored-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "5cc5b2c9c9740db8fb4ac09aeff1dd8942e3876d6228d2382ac518896441edde",
+      "analysis_profile_digest": "8e23d1a3ef94c72b726899a7a091a3806376828be899b852660f39c84c82cd91"
+    },
+    {
+      "images": 1,
+      "written_files": 1794,
+      "files_with_any_diagnostic": 267,
+      "files_with_WARNING_records": 267,
+      "warning_record_occurrences": 544,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 1793,
+      "category_files": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 177,
+        "indirect_jump_as_call": 177,
+        "unreachable_block": 12,
+        "other_warning": 93
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 191,
+        "indirect_jump_as_call": 191,
+        "unreachable_block": 27,
+        "other_warning": 135
+      },
+      "literal_occurrences": {
+        "bad_instruction": 0,
+        "halt_baddata": 0,
+        "unrecovered_jump_table": 191,
+        "indirect_jump_as_call": 191,
+        "unreachable_block": 27
+      },
+      "id": "windows-v1_6-20251014-restored",
+      "group": "principal_applications",
+      "target_sha256": "05b95a5b6375b9ab0fb5bbcc7bae2a818ae86bd79850e89dc2a214eaac1143a5",
+      "index_path": "/data/analysis/reports/windows-v1_6-20251014-restored-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "680e7672735d0d0608478940bcce842c5fc0c0cb49441c3f89fd0ce1a0602eb8",
+      "analysis_profile_digest": "5297193e5ce105af7851d21eb38deccce34ae42995e8b0ea3d797e2f32e0ebe9"
+    },
+    {
+      "images": 1,
+      "written_files": 1806,
+      "files_with_any_diagnostic": 266,
+      "files_with_WARNING_records": 266,
+      "warning_record_occurrences": 542,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 1806,
+      "category_files": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 176,
+        "indirect_jump_as_call": 176,
+        "unreachable_block": 12,
+        "other_warning": 93
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 190,
+        "indirect_jump_as_call": 190,
+        "unreachable_block": 27,
+        "other_warning": 135
+      },
+      "literal_occurrences": {
+        "bad_instruction": 0,
+        "halt_baddata": 0,
+        "unrecovered_jump_table": 190,
+        "indirect_jump_as_call": 190,
+        "unreachable_block": 27
+      },
+      "id": "windows-v1_6-20260806-embedded-original",
+      "group": "principal_applications",
+      "target_sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "index_path": "/data/analysis/reports/windows-v1_6-20260806-embedded-original-decompile-20261204/decompile-index.json",
+      "index_sha256": "d6c686ca987e8db6c0c82c9e0f0cd7944215dc02337d48fe207f3c2162b6c4db",
+      "analysis_profile_digest": "f0b32e3ebee6e16b8f20210c8f13f95ba4c83d2bb3700550e85f32e6cb399344"
+    },
+    {
+      "images": 1,
+      "written_files": 1806,
+      "files_with_any_diagnostic": 266,
+      "files_with_WARNING_records": 266,
+      "warning_record_occurrences": 542,
+      "freshly_read_and_hashed_files": 0,
+      "reused_without_body_read_files": 1806,
+      "category_files": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 176,
+        "indirect_jump_as_call": 176,
+        "unreachable_block": 12,
+        "other_warning": 93
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 190,
+        "indirect_jump_as_call": 190,
+        "unreachable_block": 27,
+        "other_warning": 135
+      },
+      "literal_occurrences": {
+        "bad_instruction": 0,
+        "halt_baddata": 0,
+        "unrecovered_jump_table": 190,
+        "indirect_jump_as_call": 190,
+        "unreachable_block": 27
+      },
+      "id": "windows-v1_6-20260912-embedded-original",
+      "group": "principal_applications",
+      "target_sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "index_path": "/data/analysis/reports/windows-v1_6-20260912-embedded-original-decompile-20261204/decompile-index.json",
+      "index_sha256": "2fa71418eca21763509f83f3a7dff9da64b63dc77550bb3dfc78bf0deed891de",
+      "analysis_profile_digest": "57785bf83f404c1c479fe5717f775c21e53965f72641de86934af7d66e1ef9a2"
+    },
+    {
+      "images": 1,
+      "written_files": 1829,
+      "files_with_any_diagnostic": 266,
+      "files_with_WARNING_records": 266,
+      "warning_record_occurrences": 542,
+      "freshly_read_and_hashed_files": 1,
+      "reused_without_body_read_files": 1828,
+      "category_files": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 176,
+        "indirect_jump_as_call": 176,
+        "unreachable_block": 12,
+        "other_warning": 93
+      },
+      "category_occurrences": {
+        "bad_instruction_or_halt": 0,
+        "unrecovered_jump_table": 190,
+        "indirect_jump_as_call": 190,
+        "unreachable_block": 27,
+        "other_warning": 135
+      },
+      "literal_occurrences": {
+        "bad_instruction": 0,
+        "halt_baddata": 0,
+        "unrecovered_jump_table": 190,
+        "indirect_jump_as_call": 190,
+        "unreachable_block": 27
+      },
+      "id": "windows-v1_7-embedded-original",
+      "group": "principal_applications",
+      "target_sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "index_path": "/data/analysis/reports/windows-v1_7-embedded-original-code-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "d86765f45bb80d46b5e2fc8e15b6cff929b831243a7b36ebcd314a9ce7c13778",
+      "analysis_profile_digest": "b1b804f5100fed6b9b0f45e1166d71dc86deef3a141f64eea214faa2de0197f2"
+    }
+  ],
+  "cache": {
+    "input_sha256": "83ce0665efafe5da8507ac72c6ec787ce0e4e6a57afdb99cb5c5f22d9d4a7586",
+    "path": "/data/analysis/reports/pseudocode-warning-audit-20261205T1442Z/body-diagnostic-cache.json.gz",
+    "sha256": "187e1cec673cf6fbe466209d54a8e1cccec8fb4033f7db9abf55e5a4726d21ec",
+    "distinct_body_hashes_in_snapshot": 184225,
+    "new_classifications": 17,
+    "reused_classifications": 184208,
+    "reuse_measured_diagnostics_without_read": true
+  },
+  "body_reference_manifest": {
+    "path": "/data/analysis/reports/pseudocode-warning-audit-20261205T1442Z/body-diagnostic-references.jsonl.gz",
+    "sha256": "b5ce5392a948764dba18ddb64243588aac5a78a8c776bc2d9ccd35c461a7ce18"
+  },
+  "semantic_coverage": "unknown",
+  "target_execution": false,
+  "limitations": [
+    "Counts measure literal diagnostic strings, not correct or incorrect functions.",
+    "File totals count image-specific outputs; identical SHA bodies can occur in several images.",
+    "Categories overlap at file level and cannot be summed as unique faulty files.",
+    "Bad-instruction/halt occurrences sum two distinct literal markers; one underlying failure may emit both.",
+    "WARNING records run from each literal WARNING: through the next WARNING:, comment terminator or EOF.",
+    "Patterns are case-insensitive text matches, not a C lexer; literals/comments can cause false positives and wording variants can be missed.",
+    "Other WARNING means records not matching the five named literal patterns; it is not a severity ranking.",
+    "Absent diagnostics do not establish accurate pseudocode, complete code discovery, source equivalence or hardware behavior.",
+    "Cached diagnostic reuse is keyed by body SHA and rule hash; without-read reuse relies on prior diagnostics and the supplied independent snapshot measurement."
+  ]
+}

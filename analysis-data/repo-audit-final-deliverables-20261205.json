@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "repository": "Estcool9/flipsky-esc-protocol-analysis",
+  "snapshot_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+  "final_body_diagnostic_passes": 1,
+  "native_provider_invocations_by_final_audit_and_review": 0,
+  "raw_pseudocode_included": false,
+  "provenance": "Three final warning evidence JSON files are byte-exact CT107 copies; the comparator and final note were finalized on OpenTerminal. The 180-second review documents were reconstructed from deployed scripts with all eight previously reviewed source SHA-256 values rechecked. They are not claimed byte-identical to inaccessible local documents.",
+  "files": [
+    {
+      "path": "scripts/compare_pseudocode_warning_audits.py",
+      "sha256": "54832d97ec959fb4de59c2e963dbdcfa638652e6c5c67e7044978cf4cbc126ea",
+      "bytes": 9176
+    },
+    {
+      "path": "analysis-data/pseudocode-warning-audit-20261205T1442Z.json",
+      "sha256": "65b044be3aacda1d53d38f8ae206cbca0d4f9cf7d6f944e5847a6beaa43e59cc",
+      "bytes": 44927
+    },
+    {
+      "path": "analysis-data/pseudocode-warning-preservation-chain-20261205T1442Z.json",
+      "sha256": "0628779fcbe517109366ea87e815e9afc2ffb9a947a568f10f42464acb972159",
+      "bytes": 7226
+    },
+    {
+      "path": "analysis-data/pseudocode-new-body-diagnostics-20261205T1442Z.json",
+      "sha256": "ff53c03f47e0f062f889e0bd3261718d350a77ac4284d78095838ab8b9766926",
+      "bytes": 8601
+    },
+    {
+      "path": "analysis-data/pseudocode-warning-audit-delta-20261205T1442Z.json",
+      "sha256": "ea42f0b3f9dd2f0e6d2f280d4b57a632d0370f83410c67aaaaf5cbf6191651f1",
+      "bytes": 29443
+    },
+    {
+      "path": "reports/PSEUDOCODE_WARNING_FINAL_AUDIT_2026-12-05.md",
+      "sha256": "ef06fa8727c6541b99a063431725b59ed01e023e0277a32b88f709e27a5e305c",
+      "bytes": 9943
+    },
+    {
+      "path": "reports/FINAL_CODE_RETRY_DIFF_REVIEW_2026-12-05.md",
+      "sha256": "c6a50b186df7dd16df9e615d8f8e5d9c11cf3d19eb9f698a88d0ed4d3a4c11b6",
+      "bytes": 4845
+    },
+    {
+      "path": "reports/final-code-retry-diff-review-20261205.json",
+      "sha256": "2f123242b8865934041c9177bb2ceeb733db50750f2108aa6851b2a0a0069f6a",
+      "bytes": 4043
+    },
+    {
+      "path": "reports/final-code-retry-reviewed-diff-20261205.patch",
+      "sha256": "b981b46df0d6b3b7d2e921d1b1ab2fe55630f2253956108d72ec4c3385353ad5",
+      "bytes": 11946
+    }
+  ]
+}

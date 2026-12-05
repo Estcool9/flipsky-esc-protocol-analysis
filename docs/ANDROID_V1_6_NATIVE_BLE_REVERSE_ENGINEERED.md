@@ -113,7 +113,9 @@ In `BleUart::sendNextPacket()` at `0x000FE1A8`:
 - `0x000FE2C0` places that value in the fourth AArch64 argument register (`w3`) for the C++ member call.
 - `0x000FE2C4` directly calls the resolved `QLowEnergyService::writeCharacteristic(const QLowEnergyCharacteristic&, const QByteArray&, QLowEnergyService::WriteMode)` symbol.
 
-For the Qt 5.15 C++ enum, `WriteMode=1` is `WriteWithoutResponse` (the zero value is `WriteWithResponse`). Thus the V1.6 Android Flipsky code explicitly requests **WriteWithoutResponse** for its queued 20-byte slices. This direct call and constant remove the uncertainty left by the Windows V1.7 protected indirect-call candidate, for Android V1.6 only.
+For the referenced Qt C++ enum, `WriteMode=1` is `WriteWithoutResponse` (the zero value is `WriteWithResponse`); the [pinned 5.14.2/5.15.2 source comparison](../analysis-data/qt-writemode-5_14_2-vs-5_15_2-20261205.json) verifies that these values agree. Thus the V1.6 Android Flipsky code explicitly requests **WriteWithoutResponse** for its queued 20-byte slices. This direct call and constant establish the Android result independently.
+
+**Windows follow-up, 5 December 2026:** the earlier description of the V1.7 call as a protected indirect-call candidate is superseded by the [Windows-specific import proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md), which separately establishes `WriteWithoutResponse` and CCCD `01 00`. Its mistaken target was an import-name RVA. Neither platform's finding proves the BLE call arguments of the three Windows V1.6 builds, a negotiated MTU or a hardware outcome.
 
 ### CCCD: notifications selected with payload 0x0100
 

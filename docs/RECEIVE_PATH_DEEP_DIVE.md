@@ -86,9 +86,10 @@ This compaction is distinct from invalid-frame resynchronization: compaction pre
 
 ### 3.4 What remains unknown
 
+**5 December 2026 reconciliation:** the [V1.7 transport trace](TRANSPORT_PIPELINE.md) establishes that BLE callback `0x004828D0` feeds this same handler at `0x0049CA30`. BLE framing is therefore no longer an unknown parser-selection question. The [separate Windows BLE import proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md) resolves the final write call and notification request without validating runtime buffer behavior.
+
 - Exact semantic names and all lifecycle/reset rules for every object field.
 - Whether the separate timer slot changes or clears the buffer after a timeout.
-- Whether BLE feeds the same handler or a different framing path.
 - Behaviour under every possible overflow/invalid-byte sequence has not yet been exercised against a live transport.
 - No passive hardware capture is available to compare against this implementation.
 

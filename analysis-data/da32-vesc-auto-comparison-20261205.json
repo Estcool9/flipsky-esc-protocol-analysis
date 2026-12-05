@@ -1,0 +1,301 @@
+{
+  "clamp_boundary_model": {
+    "first_retained_positive_normal_word": "00a355e6",
+    "last_clamped_positive_normal_word": "00a355e5",
+    "positive_normal_bit_patterns_below_threshold": 2315750,
+    "threshold_double_hex": "0x1.46abcb63fdaabp-126",
+    "threshold_rounded_binary32": "00a355e6"
+  },
+  "date": "2026-12-05",
+  "decode_predictions": [
+    {
+      "common_formula_result_binary32": "00000000",
+      "flipsky_strict_codec_domain": true,
+      "result_hex": "0x0.0p+0",
+      "wire_word": "00000000"
+    },
+    {
+      "common_formula_result_binary32": "80000000",
+      "flipsky_strict_codec_domain": true,
+      "result_hex": "-0x0.0p+0",
+      "wire_word": "80000000"
+    },
+    {
+      "common_formula_result_binary32": "3fc00000",
+      "flipsky_strict_codec_domain": true,
+      "result_hex": "0x1.8000000000000p+0",
+      "wire_word": "3fc00000"
+    },
+    {
+      "common_formula_result_binary32": "00800000",
+      "flipsky_strict_codec_domain": true,
+      "result_hex": "0x1.0000000000000p-126",
+      "wire_word": "00800000"
+    },
+    {
+      "common_formula_result_binary32": "00400000",
+      "flipsky_strict_codec_domain": false,
+      "result_hex": "0x1.0000000000000p-127",
+      "wire_word": "00000001"
+    },
+    {
+      "common_formula_result_binary32": "00800000",
+      "flipsky_strict_codec_domain": false,
+      "result_hex": "0x1.0000000000000p-126",
+      "wire_word": "007fffff"
+    },
+    {
+      "common_formula_result_binary32": "7f800000",
+      "flipsky_strict_codec_domain": false,
+      "result_hex": "inf",
+      "wire_word": "7f800000"
+    },
+    {
+      "common_formula_result_binary32": "7f800000",
+      "flipsky_strict_codec_domain": false,
+      "result_hex": "inf",
+      "wire_word": "7fc00000"
+    },
+    {
+      "common_formula_result_binary32": "ff800000",
+      "flipsky_strict_codec_domain": false,
+      "result_hex": "-inf",
+      "wire_word": "ffc00000"
+    }
+  ],
+  "encode_predictions": [
+    {
+      "flipsky_formula": "00000000",
+      "flipsky_strict_codec_domain": true,
+      "input_double_hex": "0x0.0p+0",
+      "input_narrowed_binary32": "00000000",
+      "label": "positive_zero",
+      "vesc_firmware_source_model": "00000000",
+      "vesc_tool_source_model": "00000000"
+    },
+    {
+      "flipsky_formula": "00000000",
+      "flipsky_strict_codec_domain": true,
+      "input_double_hex": "-0x0.0p+0",
+      "input_narrowed_binary32": "80000000",
+      "label": "negative_zero",
+      "vesc_firmware_source_model": "00000000",
+      "vesc_tool_source_model": "00000000"
+    },
+    {
+      "flipsky_formula": "3fc00000",
+      "flipsky_strict_codec_domain": true,
+      "input_double_hex": "0x1.8000000000000p+0",
+      "input_narrowed_binary32": "3fc00000",
+      "label": "ordinary_normal",
+      "vesc_firmware_source_model": "3fc00000",
+      "vesc_tool_source_model": "3fc00000"
+    },
+    {
+      "flipsky_formula": "00800000",
+      "flipsky_strict_codec_domain": true,
+      "input_double_hex": "0x1.0000000000000p-126",
+      "input_narrowed_binary32": "00800000",
+      "label": "smallest_positive_normal",
+      "vesc_firmware_source_model": "00000000",
+      "vesc_tool_source_model": "00000000"
+    },
+    {
+      "flipsky_formula": "80800000",
+      "flipsky_strict_codec_domain": true,
+      "input_double_hex": "-0x1.0000000000000p-126",
+      "input_narrowed_binary32": "80800000",
+      "label": "smallest_negative_normal",
+      "vesc_firmware_source_model": "00000000",
+      "vesc_tool_source_model": "00000000"
+    },
+    {
+      "flipsky_formula": "00a355e5",
+      "flipsky_strict_codec_domain": true,
+      "input_double_hex": "0x1.46abca0000000p-126",
+      "input_narrowed_binary32": "00a355e5",
+      "label": "last_positive_normal_below_clamp",
+      "vesc_firmware_source_model": "00000000",
+      "vesc_tool_source_model": "00000000"
+    },
+    {
+      "flipsky_formula": "00a355e6",
+      "flipsky_strict_codec_domain": true,
+      "input_double_hex": "0x1.46abcc0000000p-126",
+      "input_narrowed_binary32": "00a355e6",
+      "label": "first_positive_normal_above_clamp",
+      "vesc_firmware_source_model": "00a355e6",
+      "vesc_tool_source_model": "00a355e6"
+    },
+    {
+      "flipsky_formula": "00a355e6",
+      "flipsky_strict_codec_domain": true,
+      "input_double_hex": "0x1.46abcb63fdaaap-126",
+      "input_narrowed_binary32": "00a355e6",
+      "label": "double_just_below_clamp",
+      "vesc_firmware_source_model": "00a355e6",
+      "vesc_tool_source_model": "00000000"
+    },
+    {
+      "flipsky_formula": "00a355e6",
+      "flipsky_strict_codec_domain": true,
+      "input_double_hex": "0x1.46abcb63fdaabp-126",
+      "input_narrowed_binary32": "00a355e6",
+      "label": "double_threshold_literal",
+      "vesc_firmware_source_model": "00a355e6",
+      "vesc_tool_source_model": "00a355e6"
+    },
+    {
+      "flipsky_formula": "75000000",
+      "flipsky_strict_codec_domain": false,
+      "input_double_hex": "0x1.0000000000000p-149",
+      "input_narrowed_binary32": "00000001",
+      "label": "smallest_positive_subnormal",
+      "vesc_firmware_source_model": "00000000",
+      "vesc_tool_source_model": "00000000"
+    },
+    {
+      "flipsky_formula": "007ffffe",
+      "flipsky_strict_codec_domain": false,
+      "input_double_hex": "0x1.fffffc0000000p-127",
+      "input_narrowed_binary32": "007fffff",
+      "label": "largest_positive_subnormal",
+      "vesc_firmware_source_model": "00000000",
+      "vesc_tool_source_model": "00000000"
+    },
+    {
+      "flipsky_formula": "7f7fffff",
+      "flipsky_strict_codec_domain": true,
+      "input_double_hex": "0x1.fffffe0000000p+127",
+      "input_narrowed_binary32": "7f7fffff",
+      "label": "largest_finite_binary32",
+      "vesc_firmware_source_model": "7f7fffff",
+      "vesc_tool_source_model": "7f7fffff"
+    }
+  ],
+  "flipsky_native_evidence": {
+    "android_decode_ghidra": "0x34e4e8",
+    "android_encode_ghidra": "0x34df5c",
+    "path": "agent_repo/analysis-data/da32-contract-proof-20261205.json",
+    "sha256": "43674c228b84b67c9db406a705cda6d07daa3c5b4ca84205001c6713352807b0",
+    "windows_decode": "0x49d570",
+    "windows_encode": "0x49d270"
+  },
+  "limitations": [
+    "Shared arithmetic does not establish copying, common provenance or full protocol compatibility.",
+    "Different APIs, buffer contracts, commands, parameters and hardware remain separate.",
+    "Flipsky production codec deliberately rejects subnormal and exponent-255 classes, unlike the formula model.",
+    "Runtime FPU state, library corner behavior and native NaN/infinity encoding are not established.",
+    "No VESC codec, central project document or percentage is modified."
+  ],
+  "model_assumptions": [
+    "nearest-even binary32 narrowing",
+    "gradual underflow",
+    "standard finite frexp/ldexp behavior",
+    "ordinary source floating-point semantics without fast-math rewrites"
+  ],
+  "model_status": "analysis-only formula predictions, not execution of VESC or Flipsky",
+  "schema_version": 1,
+  "script_sha256": "29ff059be426fb8fbd3e8f2e2044ba6dae326cff7a1b38d250eccf0bbf357892",
+  "source_observations": {
+    "byte_order": "big-endian uint32 in all selected helpers",
+    "common_nonzero_decode_formula": "ldexp(sign*(0.5 + fraction/2^24), exponent-126), narrowed to binary32",
+    "decode_negative_zero": "sign applied separately to zero",
+    "encode_negative_zero": "canonical positive zero in the finite formula",
+    "flipsky_input": "double narrowed to float; no corresponding clamp in the established native helper",
+    "nonfinite_encode": "no portable/native runtime claim; intentionally unmodeled",
+    "vesc_encode_clamp": "abs(input) < 1.5e-38 -> positive zero",
+    "vesc_firmware_input": "float, clamp after caller conversion to float",
+    "vesc_tool_input": "double, clamp before conversion for frexpf"
+  },
+  "sources": [
+    {
+      "bytes": 7678,
+      "commit": "0f5324fce4a67e146379db37f7c19729574e8981",
+      "git_blob_sha1": "3788cdec2ab4798e3287ef4844d6318b35b24e58",
+      "path": "vbytearray.cpp",
+      "repository": "vedderb/vesc_tool",
+      "selected_functions": [
+        {
+          "bytes": 563,
+          "end_line": 153,
+          "sha256": "ece556f0781e6618bb8417676b4d0445451507b380c8043dbc6c1f18238a47ae",
+          "signature_prefix": "void VByteArray::vbAppendDouble32Auto(",
+          "start_line": 129
+        },
+        {
+          "bytes": 376,
+          "end_line": 321,
+          "sha256": "374f13fd4083e94f65ac3988710105113fda64d75d5d5732ada90e69a58f0633",
+          "signature_prefix": "double VByteArray::vbPopFrontDouble32Auto(",
+          "start_line": 302
+        },
+        {
+          "bytes": 273,
+          "end_line": 86,
+          "sha256": "b1dc575e7e037f0442b77d5a67fd88afd54ff0d2d6bf5256f9ca921b27c746fa",
+          "signature_prefix": "void VByteArray::vbAppendUint32(",
+          "start_line": 78
+        },
+        {
+          "bytes": 294,
+          "end_line": 235,
+          "sha256": "1a6a487096bc9c7e224edfaa8dadf3a49c358fbbfd624e1c9df29c47558debf4",
+          "signature_prefix": "quint32 VByteArray::vbPopFrontUint32(",
+          "start_line": 222
+        }
+      ],
+      "sha256": "63b8dc8ba5cf9a93d8d5d231117a3e49ffa4ed462ad32bb1f307c23a4ed08653",
+      "url": "https://github.com/vedderb/vesc_tool/blob/0f5324fce4a67e146379db37f7c19729574e8981/vbytearray.cpp"
+    },
+    {
+      "bytes": 2075,
+      "commit": "0f5324fce4a67e146379db37f7c19729574e8981",
+      "git_blob_sha1": "fc6c7d1e74cceccf20f0d00b7e884271cb71b229",
+      "path": "vbytearray.h",
+      "repository": "vedderb/vesc_tool",
+      "selected_functions": [],
+      "sha256": "312f0453900be0a14990159a814808897ec8b7ca9488da28ad2351c61fe4aac0",
+      "url": "https://github.com/vedderb/vesc_tool/blob/0f5324fce4a67e146379db37f7c19729574e8981/vbytearray.h"
+    },
+    {
+      "bytes": 7414,
+      "commit": "636576dbf16f93e3a5f6e12f5d2e3cf38dead899",
+      "git_blob_sha1": "af7d8b9221577c1a9b4374f2ebe0298f2001dffd",
+      "path": "util/buffer.c",
+      "repository": "vedderb/bldc",
+      "selected_functions": [
+        {
+          "bytes": 555,
+          "end_line": 146,
+          "sha256": "895dfd6ae82d1aea89a6a2082b53ce44ad4a7ddfe1d0f0f6dfb54dcf2f738c5e",
+          "signature_prefix": "void buffer_append_float32_auto(",
+          "start_line": 123
+        },
+        {
+          "bytes": 382,
+          "end_line": 243,
+          "sha256": "9b3ee01eb0fbda0b723bb219aadc1a33e5197f9436e2fe21a6d829b7fd40f27c",
+          "signature_prefix": "float buffer_get_float32_auto(",
+          "start_line": 225
+        },
+        {
+          "bytes": 216,
+          "end_line": 46,
+          "sha256": "f8faaea7729befbdd49528a1d3e98dfb02374891a2d2bfb4174501235bec8d56",
+          "signature_prefix": "void buffer_append_uint32(",
+          "start_line": 41
+        },
+        {
+          "bytes": 275,
+          "end_line": 185,
+          "sha256": "e3d95f291865aefab3350bf8b9a339283fc991b9623eae16a2232aa9135d503a",
+          "signature_prefix": "uint32_t buffer_get_uint32(",
+          "start_line": 178
+        }
+      ],
+      "sha256": "c4a5f539425482a918ce527da4b444404d29a8cfd41d193390dcc453074c5848",
+      "url": "https://github.com/vedderb/bldc/blob/636576dbf16f93e3a5f6e12f5d2e3cf38dead899/util/buffer.c"
+    }
+  ]
+}

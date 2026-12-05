@@ -1,0 +1,184 @@
+{
+  "snapshot_chain_sha256": [
+    "b9da86111de83ad8daf458695f00d09bd2af5ccdf3f54f91e2c9ae3ef6b994e9",
+    "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac",
+    "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774"
+  ],
+  "validated_transition_count": 20,
+  "transitions": [
+    {
+      "id": "android-v1_4-arm32",
+      "from_index_sha256": "a0e107cd1ff2b924faf66d9b34b5b7ed7ec0bf556a28724a25e6252d32f75fde",
+      "to_index_sha256": "3694ea419b6ff26e6d4b3a610b1a8365c4153cdea1f58a3a506b272940115ab4",
+      "preserved_written_files": 9591,
+      "resolved_failure_addresses": [
+        "0xb8760"
+      ]
+    },
+    {
+      "id": "android-v1_4-arm64",
+      "from_index_sha256": "60a708709317370236db8c78074235d59e60d43125a6d27f3c9d00b1adaa9dc0",
+      "to_index_sha256": "82a3a2178b1f86f426b3af6d4bad21e35a503e581acf4f87dbeca8c1e55dbd73",
+      "preserved_written_files": 14214,
+      "resolved_failure_addresses": [
+        "0x211ad8"
+      ]
+    },
+    {
+      "id": "android-v1_4-x86",
+      "from_index_sha256": "62b55a44d37cf1f86c1c20230e1aab721ee3a9c1eab29292ff5fee302835462f",
+      "to_index_sha256": "5468f7a42b5da3b3abd4d3603c95d654a03898f66c86cd00aeba9938ce1c4448",
+      "preserved_written_files": 14591,
+      "resolved_failure_addresses": []
+    },
+    {
+      "id": "android-v1_4-x86_64",
+      "from_index_sha256": "abd56444f0e905e1cb071ca32b03714ccfb11f9f928176cdff3273537fd5d349",
+      "to_index_sha256": "44a7a79fd7bf6708f5d13415d358f8a91c7efde7d81cbc8ff980aca32e92fe4c",
+      "preserved_written_files": 15314,
+      "resolved_failure_addresses": [
+        "0x21f450"
+      ]
+    },
+    {
+      "id": "android-v1_5-arm32",
+      "from_index_sha256": "7f51636de5cd8b8f7783da1aa3f188a7502d3d8d5ec049671381481c2c54c21e",
+      "to_index_sha256": "a496600cca033e9ecf89f462a6a90449b07537ea5c216659fd4955a51a3916c0",
+      "preserved_written_files": 9665,
+      "resolved_failure_addresses": [
+        "0x2271a4",
+        "0x2271fc"
+      ]
+    },
+    {
+      "id": "android-v1_5-arm64",
+      "from_index_sha256": "d948f0e78c57ae150f6ed96eb397eb22bbdb144b2af69be1f824b1f28163e9b9",
+      "to_index_sha256": "dc38a20f7f6c7c7dddc47b3000c25852eab9f0866023179803c3bfcc0591ed0e",
+      "preserved_written_files": 14302,
+      "resolved_failure_addresses": [
+        "0x21442c"
+      ]
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "from_index_sha256": "cc3483969e202aad3f15f4556ec1a2ba64ea544ee6fba5ad3e87d8d23115a946",
+      "to_index_sha256": "337d0cca3bd07bdb4aa6bd9bd3c3fd9f387d9f5f2a79aa9cf26ca9a4b9bdc02f",
+      "preserved_written_files": 25332,
+      "resolved_failure_addresses": []
+    },
+    {
+      "id": "android-v1_6-arm64",
+      "from_index_sha256": "2f705f4d242115b33f05f351b6972ed7745e0ef489b8624fe6e825219b5497ff",
+      "to_index_sha256": "613e1a3cdd63ced732502a7d1ffefdd5fef855cab7090709f13fc25bb99bc4c6",
+      "preserved_written_files": 14373,
+      "resolved_failure_addresses": [
+        "0x216a54"
+      ]
+    },
+    {
+      "id": "macos-v1_6",
+      "from_index_sha256": "d4571fd950874f4a09fca3bcd30aaa71c3aff929e4f880d5c8d73fe8da1ac44f",
+      "to_index_sha256": "a43612888c93c19e0c224d7089b1876a6b8b8908baffb60b01e3b3ed13c50ab7",
+      "preserved_written_files": 13112,
+      "resolved_failure_addresses": []
+    },
+    {
+      "id": "windows-v1_1-restored",
+      "from_index_sha256": "63cd6584d4678b169c2c74629a06796a404d7ddf412604de5e050e9efa1af99c",
+      "to_index_sha256": "94b5c76bd545a515634286429b46d67675169a875167919140ea904a7ea54ebe",
+      "preserved_written_files": 1600,
+      "resolved_failure_addresses": [
+        "0x4a4a50"
+      ]
+    },
+    {
+      "id": "windows-v1_2-restored",
+      "from_index_sha256": "42e09267d9a0691305af41bff3bbc7141ddea6054bdc787e23e0a3b738ee4a30",
+      "to_index_sha256": "21a21e5656c0f6ae322cc2f69edbdfe21046e94b9e8b06bec667440060feecfc",
+      "preserved_written_files": 1632,
+      "resolved_failure_addresses": [
+        "0x4b1410"
+      ]
+    },
+    {
+      "id": "windows-v1_3-restored",
+      "from_index_sha256": "503882957a5b7801afc9323d452446f6cae904f70a39713e8aebeeac7269d97a",
+      "to_index_sha256": "6d76e88e91ea5d254628181771f12f191ee4e091f970e9b98d1d1941d02937f5",
+      "preserved_written_files": 1642,
+      "resolved_failure_addresses": [
+        "0x4b6950"
+      ]
+    },
+    {
+      "id": "windows-v1_4-20240826-restored",
+      "from_index_sha256": "56f30b41d41f7d96bc41c5a2dc9728862fae0e7a553669655d3ea0d3d513e45c",
+      "to_index_sha256": "e320eb54fe0d389bb74a500393e21e9df033ff5a8a93cf7e7b472950ffae5e23",
+      "preserved_written_files": 1649,
+      "resolved_failure_addresses": []
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "from_index_sha256": "d534ed92aa82521f05de1a6b50db8d54f32ec7ab1992cd9c1e4a9b9260eaba2e",
+      "to_index_sha256": "680e7672735d0d0608478940bcce842c5fc0c0cb49441c3f89fd0ce1a0602eb8",
+      "preserved_written_files": 1793,
+      "resolved_failure_addresses": [
+        "0x4cd3b0"
+      ]
+    },
+    {
+      "id": "android-v1_4-x86",
+      "from_index_sha256": "5468f7a42b5da3b3abd4d3603c95d654a03898f66c86cd00aeba9938ce1c4448",
+      "to_index_sha256": "ce8950f0faa20b1c06f1303fd60e11cebb555f56bff59bfae0bd7ca596b1250d",
+      "preserved_written_files": 14591,
+      "resolved_failure_addresses": [
+        "0xff3e0"
+      ]
+    },
+    {
+      "id": "android-v1_5-arm32",
+      "from_index_sha256": "a496600cca033e9ecf89f462a6a90449b07537ea5c216659fd4955a51a3916c0",
+      "to_index_sha256": "80b3a3c2f8ba962ab512f2294431b88f164d7b7c5bc460a50a22a681a1e8ea57",
+      "preserved_written_files": 9667,
+      "resolved_failure_addresses": [
+        "0xba870"
+      ]
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "from_index_sha256": "337d0cca3bd07bdb4aa6bd9bd3c3fd9f387d9f5f2a79aa9cf26ca9a4b9bdc02f",
+      "to_index_sha256": "7ef6360c380f4cd4160d94f7435550be7b21fbdcdcac3995175964953de3e591",
+      "preserved_written_files": 25332,
+      "resolved_failure_addresses": [
+        "0xf0d48"
+      ]
+    },
+    {
+      "id": "macos-v1_6",
+      "from_index_sha256": "a43612888c93c19e0c224d7089b1876a6b8b8908baffb60b01e3b3ed13c50ab7",
+      "to_index_sha256": "4c1998b3f66c3c4061e16086fd66a7bc3c19f38d6459bcfafeba1437868eb880",
+      "preserved_written_files": 13112,
+      "resolved_failure_addresses": [
+        "0x100019660"
+      ]
+    },
+    {
+      "id": "windows-v1_4-20240826-restored",
+      "from_index_sha256": "e320eb54fe0d389bb74a500393e21e9df033ff5a8a93cf7e7b472950ffae5e23",
+      "to_index_sha256": "8466b44faefa5c654f5ffedb98d16047b293bac7dc205564053b93b9d39aa4c3",
+      "preserved_written_files": 1649,
+      "resolved_failure_addresses": [
+        "0x4bb1d0"
+      ]
+    },
+    {
+      "id": "windows-v1_7-embedded-original",
+      "from_index_sha256": "e4edc32a7ff267f91f774ed52a9f70431506d941ab6c867c1ff3c8c836c4b723",
+      "to_index_sha256": "d86765f45bb80d46b5e2fc8e15b6cff929b831243a7b36ebcd314a9ce7c13778",
+      "preserved_written_files": 1828,
+      "resolved_failure_addresses": [
+        "0x4dfc50"
+      ]
+    }
+  ],
+  "basis": "Recorded independent preservation checks; unchanged indexes reuse the earlier body observation. No new physical body verification is claimed for cached rows."
+}

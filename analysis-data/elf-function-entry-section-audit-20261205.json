@@ -1,0 +1,5623 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-05T14:20:25.555889+00:00",
+  "script_sha256": "1794c7fc34aaff87a25c29dd50703e84d48d290f73c0f8afa3c39ceb0fd797b9",
+  "snapshot_path": "/data/analysis/reports/decompilation-corpus-manifest-20261205T1412Z.json",
+  "snapshot_sha256": "b9da86111de83ad8daf458695f00d09bd2af5ccdf3f54f91e2c9ae3ef6b994e9",
+  "native_inventory_path": "/data/analysis/reports/native-application-image-inventory-20261205.json",
+  "native_inventory_sha256": "d4a124cc90e9183337ff662424d2052c5d56916741ab9784f7ac938dccd2f5e3",
+  "target_execution": false,
+  "images": [
+    {
+      "id": "android-v1_4-arm64",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/arm64-v8a/libFilpsky_ESC_Tool_V1.4_20240826_arm64-v8a.so",
+      "target_sha256": "c6d00c07c85fdb8e57ac039f7b7354f6bfaa4cbdc10fd63cfc2e99b2abdd83c0",
+      "index_path": "/data/analysis/reports/android-v1_4-arm64-decompile-20261205/decompile-index.json",
+      "index_sha256": "60a708709317370236db8c78074235d59e60d43125a6d27f3c9d00b1adaa9dc0",
+      "analysis_profile_digest": "b181bc925542db24a14639aca46a0065e484272efb66d3d135a248d8f7f72d44",
+      "elf_bits": 64,
+      "elf_type": 3,
+      "elf_machine": 183,
+      "entry_point": 1024592,
+      "sections": [
+        {
+          "index": 0,
+          "name": "",
+          "type": 0,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 0,
+          "size": 0,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 1,
+          "name": ".note.gnu.build-id",
+          "type": 7,
+          "flags": 2,
+          "address": 512,
+          "file_offset": 512,
+          "size": 36,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 2,
+          "name": ".hash",
+          "type": 5,
+          "flags": 2,
+          "address": 552,
+          "file_offset": 552,
+          "size": 48524,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 3,
+          "name": ".gnu.hash",
+          "type": 1879048182,
+          "flags": 2,
+          "address": 49080,
+          "file_offset": 49080,
+          "size": 53028,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 4,
+          "name": ".dynsym",
+          "type": 11,
+          "flags": 2,
+          "address": 102112,
+          "file_offset": 102112,
+          "size": 192720,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 5,
+          "name": ".dynstr",
+          "type": 3,
+          "flags": 2,
+          "address": 294832,
+          "file_offset": 294832,
+          "size": 384501,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 6,
+          "name": ".gnu.version",
+          "type": 1879048191,
+          "flags": 2,
+          "address": 679334,
+          "file_offset": 679334,
+          "size": 16060,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 7,
+          "name": ".gnu.version_r",
+          "type": 1879048190,
+          "flags": 2,
+          "address": 695400,
+          "file_offset": 695400,
+          "size": 64,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 8,
+          "name": ".rela.dyn",
+          "type": 4,
+          "flags": 2,
+          "address": 695464,
+          "file_offset": 695464,
+          "size": 92136,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 9,
+          "name": ".rela.plt",
+          "type": 4,
+          "flags": 66,
+          "address": 787600,
+          "file_offset": 787600,
+          "size": 142176,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 10,
+          "name": ".plt",
+          "type": 1,
+          "flags": 6,
+          "address": 929776,
+          "file_offset": 929776,
+          "size": 94816,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 11,
+          "name": ".text",
+          "type": 1,
+          "flags": 6,
+          "address": 1024592,
+          "file_offset": 1024592,
+          "size": 1532532,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 12,
+          "name": ".rodata",
+          "type": 1,
+          "flags": 2,
+          "address": 2557128,
+          "file_offset": 2557128,
+          "size": 2266828,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 13,
+          "name": ".eh_frame_hdr",
+          "type": 1,
+          "flags": 2,
+          "address": 4823956,
+          "file_offset": 4823956,
+          "size": 59292,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 14,
+          "name": ".eh_frame",
+          "type": 1,
+          "flags": 2,
+          "address": 4883248,
+          "file_offset": 4883248,
+          "size": 231616,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 15,
+          "name": ".gcc_except_table",
+          "type": 1,
+          "flags": 2,
+          "address": 5114864,
+          "file_offset": 5114864,
+          "size": 64340,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 16,
+          "name": ".note.android.ident",
+          "type": 7,
+          "flags": 2,
+          "address": 5179204,
+          "file_offset": 5179204,
+          "size": 152,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 17,
+          "name": ".init_array",
+          "type": 14,
+          "flags": 3,
+          "address": 5186216,
+          "file_offset": 5182120,
+          "size": 144,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 18,
+          "name": ".fini_array",
+          "type": 15,
+          "flags": 3,
+          "address": 5186360,
+          "file_offset": 5182264,
+          "size": 16,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 19,
+          "name": ".data.rel.ro",
+          "type": 1,
+          "flags": 3,
+          "address": 5186376,
+          "file_offset": 5182280,
+          "size": 28280,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 20,
+          "name": ".dynamic",
+          "type": 6,
+          "flags": 3,
+          "address": 5214656,
+          "file_offset": 5210560,
+          "size": 768,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 21,
+          "name": ".got",
+          "type": 1,
+          "flags": 3,
+          "address": 5215424,
+          "file_offset": 5211328,
+          "size": 52032,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 22,
+          "name": ".data",
+          "type": 1,
+          "flags": 3,
+          "address": 5267456,
+          "file_offset": 5263360,
+          "size": 48120,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 23,
+          "name": ".bss",
+          "type": 8,
+          "flags": 3,
+          "address": 5315576,
+          "file_offset": 5311480,
+          "size": 440,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 24,
+          "name": ".comment",
+          "type": 1,
+          "flags": 48,
+          "address": 0,
+          "file_offset": 5311480,
+          "size": 180,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 25,
+          "name": ".shstrtab",
+          "type": 3,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 5311660,
+          "size": 251,
+          "allocated": false,
+          "executable_section_flag": false
+        }
+      ],
+      "load_segments": [
+        {
+          "index": 0,
+          "type": "PT_LOAD",
+          "address": 0,
+          "file_offset": 0,
+          "file_size": 5179356,
+          "memory_size": 5179356,
+          "flags": 5,
+          "readable_segment_flag": true,
+          "writable_segment_flag": false,
+          "executable_segment_flag": true
+        },
+        {
+          "index": 1,
+          "type": "PT_LOAD",
+          "address": 5186216,
+          "file_offset": 5182120,
+          "file_size": 129360,
+          "memory_size": 129800,
+          "flags": 6,
+          "readable_segment_flag": true,
+          "writable_segment_flag": true,
+          "executable_segment_flag": false
+        }
+      ],
+      "address_mapping": {
+        "analysis_load_slide": 1048576,
+        "analysis_load_slide_hex": "0x100000",
+        "mapping_formula": "ELF_virtual_address = Ghidra_Listing_address - analysis_load_slide",
+        "mapping_basis": "dominant-constant-slide-across-defined-function-symbol-anchors",
+        "anchor_count": 2238,
+        "anchor_sample": [
+          {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0x111ad8",
+            "elf_canonical_address": "0x111ad8",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x211ad8",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::BleUart",
+            "elf_symbol": "_ZN7BleUartC1EP7QObject",
+            "elf_symbol_st_value": "0xfa774",
+            "elf_canonical_address": "0xfa774",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fa774",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::addDevice",
+            "elf_symbol": "_ZN7BleUart9addDeviceERK20QBluetoothDeviceInfo",
+            "elf_symbol_st_value": "0xfb584",
+            "elf_canonical_address": "0xfb584",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fb584",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::bleError",
+            "elf_symbol": "_ZN7BleUart8bleErrorE7QString",
+            "elf_symbol_st_value": "0x247658",
+            "elf_canonical_address": "0x247658",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x347658",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::confirmedDescriptorWrite",
+            "elf_symbol": "_ZN7BleUart24confirmedDescriptorWriteERK20QLowEnergyDescriptorRK10QByteArray",
+            "elf_symbol_st_value": "0xfce1c",
+            "elf_canonical_address": "0xfce1c",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fce1c",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::connected",
+            "elf_symbol": "_ZN7BleUart9connectedEv",
+            "elf_symbol_st_value": "0x2476d4",
+            "elf_canonical_address": "0x2476d4",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x3476d4",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::connectionUpdated",
+            "elf_symbol": "_ZN7BleUart17connectionUpdatedERK30QLowEnergyConnectionParameters",
+            "elf_symbol_st_value": "0xfcfc8",
+            "elf_canonical_address": "0xfcfc8",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fcfc8",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::controlStateChanged",
+            "elf_symbol": "_ZN7BleUart19controlStateChangedEN20QLowEnergyController15ControllerStateE",
+            "elf_symbol_st_value": "0xfcfb4",
+            "elf_canonical_address": "0xfcfb4",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fcfb4",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::controllerError",
+            "elf_symbol": "_ZN7BleUart15controllerErrorEN20QLowEnergyController5ErrorE",
+            "elf_symbol_st_value": "0xfc4f8",
+            "elf_canonical_address": "0xfc4f8",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fc4f8",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::dataRx",
+            "elf_symbol": "_ZN7BleUart6dataRxE10QByteArray",
+            "elf_symbol_st_value": "0x24754c",
+            "elf_canonical_address": "0x24754c",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x34754c",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::deviceConnected",
+            "elf_symbol": "_ZN7BleUart15deviceConnectedEv",
+            "elf_symbol_st_value": "0xfc660",
+            "elf_canonical_address": "0xfc660",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fc660",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::deviceDisconnected",
+            "elf_symbol": "_ZN7BleUart18deviceDisconnectedEv",
+            "elf_symbol_st_value": "0xfc724",
+            "elf_canonical_address": "0xfc724",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fc724",
+            "analysis_load_slide": "0x100000"
+          }
+        ],
+        "all_anchors_sha256": "657d1484ea95081886b6597f01b4b4dc1fcb029dabe26c1d7b8fcbe18296d8d2",
+        "top_candidate_slides": [
+          {
+            "slide": "0x100000",
+            "distinct_symbol_names": 2238
+          },
+          {
+            "slide": "0x100138",
+            "distinct_symbol_names": 3
+          },
+          {
+            "slide": "0x293b4",
+            "distinct_symbol_names": 2
+          },
+          {
+            "slide": "-0x3d4d0",
+            "distinct_symbol_names": 1
+          },
+          {
+            "slide": "-0x3d9f4",
+            "distinct_symbol_names": 1
+          }
+        ],
+        "thumb_handling": "For EM_ARM only, normalize ELF STT_FUNC st_value with & ~1; Ghidra Listing byte addresses remain unchanged. An unnamed provider function has unknown ARM/Thumb mode.",
+        "qualification": "This constant analysis mapping is corroborated by the listed symbol anchors. It does not claim a runtime ASLR base or prove correctness of unnamed function boundaries."
+      },
+      "provider_status_counts": {
+        "external": 891,
+        "failed": 1,
+        "written": 14214
+      },
+      "entry_status_counts_by_section": {
+        ".plt": {
+          "written": 5925
+        },
+        ".text": {
+          "written": 7398,
+          "failed": 1
+        },
+        "<unmapped-or-ambiguous>": {
+          "written": 891
+        }
+      },
+      "entries_not_in_executable_section": {
+        "written": 891
+      },
+      "entries_not_in_executable_load_segment": {
+        "written": 891
+      },
+      "uninterpreted_address_status_counts": {},
+      "failed_entries_not_in_executable_section": [],
+      "non_executable_section_entry_sample": [
+        {
+          "ghidra_address": "0x612000",
+          "elf_virtual_address": "0x512000",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QTransform::translate",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x612008",
+          "elf_virtual_address": "0x512008",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QFrame::setFrameShadow",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x612010",
+          "elf_virtual_address": "0x512010",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QByteArray::append",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x612018",
+          "elf_virtual_address": "0x512018",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QFont::pointSize",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x612020",
+          "elf_virtual_address": "0x512020",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QAbstractItemView::dragLeaveEvent",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x612028",
+          "elf_virtual_address": "0x512028",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QGroupBox::setAlignment",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x612030",
+          "elf_virtual_address": "0x512030",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QMetaType::unregisterConverterFunction",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x612038",
+          "elf_virtual_address": "0x512038",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QEventLoop::QEventLoop",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x612040",
+          "elf_virtual_address": "0x512040",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QWidget::~QWidget",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x612048",
+          "elf_virtual_address": "0x512048",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QSerialPort::setStopBits",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        }
+      ]
+    },
+    {
+      "id": "android-v1_4-arm32",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.4_20240826_armeabi-v7a.so",
+      "target_sha256": "21d7e584b0835f0039df65be8468ff8042dc882a0b255f0dd7eb927efda468e4",
+      "index_path": "/data/analysis/reports/android-v1_4-arm32-decompile-20261205/decompile-index.json",
+      "index_sha256": "a0e107cd1ff2b924faf66d9b34b5b7ed7ec0bf556a28724a25e6252d32f75fde",
+      "analysis_profile_digest": "95fe89ea26b971dfcf4a48e3a70138324a49feefcc4054c094cc9a686b155ea3",
+      "elf_bits": 32,
+      "elf_type": 3,
+      "elf_machine": 40,
+      "entry_point": 0,
+      "sections": [
+        {
+          "index": 0,
+          "name": "",
+          "type": 0,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 0,
+          "size": 0,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 1,
+          "name": ".note.android.ident",
+          "type": 7,
+          "flags": 2,
+          "address": 308,
+          "file_offset": 308,
+          "size": 152,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 2,
+          "name": ".note.gnu.build-id",
+          "type": 7,
+          "flags": 2,
+          "address": 460,
+          "file_offset": 460,
+          "size": 36,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 3,
+          "name": ".dynsym",
+          "type": 11,
+          "flags": 2,
+          "address": 496,
+          "file_offset": 496,
+          "size": 93344,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 4,
+          "name": ".dynstr",
+          "type": 3,
+          "flags": 2,
+          "address": 93840,
+          "file_offset": 93840,
+          "size": 278117,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 5,
+          "name": ".gnu.hash",
+          "type": 1879048182,
+          "flags": 2,
+          "address": 371960,
+          "file_offset": 371960,
+          "size": 40084,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 6,
+          "name": ".hash",
+          "type": 5,
+          "flags": 2,
+          "address": 412044,
+          "file_offset": 412044,
+          "size": 39740,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 7,
+          "name": ".gnu.version",
+          "type": 1879048191,
+          "flags": 2,
+          "address": 451784,
+          "file_offset": 451784,
+          "size": 11668,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 8,
+          "name": ".gnu.version_d",
+          "type": 1879048189,
+          "flags": 2,
+          "address": 463452,
+          "file_offset": 463452,
+          "size": 28,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 9,
+          "name": ".gnu.version_r",
+          "type": 1879048190,
+          "flags": 2,
+          "address": 463480,
+          "file_offset": 463480,
+          "size": 64,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 10,
+          "name": ".rel.dyn",
+          "type": 9,
+          "flags": 2,
+          "address": 463544,
+          "file_offset": 463544,
+          "size": 30312,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 11,
+          "name": ".rel.plt",
+          "type": 9,
+          "flags": 66,
+          "address": 493856,
+          "file_offset": 493856,
+          "size": 38024,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 12,
+          "name": ".plt",
+          "type": 1,
+          "flags": 6,
+          "address": 531880,
+          "file_offset": 531880,
+          "size": 57056,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 13,
+          "name": ".text",
+          "type": 1,
+          "flags": 6,
+          "address": 588936,
+          "file_offset": 588936,
+          "size": 864732,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 14,
+          "name": ".ARM.exidx",
+          "type": 1879048193,
+          "flags": 130,
+          "address": 1453668,
+          "file_offset": 1453668,
+          "size": 27784,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 15,
+          "name": ".ARM.extab",
+          "type": 1,
+          "flags": 2,
+          "address": 1481452,
+          "file_offset": 1481452,
+          "size": 79392,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 16,
+          "name": ".rodata",
+          "type": 1,
+          "flags": 2,
+          "address": 1560848,
+          "file_offset": 1560848,
+          "size": 2256796,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 17,
+          "name": ".data.rel.ro",
+          "type": 1,
+          "flags": 3,
+          "address": 3822648,
+          "file_offset": 3818552,
+          "size": 14108,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 18,
+          "name": ".fini_array",
+          "type": 15,
+          "flags": 3,
+          "address": 3836756,
+          "file_offset": 3832660,
+          "size": 8,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 19,
+          "name": ".init_array",
+          "type": 14,
+          "flags": 3,
+          "address": 3836764,
+          "file_offset": 3832668,
+          "size": 72,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 20,
+          "name": ".dynamic",
+          "type": 6,
+          "flags": 3,
+          "address": 3836836,
+          "file_offset": 3832740,
+          "size": 408,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 21,
+          "name": ".got",
+          "type": 1,
+          "flags": 3,
+          "address": 3837244,
+          "file_offset": 3833148,
+          "size": 21188,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 22,
+          "name": ".data",
+          "type": 1,
+          "flags": 3,
+          "address": 3858432,
+          "file_offset": 3854336,
+          "size": 37796,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 23,
+          "name": ".bss",
+          "type": 8,
+          "flags": 3,
+          "address": 3896228,
+          "file_offset": 3892132,
+          "size": 356,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 24,
+          "name": ".comment",
+          "type": 1,
+          "flags": 48,
+          "address": 0,
+          "file_offset": 3892132,
+          "size": 181,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 25,
+          "name": ".note.gnu.gold-version",
+          "type": 7,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 3892316,
+          "size": 28,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 26,
+          "name": ".ARM.attributes",
+          "type": 1879048195,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 3892344,
+          "size": 54,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 27,
+          "name": ".shstrtab",
+          "type": 3,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 3892398,
+          "size": 283,
+          "allocated": false,
+          "executable_section_flag": false
+        }
+      ],
+      "load_segments": [
+        {
+          "index": 1,
+          "type": "PT_LOAD",
+          "address": 0,
+          "file_offset": 0,
+          "file_size": 3817644,
+          "memory_size": 3817644,
+          "flags": 5,
+          "readable_segment_flag": true,
+          "writable_segment_flag": false,
+          "executable_segment_flag": true
+        },
+        {
+          "index": 2,
+          "type": "PT_LOAD",
+          "address": 3822648,
+          "file_offset": 3818552,
+          "file_size": 73580,
+          "memory_size": 73936,
+          "flags": 6,
+          "readable_segment_flag": true,
+          "writable_segment_flag": true,
+          "executable_segment_flag": false
+        }
+      ],
+      "address_mapping": {
+        "analysis_load_slide": 65536,
+        "analysis_load_slide_hex": "0x10000",
+        "mapping_formula": "ELF_virtual_address = Ghidra_Listing_address - analysis_load_slide",
+        "mapping_basis": "dominant-constant-slide-across-defined-function-symbol-anchors",
+        "anchor_count": 1791,
+        "anchor_sample": [
+          {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0xa8760",
+            "elf_canonical_address": "0xa8760",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xb8760",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::BleUart",
+            "elf_symbol": "_ZN7BleUartC1EP7QObject",
+            "elf_symbol_st_value": "0x900cc",
+            "elf_canonical_address": "0x900cc",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa00cc",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::addDevice",
+            "elf_symbol": "_ZN7BleUart9addDeviceERK20QBluetoothDeviceInfo",
+            "elf_symbol_st_value": "0x90efc",
+            "elf_canonical_address": "0x90efc",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa0efc",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::bleError",
+            "elf_symbol": "_ZN7BleUart8bleErrorE7QString",
+            "elf_symbol_st_value": "0x14c69d",
+            "elf_canonical_address": "0x14c69c",
+            "elf_thumb_tag": true,
+            "elf_section_index": 13,
+            "ghidra_address": "0x15c69c",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::confirmedDescriptorWrite",
+            "elf_symbol": "_ZN7BleUart24confirmedDescriptorWriteERK20QLowEnergyDescriptorRK10QByteArray",
+            "elf_symbol_st_value": "0x92900",
+            "elf_canonical_address": "0x92900",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa2900",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::connected",
+            "elf_symbol": "_ZN7BleUart9connectedEv",
+            "elf_symbol_st_value": "0x14c6d5",
+            "elf_canonical_address": "0x14c6d4",
+            "elf_thumb_tag": true,
+            "elf_section_index": 13,
+            "ghidra_address": "0x15c6d4",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::connectionUpdated",
+            "elf_symbol": "_ZN7BleUart17connectionUpdatedERK30QLowEnergyConnectionParameters",
+            "elf_symbol_st_value": "0x92ad0",
+            "elf_canonical_address": "0x92ad0",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa2ad0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::controlStateChanged",
+            "elf_symbol": "_ZN7BleUart19controlStateChangedEN20QLowEnergyController15ControllerStateE",
+            "elf_symbol_st_value": "0x92abc",
+            "elf_canonical_address": "0x92abc",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa2abc",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::controllerError",
+            "elf_symbol": "_ZN7BleUart15controllerErrorEN20QLowEnergyController5ErrorE",
+            "elf_symbol_st_value": "0x91f3c",
+            "elf_canonical_address": "0x91f3c",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa1f3c",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::dataRx",
+            "elf_symbol": "_ZN7BleUart6dataRxE10QByteArray",
+            "elf_symbol_st_value": "0x14c61d",
+            "elf_canonical_address": "0x14c61c",
+            "elf_thumb_tag": true,
+            "elf_section_index": 13,
+            "ghidra_address": "0x15c61c",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::deviceConnected",
+            "elf_symbol": "_ZN7BleUart15deviceConnectedEv",
+            "elf_symbol_st_value": "0x920b8",
+            "elf_canonical_address": "0x920b8",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa20b8",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::deviceDisconnected",
+            "elf_symbol": "_ZN7BleUart18deviceDisconnectedEv",
+            "elf_symbol_st_value": "0x92198",
+            "elf_canonical_address": "0x92198",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa2198",
+            "analysis_load_slide": "0x10000"
+          }
+        ],
+        "all_anchors_sha256": "1c660e7dbe9201980a10c10be5b65f8460f1da9981299430f7d2e0a5900ad850",
+        "top_candidate_slides": [
+          {
+            "slide": "0x10000",
+            "distinct_symbol_names": 1791
+          },
+          {
+            "slide": "0x100a8",
+            "distinct_symbol_names": 4
+          },
+          {
+            "slide": "-0x414e2",
+            "distinct_symbol_names": 2
+          },
+          {
+            "slide": "-0x3c62a",
+            "distinct_symbol_names": 2
+          },
+          {
+            "slide": "-0xb600",
+            "distinct_symbol_names": 2
+          }
+        ],
+        "thumb_handling": "For EM_ARM only, normalize ELF STT_FUNC st_value with & ~1; Ghidra Listing byte addresses remain unchanged. An unnamed provider function has unknown ARM/Thumb mode.",
+        "qualification": "This constant analysis mapping is corroborated by the listed symbol anchors. It does not claim a runtime ASLR base or prove correctness of unnamed function boundaries."
+      },
+      "provider_status_counts": {
+        "external": 908,
+        "failed": 1,
+        "written": 9591
+      },
+      "entry_status_counts_by_section": {
+        ".plt": {
+          "written": 3866
+        },
+        ".text": {
+          "written": 4815,
+          "failed": 1
+        },
+        ".rodata": {
+          "written": 2
+        },
+        "<unmapped-or-ambiguous>": {
+          "written": 908
+        }
+      },
+      "entries_not_in_executable_section": {
+        "written": 910
+      },
+      "entries_not_in_executable_load_segment": {
+        "written": 908
+      },
+      "uninterpreted_address_status_counts": {},
+      "failed_entries_not_in_executable_section": [],
+      "non_executable_section_entry_sample": [
+        {
+          "ghidra_address": "0x21adac",
+          "elf_virtual_address": "0x20adac",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_0021adac",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 3817644,
+              "memory_size": 3817644,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2141612
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2141612
+        },
+        {
+          "ghidra_address": "0x21ae04",
+          "elf_virtual_address": "0x20ae04",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_0021ae04",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 3817644,
+              "memory_size": 3817644,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2141700
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2141700
+        },
+        {
+          "ghidra_address": "0x3c8000",
+          "elf_virtual_address": "0x3b8000",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::__cxa_atexit",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x3c8004",
+          "elf_virtual_address": "0x3b8004",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::__cxa_finalize",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x3c8008",
+          "elf_virtual_address": "0x3b8008",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::_Unwind_Resume",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x3c800c",
+          "elf_virtual_address": "0x3b800c",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::qFlagLocation",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x3c8010",
+          "elf_virtual_address": "0x3b8010",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::qt_QMetaEnum_debugOperator",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x3c8014",
+          "elf_virtual_address": "0x3b8014",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::qt_assert",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x3c8018",
+          "elf_virtual_address": "0x3b8018",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::QArrayData::deallocate",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x3c8020",
+          "elf_virtual_address": "0x3b8020",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::QByteArray::remove",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        }
+      ]
+    },
+    {
+      "id": "android-v1_4-x86",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/x86/libFilpsky_ESC_Tool_V1.4_20240826_x86.so",
+      "target_sha256": "2ac39d1ee972f7e81e7165c842bfa701713709c17f3a5316675b1433e48c48c6",
+      "index_path": "/data/analysis/reports/android-v1_4-x86-decompile-20261205/decompile-index.json",
+      "index_sha256": "62b55a44d37cf1f86c1c20230e1aab721ee3a9c1eab29292ff5fee302835462f",
+      "analysis_profile_digest": "5241e7b1cc561161a2be68359c2b172e5a353968422e6afd54ca81b69141a6e7",
+      "elf_bits": 32,
+      "elf_type": 3,
+      "elf_machine": 3,
+      "entry_point": 0,
+      "sections": [
+        {
+          "index": 0,
+          "name": "",
+          "type": 0,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 0,
+          "size": 0,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 1,
+          "name": ".note.android.ident",
+          "type": 7,
+          "flags": 2,
+          "address": 308,
+          "file_offset": 308,
+          "size": 152,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 2,
+          "name": ".note.gnu.build-id",
+          "type": 7,
+          "flags": 2,
+          "address": 460,
+          "file_offset": 460,
+          "size": 36,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 3,
+          "name": ".dynsym",
+          "type": 11,
+          "flags": 2,
+          "address": 496,
+          "file_offset": 496,
+          "size": 128416,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 4,
+          "name": ".dynstr",
+          "type": 3,
+          "flags": 2,
+          "address": 128912,
+          "file_offset": 128912,
+          "size": 384275,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 5,
+          "name": ".gnu.hash",
+          "type": 1879048182,
+          "flags": 2,
+          "address": 513188,
+          "file_offset": 513188,
+          "size": 53012,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 6,
+          "name": ".hash",
+          "type": 5,
+          "flags": 2,
+          "address": 566200,
+          "file_offset": 566200,
+          "size": 48508,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 7,
+          "name": ".gnu.version",
+          "type": 1879048191,
+          "flags": 2,
+          "address": 614708,
+          "file_offset": 614708,
+          "size": 16052,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 8,
+          "name": ".gnu.version_d",
+          "type": 1879048189,
+          "flags": 2,
+          "address": 630760,
+          "file_offset": 630760,
+          "size": 28,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 9,
+          "name": ".gnu.version_r",
+          "type": 1879048190,
+          "flags": 2,
+          "address": 630788,
+          "file_offset": 630788,
+          "size": 64,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 10,
+          "name": ".rel.dyn",
+          "type": 9,
+          "flags": 2,
+          "address": 630852,
+          "file_offset": 630852,
+          "size": 30264,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 11,
+          "name": ".rel.plt",
+          "type": 9,
+          "flags": 66,
+          "address": 661116,
+          "file_offset": 661116,
+          "size": 56240,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 12,
+          "name": ".plt",
+          "type": 1,
+          "flags": 6,
+          "address": 717360,
+          "file_offset": 717360,
+          "size": 112496,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 13,
+          "name": ".text",
+          "type": 1,
+          "flags": 6,
+          "address": 829856,
+          "file_offset": 829856,
+          "size": 2234004,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 14,
+          "name": ".gcc_except_table",
+          "type": 1,
+          "flags": 2,
+          "address": 3063860,
+          "file_offset": 3063860,
+          "size": 64952,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 15,
+          "name": ".rodata",
+          "type": 1,
+          "flags": 2,
+          "address": 3128816,
+          "file_offset": 3128816,
+          "size": 2267716,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 16,
+          "name": ".eh_frame",
+          "type": 1,
+          "flags": 2,
+          "address": 5396532,
+          "file_offset": 5396532,
+          "size": 281372,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 17,
+          "name": ".eh_frame_hdr",
+          "type": 1,
+          "flags": 2,
+          "address": 5677904,
+          "file_offset": 5677904,
+          "size": 59308,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 18,
+          "name": ".data.rel.ro",
+          "type": 1,
+          "flags": 3,
+          "address": 5742784,
+          "file_offset": 5738688,
+          "size": 14164,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 19,
+          "name": ".fini_array",
+          "type": 15,
+          "flags": 3,
+          "address": 5756948,
+          "file_offset": 5752852,
+          "size": 8,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 20,
+          "name": ".init_array",
+          "type": 14,
+          "flags": 3,
+          "address": 5756956,
+          "file_offset": 5752860,
+          "size": 72,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 21,
+          "name": ".dynamic",
+          "type": 6,
+          "flags": 3,
+          "address": 5757028,
+          "file_offset": 5752932,
+          "size": 408,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 22,
+          "name": ".got",
+          "type": 1,
+          "flags": 3,
+          "address": 5757436,
+          "file_offset": 5753340,
+          "size": 2080,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 23,
+          "name": ".got.plt",
+          "type": 1,
+          "flags": 3,
+          "address": 5759516,
+          "file_offset": 5755420,
+          "size": 28132,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 24,
+          "name": ".data",
+          "type": 1,
+          "flags": 3,
+          "address": 5787648,
+          "file_offset": 5783552,
+          "size": 37804,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 25,
+          "name": ".bss",
+          "type": 8,
+          "flags": 3,
+          "address": 5825452,
+          "file_offset": 5821356,
+          "size": 380,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 26,
+          "name": ".comment",
+          "type": 1,
+          "flags": 48,
+          "address": 0,
+          "file_offset": 5821356,
+          "size": 181,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 27,
+          "name": ".note.gnu.gold-version",
+          "type": 7,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 5821540,
+          "size": 28,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 28,
+          "name": ".shstrtab",
+          "type": 3,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 5821568,
+          "size": 296,
+          "allocated": false,
+          "executable_section_flag": false
+        }
+      ],
+      "load_segments": [
+        {
+          "index": 1,
+          "type": "PT_LOAD",
+          "address": 0,
+          "file_offset": 0,
+          "file_size": 5737212,
+          "memory_size": 5737212,
+          "flags": 5,
+          "readable_segment_flag": true,
+          "writable_segment_flag": false,
+          "executable_segment_flag": true
+        },
+        {
+          "index": 2,
+          "type": "PT_LOAD",
+          "address": 5742784,
+          "file_offset": 5738688,
+          "file_size": 82668,
+          "memory_size": 83048,
+          "flags": 6,
+          "readable_segment_flag": true,
+          "writable_segment_flag": true,
+          "executable_segment_flag": false
+        }
+      ],
+      "address_mapping": {
+        "analysis_load_slide": 65536,
+        "analysis_load_slide_hex": "0x10000",
+        "mapping_formula": "ELF_virtual_address = Ghidra_Listing_address - analysis_load_slide",
+        "mapping_basis": "dominant-constant-slide-across-defined-function-symbol-anchors",
+        "anchor_count": 2238,
+        "anchor_sample": [
+          {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0xef3e0",
+            "elf_canonical_address": "0xef3e0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0xff3e0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::BleUart",
+            "elf_symbol": "_ZN7BleUartC1EP7QObject",
+            "elf_symbol_st_value": "0xcb2c0",
+            "elf_canonical_address": "0xcb2c0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0xdb2c0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::addDevice",
+            "elf_symbol": "_ZN7BleUart9addDeviceERK20QBluetoothDeviceInfo",
+            "elf_symbol_st_value": "0xcc4e0",
+            "elf_canonical_address": "0xcc4e0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0xdc4e0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::bleError",
+            "elf_symbol": "_ZN7BleUart8bleErrorE7QString",
+            "elf_symbol_st_value": "0x2b8340",
+            "elf_canonical_address": "0x2b8340",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x2c8340",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::confirmedDescriptorWrite",
+            "elf_symbol": "_ZN7BleUart24confirmedDescriptorWriteERK20QLowEnergyDescriptorRK10QByteArray",
+            "elf_symbol_st_value": "0xceca0",
+            "elf_canonical_address": "0xceca0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0xdeca0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::connected",
+            "elf_symbol": "_ZN7BleUart9connectedEv",
+            "elf_symbol_st_value": "0x2b83e0",
+            "elf_canonical_address": "0x2b83e0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x2c83e0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::connectionUpdated",
+            "elf_symbol": "_ZN7BleUart17connectionUpdatedERK30QLowEnergyConnectionParameters",
+            "elf_symbol_st_value": "0xceef0",
+            "elf_canonical_address": "0xceef0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0xdeef0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::controlStateChanged",
+            "elf_symbol": "_ZN7BleUart19controlStateChangedEN20QLowEnergyController15ControllerStateE",
+            "elf_symbol_st_value": "0xceed0",
+            "elf_canonical_address": "0xceed0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0xdeed0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::controllerError",
+            "elf_symbol": "_ZN7BleUart15controllerErrorEN20QLowEnergyController5ErrorE",
+            "elf_symbol_st_value": "0xcde70",
+            "elf_canonical_address": "0xcde70",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0xdde70",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::dataRx",
+            "elf_symbol": "_ZN7BleUart6dataRxE10QByteArray",
+            "elf_symbol_st_value": "0x2b81e0",
+            "elf_canonical_address": "0x2b81e0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x2c81e0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::deviceConnected",
+            "elf_symbol": "_ZN7BleUart15deviceConnectedEv",
+            "elf_symbol_st_value": "0xce0a0",
+            "elf_canonical_address": "0xce0a0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0xde0a0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::deviceDisconnected",
+            "elf_symbol": "_ZN7BleUart18deviceDisconnectedEv",
+            "elf_symbol_st_value": "0xce1c0",
+            "elf_canonical_address": "0xce1c0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0xde1c0",
+            "analysis_load_slide": "0x10000"
+          }
+        ],
+        "all_anchors_sha256": "78c7bc92af19e0c10ac848902d270105a0adaa2c6df409ed21e42758985a1ff3",
+        "top_candidate_slides": [
+          {
+            "slide": "0x10000",
+            "distinct_symbol_names": 2238
+          },
+          {
+            "slide": "0x101c0",
+            "distinct_symbol_names": 4
+          },
+          {
+            "slide": "-0x1d3cc0",
+            "distinct_symbol_names": 3
+          },
+          {
+            "slide": "-0x19760",
+            "distinct_symbol_names": 3
+          },
+          {
+            "slide": "-0x130b40",
+            "distinct_symbol_names": 3
+          }
+        ],
+        "thumb_handling": "For EM_ARM only, normalize ELF STT_FUNC st_value with & ~1; Ghidra Listing byte addresses remain unchanged. An unnamed provider function has unknown ARM/Thumb mode.",
+        "qualification": "This constant analysis mapping is corroborated by the listed symbol anchors. It does not claim a runtime ASLR base or prove correctness of unnamed function boundaries."
+      },
+      "provider_status_counts": {
+        "external": 893,
+        "failed": 1,
+        "written": 14591
+      },
+      "entry_status_counts_by_section": {
+        ".plt": {
+          "written": 6301
+        },
+        ".text": {
+          "written": 7397,
+          "failed": 1
+        },
+        "<unmapped-or-ambiguous>": {
+          "written": 893
+        }
+      },
+      "entries_not_in_executable_section": {
+        "written": 893
+      },
+      "entries_not_in_executable_load_segment": {
+        "written": 893
+      },
+      "uninterpreted_address_status_counts": {},
+      "failed_entries_not_in_executable_section": [],
+      "non_executable_section_entry_sample": [
+        {
+          "ghidra_address": "0x59f000",
+          "elf_virtual_address": "0x58f000",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::__cxa_atexit",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x59f004",
+          "elf_virtual_address": "0x58f004",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::__cxa_finalize",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x59f008",
+          "elf_virtual_address": "0x58f008",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::__stack_chk_fail",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x59f00c",
+          "elf_virtual_address": "0x58f00c",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::_Unwind_Resume",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x59f010",
+          "elf_virtual_address": "0x58f010",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::qFlagLocation",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x59f014",
+          "elf_virtual_address": "0x58f014",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::qt_QMetaEnum_debugOperator",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x59f018",
+          "elf_virtual_address": "0x58f018",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::qt_assert",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x59f01c",
+          "elf_virtual_address": "0x58f01c",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::QArrayData::deallocate",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x59f024",
+          "elf_virtual_address": "0x58f024",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::QByteArray::remove",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x59f028",
+          "elf_virtual_address": "0x58f028",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::QByteArray::fromHex",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        }
+      ]
+    },
+    {
+      "id": "android-v1_4-x86_64",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/x86_64/libFilpsky_ESC_Tool_V1.4_20240826_x86_64.so",
+      "target_sha256": "2067ac6127b440b15173e75b7ff59d622b1409f410d0c5db153684930d949fcc",
+      "index_path": "/data/analysis/reports/android-v1_4-x86_64-decompile-20261205/decompile-index.json",
+      "index_sha256": "abd56444f0e905e1cb071ca32b03714ccfb11f9f928176cdff3273537fd5d349",
+      "analysis_profile_digest": "6ffc8ae540a9ad67079e5284dee1db863c2b32d8fe5482268cba1b2acd41f16e",
+      "elf_bits": 64,
+      "elf_type": 3,
+      "elf_machine": 62,
+      "entry_point": 0,
+      "sections": [
+        {
+          "index": 0,
+          "name": "",
+          "type": 0,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 0,
+          "size": 0,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 1,
+          "name": ".note.android.ident",
+          "type": 7,
+          "flags": 2,
+          "address": 512,
+          "file_offset": 512,
+          "size": 152,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 2,
+          "name": ".note.gnu.build-id",
+          "type": 7,
+          "flags": 2,
+          "address": 664,
+          "file_offset": 664,
+          "size": 36,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 3,
+          "name": ".dynsym",
+          "type": 11,
+          "flags": 2,
+          "address": 704,
+          "file_offset": 704,
+          "size": 192576,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 4,
+          "name": ".dynstr",
+          "type": 3,
+          "flags": 2,
+          "address": 193280,
+          "file_offset": 193280,
+          "size": 384428,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 5,
+          "name": ".gnu.hash",
+          "type": 1879048182,
+          "flags": 2,
+          "address": 577712,
+          "file_offset": 577712,
+          "size": 53012,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 6,
+          "name": ".hash",
+          "type": 5,
+          "flags": 2,
+          "address": 630728,
+          "file_offset": 630728,
+          "size": 48500,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 7,
+          "name": ".gnu.version",
+          "type": 1879048191,
+          "flags": 2,
+          "address": 679228,
+          "file_offset": 679228,
+          "size": 16048,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 8,
+          "name": ".gnu.version_d",
+          "type": 1879048189,
+          "flags": 2,
+          "address": 695276,
+          "file_offset": 695276,
+          "size": 28,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 9,
+          "name": ".gnu.version_r",
+          "type": 1879048190,
+          "flags": 2,
+          "address": 695304,
+          "file_offset": 695304,
+          "size": 64,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 10,
+          "name": ".rela.dyn",
+          "type": 4,
+          "flags": 2,
+          "address": 695368,
+          "file_offset": 695368,
+          "size": 90792,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 11,
+          "name": ".rela.plt",
+          "type": 4,
+          "flags": 66,
+          "address": 786160,
+          "file_offset": 786160,
+          "size": 168672,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 12,
+          "name": ".plt",
+          "type": 1,
+          "flags": 6,
+          "address": 954832,
+          "file_offset": 954832,
+          "size": 112464,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 13,
+          "name": ".text",
+          "type": 1,
+          "flags": 6,
+          "address": 1067296,
+          "file_offset": 1067296,
+          "size": 1667756,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 14,
+          "name": ".gcc_except_table",
+          "type": 1,
+          "flags": 2,
+          "address": 2735052,
+          "file_offset": 2735052,
+          "size": 64648,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 15,
+          "name": ".rodata",
+          "type": 1,
+          "flags": 2,
+          "address": 2799712,
+          "file_offset": 2799712,
+          "size": 2268512,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 16,
+          "name": ".eh_frame",
+          "type": 1,
+          "flags": 2,
+          "address": 5068224,
+          "file_offset": 5068224,
+          "size": 255212,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 17,
+          "name": ".eh_frame_hdr",
+          "type": 1,
+          "flags": 2,
+          "address": 5323436,
+          "file_offset": 5323436,
+          "size": 59340,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 18,
+          "name": ".data.rel.ro",
+          "type": 1,
+          "flags": 3,
+          "address": 5390784,
+          "file_offset": 5386688,
+          "size": 28280,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 19,
+          "name": ".fini_array",
+          "type": 15,
+          "flags": 3,
+          "address": 5419064,
+          "file_offset": 5414968,
+          "size": 16,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 20,
+          "name": ".init_array",
+          "type": 14,
+          "flags": 3,
+          "address": 5419080,
+          "file_offset": 5414984,
+          "size": 144,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 21,
+          "name": ".dynamic",
+          "type": 6,
+          "flags": 3,
+          "address": 5419224,
+          "file_offset": 5415128,
+          "size": 816,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 22,
+          "name": ".got",
+          "type": 1,
+          "flags": 3,
+          "address": 5420040,
+          "file_offset": 5415944,
+          "size": 4160,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 23,
+          "name": ".got.plt",
+          "type": 1,
+          "flags": 3,
+          "address": 5424200,
+          "file_offset": 5420104,
+          "size": 56248,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 24,
+          "name": ".data",
+          "type": 1,
+          "flags": 3,
+          "address": 5480448,
+          "file_offset": 5476352,
+          "size": 48120,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 25,
+          "name": ".bss",
+          "type": 8,
+          "flags": 3,
+          "address": 5528568,
+          "file_offset": 5524472,
+          "size": 440,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 26,
+          "name": ".comment",
+          "type": 1,
+          "flags": 48,
+          "address": 0,
+          "file_offset": 5524472,
+          "size": 181,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 27,
+          "name": ".note.gnu.gold-version",
+          "type": 7,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 5524656,
+          "size": 28,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 28,
+          "name": ".shstrtab",
+          "type": 3,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 5524684,
+          "size": 298,
+          "allocated": false,
+          "executable_section_flag": false
+        }
+      ],
+      "load_segments": [
+        {
+          "index": 1,
+          "type": "PT_LOAD",
+          "address": 0,
+          "file_offset": 0,
+          "file_size": 5382776,
+          "memory_size": 5382776,
+          "flags": 5,
+          "readable_segment_flag": true,
+          "writable_segment_flag": false,
+          "executable_segment_flag": true
+        },
+        {
+          "index": 2,
+          "type": "PT_LOAD",
+          "address": 5390784,
+          "file_offset": 5386688,
+          "file_size": 137784,
+          "memory_size": 138224,
+          "flags": 6,
+          "readable_segment_flag": true,
+          "writable_segment_flag": true,
+          "executable_segment_flag": false
+        }
+      ],
+      "address_mapping": {
+        "analysis_load_slide": 1048576,
+        "analysis_load_slide_hex": "0x100000",
+        "mapping_formula": "ELF_virtual_address = Ghidra_Listing_address - analysis_load_slide",
+        "mapping_basis": "dominant-constant-slide-across-defined-function-symbol-anchors",
+        "anchor_count": 2238,
+        "anchor_sample": [
+          {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0x11f450",
+            "elf_canonical_address": "0x11f450",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x21f450",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::BleUart",
+            "elf_symbol": "_ZN7BleUartC1EP7QObject",
+            "elf_symbol_st_value": "0x104d20",
+            "elf_canonical_address": "0x104d20",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x204d20",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::addDevice",
+            "elf_symbol": "_ZN7BleUart9addDeviceERK20QBluetoothDeviceInfo",
+            "elf_symbol_st_value": "0x105b00",
+            "elf_canonical_address": "0x105b00",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x205b00",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::bleError",
+            "elf_symbol": "_ZN7BleUart8bleErrorE7QString",
+            "elf_symbol_st_value": "0x274940",
+            "elf_canonical_address": "0x274940",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x374940",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::confirmedDescriptorWrite",
+            "elf_symbol": "_ZN7BleUart24confirmedDescriptorWriteERK20QLowEnergyDescriptorRK10QByteArray",
+            "elf_symbol_st_value": "0x1078b0",
+            "elf_canonical_address": "0x1078b0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x2078b0",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::connected",
+            "elf_symbol": "_ZN7BleUart9connectedEv",
+            "elf_symbol_st_value": "0x2749b0",
+            "elf_canonical_address": "0x2749b0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x3749b0",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::connectionUpdated",
+            "elf_symbol": "_ZN7BleUart17connectionUpdatedERK30QLowEnergyConnectionParameters",
+            "elf_symbol_st_value": "0x107a70",
+            "elf_canonical_address": "0x107a70",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x207a70",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::controlStateChanged",
+            "elf_symbol": "_ZN7BleUart19controlStateChangedEN20QLowEnergyController15ControllerStateE",
+            "elf_symbol_st_value": "0x107a60",
+            "elf_canonical_address": "0x107a60",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x207a60",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::controllerError",
+            "elf_symbol": "_ZN7BleUart15controllerErrorEN20QLowEnergyController5ErrorE",
+            "elf_symbol_st_value": "0x106df0",
+            "elf_canonical_address": "0x106df0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x206df0",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::dataRx",
+            "elf_symbol": "_ZN7BleUart6dataRxE10QByteArray",
+            "elf_symbol_st_value": "0x274840",
+            "elf_canonical_address": "0x274840",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x374840",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::deviceConnected",
+            "elf_symbol": "_ZN7BleUart15deviceConnectedEv",
+            "elf_symbol_st_value": "0x106f80",
+            "elf_canonical_address": "0x106f80",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x206f80",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::deviceDisconnected",
+            "elf_symbol": "_ZN7BleUart18deviceDisconnectedEv",
+            "elf_symbol_st_value": "0x107050",
+            "elf_canonical_address": "0x107050",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0x207050",
+            "analysis_load_slide": "0x100000"
+          }
+        ],
+        "all_anchors_sha256": "6745228cbcce65accc433cb813e20145b08fbc547ad187fac081d87d083e83a7",
+        "top_candidate_slides": [
+          {
+            "slide": "0x100000",
+            "distinct_symbol_names": 2238
+          },
+          {
+            "slide": "-0x3af0",
+            "distinct_symbol_names": 4
+          },
+          {
+            "slide": "0xe07a0",
+            "distinct_symbol_names": 3
+          },
+          {
+            "slide": "0xd9780",
+            "distinct_symbol_names": 3
+          },
+          {
+            "slide": "0xa3a0",
+            "distinct_symbol_names": 3
+          }
+        ],
+        "thumb_handling": "For EM_ARM only, normalize ELF STT_FUNC st_value with & ~1; Ghidra Listing byte addresses remain unchanged. An unnamed provider function has unknown ARM/Thumb mode.",
+        "qualification": "This constant analysis mapping is corroborated by the listed symbol anchors. It does not claim a runtime ASLR base or prove correctness of unnamed function boundaries."
+      },
+      "provider_status_counts": {
+        "external": 891,
+        "failed": 1,
+        "written": 15314
+      },
+      "entry_status_counts_by_section": {
+        ".plt": {
+          "written": 7029
+        },
+        ".text": {
+          "written": 7394,
+          "failed": 1
+        },
+        "<unmapped-or-ambiguous>": {
+          "written": 891
+        }
+      },
+      "entries_not_in_executable_section": {
+        "written": 891
+      },
+      "entries_not_in_executable_load_segment": {
+        "written": 891
+      },
+      "uninterpreted_address_status_counts": {},
+      "failed_entries_not_in_executable_section": [],
+      "non_executable_section_entry_sample": [
+        {
+          "ghidra_address": "0x646000",
+          "elf_virtual_address": "0x546000",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::__cxa_atexit",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x646008",
+          "elf_virtual_address": "0x546008",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::__cxa_finalize",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x646010",
+          "elf_virtual_address": "0x546010",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::_Unwind_Resume",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x646018",
+          "elf_virtual_address": "0x546018",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::qFlagLocation",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x646020",
+          "elf_virtual_address": "0x546020",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::qt_QMetaEnum_debugOperator",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x646028",
+          "elf_virtual_address": "0x546028",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::qt_assert",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x646030",
+          "elf_virtual_address": "0x546030",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QArrayData::deallocate",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x646040",
+          "elf_virtual_address": "0x546040",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QByteArray::remove",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x646048",
+          "elf_virtual_address": "0x546048",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QByteArray::fromHex",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x646050",
+          "elf_virtual_address": "0x546050",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QByteArray::QByteArray",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        }
+      ]
+    },
+    {
+      "id": "android-v1_5-arm64",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_5/lib/arm64-v8a/libFilpsky_ESC_Tool_V1.5_20250511_arm64-v8a.so",
+      "target_sha256": "01b1c2f643cb72481b077b3d4888b2b9aa5399112fb67fd3c3bec755c6a17397",
+      "index_path": "/data/analysis/reports/android-v1_5-arm64-decompile-20261205/decompile-index.json",
+      "index_sha256": "d948f0e78c57ae150f6ed96eb397eb22bbdb144b2af69be1f824b1f28163e9b9",
+      "analysis_profile_digest": "692ec1b2a884a69e67f2bd6edf963903714615c08e39a1eb1e5d8f85004a18e0",
+      "elf_bits": 64,
+      "elf_type": 3,
+      "elf_machine": 183,
+      "entry_point": 1031840,
+      "sections": [
+        {
+          "index": 0,
+          "name": "",
+          "type": 0,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 0,
+          "size": 0,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 1,
+          "name": ".note.gnu.build-id",
+          "type": 7,
+          "flags": 2,
+          "address": 512,
+          "file_offset": 512,
+          "size": 36,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 2,
+          "name": ".hash",
+          "type": 5,
+          "flags": 2,
+          "address": 552,
+          "file_offset": 552,
+          "size": 48740,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 3,
+          "name": ".gnu.hash",
+          "type": 1879048182,
+          "flags": 2,
+          "address": 49296,
+          "file_offset": 49296,
+          "size": 53184,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 4,
+          "name": ".dynsym",
+          "type": 11,
+          "flags": 2,
+          "address": 102480,
+          "file_offset": 102480,
+          "size": 194016,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 5,
+          "name": ".dynstr",
+          "type": 3,
+          "flags": 2,
+          "address": 296496,
+          "file_offset": 296496,
+          "size": 386627,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 6,
+          "name": ".gnu.version",
+          "type": 1879048191,
+          "flags": 2,
+          "address": 683124,
+          "file_offset": 683124,
+          "size": 16168,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 7,
+          "name": ".gnu.version_r",
+          "type": 1879048190,
+          "flags": 2,
+          "address": 699296,
+          "file_offset": 699296,
+          "size": 64,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 8,
+          "name": ".rela.dyn",
+          "type": 4,
+          "flags": 2,
+          "address": 699360,
+          "file_offset": 699360,
+          "size": 94008,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 9,
+          "name": ".rela.plt",
+          "type": 4,
+          "flags": 66,
+          "address": 793368,
+          "file_offset": 793368,
+          "size": 143064,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 10,
+          "name": ".plt",
+          "type": 1,
+          "flags": 6,
+          "address": 936432,
+          "file_offset": 936432,
+          "size": 95408,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 11,
+          "name": ".text",
+          "type": 1,
+          "flags": 6,
+          "address": 1031840,
+          "file_offset": 1031840,
+          "size": 1590768,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 12,
+          "name": ".rodata",
+          "type": 1,
+          "flags": 2,
+          "address": 2622608,
+          "file_offset": 2622608,
+          "size": 5295636,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 13,
+          "name": ".eh_frame_hdr",
+          "type": 1,
+          "flags": 2,
+          "address": 7918244,
+          "file_offset": 7918244,
+          "size": 59588,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 14,
+          "name": ".eh_frame",
+          "type": 1,
+          "flags": 2,
+          "address": 7977832,
+          "file_offset": 7977832,
+          "size": 232904,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 15,
+          "name": ".gcc_except_table",
+          "type": 1,
+          "flags": 2,
+          "address": 8210736,
+          "file_offset": 8210736,
+          "size": 68936,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 16,
+          "name": ".note.android.ident",
+          "type": 7,
+          "flags": 2,
+          "address": 8279672,
+          "file_offset": 8279672,
+          "size": 152,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 17,
+          "name": ".init_array",
+          "type": 14,
+          "flags": 3,
+          "address": 8285912,
+          "file_offset": 8281816,
+          "size": 152,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 18,
+          "name": ".fini_array",
+          "type": 15,
+          "flags": 3,
+          "address": 8286064,
+          "file_offset": 8281968,
+          "size": 16,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 19,
+          "name": ".data.rel.ro",
+          "type": 1,
+          "flags": 3,
+          "address": 8286080,
+          "file_offset": 8281984,
+          "size": 28912,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 20,
+          "name": ".dynamic",
+          "type": 6,
+          "flags": 3,
+          "address": 8314992,
+          "file_offset": 8310896,
+          "size": 768,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 21,
+          "name": ".got",
+          "type": 1,
+          "flags": 3,
+          "address": 8315760,
+          "file_offset": 8311664,
+          "size": 52368,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 22,
+          "name": ".data",
+          "type": 1,
+          "flags": 3,
+          "address": 8368128,
+          "file_offset": 8364032,
+          "size": 49888,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 23,
+          "name": ".bss",
+          "type": 8,
+          "flags": 3,
+          "address": 8418016,
+          "file_offset": 8413920,
+          "size": 448,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 24,
+          "name": ".comment",
+          "type": 1,
+          "flags": 48,
+          "address": 0,
+          "file_offset": 8413920,
+          "size": 180,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 25,
+          "name": ".shstrtab",
+          "type": 3,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 8414100,
+          "size": 251,
+          "allocated": false,
+          "executable_section_flag": false
+        }
+      ],
+      "load_segments": [
+        {
+          "index": 0,
+          "type": "PT_LOAD",
+          "address": 0,
+          "file_offset": 0,
+          "file_size": 8279824,
+          "memory_size": 8279824,
+          "flags": 5,
+          "readable_segment_flag": true,
+          "writable_segment_flag": false,
+          "executable_segment_flag": true
+        },
+        {
+          "index": 1,
+          "type": "PT_LOAD",
+          "address": 8285912,
+          "file_offset": 8281816,
+          "file_size": 132104,
+          "memory_size": 132552,
+          "flags": 6,
+          "readable_segment_flag": true,
+          "writable_segment_flag": true,
+          "executable_segment_flag": false
+        }
+      ],
+      "address_mapping": {
+        "analysis_load_slide": 1048576,
+        "analysis_load_slide_hex": "0x100000",
+        "mapping_formula": "ELF_virtual_address = Ghidra_Listing_address - analysis_load_slide",
+        "mapping_basis": "dominant-constant-slide-across-defined-function-symbol-anchors",
+        "anchor_count": 2266,
+        "anchor_sample": [
+          {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0x11442c",
+            "elf_canonical_address": "0x11442c",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x21442c",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::BleUart",
+            "elf_symbol": "_ZN7BleUartC1EP7QObject",
+            "elf_symbol_st_value": "0xfc400",
+            "elf_canonical_address": "0xfc400",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fc400",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::addDevice",
+            "elf_symbol": "_ZN7BleUart9addDeviceERK20QBluetoothDeviceInfo",
+            "elf_symbol_st_value": "0xfd210",
+            "elf_canonical_address": "0xfd210",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fd210",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::bleError",
+            "elf_symbol": "_ZN7BleUart8bleErrorE7QString",
+            "elf_symbol_st_value": "0x256b24",
+            "elf_canonical_address": "0x256b24",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x356b24",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::confirmedDescriptorWrite",
+            "elf_symbol": "_ZN7BleUart24confirmedDescriptorWriteERK20QLowEnergyDescriptorRK10QByteArray",
+            "elf_symbol_st_value": "0xfeaa8",
+            "elf_canonical_address": "0xfeaa8",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1feaa8",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::connected",
+            "elf_symbol": "_ZN7BleUart9connectedEv",
+            "elf_symbol_st_value": "0x256ba0",
+            "elf_canonical_address": "0x256ba0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x356ba0",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::connectionUpdated",
+            "elf_symbol": "_ZN7BleUart17connectionUpdatedERK30QLowEnergyConnectionParameters",
+            "elf_symbol_st_value": "0xfec54",
+            "elf_canonical_address": "0xfec54",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fec54",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::controlStateChanged",
+            "elf_symbol": "_ZN7BleUart19controlStateChangedEN20QLowEnergyController15ControllerStateE",
+            "elf_symbol_st_value": "0xfec40",
+            "elf_canonical_address": "0xfec40",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fec40",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::controllerError",
+            "elf_symbol": "_ZN7BleUart15controllerErrorEN20QLowEnergyController5ErrorE",
+            "elf_symbol_st_value": "0xfe184",
+            "elf_canonical_address": "0xfe184",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fe184",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::dataRx",
+            "elf_symbol": "_ZN7BleUart6dataRxE10QByteArray",
+            "elf_symbol_st_value": "0x256a18",
+            "elf_canonical_address": "0x256a18",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x356a18",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::deviceConnected",
+            "elf_symbol": "_ZN7BleUart15deviceConnectedEv",
+            "elf_symbol_st_value": "0xfe2ec",
+            "elf_canonical_address": "0xfe2ec",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fe2ec",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::deviceDisconnected",
+            "elf_symbol": "_ZN7BleUart18deviceDisconnectedEv",
+            "elf_symbol_st_value": "0xfe3b0",
+            "elf_canonical_address": "0xfe3b0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fe3b0",
+            "analysis_load_slide": "0x100000"
+          }
+        ],
+        "all_anchors_sha256": "b8037b57d7af5377443014beb2c386f8c389b64abbadee33672072d4a1e142f4",
+        "top_candidate_slides": [
+          {
+            "slide": "0x100000",
+            "distinct_symbol_names": 2266
+          },
+          {
+            "slide": "0x100138",
+            "distinct_symbol_names": 3
+          },
+          {
+            "slide": "0x2bdc8",
+            "distinct_symbol_names": 2
+          },
+          {
+            "slide": "0x28438",
+            "distinct_symbol_names": 2
+          },
+          {
+            "slide": "0xd2120",
+            "distinct_symbol_names": 2
+          }
+        ],
+        "thumb_handling": "For EM_ARM only, normalize ELF STT_FUNC st_value with & ~1; Ghidra Listing byte addresses remain unchanged. An unnamed provider function has unknown ARM/Thumb mode.",
+        "qualification": "This constant analysis mapping is corroborated by the listed symbol anchors. It does not claim a runtime ASLR base or prove correctness of unnamed function boundaries."
+      },
+      "provider_status_counts": {
+        "external": 906,
+        "failed": 1,
+        "written": 14302
+      },
+      "entry_status_counts_by_section": {
+        ".plt": {
+          "written": 5962
+        },
+        ".text": {
+          "written": 7434,
+          "failed": 1
+        },
+        "<unmapped-or-ambiguous>": {
+          "written": 906
+        }
+      },
+      "entries_not_in_executable_section": {
+        "written": 906
+      },
+      "entries_not_in_executable_load_segment": {
+        "written": 906
+      },
+      "uninterpreted_address_status_counts": {},
+      "failed_entries_not_in_executable_section": [],
+      "non_executable_section_entry_sample": [
+        {
+          "ghidra_address": "0x908000",
+          "elf_virtual_address": "0x808000",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QTransform::translate",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x908008",
+          "elf_virtual_address": "0x808008",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QFrame::setFrameShadow",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x908010",
+          "elf_virtual_address": "0x808010",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QByteArray::append",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x908018",
+          "elf_virtual_address": "0x808018",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QFont::pointSize",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x908020",
+          "elf_virtual_address": "0x808020",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QAbstractItemView::dragLeaveEvent",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x908028",
+          "elf_virtual_address": "0x808028",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QGroupBox::setAlignment",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x908030",
+          "elf_virtual_address": "0x808030",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QMetaType::unregisterConverterFunction",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x908038",
+          "elf_virtual_address": "0x808038",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QEventLoop::QEventLoop",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x908040",
+          "elf_virtual_address": "0x808040",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QWidget::~QWidget",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x908048",
+          "elf_virtual_address": "0x808048",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QSerialPort::setStopBits",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        }
+      ]
+    },
+    {
+      "id": "android-v1_5-arm32",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_5/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.5_20250511_armeabi-v7a.so",
+      "target_sha256": "72a6f981215928ee5dd881d598271904d2e08f5ba83ba18761163458924faddc",
+      "index_path": "/data/analysis/reports/android-v1_5-arm32-decompile-20261205/decompile-index.json",
+      "index_sha256": "7f51636de5cd8b8f7783da1aa3f188a7502d3d8d5ec049671381481c2c54c21e",
+      "analysis_profile_digest": "b325d38bfc2fb267b8eed381de91ee252fa86105e0ec123fece48a97ce09b108",
+      "elf_bits": 32,
+      "elf_type": 3,
+      "elf_machine": 40,
+      "entry_point": 0,
+      "sections": [
+        {
+          "index": 0,
+          "name": "",
+          "type": 0,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 0,
+          "size": 0,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 1,
+          "name": ".note.android.ident",
+          "type": 7,
+          "flags": 2,
+          "address": 308,
+          "file_offset": 308,
+          "size": 152,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 2,
+          "name": ".note.gnu.build-id",
+          "type": 7,
+          "flags": 2,
+          "address": 460,
+          "file_offset": 460,
+          "size": 36,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 3,
+          "name": ".dynsym",
+          "type": 11,
+          "flags": 2,
+          "address": 496,
+          "file_offset": 496,
+          "size": 94208,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 4,
+          "name": ".dynstr",
+          "type": 3,
+          "flags": 2,
+          "address": 94704,
+          "file_offset": 94704,
+          "size": 280241,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 5,
+          "name": ".gnu.hash",
+          "type": 1879048182,
+          "flags": 2,
+          "address": 374948,
+          "file_offset": 374948,
+          "size": 40240,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 6,
+          "name": ".hash",
+          "type": 5,
+          "flags": 2,
+          "address": 415188,
+          "file_offset": 415188,
+          "size": 39956,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 7,
+          "name": ".gnu.version",
+          "type": 1879048191,
+          "flags": 2,
+          "address": 455144,
+          "file_offset": 455144,
+          "size": 11776,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 8,
+          "name": ".gnu.version_d",
+          "type": 1879048189,
+          "flags": 2,
+          "address": 466920,
+          "file_offset": 466920,
+          "size": 28,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 9,
+          "name": ".gnu.version_r",
+          "type": 1879048190,
+          "flags": 2,
+          "address": 466948,
+          "file_offset": 466948,
+          "size": 64,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 10,
+          "name": ".rel.dyn",
+          "type": 9,
+          "flags": 2,
+          "address": 467012,
+          "file_offset": 467012,
+          "size": 30920,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 11,
+          "name": ".rel.plt",
+          "type": 9,
+          "flags": 66,
+          "address": 497932,
+          "file_offset": 497932,
+          "size": 38392,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 12,
+          "name": ".plt",
+          "type": 1,
+          "flags": 6,
+          "address": 536324,
+          "file_offset": 536324,
+          "size": 57608,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 13,
+          "name": ".text",
+          "type": 1,
+          "flags": 6,
+          "address": 593936,
+          "file_offset": 593936,
+          "size": 928516,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 14,
+          "name": ".ARM.exidx",
+          "type": 1879048193,
+          "flags": 130,
+          "address": 1522452,
+          "file_offset": 1522452,
+          "size": 28000,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 15,
+          "name": ".ARM.extab",
+          "type": 1,
+          "flags": 2,
+          "address": 1550452,
+          "file_offset": 1550452,
+          "size": 84020,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 16,
+          "name": ".rodata",
+          "type": 1,
+          "flags": 2,
+          "address": 1634472,
+          "file_offset": 1634472,
+          "size": 5285344,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 17,
+          "name": ".data.rel.ro",
+          "type": 1,
+          "flags": 3,
+          "address": 6926900,
+          "file_offset": 6922804,
+          "size": 14424,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 18,
+          "name": ".fini_array",
+          "type": 15,
+          "flags": 3,
+          "address": 6941324,
+          "file_offset": 6937228,
+          "size": 8,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 19,
+          "name": ".init_array",
+          "type": 14,
+          "flags": 3,
+          "address": 6941332,
+          "file_offset": 6937236,
+          "size": 76,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 20,
+          "name": ".dynamic",
+          "type": 6,
+          "flags": 3,
+          "address": 6941408,
+          "file_offset": 6937312,
+          "size": 408,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 21,
+          "name": ".got",
+          "type": 1,
+          "flags": 3,
+          "address": 6941816,
+          "file_offset": 6937720,
+          "size": 21384,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 22,
+          "name": ".data",
+          "type": 1,
+          "flags": 3,
+          "address": 6963200,
+          "file_offset": 6959104,
+          "size": 39236,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 23,
+          "name": ".bss",
+          "type": 8,
+          "flags": 3,
+          "address": 7002436,
+          "file_offset": 6998340,
+          "size": 360,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 24,
+          "name": ".comment",
+          "type": 1,
+          "flags": 48,
+          "address": 0,
+          "file_offset": 6998340,
+          "size": 181,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 25,
+          "name": ".note.gnu.gold-version",
+          "type": 7,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 6998524,
+          "size": 28,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 26,
+          "name": ".ARM.attributes",
+          "type": 1879048195,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 6998552,
+          "size": 54,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 27,
+          "name": ".shstrtab",
+          "type": 3,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 6998606,
+          "size": 283,
+          "allocated": false,
+          "executable_section_flag": false
+        }
+      ],
+      "load_segments": [
+        {
+          "index": 1,
+          "type": "PT_LOAD",
+          "address": 0,
+          "file_offset": 0,
+          "file_size": 6919816,
+          "memory_size": 6919816,
+          "flags": 5,
+          "readable_segment_flag": true,
+          "writable_segment_flag": false,
+          "executable_segment_flag": true
+        },
+        {
+          "index": 2,
+          "type": "PT_LOAD",
+          "address": 6926900,
+          "file_offset": 6922804,
+          "file_size": 75536,
+          "memory_size": 75896,
+          "flags": 6,
+          "readable_segment_flag": true,
+          "writable_segment_flag": true,
+          "executable_segment_flag": false
+        }
+      ],
+      "address_mapping": {
+        "analysis_load_slide": 65536,
+        "analysis_load_slide_hex": "0x10000",
+        "mapping_formula": "ELF_virtual_address = Ghidra_Listing_address - analysis_load_slide",
+        "mapping_basis": "dominant-constant-slide-across-defined-function-symbol-anchors",
+        "anchor_count": 1817,
+        "anchor_sample": [
+          {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0xaa870",
+            "elf_canonical_address": "0xaa870",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xba870",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::BleUart",
+            "elf_symbol": "_ZN7BleUartC1EP7QObject",
+            "elf_symbol_st_value": "0x914cc",
+            "elf_canonical_address": "0x914cc",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa14cc",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::addDevice",
+            "elf_symbol": "_ZN7BleUart9addDeviceERK20QBluetoothDeviceInfo",
+            "elf_symbol_st_value": "0x922fc",
+            "elf_canonical_address": "0x922fc",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa22fc",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::bleError",
+            "elf_symbol": "_ZN7BleUart8bleErrorE7QString",
+            "elf_symbol_st_value": "0x15c0a5",
+            "elf_canonical_address": "0x15c0a4",
+            "elf_thumb_tag": true,
+            "elf_section_index": 13,
+            "ghidra_address": "0x16c0a4",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::confirmedDescriptorWrite",
+            "elf_symbol": "_ZN7BleUart24confirmedDescriptorWriteERK20QLowEnergyDescriptorRK10QByteArray",
+            "elf_symbol_st_value": "0x93d00",
+            "elf_canonical_address": "0x93d00",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa3d00",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::connected",
+            "elf_symbol": "_ZN7BleUart9connectedEv",
+            "elf_symbol_st_value": "0x15c0dd",
+            "elf_canonical_address": "0x15c0dc",
+            "elf_thumb_tag": true,
+            "elf_section_index": 13,
+            "ghidra_address": "0x16c0dc",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::connectionUpdated",
+            "elf_symbol": "_ZN7BleUart17connectionUpdatedERK30QLowEnergyConnectionParameters",
+            "elf_symbol_st_value": "0x93ed0",
+            "elf_canonical_address": "0x93ed0",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa3ed0",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::controlStateChanged",
+            "elf_symbol": "_ZN7BleUart19controlStateChangedEN20QLowEnergyController15ControllerStateE",
+            "elf_symbol_st_value": "0x93ebc",
+            "elf_canonical_address": "0x93ebc",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa3ebc",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::controllerError",
+            "elf_symbol": "_ZN7BleUart15controllerErrorEN20QLowEnergyController5ErrorE",
+            "elf_symbol_st_value": "0x9333c",
+            "elf_canonical_address": "0x9333c",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa333c",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::dataRx",
+            "elf_symbol": "_ZN7BleUart6dataRxE10QByteArray",
+            "elf_symbol_st_value": "0x15c025",
+            "elf_canonical_address": "0x15c024",
+            "elf_thumb_tag": true,
+            "elf_section_index": 13,
+            "ghidra_address": "0x16c024",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::deviceConnected",
+            "elf_symbol": "_ZN7BleUart15deviceConnectedEv",
+            "elf_symbol_st_value": "0x934b8",
+            "elf_canonical_address": "0x934b8",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa34b8",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::deviceDisconnected",
+            "elf_symbol": "_ZN7BleUart18deviceDisconnectedEv",
+            "elf_symbol_st_value": "0x93598",
+            "elf_canonical_address": "0x93598",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xa3598",
+            "analysis_load_slide": "0x10000"
+          }
+        ],
+        "all_anchors_sha256": "72f7b4f669571a0fb4a4ff9da692afecf9b1d81eb9906e1128252bcd7e79a25b",
+        "top_candidate_slides": [
+          {
+            "slide": "0x10000",
+            "distinct_symbol_names": 1817
+          },
+          {
+            "slide": "0x100a8",
+            "distinct_symbol_names": 4
+          },
+          {
+            "slide": "-0xc4a0",
+            "distinct_symbol_names": 2
+          },
+          {
+            "slide": "-0x9178",
+            "distinct_symbol_names": 2
+          },
+          {
+            "slide": "0x110c",
+            "distinct_symbol_names": 2
+          }
+        ],
+        "thumb_handling": "For EM_ARM only, normalize ELF STT_FUNC st_value with & ~1; Ghidra Listing byte addresses remain unchanged. An unnamed provider function has unknown ARM/Thumb mode.",
+        "qualification": "This constant analysis mapping is corroborated by the listed symbol anchors. It does not claim a runtime ASLR base or prove correctness of unnamed function boundaries."
+      },
+      "provider_status_counts": {
+        "external": 923,
+        "failed": 3,
+        "written": 9665
+      },
+      "entry_status_counts_by_section": {
+        ".plt": {
+          "written": 3886
+        },
+        ".text": {
+          "written": 4856,
+          "failed": 1
+        },
+        ".rodata": {
+          "failed": 2
+        },
+        "<unmapped-or-ambiguous>": {
+          "written": 923
+        }
+      },
+      "entries_not_in_executable_section": {
+        "failed": 2,
+        "written": 923
+      },
+      "entries_not_in_executable_load_segment": {
+        "written": 923
+      },
+      "uninterpreted_address_status_counts": {},
+      "failed_entries_not_in_executable_section": [
+        {
+          "ghidra_address": "0x2271a4",
+          "elf_virtual_address": "0x2171a4",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002271a4",
+          "status": "failed",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 6919816,
+              "memory_size": 6919816,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2191780
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2191780,
+          "failure": {
+            "code": "deadline",
+            "message": "The decompiler deadline elapsed."
+          }
+        },
+        {
+          "ghidra_address": "0x2271fc",
+          "elf_virtual_address": "0x2171fc",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002271fc",
+          "status": "failed",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 6919816,
+              "memory_size": 6919816,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2191868
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2191868,
+          "failure": {
+            "code": "deadline",
+            "message": "The decompiler deadline elapsed."
+          }
+        }
+      ],
+      "non_executable_section_entry_sample": [
+        {
+          "ghidra_address": "0x2271a4",
+          "elf_virtual_address": "0x2171a4",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002271a4",
+          "status": "failed",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 6919816,
+              "memory_size": 6919816,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2191780
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2191780,
+          "failure": {
+            "code": "deadline",
+            "message": "The decompiler deadline elapsed."
+          }
+        },
+        {
+          "ghidra_address": "0x2271fc",
+          "elf_virtual_address": "0x2171fc",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002271fc",
+          "status": "failed",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 6919816,
+              "memory_size": 6919816,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2191868
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2191868,
+          "failure": {
+            "code": "deadline",
+            "message": "The decompiler deadline elapsed."
+          }
+        },
+        {
+          "ghidra_address": "0x6be000",
+          "elf_virtual_address": "0x6ae000",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::__cxa_atexit",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x6be004",
+          "elf_virtual_address": "0x6ae004",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::__cxa_finalize",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x6be008",
+          "elf_virtual_address": "0x6ae008",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::_Unwind_Resume",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x6be00c",
+          "elf_virtual_address": "0x6ae00c",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::qFlagLocation",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x6be010",
+          "elf_virtual_address": "0x6ae010",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::qt_QMetaEnum_debugOperator",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x6be014",
+          "elf_virtual_address": "0x6ae014",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::qt_assert",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x6be018",
+          "elf_virtual_address": "0x6ae018",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::QArrayData::deallocate",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x6be020",
+          "elf_virtual_address": "0x6ae020",
+          "analysis_load_slide": "0x10000",
+          "name": "<EXTERNAL>::QByteArray::remove",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        }
+      ]
+    },
+    {
+      "id": "android-v1_6-arm64",
+      "target_path": "/data/analysis/extracted/v1.6_ble_native/lib/arm64-v8a/libFilpsky_ESC_Tool_V1.6_20251014_arm64-v8a.so",
+      "target_sha256": "7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc",
+      "index_path": "/data/analysis/reports/android-v1_6-arm64-decompile-20261204/decompile-index.json",
+      "index_sha256": "2f705f4d242115b33f05f351b6972ed7745e0ef489b8624fe6e825219b5497ff",
+      "analysis_profile_digest": "6ad470d97abeee2ee20271a9343b98b6e3f48331a6ea9f26503f91e9fac8fbbf",
+      "elf_bits": 64,
+      "elf_type": 3,
+      "elf_machine": 183,
+      "entry_point": 1035936,
+      "sections": [
+        {
+          "index": 0,
+          "name": "",
+          "type": 0,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 0,
+          "size": 0,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 1,
+          "name": ".note.gnu.build-id",
+          "type": 7,
+          "flags": 2,
+          "address": 512,
+          "file_offset": 512,
+          "size": 36,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 2,
+          "name": ".hash",
+          "type": 5,
+          "flags": 2,
+          "address": 552,
+          "file_offset": 552,
+          "size": 48896,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 3,
+          "name": ".gnu.hash",
+          "type": 1879048182,
+          "flags": 2,
+          "address": 49448,
+          "file_offset": 49448,
+          "size": 53324,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 4,
+          "name": ".dynsym",
+          "type": 11,
+          "flags": 2,
+          "address": 102776,
+          "file_offset": 102776,
+          "size": 194952,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 5,
+          "name": ".dynstr",
+          "type": 3,
+          "flags": 2,
+          "address": 297728,
+          "file_offset": 297728,
+          "size": 387929,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 6,
+          "name": ".gnu.version",
+          "type": 1879048191,
+          "flags": 2,
+          "address": 685658,
+          "file_offset": 685658,
+          "size": 16246,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 7,
+          "name": ".gnu.version_r",
+          "type": 1879048190,
+          "flags": 2,
+          "address": 701904,
+          "file_offset": 701904,
+          "size": 64,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 8,
+          "name": ".rela.dyn",
+          "type": 4,
+          "flags": 2,
+          "address": 701968,
+          "file_offset": 701968,
+          "size": 94368,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 9,
+          "name": ".rela.plt",
+          "type": 4,
+          "flags": 66,
+          "address": 796336,
+          "file_offset": 796336,
+          "size": 143736,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 10,
+          "name": ".plt",
+          "type": 1,
+          "flags": 6,
+          "address": 940080,
+          "file_offset": 940080,
+          "size": 95856,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 11,
+          "name": ".text",
+          "type": 1,
+          "flags": 6,
+          "address": 1035936,
+          "file_offset": 1035936,
+          "size": 1605360,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 12,
+          "name": ".rodata",
+          "type": 1,
+          "flags": 2,
+          "address": 2641296,
+          "file_offset": 2641296,
+          "size": 5855504,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 13,
+          "name": ".eh_frame_hdr",
+          "type": 1,
+          "flags": 2,
+          "address": 8496800,
+          "file_offset": 8496800,
+          "size": 59916,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 14,
+          "name": ".eh_frame",
+          "type": 1,
+          "flags": 2,
+          "address": 8556720,
+          "file_offset": 8556720,
+          "size": 234160,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 15,
+          "name": ".gcc_except_table",
+          "type": 1,
+          "flags": 2,
+          "address": 8790880,
+          "file_offset": 8790880,
+          "size": 69644,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 16,
+          "name": ".note.android.ident",
+          "type": 7,
+          "flags": 2,
+          "address": 8860524,
+          "file_offset": 8860524,
+          "size": 152,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 17,
+          "name": ".init_array",
+          "type": 14,
+          "flags": 3,
+          "address": 8867208,
+          "file_offset": 8863112,
+          "size": 160,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 18,
+          "name": ".fini_array",
+          "type": 15,
+          "flags": 3,
+          "address": 8867368,
+          "file_offset": 8863272,
+          "size": 16,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 19,
+          "name": ".data.rel.ro",
+          "type": 1,
+          "flags": 3,
+          "address": 8867384,
+          "file_offset": 8863288,
+          "size": 28976,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 20,
+          "name": ".dynamic",
+          "type": 6,
+          "flags": 3,
+          "address": 8896360,
+          "file_offset": 8892264,
+          "size": 752,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 21,
+          "name": ".got",
+          "type": 1,
+          "flags": 3,
+          "address": 8897112,
+          "file_offset": 8893016,
+          "size": 52648,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 22,
+          "name": ".data",
+          "type": 1,
+          "flags": 3,
+          "address": 8949760,
+          "file_offset": 8945664,
+          "size": 50912,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 23,
+          "name": ".bss",
+          "type": 8,
+          "flags": 3,
+          "address": 9000672,
+          "file_offset": 8996576,
+          "size": 456,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 24,
+          "name": ".comment",
+          "type": 1,
+          "flags": 48,
+          "address": 0,
+          "file_offset": 8996576,
+          "size": 180,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 25,
+          "name": ".shstrtab",
+          "type": 3,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 8996756,
+          "size": 251,
+          "allocated": false,
+          "executable_section_flag": false
+        }
+      ],
+      "load_segments": [
+        {
+          "index": 0,
+          "type": "PT_LOAD",
+          "address": 0,
+          "file_offset": 0,
+          "file_size": 8860676,
+          "memory_size": 8860676,
+          "flags": 5,
+          "readable_segment_flag": true,
+          "writable_segment_flag": false,
+          "executable_segment_flag": true
+        },
+        {
+          "index": 1,
+          "type": "PT_LOAD",
+          "address": 8867208,
+          "file_offset": 8863112,
+          "file_size": 133464,
+          "memory_size": 133920,
+          "flags": 6,
+          "readable_segment_flag": true,
+          "writable_segment_flag": true,
+          "executable_segment_flag": false
+        }
+      ],
+      "address_mapping": {
+        "analysis_load_slide": 1048576,
+        "analysis_load_slide_hex": "0x100000",
+        "mapping_formula": "ELF_virtual_address = Ghidra_Listing_address - analysis_load_slide",
+        "mapping_basis": "dominant-constant-slide-across-defined-function-symbol-anchors",
+        "anchor_count": 2284,
+        "anchor_sample": [
+          {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0x116a54",
+            "elf_canonical_address": "0x116a54",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x216a54",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::BleUart",
+            "elf_symbol": "_ZN7BleUartC1EP7QObject",
+            "elf_symbol_st_value": "0xfd468",
+            "elf_canonical_address": "0xfd468",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fd468",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::addDevice",
+            "elf_symbol": "_ZN7BleUart9addDeviceERK20QBluetoothDeviceInfo",
+            "elf_symbol_st_value": "0xfe3e8",
+            "elf_canonical_address": "0xfe3e8",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1fe3e8",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::bleError",
+            "elf_symbol": "_ZN7BleUart8bleErrorE7QString",
+            "elf_symbol_st_value": "0x25ade4",
+            "elf_canonical_address": "0x25ade4",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x35ade4",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::confirmedDescriptorWrite",
+            "elf_symbol": "_ZN7BleUart24confirmedDescriptorWriteERK20QLowEnergyDescriptorRK10QByteArray",
+            "elf_symbol_st_value": "0xffcc8",
+            "elf_canonical_address": "0xffcc8",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1ffcc8",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::connected",
+            "elf_symbol": "_ZN7BleUart9connectedEv",
+            "elf_symbol_st_value": "0x25ae60",
+            "elf_canonical_address": "0x25ae60",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x35ae60",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::connectionUpdated",
+            "elf_symbol": "_ZN7BleUart17connectionUpdatedERK30QLowEnergyConnectionParameters",
+            "elf_symbol_st_value": "0xffe74",
+            "elf_canonical_address": "0xffe74",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1ffe74",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::controlStateChanged",
+            "elf_symbol": "_ZN7BleUart19controlStateChangedEN20QLowEnergyController15ControllerStateE",
+            "elf_symbol_st_value": "0xffe60",
+            "elf_canonical_address": "0xffe60",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1ffe60",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::controllerError",
+            "elf_symbol": "_ZN7BleUart15controllerErrorEN20QLowEnergyController5ErrorE",
+            "elf_symbol_st_value": "0xff35c",
+            "elf_canonical_address": "0xff35c",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1ff35c",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::dataRx",
+            "elf_symbol": "_ZN7BleUart6dataRxE10QByteArray",
+            "elf_symbol_st_value": "0x25acd8",
+            "elf_canonical_address": "0x25acd8",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x35acd8",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::deviceConnected",
+            "elf_symbol": "_ZN7BleUart15deviceConnectedEv",
+            "elf_symbol_st_value": "0xff4c4",
+            "elf_canonical_address": "0xff4c4",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1ff4c4",
+            "analysis_load_slide": "0x100000"
+          },
+          {
+            "provider_name": "BleUart::deviceDisconnected",
+            "elf_symbol": "_ZN7BleUart18deviceDisconnectedEv",
+            "elf_symbol_st_value": "0xff588",
+            "elf_canonical_address": "0xff588",
+            "elf_thumb_tag": null,
+            "elf_section_index": 11,
+            "ghidra_address": "0x1ff588",
+            "analysis_load_slide": "0x100000"
+          }
+        ],
+        "all_anchors_sha256": "3ac2dc2e1aafffb1ac4498a819ee2f14aef263540378e292c0e7a1f4f7a3d7bc",
+        "top_candidate_slides": [
+          {
+            "slide": "0x100000",
+            "distinct_symbol_names": 2284
+          },
+          {
+            "slide": "0x100138",
+            "distinct_symbol_names": 3
+          },
+          {
+            "slide": "-0x49d30",
+            "distinct_symbol_names": 2
+          },
+          {
+            "slide": "-0x4aa8c",
+            "distinct_symbol_names": 1
+          },
+          {
+            "slide": "-0x4c908",
+            "distinct_symbol_names": 1
+          }
+        ],
+        "thumb_handling": "For EM_ARM only, normalize ELF STT_FUNC st_value with & ~1; Ghidra Listing byte addresses remain unchanged. An unnamed provider function has unknown ARM/Thumb mode.",
+        "qualification": "This constant analysis mapping is corroborated by the listed symbol anchors. It does not claim a runtime ASLR base or prove correctness of unnamed function boundaries."
+      },
+      "provider_status_counts": {
+        "external": 909,
+        "failed": 1,
+        "written": 14373
+      },
+      "entry_status_counts_by_section": {
+        ".plt": {
+          "written": 5990
+        },
+        ".text": {
+          "written": 7474,
+          "failed": 1
+        },
+        "<unmapped-or-ambiguous>": {
+          "written": 909
+        }
+      },
+      "entries_not_in_executable_section": {
+        "written": 909
+      },
+      "entries_not_in_executable_load_segment": {
+        "written": 909
+      },
+      "uninterpreted_address_status_counts": {},
+      "failed_entries_not_in_executable_section": [],
+      "non_executable_section_entry_sample": [
+        {
+          "ghidra_address": "0x996000",
+          "elf_virtual_address": "0x896000",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QTransform::translate",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x996008",
+          "elf_virtual_address": "0x896008",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QFrame::setFrameShadow",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x996010",
+          "elf_virtual_address": "0x896010",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QByteArray::append",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x996018",
+          "elf_virtual_address": "0x896018",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QFont::pointSize",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x996020",
+          "elf_virtual_address": "0x896020",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QAbstractItemView::dragLeaveEvent",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x996028",
+          "elf_virtual_address": "0x896028",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QGroupBox::setAlignment",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x996030",
+          "elf_virtual_address": "0x896030",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QMetaType::unregisterConverterFunction",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x996038",
+          "elf_virtual_address": "0x896038",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QEventLoop::QEventLoop",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x996040",
+          "elf_virtual_address": "0x896040",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QWidget::~QWidget",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        },
+        {
+          "ghidra_address": "0x996048",
+          "elf_virtual_address": "0x896048",
+          "analysis_load_slide": "0x100000",
+          "name": "<EXTERNAL>::QColor::operator=",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "not-applicable",
+          "section": null,
+          "section_flags": null,
+          "executable_section_flag": null,
+          "containing_load_segments": [],
+          "executable_segment_flag": false
+        }
+      ]
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_6/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.6_20251014_armeabi-v7a.so",
+      "target_sha256": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+      "index_path": "/data/analysis/reports/android-v1_6-arm32-decompile-20261205/decompile-index.json",
+      "index_sha256": "cc3483969e202aad3f15f4556ec1a2ba64ea544ee6fba5ad3e87d8d23115a946",
+      "analysis_profile_digest": "ca00d673a642aaf27dc75f6bf6f9684f6955a9ed5daf46605ffd1798a727e35c",
+      "elf_bits": 32,
+      "elf_type": 3,
+      "elf_machine": 40,
+      "entry_point": 0,
+      "sections": [
+        {
+          "index": 0,
+          "name": "",
+          "type": 0,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 0,
+          "size": 0,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 1,
+          "name": ".note.android.ident",
+          "type": 7,
+          "flags": 2,
+          "address": 308,
+          "file_offset": 308,
+          "size": 152,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 2,
+          "name": ".note.gnu.build-id",
+          "type": 7,
+          "flags": 2,
+          "address": 460,
+          "file_offset": 460,
+          "size": 36,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 3,
+          "name": ".dynsym",
+          "type": 11,
+          "flags": 2,
+          "address": 496,
+          "file_offset": 496,
+          "size": 130080,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 4,
+          "name": ".dynstr",
+          "type": 3,
+          "flags": 2,
+          "address": 130576,
+          "file_offset": 130576,
+          "size": 387983,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 5,
+          "name": ".gnu.hash",
+          "type": 1879048182,
+          "flags": 2,
+          "address": 518560,
+          "file_offset": 518560,
+          "size": 53308,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 6,
+          "name": ".hash",
+          "type": 5,
+          "flags": 2,
+          "address": 571868,
+          "file_offset": 571868,
+          "size": 48924,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 7,
+          "name": ".gnu.version",
+          "type": 1879048191,
+          "flags": 2,
+          "address": 620792,
+          "file_offset": 620792,
+          "size": 16260,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 8,
+          "name": ".gnu.version_d",
+          "type": 1879048189,
+          "flags": 2,
+          "address": 637052,
+          "file_offset": 637052,
+          "size": 28,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 9,
+          "name": ".gnu.version_r",
+          "type": 1879048190,
+          "flags": 2,
+          "address": 637080,
+          "file_offset": 637080,
+          "size": 64,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 10,
+          "name": ".rel.dyn",
+          "type": 9,
+          "flags": 2,
+          "address": 637144,
+          "file_offset": 637144,
+          "size": 31000,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 11,
+          "name": ".rel.plt",
+          "type": 9,
+          "flags": 66,
+          "address": 668144,
+          "file_offset": 668144,
+          "size": 56920,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 12,
+          "name": ".plt",
+          "type": 1,
+          "flags": 6,
+          "address": 725064,
+          "file_offset": 725064,
+          "size": 85400,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 13,
+          "name": ".text",
+          "type": 1,
+          "flags": 6,
+          "address": 810464,
+          "file_offset": 810464,
+          "size": 1637036,
+          "allocated": true,
+          "executable_section_flag": true
+        },
+        {
+          "index": 14,
+          "name": ".ARM.exidx",
+          "type": 1879048193,
+          "flags": 130,
+          "address": 2447500,
+          "file_offset": 2447500,
+          "size": 31288,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 15,
+          "name": ".ARM.extab",
+          "type": 1,
+          "flags": 2,
+          "address": 2478788,
+          "file_offset": 2478788,
+          "size": 73988,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 16,
+          "name": ".rodata",
+          "type": 1,
+          "flags": 2,
+          "address": 2552776,
+          "file_offset": 2552776,
+          "size": 5849700,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 17,
+          "name": ".data.rel.ro",
+          "type": 1,
+          "flags": 3,
+          "address": 8408540,
+          "file_offset": 8404444,
+          "size": 14512,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 18,
+          "name": ".fini_array",
+          "type": 15,
+          "flags": 3,
+          "address": 8423052,
+          "file_offset": 8418956,
+          "size": 8,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 19,
+          "name": ".init_array",
+          "type": 14,
+          "flags": 3,
+          "address": 8423060,
+          "file_offset": 8418964,
+          "size": 80,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 20,
+          "name": ".dynamic",
+          "type": 6,
+          "flags": 3,
+          "address": 8423140,
+          "file_offset": 8419044,
+          "size": 400,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 21,
+          "name": ".got",
+          "type": 1,
+          "flags": 3,
+          "address": 8423540,
+          "file_offset": 8419444,
+          "size": 30604,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 22,
+          "name": ".data",
+          "type": 1,
+          "flags": 3,
+          "address": 8454144,
+          "file_offset": 8450048,
+          "size": 40036,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 23,
+          "name": ".bss",
+          "type": 8,
+          "flags": 3,
+          "address": 8494180,
+          "file_offset": 8490084,
+          "size": 364,
+          "allocated": true,
+          "executable_section_flag": false
+        },
+        {
+          "index": 24,
+          "name": ".comment",
+          "type": 1,
+          "flags": 48,
+          "address": 0,
+          "file_offset": 8490084,
+          "size": 181,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 25,
+          "name": ".note.gnu.gold-version",
+          "type": 7,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 8490268,
+          "size": 28,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 26,
+          "name": ".ARM.attributes",
+          "type": 1879048195,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 8490296,
+          "size": 54,
+          "allocated": false,
+          "executable_section_flag": false
+        },
+        {
+          "index": 27,
+          "name": ".shstrtab",
+          "type": 3,
+          "flags": 0,
+          "address": 0,
+          "file_offset": 8490350,
+          "size": 283,
+          "allocated": false,
+          "executable_section_flag": false
+        }
+      ],
+      "load_segments": [
+        {
+          "index": 1,
+          "type": "PT_LOAD",
+          "address": 0,
+          "file_offset": 0,
+          "file_size": 8402476,
+          "memory_size": 8402476,
+          "flags": 5,
+          "readable_segment_flag": true,
+          "writable_segment_flag": false,
+          "executable_segment_flag": true
+        },
+        {
+          "index": 2,
+          "type": "PT_LOAD",
+          "address": 8408540,
+          "file_offset": 8404444,
+          "file_size": 85640,
+          "memory_size": 86004,
+          "flags": 6,
+          "readable_segment_flag": true,
+          "writable_segment_flag": true,
+          "executable_segment_flag": false
+        }
+      ],
+      "address_mapping": {
+        "analysis_load_slide": 65536,
+        "analysis_load_slide_hex": "0x10000",
+        "mapping_formula": "ELF_virtual_address = Ghidra_Listing_address - analysis_load_slide",
+        "mapping_basis": "dominant-constant-slide-across-defined-function-symbol-anchors",
+        "anchor_count": 2284,
+        "anchor_sample": [
+          {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0xe0d48",
+            "elf_canonical_address": "0xe0d48",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xf0d48",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::BleUart",
+            "elf_symbol": "_ZN7BleUartC1EP7QObject",
+            "elf_symbol_st_value": "0xc634c",
+            "elf_canonical_address": "0xc634c",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xd634c",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::addDevice",
+            "elf_symbol": "_ZN7BleUart9addDeviceERK20QBluetoothDeviceInfo",
+            "elf_symbol_st_value": "0xc731c",
+            "elf_canonical_address": "0xc731c",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xd731c",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::bleError",
+            "elf_symbol": "_ZN7BleUart8bleErrorE7QString",
+            "elf_symbol_st_value": "0x22b050",
+            "elf_canonical_address": "0x22b050",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0x23b050",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::confirmedDescriptorWrite",
+            "elf_symbol": "_ZN7BleUart24confirmedDescriptorWriteERK20QLowEnergyDescriptorRK10QByteArray",
+            "elf_symbol_st_value": "0xc8d70",
+            "elf_canonical_address": "0xc8d70",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xd8d70",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::connected",
+            "elf_symbol": "_ZN7BleUart9connectedEv",
+            "elf_symbol_st_value": "0x22b0d4",
+            "elf_canonical_address": "0x22b0d4",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0x23b0d4",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::connectionUpdated",
+            "elf_symbol": "_ZN7BleUart17connectionUpdatedERK30QLowEnergyConnectionParameters",
+            "elf_symbol_st_value": "0xc8f40",
+            "elf_canonical_address": "0xc8f40",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xd8f40",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::controlStateChanged",
+            "elf_symbol": "_ZN7BleUart19controlStateChangedEN20QLowEnergyController15ControllerStateE",
+            "elf_symbol_st_value": "0xc8f2c",
+            "elf_canonical_address": "0xc8f2c",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xd8f2c",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::controllerError",
+            "elf_symbol": "_ZN7BleUart15controllerErrorEN20QLowEnergyController5ErrorE",
+            "elf_symbol_st_value": "0xc835c",
+            "elf_canonical_address": "0xc835c",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xd835c",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::dataRx",
+            "elf_symbol": "_ZN7BleUart6dataRxE10QByteArray",
+            "elf_symbol_st_value": "0x22af34",
+            "elf_canonical_address": "0x22af34",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0x23af34",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::deviceConnected",
+            "elf_symbol": "_ZN7BleUart15deviceConnectedEv",
+            "elf_symbol_st_value": "0xc84d8",
+            "elf_canonical_address": "0xc84d8",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xd84d8",
+            "analysis_load_slide": "0x10000"
+          },
+          {
+            "provider_name": "BleUart::deviceDisconnected",
+            "elf_symbol": "_ZN7BleUart18deviceDisconnectedEv",
+            "elf_symbol_st_value": "0xc85b8",
+            "elf_canonical_address": "0xc85b8",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xd85b8",
+            "analysis_load_slide": "0x10000"
+          }
+        ],
+        "all_anchors_sha256": "c3ba2ddecc6ce6ad051fcaeaf2d6ed22ab1e9415d72fdff200b4acc31717b51d",
+        "top_candidate_slides": [
+          {
+            "slide": "0x10000",
+            "distinct_symbol_names": 2284
+          },
+          {
+            "slide": "0x10164",
+            "distinct_symbol_names": 3
+          },
+          {
+            "slide": "-0x14d3f0",
+            "distinct_symbol_names": 2
+          },
+          {
+            "slide": "-0xeb7c",
+            "distinct_symbol_names": 2
+          },
+          {
+            "slide": "-0x11078",
+            "distinct_symbol_names": 2
+          }
+        ],
+        "thumb_handling": "For EM_ARM only, normalize ELF STT_FUNC st_value with & ~1; Ghidra Listing byte addresses remain unchanged. An unnamed provider function has unknown ARM/Thumb mode.",
+        "qualification": "This constant analysis mapping is corroborated by the listed symbol anchors. It does not claim a runtime ASLR base or prove correctness of unnamed function boundaries."
+      },
+      "provider_status_counts": {
+        "external": 921,
+        "failed": 1,
+        "written": 25332
+      },
+      "entry_status_counts_by_section": {
+        ".plt": {
+          "written": 6384
+        },
+        ".text": {
+          "written": 7484,
+          "failed": 1
+        },
+        ".rodata": {
+          "written": 10543
+        },
+        "<unmapped-or-ambiguous>": {
+          "written": 921
+        }
+      },
+      "entries_not_in_executable_section": {
+        "written": 11464
+      },
+      "entries_not_in_executable_load_segment": {
+        "written": 921
+      },
+      "uninterpreted_address_status_counts": {},
+      "failed_entries_not_in_executable_section": [],
+      "non_executable_section_entry_sample": [
+        {
+          "ghidra_address": "0x2cf568",
+          "elf_virtual_address": "0x2bf568",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002cf568",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2880872
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2880872
+        },
+        {
+          "ghidra_address": "0x2cf596",
+          "elf_virtual_address": "0x2bf596",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002cf596",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2880918
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2880918
+        },
+        {
+          "ghidra_address": "0x2cf5d6",
+          "elf_virtual_address": "0x2bf5d6",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002cf5d6",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2880982
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2880982
+        },
+        {
+          "ghidra_address": "0x2cf5e4",
+          "elf_virtual_address": "0x2bf5e4",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002cf5e4",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2880996
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2880996
+        },
+        {
+          "ghidra_address": "0x2cf5e8",
+          "elf_virtual_address": "0x2bf5e8",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002cf5e8",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2881000
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2881000
+        },
+        {
+          "ghidra_address": "0x2cf5fa",
+          "elf_virtual_address": "0x2bf5fa",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002cf5fa",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2881018
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2881018
+        },
+        {
+          "ghidra_address": "0x2cf748",
+          "elf_virtual_address": "0x2bf748",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002cf748",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2881352
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2881352
+        },
+        {
+          "ghidra_address": "0x2cf82c",
+          "elf_virtual_address": "0x2bf82c",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002cf82c",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2881580
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2881580
+        },
+        {
+          "ghidra_address": "0x2cf852",
+          "elf_virtual_address": "0x2bf852",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002cf852",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2881618
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2881618
+        },
+        {
+          "ghidra_address": "0x2cf88a",
+          "elf_virtual_address": "0x2bf88a",
+          "analysis_load_slide": "0x10000",
+          "name": "FUN_002cf88a",
+          "status": "written",
+          "ghidra_address_low_bit": 0,
+          "arm_thumb_mode": "unknown-for-unnamed-provider-function",
+          "section": ".rodata",
+          "section_flags": 2,
+          "executable_section_flag": false,
+          "containing_load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true,
+              "entry_file_offset": 2881674
+            }
+          ],
+          "executable_segment_flag": true,
+          "file_offset": 2881674
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Each analysis load slide is derived from a dominant consensus of defined ELF function-symbol anchors; this is not a runtime load-address observation.",
+    "Only the function entry is classified, not the whole body or its control flow.",
+    "SHF_EXECINSTR section flags and PT_LOAD PF_X permissions are reported separately.",
+    "A function entry in a data section needs review; its location alone does not establish an invalid function.",
+    "No row is removed or reclassified in any decompilation index or percentage denominator.",
+    "Written pseudocode and an exhausted provider inventory remain distinct from semantic correctness."
+  ]
+}

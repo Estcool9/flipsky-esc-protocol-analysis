@@ -135,7 +135,7 @@ Direct CAN uses 29-bit extended IDs and the direct-CAN command namespace. UART h
 
 Never reuse numeric command IDs between the UART and direct-CAN layers.
 
-V1.7 UI code maps selected CAN target state and setup-read workflows, but the exact native insertion point for the UART CAN-forward wrapper and slave-response routing remains unresolved. See [CAN_FORWARDING_STATE.md](CAN_FORWARDING_STATE.md).
+**V1.7 follow-up, 5 December 2026:** the [independent Windows import proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md) establishes the outgoing UART envelope `0x10 | canId | INFO`. The common sender prepends the ID and then `0x10` through `QByteArray::prepend(char)`. This closes the former insertion-point uncertainty for the exact V1.7 application; slave-response routing/correlation and hardware behavior remain unresolved. See [CAN_FORWARDING_STATE.md](CAN_FORWARDING_STATE.md). This application finding does not change the direct-CAN document's command namespace or its unresolved inconsistencies.
 
 ## 8. Source and limitations
 

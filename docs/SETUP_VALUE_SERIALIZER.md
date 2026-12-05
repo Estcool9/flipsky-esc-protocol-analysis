@@ -1,5 +1,7 @@
 # V1.7 typed setup-value serialization
 
+> **DA32 correction — 2026-12-05:** Type `valueTET=9` is a manual four-byte DA32 codec, with IEEE binary32 bits for finite normal values. Native encoding canonicalizes −0 to +0; subnormal and exponent-255 classes do not have generic IEEE semantics. The offline configuration codec now supports finite normal values and zero explicitly, rejecting the other classes. See [the Windows/Android DA32 proof and catalog impact](DA32_NATIVE_CONTRACT_2026-12-05.md). Older percentage/row counts below remain their dated checkpoints.
+
 **Binary:** `Flipsky_ESC_Tool_V1.7_20261029.exe`  
 **SHA-256:** `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`  
 **Serializer loop:** `0x004A0B00`  
@@ -38,7 +40,7 @@ Observed XML `(valType, valueTET)` pairs across the 736 catalog rows:
 
 | Pair | Rows | Serializer path |
 |---|---:|---|
-| (1, 9) | 469 | IEEE-754 float32, big-endian |
+| (1, 9) | 469 | DA32, big-endian; finite normal values match binary32 bits |
 | (1, 7) | 60 | scaled signed 16-bit, big-endian |
 | (1, 0) | 2 | no matching transmit branch observed |
 | (2, 1) | 53 | one byte |
@@ -57,7 +59,7 @@ Counts are across profile variants, so the same logical parameter may occur in s
 |---:|---:|---|---|---|
 | 1 | 7 | `value_dou × evalScl`, rounded | `FUN_0049D1E0` → `FUN_0049CE50` | signed 16-bit BE |
 | 1 | 8 | `value_dou × evalScl`, rounded | `FUN_0049D150` → `FUN_0049CFB0` | signed 32-bit BE |
-| 1 | 9 | `value_dou` cast to float | `FUN_0049D270` → `FUN_0049D080` | IEEE-754 float32 BE |
+| 1 | 9 | `value_dou` cast to float | `FUN_0049D270` → `FUN_0049D080` | DA32 BE; finite normal/zero domain, encoded zero canonicalized |
 | 2 | 1 | `value_int` | `FUN_0049CE40` | unsigned byte |
 | 2 | 2 | `value_int` | `FUN_0049CE40` | signed byte (native reader) |
 | 2 | 3 | `value_int` | `FUN_0049CF00` | unsigned 16-bit BE |
@@ -81,7 +83,7 @@ The XML contains no observed `valType=1,valueTET=8` records, but the native func
 Added:
 - `scripts/ftesc_setup_serializer.py`: scalar encoder, marker-prefixed block builder, `encode_profile_block()` and marker-validated `decode_profile_block()` using explicit XML sequence IDs;
 - `scripts/ftesc_profiles.py`: validates and extracts `ValueSeque` order and omitted values from each XML resource;
-- `tests/test_ftesc_setup_serializer.py`: tests for float32, scaled 16/32-bit values, signed/unsigned byte and integer widths, marker order, profile order, response decoding, unsupported types and range failures;
+- `tests/test_ftesc_setup_serializer.py`: tests for bounded DA32 values, scaled 16/32-bit values, signed/unsigned byte and integer widths, marker order, profile order, response decoding, unsupported types and range failures;
 - `tests/test_ftesc_profiles.py`: tests for sequence ordering, omissions, duplicate IDs and unknown IDs.
 
 The implementation is intentionally strict about numeric range and finite values. It does not connect to USB, serial, CAN or BLE and does not send data to a controller.

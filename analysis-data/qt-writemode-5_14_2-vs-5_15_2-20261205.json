@@ -1,0 +1,70 @@
+{
+  "consequence": "The observed native argument 1 retains the WriteWithoutResponse interpretation in both source versions.",
+  "date": "2026-12-05",
+  "limitations": [
+    "Source-file equality is not whole-Qt or shipped-module identity.",
+    "QtCore version identification does not independently identify QtBluetooth or platform backend versions.",
+    "No sample execution, runtime backend/MTU measurement or controller validation."
+  ],
+  "repository": "qt/qtconnectivity",
+  "schema_version": 1,
+  "script_sha256": "702c934499fe4067e6f588e6a25c5abe0dc57d7eee8b44961e42b8650c62ba5b",
+  "versions": [
+    {
+      "WriteMode": {
+        "WriteSigned": 2,
+        "WriteWithResponse": 0,
+        "WriteWithoutResponse": 1
+      },
+      "commit": "b445ea4ff203fbcb5011adae0236dd028f11bc89",
+      "enum_start_line": 82,
+      "files": [
+        {
+          "bytes": 5879,
+          "git_blob": "a271547195339c2d3c474d749a808faff578cb0a",
+          "path": "src/bluetooth/qlowenergyservice.h",
+          "sha256": "409d313e246a8185e4e7b7c93c9c005108b95c992ed712a48591331d52c14a64"
+        },
+        {
+          "bytes": 37346,
+          "git_blob": "2e6d1f9b0780299c04f1167a7f41384e2034d6cf",
+          "path": "src/bluetooth/qlowenergyservice.cpp",
+          "sha256": "9e9ee4b3a9c32953f5fdfecc549d95a124e699ce9e0f5800a5b5303c1b838447"
+        }
+      ],
+      "tag": "v5.14.2",
+      "tag_object": "8ea37293e9a96c28be73bbcbc3f6b53ebe83b3e6",
+      "version": "5.14.2"
+    },
+    {
+      "WriteMode": {
+        "WriteSigned": 2,
+        "WriteWithResponse": 0,
+        "WriteWithoutResponse": 1
+      },
+      "commit": "ca6cc606d9fc0947ea6c27738a1ca8f12f3258ea",
+      "enum_start_line": 82,
+      "files": [
+        {
+          "bytes": 5879,
+          "git_blob": "a271547195339c2d3c474d749a808faff578cb0a",
+          "path": "src/bluetooth/qlowenergyservice.h",
+          "sha256": "409d313e246a8185e4e7b7c93c9c005108b95c992ed712a48591331d52c14a64"
+        },
+        {
+          "bytes": 37346,
+          "git_blob": "2e6d1f9b0780299c04f1167a7f41384e2034d6cf",
+          "path": "src/bluetooth/qlowenergyservice.cpp",
+          "sha256": "9e9ee4b3a9c32953f5fdfecc549d95a124e699ce9e0f5800a5b5303c1b838447"
+        }
+      ],
+      "tag": "v5.15.2",
+      "tag_object": "5f7355d5b3b3d7a7c4df2b8ea5b7c0aa928751ff",
+      "version": "5.15.2"
+    }
+  ],
+  "whole_selected_files_equal": {
+    "qlowenergyservice.cpp": true,
+    "qlowenergyservice.h": true
+  }
+}

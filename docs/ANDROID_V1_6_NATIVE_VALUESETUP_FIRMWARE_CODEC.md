@@ -1,5 +1,7 @@
 # V1.6 Android native ValueSetup codec and firmware protocol analysis
 
+> **DA32 correction — 2026-12-05:** Type `valueTET=9` is a manual four-byte DA32 codec, with IEEE binary32 bits for finite normal values. Native encoding canonicalizes −0 to +0; subnormal and exponent-255 classes do not have generic IEEE semantics. The offline configuration codec now supports finite normal values and zero explicitly, rejecting the other classes. See [the Windows/Android DA32 proof and catalog impact](DA32_NATIVE_CONTRACT_2026-12-05.md). Older percentage/row counts below remain their dated checkpoints.
+
 **Analysis date:** 2026-11-22  
 **APK SHA-256:** `26404ff6467971ff7c0fedbe1f326c6b0ccb5722571b7309d9913818960b4d7e`  
 **ARM64 application library SHA-256:** `7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc`  
@@ -52,17 +54,17 @@ The offline Python implementation in `scripts/ftesc_setup_serializer.py` already
 
 Native primitive functions:
 
-| Method | Address | Bytes |
+| Encoder / decoder method | ELF addresses in the same order | Bytes |
 |---|---:|---:|
-| `valueComposeI8` / `valueDecomposeI8` | `0x24DB0C` / `0x24E060` | 1 |
-| `valueComposeU8` / `valueDecomposeU8` | `0x24DB38` / `0x24E0D8` | 1 |
-| `valueComposeI16` / `valueDecomposeI16` | `0x24DB64` / `0x24E150` | 2 |
-| `valueComposeU16` / `valueDecomposeU16` | `0x24DC18` / `0x24E1F8` | 2 |
-| `valueComposeI32` / `valueDecomposeI32` | `0x24DCCC` / `0x24E2A0` | 4 |
-| `valueComposeU32` / `valueDecomposeU32` | `0x24DDA0` / `0x24E38C` | 4 |
-| `valueComposeD16` / `valueDecomposeD16` | `0x24DF10` / `0x24E4AC` | 2 |
-| `valueComposeD32` / `valueDecomposeD32` | `0x24DE74` / `0x24E478` | 4 |
-| `valueComposeDA32` / `valueDecomposeDA32` | `0x24DF5C` / `0x24E4E8` | 4 |
+| `valueDecomposeI8` / `valueComposeI8` | `0x24DB0C` / `0x24E060` | 1 |
+| `valueDecomposeU8` / `valueComposeU8` | `0x24DB38` / `0x24E0D8` | 1 |
+| `valueDecomposeI16` / `valueComposeI16` | `0x24DB64` / `0x24E150` | 2 |
+| `valueDecomposeU16` / `valueComposeU16` | `0x24DC18` / `0x24E1F8` | 2 |
+| `valueDecomposeI32` / `valueComposeI32` | `0x24DCCC` / `0x24E2A0` | 4 |
+| `valueDecomposeU32` / `valueComposeU32` | `0x24DDA0` / `0x24E38C` | 4 |
+| `valueDecomposeD16` / `valueComposeD16` | `0x24DF10` / `0x24E4AC` | 2 |
+| `valueDecomposeD32` / `valueComposeD32` | `0x24DE74` / `0x24E478` | 4 |
+| `valueDecomposeDA32` / `valueComposeDA32` | `0x24DF5C` / `0x24E4E8` | 4 |
 
 All integer methods operate big-endian/network byte order. For example, I/U16 read or append the most-significant byte first; I/U32 read or append bytes in 24,16,8,0 bit order.
 
@@ -78,11 +80,11 @@ All integer methods operate big-endian/network byte order. For example, I/U16 re
 | 6 | I32 | signed 32-bit, big-endian |
 | 7 | D16 | signed I16 divided/multiplied by `evalScl` |
 | 8 | D32 | signed I32 divided/multiplied by `evalScl` |
-| 9 | DA32 | IEEE-754 binary32, big-endian |
+| 9 | DA32 | Four-byte big-endian manual format; finite normal values have binary32 bits |
 
 In the native `ValueSetup` object, the outer value type is at offset `+0x00`, current double at `+0x18`, current integer at `+0x20`, transmit-type (`valueTET`) at `+0x58`, and numeric scaling factor at `+0x60`. `obtainValuesArray` and `setValuesArray` dispatch on these fields and call the matching primitive methods.
 
-The DA32 encoder/decode routines manually pack/unpack IEEE-754 binary32 sign, exponent and mantissa; the float is not a bespoke 16-bit format. The Python implementation uses `struct.pack(">f")` / `unpack(">f")`, which matches the native binary32 representation.
+The DA32 routines use manual mantissa/exponent arithmetic. Their finite normal values match IEEE binary32 bits, but encoding −0 produces +0 and the special/subnormal cases differ from generic IEEE handling. The bounded Python codec now accepts finite normal values and zero explicitly, preserving a received zero sign but canonicalizing encoded zero. Other classes raise a domain error. The [5 December DA32 report](DA32_NATIVE_CONTRACT_2026-12-05.md) supplies native Windows/Android instructions, ELF symbol anchors, supported-domain policy and separate formula predictions. The method-name order in the primitive table is corrected to encoder (`Decompose`) then decoder (`Compose`); the addresses remain in the original ELF coordinate system.
 
 ### Exact scaling and rounding rule
 
@@ -91,7 +93,7 @@ The native helper at `0x24DEBC` rounds scaled values to nearest integer with hal
 - for non-negative inputs it adds 0.5 then rounds down;
 - for negative inputs it subtracts 0.5 then rounds up.
 
-Thus `+123.5 → +124` and `-123.5 → -124`. The existing Python `_round_away_from_zero` helper matches this. New regression tests now explicitly exercise negative halfway cases and IEEE negative-zero preservation.
+Thus `+123.5 → +124` and `-123.5 → -124`. The existing Python `_round_away_from_zero` helper matches this. The scaled-value tests exercise negative halfway cases. The earlier type-9 test claiming negative-zero encoding preservation was incorrect and is superseded by the native DA32 contract: encoding chooses +0, while decoding a received negative zero preserves its sign.
 
 ## 4. Firmware authorization preflight: TEA and firmware reply
 

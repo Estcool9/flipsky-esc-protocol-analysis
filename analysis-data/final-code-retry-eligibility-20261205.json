@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "scope": "last bounded retry of corroborated code entries; no target execution",
+  "snapshot_path": "/data/analysis/reports/decompilation-corpus-manifest-20261205T1428Z.json",
+  "snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac",
+  "snapshot_observed_at_utc": "2026-12-05T14:28:47.620400+00:00",
+  "maximum_images": 6,
+  "function_seconds": 180,
+  "target_seconds": 600,
+  "global_seconds": 900,
+  "max_workers": 2,
+  "targets": [
+    {
+      "id": "android-v1_4-x86",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/x86/libFilpsky_ESC_Tool_V1.4_20240826_x86.so",
+      "target_sha256": "2ac39d1ee972f7e81e7165c842bfa701713709c17f3a5316675b1433e48c48c6",
+      "index_path": "/data/analysis/reports/android-v1_4-x86-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "5468f7a42b5da3b3abd4d3603c95d654a03898f66c86cd00aeba9938ce1c4448",
+      "analysis_profile_digest": "5241e7b1cc561161a2be68359c2b172e5a353968422e6afd54ca81b69141a6e7",
+      "eligible": true,
+      "failed_addresses": [
+        "0xff3e0"
+      ],
+      "code_evidence": [
+        {
+          "address": "0xff3e0",
+          "provider_name": "Ui_frameRealtime::setupUi",
+          "kind": "defined-ELF-function-symbol-and-executable-section-and-load-segment",
+          "symbol_anchor": {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0xef3e0",
+            "elf_canonical_address": "0xef3e0",
+            "elf_thumb_tag": null,
+            "elf_section_index": 13,
+            "ghidra_address": "0xff3e0",
+            "analysis_load_slide": "0x10000"
+          },
+          "mapping_anchor_count": 2238,
+          "section": {
+            "index": 13,
+            "name": ".text",
+            "type": 1,
+            "flags": 6,
+            "address": 829856,
+            "file_offset": 829856,
+            "size": 2234004,
+            "allocated": true,
+            "executable_section_flag": true
+          },
+          "load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 5737212,
+              "memory_size": 5737212,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true
+            }
+          ],
+          "evidence_path": "/data/analysis/reports/elf-function-entry-section-audit-20261205.json",
+          "evidence_sha256": "5a5734f5a167afbe925ecab98340be0222288a350c0f2534e464da772629130f",
+          "semantic_coverage": "unknown"
+        }
+      ],
+      "prior_60s_state": "completed_with_function_failures"
+    },
+    {
+      "id": "android-v1_5-arm32",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_5/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.5_20250511_armeabi-v7a.so",
+      "target_sha256": "72a6f981215928ee5dd881d598271904d2e08f5ba83ba18761163458924faddc",
+      "index_path": "/data/analysis/reports/android-v1_5-arm32-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "a496600cca033e9ecf89f462a6a90449b07537ea5c216659fd4955a51a3916c0",
+      "analysis_profile_digest": "b325d38bfc2fb267b8eed381de91ee252fa86105e0ec123fece48a97ce09b108",
+      "eligible": true,
+      "failed_addresses": [
+        "0xba870"
+      ],
+      "code_evidence": [
+        {
+          "address": "0xba870",
+          "provider_name": "Ui_frameRealtime::setupUi",
+          "kind": "defined-ELF-function-symbol-and-executable-section-and-load-segment",
+          "symbol_anchor": {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0xaa870",
+            "elf_canonical_address": "0xaa870",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xba870",
+            "analysis_load_slide": "0x10000"
+          },
+          "mapping_anchor_count": 1817,
+          "section": {
+            "index": 13,
+            "name": ".text",
+            "type": 1,
+            "flags": 6,
+            "address": 593936,
+            "file_offset": 593936,
+            "size": 928516,
+            "allocated": true,
+            "executable_section_flag": true
+          },
+          "load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 6919816,
+              "memory_size": 6919816,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true
+            }
+          ],
+          "evidence_path": "/data/analysis/reports/elf-function-entry-section-audit-20261205.json",
+          "evidence_sha256": "5a5734f5a167afbe925ecab98340be0222288a350c0f2534e464da772629130f",
+          "semantic_coverage": "unknown"
+        }
+      ],
+      "prior_60s_state": "completed_with_function_failures"
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_6/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.6_20251014_armeabi-v7a.so",
+      "target_sha256": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+      "index_path": "/data/analysis/reports/android-v1_6-arm32-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "337d0cca3bd07bdb4aa6bd9bd3c3fd9f387d9f5f2a79aa9cf26ca9a4b9bdc02f",
+      "analysis_profile_digest": "ca00d673a642aaf27dc75f6bf6f9684f6955a9ed5daf46605ffd1798a727e35c",
+      "eligible": true,
+      "failed_addresses": [
+        "0xf0d48"
+      ],
+      "code_evidence": [
+        {
+          "address": "0xf0d48",
+          "provider_name": "Ui_frameRealtime::setupUi",
+          "kind": "defined-ELF-function-symbol-and-executable-section-and-load-segment",
+          "symbol_anchor": {
+            "provider_name": "Ui_frameRealtime::setupUi",
+            "elf_symbol": "_ZN16Ui_frameRealtime7setupUiEP7QWidget",
+            "elf_symbol_st_value": "0xe0d48",
+            "elf_canonical_address": "0xe0d48",
+            "elf_thumb_tag": false,
+            "elf_section_index": 13,
+            "ghidra_address": "0xf0d48",
+            "analysis_load_slide": "0x10000"
+          },
+          "mapping_anchor_count": 2284,
+          "section": {
+            "index": 13,
+            "name": ".text",
+            "type": 1,
+            "flags": 6,
+            "address": 810464,
+            "file_offset": 810464,
+            "size": 1637036,
+            "allocated": true,
+            "executable_section_flag": true
+          },
+          "load_segments": [
+            {
+              "index": 1,
+              "type": "PT_LOAD",
+              "address": 0,
+              "file_offset": 0,
+              "file_size": 8402476,
+              "memory_size": 8402476,
+              "flags": 5,
+              "readable_segment_flag": true,
+              "writable_segment_flag": false,
+              "executable_segment_flag": true
+            }
+          ],
+          "evidence_path": "/data/analysis/reports/elf-function-entry-section-audit-20261205.json",
+          "evidence_sha256": "5a5734f5a167afbe925ecab98340be0222288a350c0f2534e464da772629130f",
+          "semantic_coverage": "unknown"
+        }
+      ],
+      "prior_60s_state": "completed_with_function_failures"
+    },
+    {
+      "id": "macos-v1_6",
+      "target_path": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+      "target_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+      "index_path": "/data/analysis/reports/macos-v1_6-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "a43612888c93c19e0c224d7089b1876a6b8b8908baffb60b01e3b3ed13c50ab7",
+      "analysis_profile_digest": "35dc08a05e81b95a2aa3caae57b1b50a471ae6e6534909655d77768db17141a0",
+      "eligible": true,
+      "failed_addresses": [
+        "0x100019660"
+      ],
+      "code_evidence": [
+        {
+          "address": "0x100019660",
+          "provider_name": "Ui_frameRealtime::setupUi",
+          "kind": "Mach-O-nlist-and-LC_FUNCTION_STARTS-and-decoded-prologue",
+          "symbols": [
+            {
+              "name": "__ZN16Ui_frameRealtime7setupUiEP7QWidget",
+              "value": "0x100019660",
+              "type": "0xf",
+              "section_ordinal": 1,
+              "desc": 128,
+              "nlist_offset": 8224224
+            }
+          ],
+          "section": {
+            "ordinal": 1,
+            "segment": "__TEXT",
+            "section": "__text",
+            "address": 4294990336,
+            "size": 1593840,
+            "file_offset": 23040,
+            "flags": "0x80000400",
+            "segment_init_protection": 5
+          },
+          "LC_FUNCTION_STARTS": {
+            "command": [
+              8184768,
+              10832
+            ],
+            "count": 8770,
+            "entry_present": true,
+            "previous": "0x100019640",
+            "next": "0x100025f00"
+          },
+          "prologue": [
+            {
+              "address": "0x100019660",
+              "bytes": "55",
+              "mnemonic": "push",
+              "operands": "rbp"
+            },
+            {
+              "address": "0x100019661",
+              "bytes": "4889e5",
+              "mnemonic": "mov",
+              "operands": "rbp, rsp"
+            },
+            {
+              "address": "0x100019664",
+              "bytes": "b8e01f0000",
+              "mnemonic": "mov",
+              "operands": "eax, 0x1fe0"
+            }
+          ],
+          "evidence_path": "/data/analysis/reports/macos-v1_6-realtime-ui-entry-proof-20261205.json",
+          "evidence_sha256": "f3ae4b9b85c7bf7cabf9be4e3cc50b3bbc61cb1e054434e29bb0c6065140a00b",
+          "semantic_coverage": "unknown"
+        }
+      ],
+      "prior_60s_state": "completed_with_function_failures"
+    },
+    {
+      "id": "windows-v1_4-20240826-restored",
+      "target_path": "/data/analysis/extracted/evb-v1_4_20240826-20261204/restored/Flipsky_ESC_Tool_V1.4_20240826.analysis-restored.exe",
+      "target_sha256": "43c25db8fd504438eda5c5d5c95250c1fbbc10ec3b3e2dd13a77295195df342e",
+      "index_path": "/data/analysis/reports/windows-v1_4-20240826-restored-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "e320eb54fe0d389bb74a500393e21e9df033ff5a8a93cf7e7b472950ffae5e23",
+      "analysis_profile_digest": "c9b57c817c0074211060b71476e70615979a2297a3f86d1271ebfd97626da5e7",
+      "eligible": true,
+      "failed_addresses": [
+        "0x4bb1d0"
+      ],
+      "code_evidence": [
+        {
+          "address": "0x4bb1d0",
+          "provider_name": "FUN_004bb1d0",
+          "kind": "PE-decoded-prologue-and-verified-direct-call-and-frameRealtime-object-construction",
+          "name_attribution": "Ui_frameRealtime::setupUi inferred from the native GUI construction contract, not a recovered COFF symbol",
+          "section": {
+            "name": ".text",
+            "rva": "0x1000",
+            "virtual_size": 994820,
+            "raw_size": 995328,
+            "raw_offset": 1024,
+            "characteristics": "0x60500060"
+          },
+          "prologue": [
+            {
+              "va": "0x4bb1d0",
+              "bytes": "55",
+              "mnemonic": "push",
+              "operands": "ebp"
+            },
+            {
+              "va": "0x4bb1d1",
+              "bytes": "89e5",
+              "mnemonic": "mov",
+              "operands": "ebp, esp"
+            },
+            {
+              "va": "0x4bb1d3",
+              "bytes": "57",
+              "mnemonic": "push",
+              "operands": "edi"
+            }
+          ],
+          "verified_direct_callers": [
+            {
+              "call_va": "0x408367",
+              "caller": "0x408300",
+              "export_sha256": "ef3f258b5e75a5b3e3457da7c7fb844236250de1dd3b5daa180639bdd42ac78b"
+            }
+          ],
+          "object_name_literals": [
+            {
+              "va": "0x4f6b95",
+              "bytes": "6672616d655265616c74696d6500",
+              "text": "frameRealtime",
+              "utf8_length_argument": 13
+            }
+          ],
+          "retained_sections_equal": [
+            {
+              "name": ".text",
+              "rva": "0x1000",
+              "sha256": "e8dfbca31db97e0aca1663224fc186fa7a2d01ded4f4d12e42e90be505eff54d",
+              "bytes": 995328
+            },
+            {
+              "name": ".rdata",
+              "rva": "0xf5000",
+              "sha256": "1105c934c04361754a1758d0c26ab3b56685e2a7d849458d86f36b5a3ed7bb6a",
+              "bytes": 2062336
+            },
+            {
+              "name": ".idata",
+              "rva": "0x315000",
+              "sha256": "b63e2b4c71a769d71e49a7f58b59abe4df8647687fc30fc45b13c7d838ae5a63",
+              "bytes": 42496
+            }
+          ],
+          "evidence_path": "/data/analysis/reports/windows-v1_4-v1_7-realtime-ui-entry-proof-20261205.json",
+          "evidence_sha256": "ca3ae87b49578de944f2824a956f3d9bfcd60d682eb42aee5867f52b38f66311",
+          "semantic_coverage": "unknown"
+        }
+      ],
+      "prior_60s_state": "completed_with_function_failures"
+    },
+    {
+      "id": "windows-v1_7-embedded-original",
+      "target_path": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "target_sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "index_path": "/data/analysis/reports/windows-v1_7-embedded-original-decompile-20261204/decompile-index.json",
+      "index_sha256": "e4edc32a7ff267f91f774ed52a9f70431506d941ab6c867c1ff3c8c836c4b723",
+      "analysis_profile_digest": "b1b804f5100fed6b9b0f45e1166d71dc86deef3a141f64eea214faa2de0197f2",
+      "eligible": true,
+      "failed_addresses": [
+        "0x4dfc50"
+      ],
+      "code_evidence": [
+        {
+          "address": "0x4dfc50",
+          "provider_name": "FUN_004dfc50",
+          "kind": "PE-decoded-prologue-and-verified-direct-call-and-frameRealtime-object-construction",
+          "name_attribution": "Ui_frameRealtime::setupUi inferred from the native GUI construction contract, not a recovered COFF symbol",
+          "section": {
+            "name": ".text",
+            "rva": "0x1000",
+            "virtual_size": 1167744,
+            "raw_size": 1167872,
+            "raw_offset": 1024,
+            "characteristics": "0x60500060"
+          },
+          "prologue": [
+            {
+              "va": "0x4dfc50",
+              "bytes": "55",
+              "mnemonic": "push",
+              "operands": "ebp"
+            },
+            {
+              "va": "0x4dfc51",
+              "bytes": "89e5",
+              "mnemonic": "mov",
+              "operands": "ebp, esp"
+            },
+            {
+              "va": "0x4dfc53",
+              "bytes": "57",
+              "mnemonic": "push",
+              "operands": "edi"
+            }
+          ],
+          "verified_direct_callers": [
+            {
+              "call_va": "0x40ed30",
+              "caller": "0x40ecc0",
+              "export_sha256": "281d950f1818d94325317985c9fcde7c40e89bea1f3b16f7e9ac4aa9490ab696"
+            }
+          ],
+          "object_name_literals": [
+            {
+              "va": "0x5221ad",
+              "bytes": "6672616d655265616c74696d65",
+              "text": "frameRealtime"
+            }
+          ],
+          "retained_sections_equal": [
+            {
+              "name": ".text",
+              "rva": "0x1000",
+              "sha256": "2505411c14f4b5790540bf7286084da4cbef960d15ec582bd69c8fe9752fed1f",
+              "bytes": 1167872
+            },
+            {
+              "name": ".rdata",
+              "rva": "0x120000",
+              "sha256": "a90875c3e8335ed0717158c79305029ec3bbfde98ae26c92d320b7c5fcd61440",
+              "bytes": 10531328
+            },
+            {
+              "name": ".idata",
+              "rva": "0xb58000",
+              "sha256": "d180468be318925d9192f59ea07f531db15db1c45769237a115de46ec16975b7",
+              "bytes": 49152
+            }
+          ],
+          "evidence_path": "/data/analysis/reports/windows-v1_4-v1_7-realtime-ui-entry-proof-20261205.json",
+          "evidence_sha256": "ca3ae87b49578de944f2824a956f3d9bfcd60d682eb42aee5867f52b38f66311",
+          "semantic_coverage": "unknown"
+        }
+      ],
+      "prior_60s_state": "not_started_budget"
+    }
+  ],
+  "nonselected_remaining_failures": [
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "target_sha256": "2db71ada2b39a76b819fb6d6a3a4cbebee7fe01e7b029b09b7d658d2f75ab059",
+      "remaining_failed_rows": 1,
+      "reason": "outside-final-six-image-selection; retained in baseline"
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "target_sha256": "05b95a5b6375b9ab0fb5bbcc7bae2a818ae86bd79850e89dc2a214eaac1143a5",
+      "remaining_failed_rows": 1,
+      "reason": "outside-final-six-image-selection; retained in baseline"
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "target_sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "remaining_failed_rows": 1,
+      "reason": "outside-final-six-image-selection; retained in baseline"
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "target_sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "remaining_failed_rows": 1,
+      "reason": "outside-final-six-image-selection; retained in baseline"
+    }
+  ],
+  "limitations": [
+    "Eligibility corroborates a function entry, not its complete extent or semantic correctness.",
+    "ELF analysis load slides and ARM Thumb symbol tagging are explicit.",
+    "The V1.7 job did not start in the60-second wave due to the global budget; its canonical historical deadline remains unchanged.",
+    "No excluded or non-selected failure is removed from any denominator.",
+    "This is the final timeout escalation in the current pass."
+  ]
+}

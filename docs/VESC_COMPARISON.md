@@ -320,6 +320,23 @@ The new `scripts/vesc_uart.py` and `scripts/vesc_can.py` modules are independent
 
 [`analysis-data/protocol-capabilities.json`](../analysis-data/protocol-capabilities.json) records the current framing, command namespaces, BLE profiles, CAN envelopes and configuration/firmware boundaries as scoped claims. Every claim names its build/document scope and evidence references. A null value with UNKNOWN confidence is an unresolved observation, not a feature flag set to false.
 
+The 5 December reconciliation records 32 claims, 14 scopes and 30 sources. It preserves the older VESC pins and adds a distinct current Tool BLE claim, plus the independently established Windows V1.7 firmware stream. Android firmware ACK/timer semantics are enriched with the corrected native evidence. Derived state models and offline codecs are referenced separately from native/source evidence; neither hardware validation nor coverage of every Flipsky version is claimed.
+
 Use the matrix to choose adapters and label capability support; it is not permission to transmit commands or evidence that every released Flipsky version behaves identically. Capture and replay code should retain the protocol family alongside the command byte. Checks at the 255/256 boundary must distinguish canonical transmitter output from the broader parser acceptance, and the 10,000-byte application defaults from the representable wire length.
 
 This update re-read the pinned VESC source files and reconciled the existing hash/address-backed FTESC reports. It does not claim a new hardware capture or a complete decompilation.
+
+
+## DA32 and VESC float32-auto — 5 December 2026
+
+The [source-pinned numerical comparison](DA32_VESC_FLOAT32_AUTO_COMPARISON_2026-12-05.md)
+compares the recovered Flipsky DA32 helper with the current VESC Tool and
+firmware float32-auto implementations. Their mantissa/exponent decode
+formula agrees, while the VESC encoders apply an absolute-value clamp below
+`1.5e-38` that is absent from the established Flipsky helpers. This includes
+some normal binary32 numbers: the minimum positive normal `2^-126` is
+predicted to encode as `00800000` in Flipsky and zero in both VESC helpers.
+The report also distinguishes Tool's double-before-conversion threshold
+from the firmware's already-float input. These are source/formula findings
+under explicit floating-point assumptions, not device observations or
+whole-protocol compatibility. No VESC codec was changed by this comparison.

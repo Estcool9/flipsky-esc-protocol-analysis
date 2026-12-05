@@ -1,0 +1,732 @@
+{
+  "analysis_date": "2026-12-05",
+  "distributions": [
+    {
+      "archive_member_count": 290,
+      "distribution_id": "android-v1_4",
+      "elf_header_checks_completed": 280,
+      "kind": "apk_zip",
+      "native_library_occurrences": 280,
+      "other_members": [
+        {
+          "category_in_original_inventory": "resource",
+          "path": "AndroidManifest.xml",
+          "recorded_sha256": "f1dd203d5b56fd0f86dbea448b3e0cd6ab1224dbc06e1f2b8ebde26aadc0e4d7",
+          "size_bytes": 9460
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "META-INF/CERT.RSA",
+          "recorded_sha256": null,
+          "size_bytes": 1159
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "META-INF/CERT.SF",
+          "recorded_sha256": null,
+          "size_bytes": 31611
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "META-INF/MANIFEST.MF",
+          "recorded_sha256": null,
+          "size_bytes": 31568
+        },
+        {
+          "category_in_original_inventory": "resource",
+          "path": "assets/android_rcc_bundle.rcc",
+          "recorded_sha256": "d272ad2fffa1a187d82f6d146d9505ab8f769184ce54373ba44be36c0d9ba896",
+          "size_bytes": 2361554
+        },
+        {
+          "category_in_original_inventory": "dex",
+          "path": "classes.dex",
+          "recorded_sha256": "0fd23da8b52c72f21a430be44d5076092ff39117b46cbe782bbb7a0d978d4c91",
+          "size_bytes": 226716
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "res/drawable-hdpi-v4/icon.png",
+          "recorded_sha256": null,
+          "size_bytes": 31318
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "res/drawable-ldpi-v4/icon.png",
+          "recorded_sha256": null,
+          "size_bytes": 31318
+        },
+        {
+          "category_in_original_inventory": "resource",
+          "path": "res/layout/splash.xml",
+          "recorded_sha256": "8ab619a9a18164f8396865c5068b5062b32d16cdc6c7f5c63cfb7318a7bac642",
+          "size_bytes": 324
+        },
+        {
+          "category_in_original_inventory": "resource",
+          "path": "resources.arsc",
+          "recorded_sha256": "77b9067eec80002d6df2941c18046fd0fa7735aae06e9db4c52ceaa498f39398",
+          "size_bytes": 5992
+        }
+      ],
+      "outside_native_by_abi": {
+        "arm64-v8a": 69,
+        "armeabi-v7a": 69,
+        "x86": 69,
+        "x86_64": 69
+      },
+      "outside_native_name_examples": [
+        "lib/arm64-v8a/libQt5AndroidExtras_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Bluetooth_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Charts_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Core_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Gui_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Network_arm64-v8a.so"
+      ],
+      "outside_principal_native_occurrences": 276,
+      "principal_image_ids": [
+        "android-v1_4-arm64",
+        "android-v1_4-arm32",
+        "android-v1_4-x86",
+        "android-v1_4-x86_64"
+      ],
+      "principal_native_occurrences": 4,
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/android-v1_4/Flipsky_ESC_Tool.apk",
+      "source_rehashed_now": true,
+      "source_sha256": "81737802180f8e09b2fe71050c4ee307f0020c88d15d6117a5b2eb27e80e7a9f"
+    },
+    {
+      "archive_member_count": 150,
+      "distribution_id": "android-v1_5",
+      "elf_header_checks_completed": 140,
+      "kind": "apk_zip",
+      "native_library_occurrences": 140,
+      "other_members": [
+        {
+          "category_in_original_inventory": "resource",
+          "path": "AndroidManifest.xml",
+          "recorded_sha256": "f230eb7b42d7d5b09dedb09930c8225a7b59a985933a25da75cbd3001f32d9e6",
+          "size_bytes": 9460
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "META-INF/CERT.RSA",
+          "recorded_sha256": null,
+          "size_bytes": 1159
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "META-INF/CERT.SF",
+          "recorded_sha256": null,
+          "size_bytes": 16932
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "META-INF/MANIFEST.MF",
+          "recorded_sha256": null,
+          "size_bytes": 16889
+        },
+        {
+          "category_in_original_inventory": "resource",
+          "path": "assets/android_rcc_bundle.rcc",
+          "recorded_sha256": "d272ad2fffa1a187d82f6d146d9505ab8f769184ce54373ba44be36c0d9ba896",
+          "size_bytes": 2361554
+        },
+        {
+          "category_in_original_inventory": "dex",
+          "path": "classes.dex",
+          "recorded_sha256": "20b2555470a6688165b919faa043c969b1c45e5cf0780b3a326799efd008f91b",
+          "size_bytes": 226716
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "res/drawable-hdpi-v4/icon.png",
+          "recorded_sha256": null,
+          "size_bytes": 31318
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "res/drawable-ldpi-v4/icon.png",
+          "recorded_sha256": null,
+          "size_bytes": 31318
+        },
+        {
+          "category_in_original_inventory": "resource",
+          "path": "res/layout/splash.xml",
+          "recorded_sha256": "8ab619a9a18164f8396865c5068b5062b32d16cdc6c7f5c63cfb7318a7bac642",
+          "size_bytes": 324
+        },
+        {
+          "category_in_original_inventory": "resource",
+          "path": "resources.arsc",
+          "recorded_sha256": "d974f0b18d2ad22a10f482815e198f21de8527215625271d5caf4795fc6843ec",
+          "size_bytes": 4144
+        }
+      ],
+      "outside_native_by_abi": {
+        "arm64-v8a": 69,
+        "armeabi-v7a": 69
+      },
+      "outside_native_name_examples": [
+        "lib/arm64-v8a/libQt5AndroidExtras_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Bluetooth_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Charts_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Core_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Gui_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Network_arm64-v8a.so"
+      ],
+      "outside_principal_native_occurrences": 138,
+      "principal_image_ids": [
+        "android-v1_5-arm64",
+        "android-v1_5-arm32"
+      ],
+      "principal_native_occurrences": 2,
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/android-v1_5/Flipsky_ESC_Tool.apk",
+      "source_rehashed_now": true,
+      "source_sha256": "35e6ec43fddd08071e7ec61fb4be5534cc6fc16ad9aaf431d3723eeda25dffc9"
+    },
+    {
+      "archive_member_count": 148,
+      "distribution_id": "android-v1_6",
+      "elf_header_checks_completed": 138,
+      "kind": "apk_zip",
+      "native_library_occurrences": 138,
+      "other_members": [
+        {
+          "category_in_original_inventory": "resource",
+          "path": "AndroidManifest.xml",
+          "recorded_sha256": "c1e3ffe2cd21440452bc7c6f48547c404dae794821c00470964437d2098985e7",
+          "size_bytes": 9460
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "META-INF/CERT.RSA",
+          "recorded_sha256": null,
+          "size_bytes": 1159
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "META-INF/CERT.SF",
+          "recorded_sha256": null,
+          "size_bytes": 16736
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "META-INF/MANIFEST.MF",
+          "recorded_sha256": null,
+          "size_bytes": 16693
+        },
+        {
+          "category_in_original_inventory": "resource",
+          "path": "assets/android_rcc_bundle.rcc",
+          "recorded_sha256": "d272ad2fffa1a187d82f6d146d9505ab8f769184ce54373ba44be36c0d9ba896",
+          "size_bytes": 2361554
+        },
+        {
+          "category_in_original_inventory": "dex",
+          "path": "classes.dex",
+          "recorded_sha256": "380f0165335e01c17acebc154577bf5baa4aa7548279a76473fdca78d9086df1",
+          "size_bytes": 226716
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "res/drawable-hdpi-v4/icon.png",
+          "recorded_sha256": null,
+          "size_bytes": 31318
+        },
+        {
+          "category_in_original_inventory": "other",
+          "path": "res/drawable-ldpi-v4/icon.png",
+          "recorded_sha256": null,
+          "size_bytes": 31318
+        },
+        {
+          "category_in_original_inventory": "resource",
+          "path": "res/layout/splash.xml",
+          "recorded_sha256": "8ab619a9a18164f8396865c5068b5062b32d16cdc6c7f5c63cfb7318a7bac642",
+          "size_bytes": 324
+        },
+        {
+          "category_in_original_inventory": "resource",
+          "path": "resources.arsc",
+          "recorded_sha256": "15f8f809e8d5eac4ba5dfb32a4823cb96ed2373d110a75e8ae89d455e0911739",
+          "size_bytes": 4036
+        }
+      ],
+      "outside_native_by_abi": {
+        "arm64-v8a": 68,
+        "armeabi-v7a": 68
+      },
+      "outside_native_name_examples": [
+        "lib/arm64-v8a/libQt5AndroidExtras_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Bluetooth_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Charts_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Core_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Gui_arm64-v8a.so",
+        "lib/arm64-v8a/libQt5Network_arm64-v8a.so"
+      ],
+      "outside_principal_native_occurrences": 136,
+      "principal_image_ids": [
+        "android-v1_6-arm64",
+        "android-v1_6-arm32"
+      ],
+      "principal_native_occurrences": 2,
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/android-v1_6/Flipsky_ESC_Tool_V1.6.apk",
+      "source_rehashed_now": true,
+      "source_sha256": "26404ff6467971ff7c0fedbe1f326c6b0ccb5722571b7309d9913818960b4d7e"
+    },
+    {
+      "distribution_id": "macos-v1_4-20241113",
+      "extraction_manifest": {
+        "path": "/data/analysis/extracted/macos-v1_4-20261204/extraction-manifest.json",
+        "sha256": "f77ebe317f4ae5c34a6d56a613f221c096b6ae1a7cc398a3c33bffaca5b5290e"
+      },
+      "filesystem_entries": 203,
+      "kind": "dmg_udif",
+      "listing_reproduced_now": true,
+      "original_selected_extraction_files": 4,
+      "outside_principal_regular_files": 73,
+      "outside_regular_by_location": {
+        "Frameworks": 48,
+        "Info.plist": 1,
+        "PkgInfo": 1,
+        "PlugIns": 21,
+        "Resources": 2
+      },
+      "outside_regular_name_examples": [
+        "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/PlugIns/platforminputcontexts/libqtvirtualkeyboardplugin.dylib",
+        "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/PlugIns/platforms/libqcocoa.dylib",
+        "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/PlugIns/printsupport/libcocoaprintersupport.dylib",
+        "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/PlugIns/styles/libqmacstyle.dylib",
+        "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/PlugIns/bearer/libqgenericbearer.dylib",
+        "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/PlugIns/iconengines/libqsvgicon.dylib"
+      ],
+      "preserved_listing": {
+        "path": "/data/analysis/extracted/macos-v1_4-20261204/archive-listing.txt",
+        "sha256": "b7f13d4ced6c61b158661a862fdf6ff3a37d346306c0b41f7024c0913218476e"
+      },
+      "principal_image_ids": [
+        "macos-v1_4"
+      ],
+      "regular_file_occurrences": 74,
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/macos-v1_4-20241113/Flipsky_ESC_Tool_V1.4_20241113_beta.dmg",
+      "source_rehashed_now": true,
+      "source_sha256": "cbbe51f29e3f2736c3a38f4bd785b233e3d57fa5e98d020f576bf5a602d5d549",
+      "symlink_occurrences": 48,
+      "technical_listing_records": 204
+    },
+    {
+      "distribution_id": "macos-v1_5-20250511",
+      "extraction_manifest": {
+        "path": "/data/analysis/extracted/macos-v1_5-20261204/extraction-manifest.json",
+        "sha256": "e3921b13f91c6c2c17ac3a98242ce3ac2a44477a540164dd9041337958ec4f60"
+      },
+      "filesystem_entries": 203,
+      "kind": "dmg_udif",
+      "listing_reproduced_now": true,
+      "original_selected_extraction_files": 4,
+      "outside_principal_regular_files": 73,
+      "outside_regular_by_location": {
+        "Frameworks": 48,
+        "Info.plist": 1,
+        "PkgInfo": 1,
+        "PlugIns": 21,
+        "Resources": 2
+      },
+      "outside_regular_name_examples": [
+        "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/PlugIns/platforminputcontexts/libqtvirtualkeyboardplugin.dylib",
+        "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/PlugIns/platforms/libqcocoa.dylib",
+        "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/PlugIns/printsupport/libcocoaprintersupport.dylib",
+        "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/PlugIns/styles/libqmacstyle.dylib",
+        "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/PlugIns/bearer/libqgenericbearer.dylib",
+        "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/PlugIns/iconengines/libqsvgicon.dylib"
+      ],
+      "preserved_listing": {
+        "path": "/data/analysis/extracted/macos-v1_5-20261204/archive-listing.txt",
+        "sha256": "b1a40d3051a4a3c2931a22e86ede34c46242929a587599390e4b718b5f704cd1"
+      },
+      "principal_image_ids": [
+        "macos-v1_5"
+      ],
+      "regular_file_occurrences": 74,
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/macos-v1_5-20250511/Flipsky_ESC_Tool_V1.5_20250511.dmg",
+      "source_rehashed_now": true,
+      "source_sha256": "96601fd43e3a4e6e735036a32c21d5bb1c0d635a98b2e5d4bb65d426518b212f",
+      "symlink_occurrences": 48,
+      "technical_listing_records": 204
+    },
+    {
+      "distribution_id": "macos-v1_6-20251014",
+      "extraction_manifest": {
+        "path": "/data/analysis/extracted/macos-v1_6-20261204/extraction-manifest.json",
+        "sha256": "b9e26c68a70c30c5b6e81dabbe93ffa899cbfadb41ab24ca6c2ee1311f4ca9e8"
+      },
+      "filesystem_entries": 203,
+      "kind": "dmg_udif",
+      "listing_reproduced_now": true,
+      "original_selected_extraction_files": 4,
+      "outside_principal_regular_files": 73,
+      "outside_regular_by_location": {
+        "Frameworks": 48,
+        "Info.plist": 1,
+        "PkgInfo": 1,
+        "PlugIns": 21,
+        "Resources": 2
+      },
+      "outside_regular_name_examples": [
+        "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/PlugIns/platforminputcontexts/libqtvirtualkeyboardplugin.dylib",
+        "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/PlugIns/platforms/libqcocoa.dylib",
+        "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/PlugIns/printsupport/libcocoaprintersupport.dylib",
+        "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/PlugIns/styles/libqmacstyle.dylib",
+        "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/PlugIns/bearer/libqgenericbearer.dylib",
+        "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/PlugIns/iconengines/libqsvgicon.dylib"
+      ],
+      "preserved_listing": {
+        "path": "/data/analysis/extracted/macos-v1_6-20261204/archive-listing.txt",
+        "sha256": "f7041be8bd8f25db33a4bf845d772aebd1c75389eb0131893db6e92a8cc9923d"
+      },
+      "principal_image_ids": [
+        "macos-v1_6"
+      ],
+      "regular_file_occurrences": 74,
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/macos-v1_6-20251014/Flipsky_ESC_Tool_V1.6_20251014.dmg",
+      "source_rehashed_now": true,
+      "source_sha256": "eb183f54412df2d512f4fc350dcf113f0f80c737026c716045fa320cd36cfadd",
+      "symlink_occurrences": 48,
+      "technical_listing_records": 204
+    },
+    {
+      "distribution_id": "windows-v1_1",
+      "exact_main_extraction_proof": [],
+      "exact_main_vfs_members": 0,
+      "kind": "pe",
+      "outside_principal_vfs_files": 48,
+      "outside_vfs_categories": {
+        "dll-named-candidate": 26,
+        "other-file": 22
+      },
+      "outside_vfs_name_examples": [
+        "D3Dcompiler_47.dll",
+        "iconengines/qsvgicon.dll",
+        "imageformats/qgif.dll",
+        "imageformats/qicns.dll",
+        "imageformats/qico.dll",
+        "imageformats/qjpeg.dll",
+        "imageformats/qsvg.dll",
+        "imageformats/qtga.dll"
+      ],
+      "principal_image_ids": [
+        "windows-v1_1-restored"
+      ],
+      "principal_placement": "metadata-restoration-for-static-analysis",
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_1/Flipsky_ESC_Tool_V1.1.exe",
+      "source_rehashed_now": true,
+      "source_sha256": "36933cdc24993ccc3386ea30540046b7c0eb4b915280b7d4720f239f072727fc",
+      "vfs_file_occurrences": 48,
+      "vfs_nodes": 55,
+      "wrapper_metric": "separate from the 20 principal images; may appear in broader native export snapshots"
+    },
+    {
+      "distribution_id": "windows-v1_2",
+      "exact_main_extraction_proof": [],
+      "exact_main_vfs_members": 0,
+      "kind": "pe",
+      "outside_principal_vfs_files": 51,
+      "outside_vfs_categories": {
+        "dll-named-candidate": 29,
+        "other-file": 22
+      },
+      "outside_vfs_name_examples": [
+        "D3Dcompiler_47.dll",
+        "iconengines/qsvgicon.dll",
+        "imageformats/qgif.dll",
+        "imageformats/qicns.dll",
+        "imageformats/qico.dll",
+        "imageformats/qjpeg.dll",
+        "imageformats/qsvg.dll",
+        "imageformats/qtga.dll"
+      ],
+      "principal_image_ids": [
+        "windows-v1_2-restored"
+      ],
+      "principal_placement": "metadata-restoration-for-static-analysis",
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_2/Flipsky_ESC_Tool_V1.2.exe",
+      "source_rehashed_now": true,
+      "source_sha256": "646f54ec2a6c7b448920f9327d5bef248afdbe2de9b3c150c16e6df196776236",
+      "vfs_file_occurrences": 51,
+      "vfs_nodes": 58,
+      "wrapper_metric": "separate from the 20 principal images; may appear in broader native export snapshots"
+    },
+    {
+      "distribution_id": "windows-v1_3",
+      "exact_main_extraction_proof": [],
+      "exact_main_vfs_members": 0,
+      "kind": "pe",
+      "outside_principal_vfs_files": 51,
+      "outside_vfs_categories": {
+        "dll-named-candidate": 29,
+        "other-file": 22
+      },
+      "outside_vfs_name_examples": [
+        "D3Dcompiler_47.dll",
+        "iconengines/qsvgicon.dll",
+        "imageformats/qgif.dll",
+        "imageformats/qicns.dll",
+        "imageformats/qico.dll",
+        "imageformats/qjpeg.dll",
+        "imageformats/qsvg.dll",
+        "imageformats/qtga.dll"
+      ],
+      "principal_image_ids": [
+        "windows-v1_3-restored"
+      ],
+      "principal_placement": "metadata-restoration-for-static-analysis",
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_3/Flipsky_ESC_Tool_V1.3.exe",
+      "source_rehashed_now": true,
+      "source_sha256": "a11061dd9ae9e1b4d6ad7680b0881e3fd4ca4609a9abb745137d93e12528fe72",
+      "vfs_file_occurrences": 51,
+      "vfs_nodes": 58,
+      "wrapper_metric": "separate from the 20 principal images; may appear in broader native export snapshots"
+    },
+    {
+      "distribution_id": "windows-v1_4-20240826",
+      "exact_main_extraction_proof": [],
+      "exact_main_vfs_members": 0,
+      "kind": "pe",
+      "outside_principal_vfs_files": 23,
+      "outside_vfs_categories": {
+        "dll-named-candidate": 23
+      },
+      "outside_vfs_name_examples": [
+        "imageformats/qgif.dll",
+        "imageformats/qicns.dll",
+        "imageformats/qico.dll",
+        "imageformats/qjpeg.dll",
+        "imageformats/qsvg.dll",
+        "imageformats/qtga.dll",
+        "imageformats/qtiff.dll",
+        "imageformats/qwbmp.dll"
+      ],
+      "principal_image_ids": [
+        "windows-v1_4-20240826-restored"
+      ],
+      "principal_placement": "metadata-restoration-for-static-analysis",
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_4-20240826/Flipsky_ESC_Tool_V1.4_20240826.exe",
+      "source_rehashed_now": true,
+      "source_sha256": "3c76e4cb9930583563eff1ab12179014a51e0509d49e93949ccb3f3a622f258f",
+      "vfs_file_occurrences": 23,
+      "vfs_nodes": 30,
+      "wrapper_metric": "separate from the 20 principal images; may appear in broader native export snapshots"
+    },
+    {
+      "distribution_id": "windows-v1_5-20250511",
+      "exact_main_extraction_proof": [],
+      "exact_main_vfs_members": 0,
+      "kind": "pe",
+      "outside_principal_vfs_files": 55,
+      "outside_vfs_categories": {
+        "dll-named-candidate": 33,
+        "other-file": 22
+      },
+      "outside_vfs_name_examples": [
+        "D3Dcompiler_47.dll",
+        "iconengines/qsvgicon.dll",
+        "imageformats/qgif.dll",
+        "imageformats/qicns.dll",
+        "imageformats/qico.dll",
+        "imageformats/qjpeg.dll",
+        "imageformats/qsvg.dll",
+        "imageformats/qtga.dll"
+      ],
+      "principal_image_ids": [
+        "windows-v1_5-20250511-restored"
+      ],
+      "principal_placement": "metadata-restoration-for-static-analysis",
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_5-20250511/Flipsky_ESC_Tool_V1.5_20250511.exe",
+      "source_rehashed_now": true,
+      "source_sha256": "6aff4ac60b4d0ed872b23acb397f53c5942622948f8dbfcbd0bc2a2a919b73b4",
+      "vfs_file_occurrences": 55,
+      "vfs_nodes": 62,
+      "wrapper_metric": "separate from the 20 principal images; may appear in broader native export snapshots"
+    },
+    {
+      "distribution_id": "windows-v1_6-20251014",
+      "exact_main_extraction_proof": [],
+      "exact_main_vfs_members": 0,
+      "kind": "pe",
+      "outside_principal_vfs_files": 55,
+      "outside_vfs_categories": {
+        "dll-named-candidate": 33,
+        "other-file": 22
+      },
+      "outside_vfs_name_examples": [
+        "D3Dcompiler_47.dll",
+        "iconengines/qsvgicon.dll",
+        "imageformats/qgif.dll",
+        "imageformats/qicns.dll",
+        "imageformats/qico.dll",
+        "imageformats/qjpeg.dll",
+        "imageformats/qsvg.dll",
+        "imageformats/qtga.dll"
+      ],
+      "principal_image_ids": [
+        "windows-v1_6-20251014-restored"
+      ],
+      "principal_placement": "metadata-restoration-for-static-analysis",
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_6-20251014/Flipsky_ESC_Tool_V1.6_20251014.exe",
+      "source_rehashed_now": true,
+      "source_sha256": "1dc93bd84f4dab1a3ee7b3946fa0522c78fc870227523d8d5fe6d6e187ea2b07",
+      "vfs_file_occurrences": 55,
+      "vfs_nodes": 62,
+      "wrapper_metric": "separate from the 20 principal images; may appear in broader native export snapshots"
+    },
+    {
+      "distribution_id": "windows-v1_6-20260806",
+      "exact_main_extraction_proof": [
+        {
+          "path": "/data/analysis/extracted/evb-v1_6-20260806-20261204/vfs-main/extraction-manifest.json",
+          "sha256": "df71eb061ebd6ba9aff939d533e3bd495975bb1bcfee8ee752177c85110720da"
+        }
+      ],
+      "exact_main_vfs_members": 1,
+      "kind": "pe",
+      "outside_principal_vfs_files": 71,
+      "outside_vfs_categories": {
+        "dll-named-candidate": 49,
+        "other-file": 22
+      },
+      "outside_vfs_name_examples": [
+        "bearer/qgenericbearer.dll",
+        "D3Dcompiler_47.dll",
+        "iconengines/qsvgicon.dll",
+        "imageformats/qgif.dll",
+        "imageformats/qicns.dll",
+        "imageformats/qico.dll",
+        "imageformats/qjpeg.dll",
+        "imageformats/qsvg.dll"
+      ],
+      "principal_image_ids": [
+        "windows-v1_6-20260806-embedded-original"
+      ],
+      "principal_placement": "exact-vfs-extraction",
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_6-20260806/Flipsky_ESC_Tool_V1.6_20260806.exe",
+      "source_rehashed_now": true,
+      "source_sha256": "94cfd851a5ccce38b8c42c9f154128e10fa2906ce9efc9cddfa39c4a00361a03",
+      "vfs_file_occurrences": 72,
+      "vfs_nodes": 83,
+      "wrapper_metric": "separate from the 20 principal images; may appear in broader native export snapshots"
+    },
+    {
+      "distribution_id": "windows-v1_6-20260912",
+      "exact_main_extraction_proof": [
+        {
+          "path": "/data/analysis/extracted/evb-v1_6-20260912-20261204/vfs-main/extraction-manifest.json",
+          "sha256": "a0a60282fa5b5c95baf5a7fe22ba4e85b2c5bae7a902198fdb87e468bf66716b"
+        }
+      ],
+      "exact_main_vfs_members": 1,
+      "kind": "pe",
+      "outside_principal_vfs_files": 71,
+      "outside_vfs_categories": {
+        "dll-named-candidate": 49,
+        "other-file": 22
+      },
+      "outside_vfs_name_examples": [
+        "bearer/qgenericbearer.dll",
+        "D3Dcompiler_47.dll",
+        "iconengines/qsvgicon.dll",
+        "imageformats/qgif.dll",
+        "imageformats/qicns.dll",
+        "imageformats/qico.dll",
+        "imageformats/qjpeg.dll",
+        "imageformats/qsvg.dll"
+      ],
+      "principal_image_ids": [
+        "windows-v1_6-20260912-embedded-original"
+      ],
+      "principal_placement": "exact-vfs-extraction",
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_6-20260912/Flipsky_ESC_Tool_V1.6_20260912.exe",
+      "source_rehashed_now": true,
+      "source_sha256": "051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968",
+      "vfs_file_occurrences": 72,
+      "vfs_nodes": 83,
+      "wrapper_metric": "separate from the 20 principal images; may appear in broader native export snapshots"
+    },
+    {
+      "distribution_id": "windows-v1_7-20261029",
+      "exact_main_extraction_proof": [
+        {
+          "path": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/extraction-manifest.json",
+          "sha256": "74b030e5fa9e8505269912a58f8bc428bb5ef56cbf0fb089798201018a2a5b3a"
+        }
+      ],
+      "exact_main_vfs_members": 1,
+      "kind": "pe",
+      "outside_principal_vfs_files": 71,
+      "outside_vfs_categories": {
+        "dll-named-candidate": 49,
+        "other-file": 22
+      },
+      "outside_vfs_name_examples": [
+        "bearer/qgenericbearer.dll",
+        "D3Dcompiler_47.dll",
+        "iconengines/qsvgicon.dll",
+        "imageformats/qgif.dll",
+        "imageformats/qicns.dll",
+        "imageformats/qico.dll",
+        "imageformats/qjpeg.dll",
+        "imageformats/qsvg.dll"
+      ],
+      "principal_image_ids": [
+        "windows-v1_7-embedded-original"
+      ],
+      "principal_placement": "exact-vfs-extraction",
+      "source_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_7-20261029/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "source_rehashed_now": true,
+      "source_sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38",
+      "vfs_file_occurrences": 72,
+      "vfs_nodes": 83,
+      "wrapper_metric": "separate from the 20 principal images; may appear in broader native export snapshots"
+    }
+  ],
+  "full_evidence": {
+    "payload": "distribution-scope-20261205.json.gz.b64",
+    "payload_sha256": "8f452256ad60a8eb54b967a010ca975fba686ca4262372e3e6f75c3ef20c41a9",
+    "uncompressed_bytes": 514277,
+    "uncompressed_sha256": "3d0b2ba8ab3a6b96d8989edbc4ecc3f96c8ab5f4551432c37892b8c05101464e"
+  },
+  "inputs": [
+    {
+      "path": "/data/analysis/reports/corpus-inventory-v2-20261204.json",
+      "sha256": "a95d06b7049ffb95b65036b823b259e5a5d1ac5a647c0c2862564d564aab6c77"
+    },
+    {
+      "path": "/data/analysis/reports/windows-evb-inventory-20261204.json",
+      "sha256": "1c11f5abde0f848f7c18b2eea7ed25c29a930b6019fac2f44179c085290d8dac"
+    }
+  ],
+  "limitations": [
+    "These are scope/occurrence counts, not function-discovery or semantic-completion denominators.",
+    "Exclusion from the 20-image metric does not mean no prior targeted analysis exists for that component.",
+    "Qt-like filenames, plugin directories and library suffixes do not prove authorship, upstream version, license or unmodified official-library identity.",
+    "Windows VFS member contents and macOS dependency formats/hashes are not recovered by this audit; names and declared sizes remain distinct from content verification.",
+    "Android library hashes come from the preserved fully hashed inventory; optional current reads verify container identity, listing and ELF headers, not fresh per-library full SHA-256.",
+    "Repeated library occurrences are not distinct implementations; only the APK content hashes support the stated deduplication.",
+    "Embedded QML/RCC/XML/firmware assets within selected native images are not semantically covered by counting decompiled native function bodies.",
+    "DEX/JNI glue, wrapper/loader behavior, dependencies, dynamic loading, external OS/driver components and live behavior require separate scoped evidence."
+  ],
+  "schema_version": 1,
+  "script_sha256": "f3ca2e6ec0811e215971179049665981462a8aaceab8088726286f289cdc38cd",
+  "summary": {
+    "apk_native_occurrences": 558,
+    "apk_outside_principal_distinct_native_sha256": 276,
+    "apk_outside_principal_native_occurrences": 550,
+    "distributions": 15,
+    "macos_outside_principal_regular_files": 219,
+    "principal_images": 20,
+    "windows_outside_principal_vfs_files": 496
+  },
+  "universe_scope": "One usable application image per Windows distribution, every application ABI per APK, and each macOS executable. Derived restored PE metadata is distinguished from exact archive members. Framework libraries are outside this image universe.",
+  "universe_sha256": "7624ad413446a8d0fb8783e27d9941bb6668eb9a0fc472954eea00e14d6c6040",
+  "whole_software_reconstruction_percent": null
+}

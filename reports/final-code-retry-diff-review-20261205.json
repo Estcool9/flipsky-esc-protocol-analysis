@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-05",
+  "verdict": "no-blocker-in-reviewed-diff",
+  "reconstruction": {
+    "reason": "Local workspace became inaccessible; report regenerated from the exact deployed source files and the previously recorded reviewed SHA-256 values.",
+    "original_local_report_is_not_claimed_byte_identical": true,
+    "source_host": "CT107 /data/analysis/reports; hash-verified copies on OpenTerminal",
+    "patch_format": "Python difflib.unified_diff, scripts/ filenames, default three-line context"
+  },
+  "reviewed_scripts": [
+    {
+      "before": "prepare_application_deadline_retry.py",
+      "before_sha256": "3483628485d8cdc57a6af77ede4d7098780821cf13516efb24e06164e837e704",
+      "after": "prepare_final_code_deadline_retry.py",
+      "after_sha256": "f7bf8887628e6a101feb166adf5520bc984ced9814d2d59b9ad41aa18794dc4c"
+    },
+    {
+      "before": "run_rea_corpus_retry_reviewed.py",
+      "before_sha256": "03a68d88a45116182c97e3f781ac6a740de1070c2fa946bcec0f859101ab7256",
+      "after": "run_rea_final_code_retry_reviewed.py",
+      "after_sha256": "364d91b3cf21e7ad8fd57b4f0639595ec15c05ef33e0344439e3a29d7a410bef"
+    },
+    {
+      "before": "run_application_retry_queue_20261205.py",
+      "before_sha256": "344f6035c4f1a41e5eec2798a5bcd1ef3630655ee2cd04d73f0f089d276b5962",
+      "after": "run_final_code_retry_queue_20261205.py",
+      "after_sha256": "727afd12d60de2881a42bbfe78807ed64e53baf03d5ea880ef5258152bbfa5eb"
+    },
+    {
+      "before": "consolidate_corpus_snapshot_with_retry.py",
+      "before_sha256": "ac9d91e76aabd7387db6ed36be01185069833bc5480d75800297dffc8a77b497",
+      "after": "consolidate_corpus_snapshot_final_retry.py",
+      "after_sha256": "b47d178d2b0e031cd57601b8a66069dcb8d4586862b1dd110f3a1e704a305eb7"
+    }
+  ],
+  "unchanged_functions": [
+    {
+      "old": "run_rea_corpus_retry_reviewed.py",
+      "new": "run_rea_final_code_retry_reviewed.py",
+      "function": "verify_seed",
+      "source_text_identical": true,
+      "source_sha256": "c38c43847765bca34a10475370bb55354070e92f014f56ab2cbed8b37c0e4b43"
+    },
+    {
+      "old": "run_rea_corpus_retry_reviewed.py",
+      "new": "run_rea_final_code_retry_reviewed.py",
+      "function": "verify_preservation",
+      "source_text_identical": true,
+      "source_sha256": "6309cacfc8092067ee97604c9b0f6ac29ceba01de0492403116df1ddc1886bfe"
+    },
+    {
+      "old": "consolidate_corpus_snapshot_with_retry.py",
+      "new": "consolidate_corpus_snapshot_final_retry.py",
+      "function": "from_measurement",
+      "source_text_identical": true,
+      "source_sha256": "581be6280115730a77a1aa68c95749cfb7dbf030115e4816fd0a505409af42c9"
+    }
+  ],
+  "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+  "eligibility_target_count": 6,
+  "eligibility_ids": [
+    "android-v1_4-x86",
+    "android-v1_5-arm32",
+    "android-v1_6-arm32",
+    "macos-v1_6",
+    "windows-v1_4-20240826-restored",
+    "windows-v1_7-embedded-original"
+  ],
+  "patch_sha256": "b981b46df0d6b3b7d2e921d1b1ab2fe55630f2253956108d72ec4c3385353ad5",
+  "reviewed_guards": {
+    "maximum_images": 6,
+    "function_seconds": 180,
+    "target_seconds": 600,
+    "global_seconds": 900,
+    "max_workers": 2,
+    "reserve_seconds": 210,
+    "exact_deadline_address_set_and_code_evidence": true,
+    "target_index_profile_snapshot_identity": true,
+    "seed_and_preservation_code_unchanged": true,
+    "independent_measurement_required": true,
+    "failed_to_external_not_credited_as_success": true,
+    "profile_change_rejected_by_consolidation": true
+  },
+  "native_provider_invocations_by_review": 0,
+  "target_execution": false,
+  "limits": [
+    "Static code review plus hash comparison, not a proof of all possible runtime failures.",
+    "Eligibility documents are bounded static evidence; readable pseudocode does not prove complete function discovery or correct semantics.",
+    "The final wave keeps unselected failures in the existing inventory and does not change the provider denominator."
+  ]
+}
