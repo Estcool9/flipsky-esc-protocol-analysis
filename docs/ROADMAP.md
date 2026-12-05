@@ -1,5 +1,7 @@
 # Technical roadmap — open-source Flipsky client
 
+> Current progress presentation: [project dashboard, detailed scorecard and acceptance criteria](PROJECT_PROGRESS.md). Historical readiness estimates remain separate from measured native export coverage.
+
 **Current resource/corpus update:** 2026-12-05. The dated milestones below retain their original scope; the percentage is the historical replacement-readiness estimate.
 **Historical replacement-readiness estimate: 72.6% displayed (79.9 / 110 = 72.636…%; 73% to a whole percent)** (weighted whole-product estimate; scoring table in [STATUS.md](STATUS.md); 79.9 / 110 = 72.64%).
 

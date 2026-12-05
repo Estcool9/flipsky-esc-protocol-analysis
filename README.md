@@ -2,7 +2,56 @@
 
 Static reverse engineering and protocol research for **Flipsky ESC Tool V1.1–V1.7**, including Windows, Android and macOS distributions, with a source-pinned VESC Tool comparison. Most existing semantic findings concern Windows V1.7 and Android V1.6; findings are not automatically transferable to another build. This public repository contains the evidence log, extracted application metadata, protocol documentation, offline codecs, reproducible scripts and test suite.
 
-## Current checkpoint — 5 December 2026
+<!-- BEGIN GENERATED PROJECT PROGRESS -->
+## Project progress
+
+[![Project progress: historical readiness, measured exports and hardware validation](docs/assets/project-progress.svg)](docs/PROJECT_PROGRESS.md)
+
+The project goal is a maintainable open-source desktop client with an FTESC adapter and a separate VESC/FSESC adapter, using explicit version profiles and evidence-backed protocol contracts.
+
+**Historical readiness baseline: 72.6% — 79.9 / 110 points.** The package estimates below are inherited from the earlier assessment. New export counts do not automatically rescore product readiness.
+
+### Measured coverage
+
+| Measured indicator | Result | Scope |
+|---|---:|---|
+| Principal images with a measured export | **20 / 20** | 15 supplied distributions; [image inventory](analysis-data/application-progress-20261205T1442Z.json) |
+| Verified application body files | **154,022 / 154,026 · 99.997403%** | Provider-discovered nonexternal rows; 4 remaining failures |
+| Applications plus Windows wrappers | **184,225 / 184,616 · 99.788209%** | 387 wrapper failures tracked separately; [snapshot](analysis-data/decompilation-corpus-manifest-20261205T1442Z.json) |
+| Validated hardware sessions | **0** | Exact device/firmware/transport outcomes required |
+| Whole-software semantic reconstruction | **Unknown** | No complete reviewed denominator or equivalence proof |
+
+Measurement snapshot: **2026-12-05T14:42:21.892086+00:00**. File hashes establish identity; the separate diagnostic audit flags **41,327 application files** for review. Neither measure establishes complete function discovery or semantic correctness.
+
+### Detailed work packages
+
+| Work package | Weight (points) | Baseline estimate | Earned points | Evidence and remaining work |
+|---|---:|---:|---:|---|
+| [V1.7 inventory and initial static mapping](docs/PROJECT_PROGRESS.md#inventory) | 10 | 100% | 10.0 | Original V1.7 identity and principal architecture mapped; all 15 supplied distributions acquired and hashed. **Remaining scope:** Complete function/dependency coverage and other builds' semantics remain outside this historical mapping scope. |
+| [FTESC UART framing, parser and stream handling](docs/PROJECT_PROGRESS.md#framing) | 10 | 100% | 10.0 | AA/BB framing, CRC-16/MODBUS, explicit lengths and incremental recovery implemented and tested offline. **Remaining scope:** Live timing and controller compatibility are tracked separately from this completed offline scope. |
+| [V1.7 request/response command coverage](docs/PROJECT_PROGRESS.md#commands) | 20 | 87% | 17.4 | Scoped native dispatch evidence and offline builders/decoders cover identity, telemetry and many setup operations. **Remaining scope:** Complete remaining command cases, unknown fields, errors and comparisons with reference captures. |
+| [Setup metadata, ValueSeque ordering and typed serializer](docs/PROJECT_PROGRESS.md#setup) | 10 | 95% | 9.5 | 19 profiles, 1,135 ordered entries and 17 omitted metadata entries; all 717 DA32 initializer encodings preserved. **Remaining scope:** Establish exact profile/SKU/firmware/marker selection and remaining typed edge cases. |
+| [Direct CAN and V1.7 gateway/slave routing](docs/PROJECT_PROGRESS.md#can) | 10 | 60% | 6.0 | Direct-CAN V1.4 codecs and telemetry; independently proven V1.7 outgoing 10 \| canId \| INFO prefix. **Remaining scope:** Resolve gateway reply identity/correlation, errors, timeout behavior and live transport observations. |
+| [Firmware authorization, transfer and bootloader flow](docs/PROJECT_PROGRESS.md#firmware) | 10 | 55% | 5.5 | Scoped native footer, chunking, erase/write boolean ACK mapping and timeout-only retry contracts. **Remaining scope:** Complete preflight, image/device matching, bootloader transitions, device acceptance and recovery. |
+| [Separate VESC/FSESC adapter foundations and comparison](docs/PROJECT_PROGRESS.md#vesc) | 10 | 85% | 8.5 | Separate offline framing, stream and basic CAN codecs; explicit family separation and pinned-source comparisons. **Remaining scope:** Expand response schemas, version negotiation and the supported firmware-generation policy. |
+| [Desktop client and live serial/BLE integration](docs/PROJECT_PROGRESS.md#desktop) | 15 | 20% | 3.0 | Architecture, adapter boundaries and offline foundations only. **Remaining scope:** Build the desktop shell, real serial/BLE transports, telemetry/log/replay views, configuration and connection recovery. |
+| [Reproducible extraction, offline tests and CI](docs/PROJECT_PROGRESS.md#reproducibility) | 10 | 100% | 10.0 | Hash manifests, payload restoration, deterministic regeneration and CI; latest recorded integrated suite: 286 tests. **Remaining scope:** Maintain this pipeline and add meaningful fixtures as new contracts and integrations are implemented. |
+| [Hardware validation](docs/PROJECT_PROGRESS.md#hardware) | 5 | 0% | 0.0 | No validated controller session. **Remaining scope:** Create a model/firmware/transport/scenario matrix and record reference captures and observed outcomes. |
+| **Weighted historical estimate** | **110** | **72.6%** | **79.9** | **Relative weights total 110 points.** |
+
+**Calculation:** sum(weight × baseline estimate / 100) = **79.9 points**; 79.9 / 110 × 100 = **72.636364%**, displayed as **72.6%**. Weights are relative points, so they do not need to total 100.
+
+**Desktop status:** the 20% historical credit covers architecture and offline foundations; a desktop shell and live serial/BLE integration are still to be implemented.
+
+[Evidence, acceptance criteria and update rules](docs/PROJECT_PROGRESS.md) · [Native export dashboard](docs/DECOMPILATION_PROGRESS.md) · [Remaining reconstruction work](docs/RECONSTRUCTION_REMAINING_WORK_2026-12-05.md)
+<!-- END GENERATED PROJECT PROGRESS -->
+
+## Research checkpoints
+
+<details>
+<summary>Earlier measurements and findings — 4–5 December 2026</summary>
+
+### Checkpoint — 5 December 2026, T1442Z
 
 - **New native contracts:** independent Windows V1.7 proofs resolve the [CAN prefix](docs/WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md), [BLE write mode and notification request](docs/WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md), and [firmware size/CRC footer and ACK/retry path](docs/WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md). The [Android V1.6 firmware state machine](docs/ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md) separately corrects the Android ACK interpretation. The [application-image dashboard](docs/DECOMPILATION_PROGRESS.md) separates the 20 application images from Windows wrapper observations.
 
@@ -18,7 +67,7 @@ Static reverse engineering and protocol research for **Flipsky ESC Tool V1.1–V
 - **VESC comparison refreshed at exact upstream commits:** UART framing and the selected command namespaces remain unchanged in the reviewed sources. Current VESC BLE transmission uses 20 bytes when MTU is at most 23, otherwise `min(MTU - 3, 244)`; this differs from the older pinned VESC implementation and the fixed 20-byte Flipsky paths. Configuration ACK handling and selected fault/text behavior also changed. See [source delta](docs/VESC_UPSTREAM_DELTA_2026-12-05.md). The [versioned matrix](analysis-data/protocol-capabilities.json) now records 32 claims across 14 explicit scopes and 30 sources, retaining both historical and current VESC pins.
 - **Offline VESC CAN position codec corrected:** remove the unsupported ±180-degree restriction, preserve signed-32-bit microdegree representation, and reject nonfinite/scaled-overflow inputs. The integrated offline suite now passes **286 tests**, with Python compilation also passing. These tests do not establish device compatibility.
 
-## Previous checkpoint — 4 December 2026
+### Checkpoint — 4 December 2026
 
 - The offline suite passes **220 tests** locally, including corpus triage, profile metadata, Qt resource binding and Mac evidence-provenance regressions. The earlier integration review fixes VESC wire-length accounting and a fragmentation bug that could emit a frame embedded inside another valid frame. See [integration review](reports/INTEGRATION_REVIEW_2026-12-04.md), [resource review](reports/RESOURCE_INTEGRATION_REVIEW_2026-12-04.md) and [capture API contract](docs/OFFLINE_CAPTURE_INTEGRATION.md).
 - The [protocol capabilities matrix](analysis-data/protocol-capabilities.json) records 25 scoped claims, with source and artifact scopes recorded explicitly and seven opcode collisions. [VESC comparison](docs/VESC_COMPARISON.md) distinguishes XML serialization order, signatures, BLE directions and application limits from format capacity.
@@ -26,27 +75,8 @@ Static reverse engineering and protocol research for **Flipsky ESC Tool V1.1–V
 - **TopFlow is identified:** the V1.7 Qt resource tree binds `:/ftesc/1.7/TopFlowSetupValueTable.xml` to the existing 62-parameter XML. The [binding report](docs/WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md) and [named profile map](analysis-data/windows-v1_7-named-profile-bindings.json) provide 24 named occurrences for all 19 existing profile bodies.
 - [Nine-build Windows profile comparison](docs/WINDOWS_PROFILE_CORPUS_2026-12-04.md): 94 occurrences, 24 distinct XML bodies and 17 ordered ID/type schemas. All three V1.6 builds share the same 14 XML bodies; V1.7 retains them and adds five. Full repeated enum labels and unknown metadata fields are preserved in the comparison.
 - [macOS V1.4/V1.5/V1.6 native comparison](docs/MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) proves the CAN envelope and BLE UUID roles, WriteWithoutResponse, notification CCCD and 20-byte chunks separately for each Mach-O. V1.6 changes the BLE send path and ADC signal reader; equal resource hashes do not establish equal application behavior.
-- The table below is a **historical replacement-readiness estimate**, scoped to the earlier V1.7 work packages. Its 100% inventory/mapping entry does not mean every function or every version has been recovered. No complete source reconstruction or hardware validation is claimed.
 
-> **Historical replacement-readiness estimate: 79.9 / 110 = 72.636…%, displayed as 72.6% (73% to a whole percent; 23 November 2026).** This is a weighted estimate for a complete open-source desktop replacement, not merely the offline protocol codecs. It replaces the earlier 90–92% figures, which overstated readiness because the desktop UI, actual serial/BLE transports and hardware validation are not implemented.
-
-| Work package | Relative weight (points) | Progress |
-|---|---:|---:|
-| Binary inventory and static application mapping | 10 | 100% |
-| FTESC UART framing, parser and stream handling | 10 | 100% |
-| V1.7 request/response command coverage | 20 | 87% |
-| Setup metadata, ValueSeque ordering and typed serializer | 10 | 95% |
-| Direct CAN and V1.7 gateway/slave routing | 10 | 60% |
-| Firmware authorization, transfer and bootloader flow | 10 | 55% |
-| Separate VESC/FSESC profile and source comparison | 10 | 85% |
-| Open-source desktop UI and real serial/BLE integration | 15 | 20% |
-| Reproducible extraction, unit tests and CI | 10 | 100% |
-| Hardware validation | 5 | 0% |
-| **Weighted overall estimate** | **110 points** | **72.6%** |
-
-The project goal is a maintainable open-source client with an FTESC adapter and a separate VESC/FSESC adapter. Historical GitHub Actions [run #301](https://github.com/Estcool9/flipsky-esc-protocol-analysis/actions/runs/45066338144) validated the earlier **177-test** suite. The 4 December integration review validated 193 tests and reproduced all five catalog/profile outputs byte for byte; PR #1 passed its Python 3.11 CI gate and was merged. The corpus-triage addition brings the local suite to 204 tests and adds one compressed inventory payload to the earlier 25. The 72.6% project score (73% rounded) does not mean it is ready to control an ESC: no hardware session has been validated and all encoders are offline-only.
-
-See [STATUS](docs/STATUS.md), [ROADMAP](docs/ROADMAP.md), [PROGRESS_LOG](docs/PROGRESS_LOG.md), [OPENWEBUI_SUBAGENT_SETUP](docs/OPENWEBUI_SUBAGENT_SETUP.md), [NEXTCLOUD_SOFTWARE_INVENTORY](docs/NEXTCLOUD_SOFTWARE_INVENTORY.md), [TOOLING_AUDIT](docs/TOOLING_AUDIT.md) and [ANALYSIS_CHECKPOINT](docs/ANALYSIS_CHECKPOINT.md) for scoring, source inventory, tooling and blockers.
+</details>
 
 ## Artifact under analysis
 
@@ -163,7 +193,7 @@ Important version differences:
 
 The Windows V1.6 follow-on is a static comparison against V1.7, not a separate claim of live-device compatibility.
 
-- **Sub-workstream progress: 85%** (the whole-product weighted estimate remains **72.6%**).
+- **Historical sub-workstream estimate: 85%** (the separate historical replacement-readiness baseline is **72.6%**).
 - Reconstructed the V1.6 `FtescLowLevelFace` AA/BB frame builder, candidate parser and incremental receive path; matched their roles against V1.7.
 - Decoded the full `UartComm` Qt meta-object: **50 methods, 19 signals and 31 slots/invokable methods**.
 - Mapped **19 INFO response commands** to their Qt signal wrappers; field layouts are fully implemented only where supported by native readers/markers.
@@ -171,7 +201,7 @@ The Windows V1.6 follow-on is a static comparison against V1.7, not a separate c
 - Verified numeric readers: signed S32/S16 and raw U8/U16/U32 byte readers use big-endian order; PPM/ADC/IMU scaling matches the existing codecs. Corrected CMD14 NUL-terminated text handling while keeping CMD24's full QByteArray.
 - Cross-build static trace, corrected on 5 December: the shared CMD22/CMD21 import is `QByteArray::replace(int,int,QByteArray const&)`. The source arrays are copied in full, with no 16/12-byte source limit in these helpers. The same three builds independently prove the CAN prefix. See [the corrected byte-array contracts](docs/WINDOWS_V1_6_QBYTEARRAY_CONTRACTS_2026-12-05.md).
 - Mapped six static `VirtualProtect` call sites per Windows V1.6 build: a six-byte RWX patcher, a four-byte import-resolver write/restore pair, one PAGE_READWRITE region path and one unclassified wrapper call. None is statically tied to the three UUID helper target addresses.
-- Latest CI: **177 passed / 0 failed**, run [#301](https://github.com/Estcool9/flipsky-esc-protocol-analysis/actions/runs/45066338144).
+- Historical CI at that checkpoint: **177 passed / 0 failed**, run [#301](https://github.com/Estcool9/flipsky-esc-protocol-analysis/actions/runs/45066338144).
 
 Detailed evidence: [V1.6 UART frame/parser](docs/WINDOWS_V1_6_UART_FRAME_PARSER.md), [UartComm method map](docs/WINDOWS_V1_6_UARTCOMM_QTMETAOBJECT.md), [response dispatcher](docs/WINDOWS_V1_6_UART_RESPONSE_DISPATCH.md), [numeric readers](docs/WINDOWS_V1_6_NUMERIC_READERS.md) and [three-build UUID/helper trace](docs/WINDOWS_V1_6_UUID_HELPER_CROSS_BUILD.md).
 

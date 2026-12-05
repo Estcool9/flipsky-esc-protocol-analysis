@@ -1,0 +1,36 @@
+{
+  "base_commit": "2c35847bc0b3962e1a929604d361991d13c9e366",
+  "renderer": {
+    "application_files": [
+      154022,
+      154026
+    ],
+    "application_percent": "99.997403",
+    "earned_points": "79.9",
+    "mode": "check",
+    "outputs": [
+      "README.md",
+      "docs/assets/project-progress.svg",
+      "docs/PROJECT_PROGRESS.md"
+    ],
+    "readiness_percent": "72.6",
+    "remaining_application_failures": 4,
+    "weight_points": "110"
+  },
+  "svg_xml_and_accessibility": "pass",
+  "relative_links_checked": 196,
+  "missing_links": [],
+  "python_compile": "pass",
+  "visual_review": "1120x360 SVG rendered to PNG and inspected; labels and bars fit within cards",
+  "preserved_readiness": {
+    "points": 79.9,
+    "weight_points": 110,
+    "display_percent": 72.6
+  },
+  "measurement_scope": "hash-verified files in provider-discovered application inventories; semantic completeness unknown",
+  "independent_review": {
+    "result": "pass after correction",
+    "in_memory_denominator_mutation": "rejected: Application denominator differs from canonical observations",
+    "files_modified_by_reviewer": false
+  }
+}

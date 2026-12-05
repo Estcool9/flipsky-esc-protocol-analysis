@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "displayed_on": "2026-12-05",
+  "goal": "The project goal is a maintainable open-source desktop client with an FTESC adapter and a separate VESC/FSESC adapter, using explicit version profiles and evidence-backed protocol contracts.",
+  "readiness": {
+    "assessment_kind": "historical_estimate",
+    "baseline_date_note": "Historical November 2026 estimate; the exact baseline date differs across old documents and has not been reconciled.",
+    "policy": "Do not change readiness estimates from export counts. Any reassessment must state its scope, acceptance evidence, method, and changes from this baseline.",
+    "packages": [
+      {
+        "id": "inventory",
+        "label": "V1.7 inventory and initial static mapping",
+        "weight_points": 10,
+        "baseline_percent": 100,
+        "completed": "Original V1.7 identity and principal architecture mapped; all 15 supplied distributions acquired and hashed.",
+        "remaining": "Complete function/dependency coverage and other builds' semantics remain outside this historical mapping scope.",
+        "acceptance": "Maintain exact artifact identities and explicit version/platform boundaries; classify application, framework, wrapper and unknown ownership before asserting semantic completeness.",
+        "evidence": [
+          [
+            "Artifact inventory",
+            "docs/ARTIFACT_INVENTORY.md"
+          ],
+          [
+            "Distribution scope",
+            "docs/DISTRIBUTION_SCOPE_BEYOND_MAIN_IMAGES_2026-12-05.md"
+          ]
+        ]
+      },
+      {
+        "id": "framing",
+        "label": "FTESC UART framing, parser and stream handling",
+        "weight_points": 10,
+        "baseline_percent": 100,
+        "completed": "AA/BB framing, CRC-16/MODBUS, explicit lengths and incremental recovery implemented and tested offline.",
+        "remaining": "Live timing and controller compatibility are tracked separately from this completed offline scope.",
+        "acceptance": "Preserve documented frame contracts and malformed/fragmented-stream behavior; attach transport observations to explicit builds rather than extending the offline claim.",
+        "evidence": [
+          [
+            "Wire format",
+            "docs/WIRE_FRAME_FORMAT.md"
+          ],
+          [
+            "Receive buffer",
+            "docs/RECEIVE_BUFFER_STATE.md"
+          ]
+        ]
+      },
+      {
+        "id": "commands",
+        "label": "V1.7 request/response command coverage",
+        "weight_points": 20,
+        "baseline_percent": 87,
+        "completed": "Scoped native dispatch evidence and offline builders/decoders cover identity, telemetry and many setup operations.",
+        "remaining": "Complete remaining command cases, unknown fields, errors and comparisons with reference captures.",
+        "acceptance": "Maintain a versioned command ledger with encoding, decoding, errors, native evidence, reference vectors and explicit unknowns for every supported contract.",
+        "evidence": [
+          [
+            "Request dispatch",
+            "docs/V1_7_REQUEST_DISPATCH_MAP.md"
+          ],
+          [
+            "Capability matrix",
+            "analysis-data/protocol-capabilities.json"
+          ]
+        ]
+      },
+      {
+        "id": "setup",
+        "label": "Setup metadata, ValueSeque ordering and typed serializer",
+        "weight_points": 10,
+        "baseline_percent": 95,
+        "completed": "19 profiles, 1,135 ordered entries and 17 omitted metadata entries; all 717 DA32 initializer encodings preserved.",
+        "remaining": "Establish exact profile/SKU/firmware/marker selection and remaining typed edge cases.",
+        "acceptance": "Demonstrate profile-selection rules and device/firmware/marker associations while preserving explicit ValueSeque order and supported numeric contracts.",
+        "evidence": [
+          [
+            "Named profile bindings",
+            "analysis-data/windows-v1_7-named-profile-bindings.json"
+          ],
+          [
+            "DA32 native contract",
+            "docs/DA32_NATIVE_CONTRACT_2026-12-05.md"
+          ]
+        ]
+      },
+      {
+        "id": "can",
+        "label": "Direct CAN and V1.7 gateway/slave routing",
+        "weight_points": 10,
+        "baseline_percent": 60,
+        "completed": "Direct-CAN V1.4 codecs and telemetry; independently proven V1.7 outgoing 10 | canId | INFO prefix.",
+        "remaining": "Resolve gateway reply identity/correlation, errors, timeout behavior and live transport observations.",
+        "acceptance": "Establish response identity/correlation and gateway behavior per build, including errors and timeouts, then compare against captured exchanges.",
+        "evidence": [
+          [
+            "Direct CAN",
+            "docs/FTESC_CAN_PROTOCOL_V1.4.md"
+          ],
+          [
+            "Windows V1.7 prefix",
+            "docs/WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md"
+          ],
+          [
+            "Gateway state",
+            "docs/CAN_FORWARDING_STATE.md"
+          ]
+        ]
+      },
+      {
+        "id": "firmware",
+        "label": "Firmware authorization, transfer and bootloader flow",
+        "weight_points": 10,
+        "baseline_percent": 55,
+        "completed": "Scoped native footer, chunking, erase/write boolean ACK mapping and timeout-only retry contracts.",
+        "remaining": "Complete preflight, image/device matching, bootloader transitions, device acceptance and recovery.",
+        "acceptance": "Document all preflight, transfer, abort and recovery transitions and verify image/device matching and device-side acceptance before closing the update workflow.",
+        "evidence": [
+          [
+            "Windows firmware stream",
+            "docs/WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md"
+          ],
+          [
+            "Android firmware state machine",
+            "docs/ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md"
+          ]
+        ]
+      },
+      {
+        "id": "vesc",
+        "label": "Separate VESC/FSESC adapter foundations and comparison",
+        "weight_points": 10,
+        "baseline_percent": 85,
+        "completed": "Separate offline framing, stream and basic CAN codecs; explicit family separation and pinned-source comparisons.",
+        "remaining": "Expand response schemas, version negotiation and the supported firmware-generation policy.",
+        "acceptance": "Specify supported firmware generations and necessary response schemas and profile negotiation while preserving FTESC/VESC protocol separation.",
+        "evidence": [
+          [
+            "VESC comparison",
+            "docs/VESC_COMPARISON.md"
+          ],
+          [
+            "Pinned upstream delta",
+            "docs/VESC_UPSTREAM_DELTA_2026-12-05.md"
+          ]
+        ]
+      },
+      {
+        "id": "desktop",
+        "label": "Desktop client and live serial/BLE integration",
+        "weight_points": 15,
+        "baseline_percent": 20,
+        "completed": "Architecture, adapter boundaries and offline foundations only.",
+        "remaining": "Build the desktop shell, real serial/BLE transports, telemetry/log/replay views, configuration and connection recovery.",
+        "acceptance": "Provide a reproducible desktop build, explicit family/version selection, read-only connection and telemetry, raw logging and replay, followed by version-scoped configuration and transport recovery.",
+        "evidence": [
+          [
+            "Roadmap",
+            "docs/ROADMAP.md"
+          ],
+          [
+            "Offline capture contract",
+            "docs/OFFLINE_CAPTURE_INTEGRATION.md"
+          ]
+        ]
+      },
+      {
+        "id": "reproducibility",
+        "label": "Reproducible extraction, offline tests and CI",
+        "weight_points": 10,
+        "baseline_percent": 100,
+        "completed": "Hash manifests, payload restoration, deterministic regeneration and CI; latest recorded integrated suite: 286 tests.",
+        "remaining": "Maintain this pipeline and add meaningful fixtures as new contracts and integrations are implemented.",
+        "acceptance": "Keep extraction and regeneration deterministic and CI current. This historical completion covers the existing pipeline, not exhaustive software behavior.",
+        "evidence": [
+          [
+            "Offline validation",
+            "reports/FINAL_OFFLINE_VALIDATION_2026-12-05.json"
+          ],
+          [
+            "CI workflow",
+            ".github/workflows/offline-checks.yml"
+          ]
+        ]
+      },
+      {
+        "id": "hardware",
+        "label": "Hardware validation",
+        "weight_points": 5,
+        "baseline_percent": 0,
+        "completed": "No validated controller session.",
+        "remaining": "Create a model/firmware/transport/scenario matrix and record reference captures and observed outcomes.",
+        "acceptance": "Publish evidence for each exact model, firmware, transport and scenario; keep every untested cell unknown.",
+        "evidence": [
+          [
+            "Reconstruction backlog",
+            "docs/RECONSTRUCTION_REMAINING_WORK_2026-12-05.md"
+          ]
+        ]
+      }
+    ]
+  },
+  "measurements": {
+    "application_progress": "analysis-data/application-progress-20261205T1442Z.json",
+    "corpus_manifest": "analysis-data/decompilation-corpus-manifest-20261205T1442Z.json",
+    "corpus_sha256": "eb8de070639ee0f7d9b9907f807b53605643edec558db5a73d9174420e63c774",
+    "diagnostic_audit": "analysis-data/pseudocode-warning-audit-20261205T1442Z.json",
+    "diagnostic_sha256": "65b044be3aacda1d53d38f8ae206cbca0d4f9cf7d6f944e5847a6beaa43e59cc",
+    "validated_hardware_sessions": 0,
+    "hardware_record": "docs/RECONSTRUCTION_REMAINING_WORK_2026-12-05.md",
+    "application_progress_sha256": "543fc07e2b380dac74ea0ce0d3c6b64cfc46ca41b9a32c52cebf0ec029cacdd9",
+    "application_universe": "analysis-data/application-image-universe-20261205.json",
+    "application_universe_sha256": "7624ad413446a8d0fb8783e27d9941bb6668eb9a0fc472954eea00e14d6c6040"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "change": "Replace the buried score table with a generated dashboard and explicit evidence/acceptance criteria. Preserve all historical weights and package estimates."
+    }
+  ]
+}

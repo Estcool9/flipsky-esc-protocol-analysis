@@ -21,6 +21,8 @@ jobs:
           python-version: "3.11"
       - name: Restore compressed research artifacts
         run: python scripts/restore_payloads.py --root .
+      - name: Check generated progress dashboard
+        run: python scripts/render_project_progress.py --root . --check
       - name: Rebuild parameter catalog
         run: |
           python scripts/build_parameter_catalog.py embedded-xml/original --out /tmp/catalog
