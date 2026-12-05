@@ -4,7 +4,11 @@
 
 Use the generated [application-image dashboard](DECOMPILATION_PROGRESS.md) for the explicitly declared **20 application images**: nine Windows application images, eight Android native libraries and three macOS executables. The nine Windows wrappers remain a separate cohort. A measured export may still contain function failures; unknown function denominators are never replaced with zero.
 
-The 5 December 13:33:42 UTC snapshot contains **17 native image/provider/profile observations**, **70,673 verified bodies / 71,068 native rows = 99.444194%**, with 395 failed rows. Within that snapshot, **8/20 application images** have measured exports, with **40,470 / 40,478 bodies = 99.980236%** in their observed inventories. These percentages answer different questions. Later campaign results must be consolidated before updating the dashboard.
+The 5 December snapshot consolidated at **14:13:03 UTC** records **20/20 principal application images with measured exports**, and **154,005/154,026 verified bodies** in their observed inventories, retaining **21 deadlines**. Across the 29 application-plus-wrapper observations, there are **184,208/184,616 verified bodies**, **408 failures**, and **23,136 external rows**. This 100% image-cohort coverage does not establish complete function discovery or correct reconstruction. Targeted retries preserve the earlier files and denominators; the generated dashboard identifies the latest accepted snapshot.
+
+## Earlier 5 December cohort
+
+The preserved 13:33:42 UTC snapshot contains **17 native image/provider/profile observations**, **70,673 verified bodies / 71,068 native rows = 99.444194%**, with 395 failed rows. Within that snapshot, **8/20 application images** have measured exports, with **40,470 / 40,478 bodies = 99.980236%** in their observed inventories. These percentages answer different questions and retain their dated scope.
 
 The first public materialization of the historical corpus manifest included one extra trailing newline. The current file restores the exact source bytes and SHA-256; no count, target identity, export file or semantic conclusion changed. The original source SHA-256 is `78ead417ecc4793ead024a33e1ac12b4c3726914c1b96fd57d26da94c0718b18`.
 
@@ -50,6 +54,22 @@ unknown jumps or other defects. Warning-text counts are diagnostic signals;
 their categories overlap, and absence of a marker does not establish correctness.
 Neither subtracting warning counts nor treating every written file as understood
 produces a valid semantic percentage.
+
+The [native export quality audit](NATIVE_EXPORT_QUALITY_2026-12-05.md) separately
+compares ELF section/segment placement and textual pseudocode diagnostics.
+Section flags, segment permissions, symbol evidence and decompiler address
+bias must be distinguished. A provider entry inside `.rodata` is a review
+candidate, not by itself proof of a false function: these files place that
+section in an executable load segment. Diagnostic categories overlap and the
+scanner may match application strings. No warning-free or section-filtered
+semantic percentage is derived from these observations.
+
+The [independent retry-accounting review](../reports/APPLICATION_RETRY_ACCOUNTING_REVIEW_2026-12-05.md)
+documents the preservation gates. A new accepted export substitutes the same
+target/provider/profile observation; it is not added as another application.
+The baseline is retained when a retry loses a row, changes a profile or cannot
+verify an announced body. A failed row cannot become external to improve the
+fraction. The recorded measurement time still bounds every hash assertion.
 
 ## Reproduce the dated consolidation summary
 

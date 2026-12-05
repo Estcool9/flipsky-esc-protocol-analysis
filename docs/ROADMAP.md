@@ -9,6 +9,8 @@
 - [x] Audit the bundled libraries, VFS files and macOS resources outside the principal-image denominator.
 - [x] Complete a measured export inventory for all 20 principal images (100% of that explicit image cohort), retaining 21 application deadlines and all discovery/semantic limitations.
 - [ ] Retry the remaining application deadlines in copied output directories, retaining prior indexes, bodies and denominators.
+- [x] Independently review retry accounting, with four adverse/valid fixtures and preservation of the historical denominator.
+- [x] Audit ELF entry-section placement and overlapping pseudocode diagnostics separately from export success and semantic understanding.
 - [x] Independently resolve the three Windows V1.6 UUID/MCU copy contracts and CAN prefix.
 - [x] Correct DA32 zero/sign and supported-domain behavior, with native review and all 717 initializer encodings unchanged.
 - [ ] Establish a classified semantic/function ownership ledger and source/behavior equivalence; exported bodies alone do not close this work.

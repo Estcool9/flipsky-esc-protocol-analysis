@@ -1,0 +1,54 @@
+{
+  "reviewed_at": "2026-12-05",
+  "native_jobs_launched": 0,
+  "script_hashes": {
+    "agent_inventory/prepare_application_deadline_retry.py": "3483628485d8cdc57a6af77ede4d7098780821cf13516efb24e06164e837e704",
+    "agent_inventory/run_application_retry_queue_20261205.py": "344f6035c4f1a41e5eec2798a5bcd1ef3630655ee2cd04d73f0f089d276b5962",
+    "agent_inventory/run_rea_corpus_retry_reviewed.py": "03a68d88a45116182c97e3f781ac6a740de1070c2fa946bcec0f859101ab7256",
+    "agent_inventory/consolidate_corpus_snapshot_with_retry.py": "ac9d91e76aabd7387db6ed36be01185069833bc5480d75800297dffc8a77b497",
+    "repo/scripts/summarize_application_coverage.py": "2352d18cdab04e337e44b51801abbd3ac82cc48c008e32c6469efe172c00c29b",
+    "repo/scripts/summarize_decompile_corpus.py": "c813deb1ab5d102e0053166257042d445868e574332dfc574a0abc96901c8410",
+    "repo/scripts/verify_decompile_index.py": "3d5d486ce28bf84a81e4807400f1bc2f59513bd504fd303249775b9f876980ad",
+    "agent_repo/tests/test_application_retry_integrity_review.py": "dc29658d5010416c1ad2f28a97b2586926ca71db6768cd9c2fe1aeffbcaf7330"
+  },
+  "fixture_results": {
+    "valid_retry": {
+      "before": [
+        1,
+        3
+      ],
+      "after": [
+        2,
+        3
+      ],
+      "accepted": true
+    },
+    "missing_new_body": {
+      "after": [
+        1,
+        3
+      ],
+      "accepted": false
+    },
+    "dropped_failed_row": {
+      "after": [
+        1,
+        3
+      ],
+      "accepted": false
+    },
+    "changed_profile": {
+      "after": [
+        1,
+        3
+      ],
+      "accepted": false
+    }
+  },
+  "fixture_tests_passed": 4,
+  "deployed_read_only_verification": {
+    "verify_decompile_index.py": "3d5d486ce28bf84a81e4807400f1bc2f59513bd504fd303249775b9f876980ad",
+    "measure_decompile_export.py": "e04ee18a2ae715691103b38cce81d6fdc2c94c95e19e10da9511843761b15c86"
+  },
+  "deployed_verifier_matches_reviewed_local_source": true
+}

@@ -1,0 +1,210 @@
+{
+  "snapshot_sha256": "b9da86111de83ad8daf458695f00d09bd2af5ccdf3f54f91e2c9ae3ef6b994e9",
+  "warning_audit_sha256": "5dd9122052477eb0e7dcf94249dd066856718a87bec5c9f1b32efde8bf8e4b71",
+  "comparisons": [
+    {
+      "id": "android-v1_4-arm32",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 2843,
+      "fresh_case_insensitive_WARNING_files": 2843,
+      "difference": 0
+    },
+    {
+      "id": "android-v1_4-arm64",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 3571,
+      "fresh_case_insensitive_WARNING_files": 3571,
+      "difference": 0
+    },
+    {
+      "id": "android-v1_4-x86",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 3380,
+      "fresh_case_insensitive_WARNING_files": 3380,
+      "difference": 0
+    },
+    {
+      "id": "android-v1_4-x86_64",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 3582,
+      "fresh_case_insensitive_WARNING_files": 3582,
+      "difference": 0
+    },
+    {
+      "id": "android-v1_5-arm32",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 2893,
+      "fresh_case_insensitive_WARNING_files": 2893,
+      "difference": 0
+    },
+    {
+      "id": "android-v1_5-arm64",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 3619,
+      "fresh_case_insensitive_WARNING_files": 3619,
+      "difference": 0
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 8575,
+      "fresh_case_insensitive_WARNING_files": 8575,
+      "difference": 0
+    },
+    {
+      "id": "android-v1_6-arm64",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 3635,
+      "fresh_case_insensitive_WARNING_files": 3635,
+      "difference": 0
+    },
+    {
+      "id": "macos-v1_4",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 1091,
+      "fresh_case_insensitive_WARNING_files": 1092,
+      "difference": 1
+    },
+    {
+      "id": "macos-v1_5",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 1098,
+      "fresh_case_insensitive_WARNING_files": 1099,
+      "difference": 1
+    },
+    {
+      "id": "macos-v1_6",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 4701,
+      "fresh_case_insensitive_WARNING_files": 4703,
+      "difference": 2
+    },
+    {
+      "id": "v16-20251014",
+      "group": "wrappers",
+      "historical_case_sensitive_WARNING_files": 1171,
+      "fresh_case_insensitive_WARNING_files": 1173,
+      "difference": 2
+    },
+    {
+      "id": "v16-20260806",
+      "group": "wrappers",
+      "historical_case_sensitive_WARNING_files": 1158,
+      "fresh_case_insensitive_WARNING_files": 1160,
+      "difference": 2
+    },
+    {
+      "id": "v16-20260912",
+      "group": "wrappers",
+      "historical_case_sensitive_WARNING_files": 1173,
+      "fresh_case_insensitive_WARNING_files": 1175,
+      "difference": 2
+    },
+    {
+      "id": "v17",
+      "group": "wrappers",
+      "historical_case_sensitive_WARNING_files": 1163,
+      "fresh_case_insensitive_WARNING_files": 1166,
+      "difference": 3
+    },
+    {
+      "id": "windows-v1_1",
+      "group": "wrappers",
+      "historical_case_sensitive_WARNING_files": 552,
+      "fresh_case_insensitive_WARNING_files": 554,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_1-restored",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 241,
+      "fresh_case_insensitive_WARNING_files": 243,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_2",
+      "group": "wrappers",
+      "historical_case_sensitive_WARNING_files": 560,
+      "fresh_case_insensitive_WARNING_files": 562,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_2-restored",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 247,
+      "fresh_case_insensitive_WARNING_files": 249,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_3",
+      "group": "wrappers",
+      "historical_case_sensitive_WARNING_files": 543,
+      "fresh_case_insensitive_WARNING_files": 545,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_3-restored",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 251,
+      "fresh_case_insensitive_WARNING_files": 253,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_4-20240826",
+      "group": "wrappers",
+      "historical_case_sensitive_WARNING_files": 545,
+      "fresh_case_insensitive_WARNING_files": 547,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_4-20240826-restored",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 251,
+      "fresh_case_insensitive_WARNING_files": 253,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_5-20250511",
+      "group": "wrappers",
+      "historical_case_sensitive_WARNING_files": 1099,
+      "fresh_case_insensitive_WARNING_files": 1101,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 259,
+      "fresh_case_insensitive_WARNING_files": 261,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 264,
+      "fresh_case_insensitive_WARNING_files": 266,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 264,
+      "fresh_case_insensitive_WARNING_files": 266,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 264,
+      "fresh_case_insensitive_WARNING_files": 266,
+      "difference": 2
+    },
+    {
+      "id": "windows-v1_7-embedded-original",
+      "group": "principal_applications",
+      "historical_case_sensitive_WARNING_files": 263,
+      "fresh_case_insensitive_WARNING_files": 266,
+      "difference": 3
+    }
+  ],
+  "limit": "Case-insensitive textual matches include wording/case variants; their additional files are not independently diagnosed as decompiler faults."
+}
