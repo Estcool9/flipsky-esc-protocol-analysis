@@ -1,0 +1,75 @@
+{
+  "id": "macos-v1_6",
+  "started_at_utc": "2026-12-05T14:36:39.283235+00:00",
+  "target": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+  "expected_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+  "output": "/data/analysis/reports/macos-v1_6-code-deadline-retry-20261205",
+  "target_execution": false,
+  "function_timeout_seconds": 180,
+  "wall_timeout_seconds": 549,
+  "startup_timeout_ms": 300000,
+  "state": "completed",
+  "observed_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+  "eligibility_validation": {
+    "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+    "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+    "snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac",
+    "eligible_failure_addresses": [
+      "0x100019660"
+    ],
+    "issues": []
+  },
+  "command": [
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=30",
+    "549",
+    "/usr/local/bin/rea",
+    "decompile-all",
+    "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+    "--output",
+    "/data/analysis/reports/macos-v1_6-code-deadline-retry-20261205",
+    "--provider",
+    "ghidra",
+    "--limit",
+    "32768",
+    "--json",
+    "--resume",
+    "--retry-failed",
+    "independent_fresh"
+  ],
+  "stdout_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/macos-v1_6.rea.json",
+  "stderr_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/macos-v1_6.stderr.log",
+  "exit_code": 0,
+  "evidence_id": "ev_8cc888cde660eb781f5e3ad8e93c3cb3e3efac78523aa4b16265f124e5c23edf",
+  "counts": {
+    "selected": 17456,
+    "excluded": 0,
+    "requested": 1,
+    "written": 1,
+    "failed": 0,
+    "external": 0,
+    "skipped": 17455,
+    "remaining": 0
+  },
+  "error_code": null,
+  "measurement_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/macos-v1_6.measurement.json",
+  "measurement_exit_code": 0,
+  "measurement_sha256": "95c59a702fc887ecc147ba87f2f822ab286c91287636e10a65dc968179edd1c0",
+  "preservation": {
+    "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/macos-v1_6/index.json",
+    "source_index_path": "/data/analysis/reports/macos-v1_6-deadline-retry-20261205/decompile-index.json",
+    "source_index_sha256": "a43612888c93c19e0c224d7089b1876a6b8b8908baffb60b01e3b3ed13c50ab7",
+    "previous_written_files": 13112,
+    "previous_written_files_preserved": 13112,
+    "previous_failed_files": 1,
+    "resolved_failure_addresses": [
+      "0x100019660"
+    ],
+    "source_export_unchanged": true,
+    "issues": []
+  },
+  "result_validation_issues": [],
+  "finished_at_utc": "2026-12-05T14:38:45.761923+00:00",
+  "elapsed_seconds": 126.479
+}

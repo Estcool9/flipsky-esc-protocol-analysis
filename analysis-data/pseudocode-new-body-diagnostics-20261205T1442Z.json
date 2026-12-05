@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "baseline_cache_sha256": "83ce0665efafe5da8507ac72c6ec787ce0e4e6a57afdb99cb5c5f22d9d4a7586",
+  "final_cache_sha256": "187e1cec673cf6fbe466209d54a8e1cccec8fb4033f7db9abf55e5a4726d21ec",
+  "new_body_count": 17,
+  "new_bodies": [
+    {
+      "image": "android-v1_4-arm32",
+      "address": "0xb8760",
+      "body_sha256": "9a5c7c502fa7070e97c75e27e77652f487b2c030c2e727d588bf952e9250e972",
+      "bytes": 100247,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 1,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 1
+      }
+    },
+    {
+      "image": "android-v1_4-arm64",
+      "address": "0x211ad8",
+      "body_sha256": "1033158071c1802ca246eaecb519d57abe2014cba04c1e6484529b8f19ce912b",
+      "bytes": 131719,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 1,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 1
+      }
+    },
+    {
+      "image": "android-v1_4-x86",
+      "address": "0xff3e0",
+      "body_sha256": "1014787a7d0df63ea6412a059e4f0302166cfa37042311b379435965961b2e86",
+      "bytes": 146475,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 1,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 1
+      }
+    },
+    {
+      "image": "android-v1_4-x86_64",
+      "address": "0x21f450",
+      "body_sha256": "603ba3eb9291f470d0501281b7380d7f714da811dbe584af078c2edad655db54",
+      "bytes": 131206,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 1,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 1
+      }
+    },
+    {
+      "image": "android-v1_5-arm32",
+      "address": "0xba870",
+      "body_sha256": "a73e0cbdcab6ce0be31102d8cb5cfbb4de201ef6fc3ae5dff52ab9952302eb3e",
+      "bytes": 114577,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 1,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 1
+      }
+    },
+    {
+      "image": "android-v1_5-arm32",
+      "address": "0x2271a4",
+      "body_sha256": "d5732b0f5570f0159eb0105559739df3b451a71dd04bc6e48d132b8754feeb73",
+      "bytes": 3112,
+      "diagnostics": {
+        "bad_instruction": 2,
+        "bad_instruction_or_halt": 3,
+        "halt_baddata": 1,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 2
+      }
+    },
+    {
+      "image": "android-v1_5-arm32",
+      "address": "0x2271fc",
+      "body_sha256": "2a80d751896fc89533f41f85eebfec01d6f3d940104d3f8521176cf0b243932a",
+      "bytes": 3112,
+      "diagnostics": {
+        "bad_instruction": 2,
+        "bad_instruction_or_halt": 3,
+        "halt_baddata": 1,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 2
+      }
+    },
+    {
+      "image": "android-v1_5-arm64",
+      "address": "0x21442c",
+      "body_sha256": "01fdc0d5b15053543d83b19b695076111652e10cc8d8dbaa434b9cca447289d9",
+      "bytes": 155470,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 1,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 1
+      }
+    },
+    {
+      "image": "android-v1_6-arm32",
+      "address": "0xf0d48",
+      "body_sha256": "039158b545e1210b738115de5c429e6fe154c94490ed936200b7099b5f4eef13",
+      "bytes": 114567,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 1,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 1
+      }
+    },
+    {
+      "image": "android-v1_6-arm64",
+      "address": "0x216a54",
+      "body_sha256": "c5e7b3725da41f3328124d8d227cab520753ffed6a31bf20d89e6530df26e347",
+      "bytes": 155470,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 1,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 1
+      }
+    },
+    {
+      "image": "macos-v1_6",
+      "address": "0x100019660",
+      "body_sha256": "dcc8f36a4aee8b3da19240f7ed36027a0044087aee08c99c5bbe3bbb16d25e94",
+      "bytes": 185996,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 1,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 1
+      }
+    },
+    {
+      "image": "windows-v1_1-restored",
+      "address": "0x4a4a50",
+      "body_sha256": "a61667125c6ec3c5cf30c0b80715394318c516bfb06f9fa10c77f5af1a19c383",
+      "bytes": 44392,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 0
+      }
+    },
+    {
+      "image": "windows-v1_2-restored",
+      "address": "0x4b1410",
+      "body_sha256": "9a987242843d780601d2d05336aea829be8d67ac635f22179910ff759f13ce9b",
+      "bytes": 44392,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 0
+      }
+    },
+    {
+      "image": "windows-v1_3-restored",
+      "address": "0x4b6950",
+      "body_sha256": "4b19144bb51755cf451cd2205a8f6043146b45a57b373b1a97b6f148d468dc1f",
+      "bytes": 39236,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 0
+      }
+    },
+    {
+      "image": "windows-v1_4-20240826-restored",
+      "address": "0x4bb1d0",
+      "body_sha256": "11b2b0ab8128f56ff37274d4a3d7c8329c5443f5b3ff713bd7cee5dd5c66a0de",
+      "bytes": 45495,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 0
+      }
+    },
+    {
+      "image": "windows-v1_6-20251014-restored",
+      "address": "0x4cd3b0",
+      "body_sha256": "51909ffbabd852d3e7c29feb711c959197922ba9d1fac4c9cdf99d4c04bfa9c5",
+      "bytes": 44109,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 1,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 1
+      }
+    },
+    {
+      "image": "windows-v1_7-embedded-original",
+      "address": "0x4dfc50",
+      "body_sha256": "df4429fb504165738ca8be09fe94b37df47d0316fc40101d2d3a3f5e98062b25",
+      "bytes": 52125,
+      "diagnostics": {
+        "bad_instruction": 0,
+        "bad_instruction_or_halt": 0,
+        "halt_baddata": 0,
+        "indirect_jump_as_call": 0,
+        "other_warning": 0,
+        "unreachable_block": 0,
+        "unrecovered_jump_table": 0,
+        "warning_records": 0
+      }
+    }
+  ],
+  "raw_bodies_included": false,
+  "limit": "Only cached diagnostic metadata and hashed body references are compared here; the one final audit performed the new-body reads."
+}

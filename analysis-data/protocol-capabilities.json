@@ -81,6 +81,12 @@
       "distributed_wrapper_sha256": "051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968",
       "derivation": "exact-vfs-extraction",
       "provenance_manifest_sha256": "a0a60282fa5b5c95baf5a7fe22ba4e85b2c5bae7a902198fdb87e468bf66716b"
+    },
+    "vesc-tool-pinned-20261205": {
+      "repository": "vedderb/vesc_tool",
+      "commit": "0f5324fce4a67e146379db37f7c19729574e8981",
+      "comparison_checkpoint": "2026-12-05",
+      "relationship": "Additional immutable source pin; does not replace vesc-tool-pinned."
     }
   },
   "sources": {
@@ -403,6 +409,103 @@
         "QByteArray::replace(int, int, const QByteArray &)",
         "QByteArray::remove(int, int)",
         "QByteArray::insert(int, const QByteArray &)"
+      ]
+    },
+    "vesc-ble-pinned-20261205": {
+      "kind": "official-source",
+      "repository": "https://github.com/vedderb/vesc_tool",
+      "commit": "0f5324fce4a67e146379db37f7c19729574e8981",
+      "path": "bleuart.cpp",
+      "blob_sha": "6543f8da586f2db7f707f089af849eac3de6eaf0",
+      "sha256": "26917c1146e76903b2d2976a6c4ad4238ce1c2ae1ca3d07848a54fbfc4742616",
+      "url": "https://github.com/vedderb/vesc_tool/blob/0f5324fce4a67e146379db37f7c19729574e8981/bleuart.cpp",
+      "locators": [
+        "BleUart::writeData, lines 254-273",
+        "line 263: mtu > 23 ? qMin(mtu - 3, 244) : 20"
+      ],
+      "report_path": "docs/VESC_UPSTREAM_DELTA_2026-12-05.md"
+    },
+    "ftesc-android-v16-firmware-evidence": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "analysis-data/android-v1_6-firmware-evidence-20261205.json",
+      "sha256": "43960431be574257dc85ddb47f4bc1eb68964da0483cd84bfa529c35b51b79b5",
+      "blob_sha": "c81d71be073873d75a410d508e4cdd0af6b278c2",
+      "locators": [
+        "coordinate_system: ELF VA = Ghidra address - 0x100000",
+        "instruction_windows: common_size_gate, authorization_dispatch, authorization_callback, authorization_result_gate",
+        "instruction_windows: writer_erase_argument, erase_timer, original_size_crc_and_append, chunk_size_and_slice, block_timer",
+        "functions: Ghidra 0x331628 and 0x335320; crc_table_check"
+      ],
+      "report_path": "docs/ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md",
+      "limitations": [
+        "Static native-client evidence for the exact ARM64 library; no device execution or hardware validation."
+      ]
+    },
+    "ftesc-android-v16-firmware-state-model": {
+      "kind": "static-client-state-model",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "analysis-data/android-v1_6-firmware-state-model-20261205.json",
+      "sha256": "8b572fc344f2aff99d49787606f5f1511761ce5f4e0aed73d35abb4f9de73941",
+      "blob_sha": "c405467820bbf1078f8197808790a7ebeb188c41",
+      "locators": [
+        "constants",
+        "byte_layout",
+        "transitions:T09-T17",
+        "superseded_claims"
+      ],
+      "limitations": [
+        "Derived state model of the normal QML modes 0 and 1 with confirmation true; not independent native or runtime evidence."
+      ]
+    },
+    "ftesc-v17-firmware-stream-proof": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "analysis-data/windows-v1_7-firmware-stream-proof-20261205.json",
+      "sha256": "89a12b3d316aec4d6b1a10af1f6d549aeb5dbb485f60bb6642f2245d92b2e52b",
+      "blob_sha": "2ad5054f2f431f8087ce9f6c1acfbf9122d32971",
+      "locators": [
+        "static_contract",
+        "code_windows:crc_size_footer_append, chunk_240_and_three_attempts, block_wait_and_retry, caller_upper_size_bound",
+        "code_windows:erase_bool_callback, write_bool_callback, response_0x16_nonzero_bool, response_0x18_nonzero_bool",
+        "decompilation.verified_exports:0x4960e0",
+        "crc",
+        "response_dispatch"
+      ],
+      "report_path": "docs/WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md",
+      "limitations": [
+        "Windows-specific instructions, imports, CRC tables and existing exports; not inferred from Android.",
+        "Synthetic vectors are offline calculations, not observed device transfers."
+      ]
+    },
+    "ftesc-v17-firmware-flow-report": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "docs/FIRMWARE_UPDATE_FLOW.md",
+      "sha256": "ea2fd0ec4aa4b3631e56eccd77d3421dc3701051764dd3c4d9b8be8ab0ddb7d3",
+      "blob_sha": "768dfddff12d1a0c97867451fa35afee85c9a1f9",
+      "locators": [
+        "Section 4: FUN_00485130 chunk loop and FUN_004960E0 per-block XOR sequence",
+        "Section 5: size/CRC footer appended through IAT 0xF591A8 at call 0x485226"
+      ],
+      "limitations": [
+        "No authorization key or XOR-mask bytes are reproduced in this capability matrix."
+      ]
+    },
+    "ftesc-v17-firmware-offline-codec": {
+      "kind": "offline-reference-model",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "scripts/ftesc_firmware.py",
+      "sha256": "395f0c237832c384f65fb6cf472cdc29c228137dd5a8943dac29aad53607b368",
+      "blob_sha": "b9cfdc69a3a2ad793f19574e471ed457ba579a8c",
+      "locators": [
+        "build_firmware_upload_stream",
+        "iter_firmware_write_info",
+        "transform_firmware_block"
+      ],
+      "limitations": [
+        "Implementation of offline byte construction; not native evidence or a transport/hardware test.",
+        "Its rejection of an empty image is local API policy, not proof of a native lower size bound."
       ]
     }
   },
@@ -985,17 +1088,55 @@
         "write_transform": "bytewise XOR table",
         "image_chunk_max_bytes": 240,
         "block_max_total_attempts": 3,
-        "response_timer_ms": 2000
+        "response_timer_ms": 2000,
+        "max_original_image_bytes": 200600,
+        "pre_transform_stream": [
+          "IMAGE[N]",
+          "N_BE32",
+          "CRC16_MODBUS(IMAGE)_BE16"
+        ],
+        "stream_footer_bytes": 6,
+        "erase_command": 22,
+        "erase_size_argument": "original N, before the footer",
+        "uuid_timeout_ms": 2000,
+        "authorization_timeout_ms": 2000,
+        "erase_timeout_ms": 20000,
+        "authorization_response": {
+          "command": 34,
+          "signal": "writeEncryptSuccess(bool)",
+          "first_data_byte_interpretation": "nonzero -> true; zero -> false",
+          "callback": "store bool and quit event loop unconditionally",
+          "caller_progression_condition": "timer still active when checked after the wait",
+          "stored_bool_read_by_caller_after_wait": false
+        },
+        "erase_and_write_response": {
+          "true_result": 1,
+          "false_result": -1,
+          "timeout_result": -10
+        },
+        "block_retry_condition": "only result -10 (timeout)",
+        "block_exhausted_timeout_result": -20,
+        "block_false_ack_retried": false
       },
       "confidence": "CONFIRMED",
       "source_refs": [
-        "ftesc-android-v16-config-fw"
+        "ftesc-android-v16-config-fw",
+        "ftesc-android-v16-firmware-evidence"
       ],
       "limitations": [
         "Full device-side challenge validation, image compatibility and recovery remain unresolved.",
         "No key material or XOR table is included.",
-        "Do not generalize Android retry constants to every Windows build."
-      ]
+        "Do not generalize Android retry constants to every Windows build.",
+        "The historical source association of firmware authorization with integer ACK == 0 is superseded: that integer setup-secret ACK belongs to CMD 0x1C, not firmware CMD 0x22.",
+        "The recovered firmware caller checks the authorization timer, not the stored boolean; this is not proof of device authorization success.",
+        "The size guard is 200600 bytes before the six-byte footer for both normal image-selection modes; the 150 Kbyte UI wording is not the native bound.",
+        "The state model covers the normal QML modes 0 and 1 with confirmation true; arbitrary native invocations and runtime ordering remain unvalidated.",
+        "No physical capture, bootloader acceptance or interruption recovery is established."
+      ],
+      "model_source_refs": [
+        "ftesc-android-v16-firmware-state-model"
+      ],
+      "evidence_basis": "static native-client path; derived state model is listed separately"
     },
     {
       "id": "vesc-firmware-builders",
@@ -1238,6 +1379,111 @@
       "limitations": [
         "The length 16 is not a source truncation or validation rule in this helper.",
         "No claim about authorization generation, canonical authorization length or controller acceptance."
+      ]
+    },
+    {
+      "id": "vesc-ble-chunk-pinned-20261205",
+      "applies_to": [
+        "vesc-tool-pinned-20261205"
+      ],
+      "layer": "ble",
+      "property": "application_chunk_policy",
+      "value": {
+        "mtu_source": "QLowEnergyController::mtu()",
+        "default_chunk_bytes": 20,
+        "default_when_mtu_at_most": 23,
+        "when_mtu_greater_than": 23,
+        "larger_mtu_formula": "min(MTU - 3, 244)",
+        "maximum_computed_chunk_bytes": 244,
+        "unknown_mtu_values_follow_default": [
+          -1,
+          0
+        ],
+        "write_mode": "WriteWithoutResponse"
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "vesc-ble-pinned-20261205"
+      ],
+      "evidence_basis": "official source at an immutable commit",
+      "limitations": [
+        "This is the source-level application chunk decision, not a measured negotiated ATT MTU or throughput.",
+        "The historical vesc-ble claim remains valid only for its older 04614bf50909b78f23716af694bf19ab9745e7df source pin.",
+        "No FTESC chunk limit, peripheral capability or physical-device compatibility is inferred."
+      ]
+    },
+    {
+      "id": "ftesc-v17-firmware-stream",
+      "applies_to": [
+        "ftesc-windows-v17-embedded-original"
+      ],
+      "layer": "firmware",
+      "property": "observed_transfer",
+      "value": {
+        "max_original_image_bytes": 200600,
+        "native_lower_image_bound_established": false,
+        "pre_transform_stream": [
+          "IMAGE[N]",
+          "N_BE32",
+          "CRC16_MODBUS(IMAGE)_BE16"
+        ],
+        "stream_footer_bytes": 6,
+        "transfer_stream_bytes": "N + 6",
+        "maximum_transfer_stream_bytes": 200606,
+        "image_crc": {
+          "algorithm": "CRC-16/MODBUS",
+          "input": "original IMAGE only",
+          "polynomial_reflected": 40961,
+          "initial": 65535,
+          "xor_out": 0,
+          "footer_byte_order": "big"
+        },
+        "erase": {
+          "command": 22,
+          "size_argument": "original N as BE32, before the six-byte footer",
+          "response_timer_ms": 20000,
+          "local_total_attempts": 1,
+          "success_result": 1
+        },
+        "write": {
+          "command": 24,
+          "chunk_max_bytes": 240,
+          "chunking_order": "append footer, split stream, then apply per-block XOR",
+          "transform": "bytewise XOR with the recovered V1.7 mask sequence",
+          "mask_position_restarts_each_block": true,
+          "response_timer_ms": 2000,
+          "max_total_attempts": 3,
+          "retry_condition": "only result -10 (timeout)",
+          "timeout_result": -10,
+          "exhausted_timeout_result": -20,
+          "false_ack_retried": false
+        },
+        "erase_and_write_response": {
+          "first_data_byte_interpretation": "nonzero -> bool true -> +1; zero -> bool false -> -1",
+          "positive_result": 1,
+          "negative_result": -1,
+          "nonzero_wire_values_preserved_as_distinct_codes": false
+        },
+        "local_consumption_order": "remove the selected chunk and increment consumed bytes before comparing block result to +1"
+      },
+      "confidence": "CONFIRMED",
+      "source_refs": [
+        "ftesc-v17-firmware-stream-proof",
+        "ftesc-v17-firmware-flow-report"
+      ],
+      "model_source_refs": [
+        "ftesc-v17-firmware-offline-codec"
+      ],
+      "evidence_basis": "Windows-native static client contract; offline byte model is listed separately",
+      "limitations": [
+        "Exact VFS Windows V1.7 application only; no Android-to-Windows inference and no claim for another build.",
+        "The authentication preflight and key direction are outside this Windows follow-up.",
+        "The native upper bound does not establish a lower bound or a valid firmware-container format.",
+        "The erase dispatcher directly reads the first data byte without a local length guard; malformed-frame behavior is not established end to end.",
+        "The write builder precedes callback connection; scheduling, late/duplicate response correlation and interruption recovery remain unvalidated.",
+        "No key material or XOR-mask table is included in this matrix.",
+        "Native instruction/CRC evidence and offline synthetic vectors do not establish bootloader acceptance, image/SKU compatibility or a successful device update.",
+        "No physical-device validation was performed."
       ]
     }
   ],

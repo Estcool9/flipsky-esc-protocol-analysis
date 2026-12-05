@@ -1,0 +1,706 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-12-05T14:34:19.057426+00:00",
+  "state": "queue_accounted_for",
+  "queue_sha256": "d416f04f266dc46f23727ee9569630eeb820b0886a58dd2f3b4d8a5ebd64594e",
+  "runner_sha256": "727afd12d60de2881a42bbfe78807ed64e53baf03d5ea880ef5258152bbfa5eb",
+  "reviewed_worker_sha256": "364d91b3cf21e7ad8fd57b4f0639595ec15c05ef33e0344439e3a29d7a410bef",
+  "max_workers": 2,
+  "wall_budget_seconds": 900,
+  "measurement_cleanup_reserve_seconds": 210,
+  "target_execution": false,
+  "jobs": [
+    {
+      "id": "android-v1_4-x86",
+      "target": "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/x86/libFilpsky_ESC_Tool_V1.4_20240826_x86.so",
+      "sha256": "2ac39d1ee972f7e81e7165c842bfa701713709c17f3a5316675b1433e48c48c6",
+      "output": "/data/analysis/reports/android-v1_4-x86-code-deadline-retry-20261205",
+      "startup_timeout_ms": 300000,
+      "retry_failed": "independent_fresh",
+      "seed_reference": {
+        "source_export_path": "/data/analysis/reports/android-v1_4-x86-deadline-retry-20261205",
+        "source_index_path": "/data/analysis/reports/android-v1_4-x86-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "5468f7a42b5da3b3abd4d3603c95d654a03898f66c86cd00aeba9938ce1c4448",
+        "source_journal_path": "/data/analysis/reports/android-v1_4-x86-deadline-retry-20261205/decompile-journal.jsonl",
+        "source_journal_sha256": "66c4b073328e32dfaf9ce9ca68069f3f49d3215ec8bf77c91dc1221016c41c43",
+        "source_measurement_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/android-v1_4-x86.measurement.json",
+        "source_measurement_sha256": "659d379973cbcac6d73e9d196dcf109e49e5b5d6f53efebf4c168a83dd46c656",
+        "analysis_profile_digest": "5241e7b1cc561161a2be68359c2b172e5a353968422e6afd54ca81b69141a6e7",
+        "previous_written_files": 14591,
+        "previous_failed_files": 1,
+        "failed_functions": [
+          {
+            "address": "0xff3e0",
+            "name": "Ui_frameRealtime::setupUi",
+            "failure": {
+              "code": "deadline",
+              "message": "The decompiler deadline elapsed."
+            }
+          }
+        ],
+        "source_receipt_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/android-v1_4-x86.receipt.json",
+        "source_receipt_sha256": "6dd7e8982bf33a9180bb4c32fd4c4ada2361dd6165d40464042dde444c276795",
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_4-x86/index.json",
+        "reference_journal_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_4-x86/journal.jsonl",
+        "reference_measurement_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_4-x86/measurement.json",
+        "reference_receipt_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_4-x86/receipt.json"
+      },
+      "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+      "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+      "eligibility_snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac"
+    },
+    {
+      "id": "android-v1_5-arm32",
+      "target": "/data/analysis/extracted/apk-corpus-20261204/android-v1_5/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.5_20250511_armeabi-v7a.so",
+      "sha256": "72a6f981215928ee5dd881d598271904d2e08f5ba83ba18761163458924faddc",
+      "output": "/data/analysis/reports/android-v1_5-arm32-code-deadline-retry-20261205",
+      "startup_timeout_ms": 300000,
+      "retry_failed": "independent_fresh",
+      "seed_reference": {
+        "source_export_path": "/data/analysis/reports/android-v1_5-arm32-deadline-retry-20261205",
+        "source_index_path": "/data/analysis/reports/android-v1_5-arm32-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "a496600cca033e9ecf89f462a6a90449b07537ea5c216659fd4955a51a3916c0",
+        "source_journal_path": "/data/analysis/reports/android-v1_5-arm32-deadline-retry-20261205/decompile-journal.jsonl",
+        "source_journal_sha256": "786211c1890c80587b78f1530667e6e9cb3c580c6dd2660b254a1d2164e5e648",
+        "source_measurement_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/android-v1_5-arm32.measurement.json",
+        "source_measurement_sha256": "6fa5001f9edf5d4d8a3766a45801b9fe9b24e6b503c6fc3430b76057c82bd526",
+        "analysis_profile_digest": "b325d38bfc2fb267b8eed381de91ee252fa86105e0ec123fece48a97ce09b108",
+        "previous_written_files": 9667,
+        "previous_failed_files": 1,
+        "failed_functions": [
+          {
+            "address": "0xba870",
+            "name": "Ui_frameRealtime::setupUi",
+            "failure": {
+              "code": "deadline",
+              "message": "The decompiler deadline elapsed."
+            }
+          }
+        ],
+        "source_receipt_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/android-v1_5-arm32.receipt.json",
+        "source_receipt_sha256": "a8246787792fb334510a665e961892b1fca2fc5e36e4bfeba18f1803c35a4dde",
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_5-arm32/index.json",
+        "reference_journal_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_5-arm32/journal.jsonl",
+        "reference_measurement_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_5-arm32/measurement.json",
+        "reference_receipt_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_5-arm32/receipt.json"
+      },
+      "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+      "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+      "eligibility_snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac"
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "target": "/data/analysis/extracted/apk-corpus-20261204/android-v1_6/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.6_20251014_armeabi-v7a.so",
+      "sha256": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+      "output": "/data/analysis/reports/android-v1_6-arm32-code-deadline-retry-20261205",
+      "startup_timeout_ms": 300000,
+      "retry_failed": "independent_fresh",
+      "seed_reference": {
+        "source_export_path": "/data/analysis/reports/android-v1_6-arm32-deadline-retry-20261205",
+        "source_index_path": "/data/analysis/reports/android-v1_6-arm32-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "337d0cca3bd07bdb4aa6bd9bd3c3fd9f387d9f5f2a79aa9cf26ca9a4b9bdc02f",
+        "source_journal_path": "/data/analysis/reports/android-v1_6-arm32-deadline-retry-20261205/decompile-journal.jsonl",
+        "source_journal_sha256": "78138397eae8f2df1a8dba1b6f69e51ad5076607a3d79d69ecb84d00f22caf07",
+        "source_measurement_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/android-v1_6-arm32.measurement.json",
+        "source_measurement_sha256": "6200af420e2222649871c59b84cd0c797615ce934165b8a5fd9335bd3bd18451",
+        "analysis_profile_digest": "ca00d673a642aaf27dc75f6bf6f9684f6955a9ed5daf46605ffd1798a727e35c",
+        "previous_written_files": 25332,
+        "previous_failed_files": 1,
+        "failed_functions": [
+          {
+            "address": "0xf0d48",
+            "name": "Ui_frameRealtime::setupUi",
+            "failure": {
+              "code": "deadline",
+              "message": "The decompiler deadline elapsed."
+            }
+          }
+        ],
+        "source_receipt_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/android-v1_6-arm32.receipt.json",
+        "source_receipt_sha256": "633bcafa08b091415d945e8b24bd0fb04379a61313b8383483547e35aa3c2303",
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_6-arm32/index.json",
+        "reference_journal_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_6-arm32/journal.jsonl",
+        "reference_measurement_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_6-arm32/measurement.json",
+        "reference_receipt_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_6-arm32/receipt.json"
+      },
+      "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+      "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+      "eligibility_snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac"
+    },
+    {
+      "id": "macos-v1_6",
+      "target": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+      "sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+      "output": "/data/analysis/reports/macos-v1_6-code-deadline-retry-20261205",
+      "startup_timeout_ms": 300000,
+      "retry_failed": "independent_fresh",
+      "seed_reference": {
+        "source_export_path": "/data/analysis/reports/macos-v1_6-deadline-retry-20261205",
+        "source_index_path": "/data/analysis/reports/macos-v1_6-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "a43612888c93c19e0c224d7089b1876a6b8b8908baffb60b01e3b3ed13c50ab7",
+        "source_journal_path": "/data/analysis/reports/macos-v1_6-deadline-retry-20261205/decompile-journal.jsonl",
+        "source_journal_sha256": "be3d23952ffd7020f0feba2ac473ae3832a645745e12ce98d0bff02921fb6434",
+        "source_measurement_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/macos-v1_6.measurement.json",
+        "source_measurement_sha256": "f307f7d0db78edee9302185deafc2a1a3f0c659743f526e76d6e4de29502abf4",
+        "analysis_profile_digest": "35dc08a05e81b95a2aa3caae57b1b50a471ae6e6534909655d77768db17141a0",
+        "previous_written_files": 13112,
+        "previous_failed_files": 1,
+        "failed_functions": [
+          {
+            "address": "0x100019660",
+            "name": "Ui_frameRealtime::setupUi",
+            "failure": {
+              "code": "deadline",
+              "message": "The decompiler deadline elapsed."
+            }
+          }
+        ],
+        "source_receipt_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/macos-v1_6.receipt.json",
+        "source_receipt_sha256": "44274583a56f2ce0c64f245f381bac47f4c7a2aece800a1511c05f81cf829a7f",
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/macos-v1_6/index.json",
+        "reference_journal_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/macos-v1_6/journal.jsonl",
+        "reference_measurement_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/macos-v1_6/measurement.json",
+        "reference_receipt_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/macos-v1_6/receipt.json"
+      },
+      "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+      "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+      "eligibility_snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac"
+    },
+    {
+      "id": "windows-v1_4-20240826-restored",
+      "target": "/data/analysis/extracted/evb-v1_4_20240826-20261204/restored/Flipsky_ESC_Tool_V1.4_20240826.analysis-restored.exe",
+      "sha256": "43c25db8fd504438eda5c5d5c95250c1fbbc10ec3b3e2dd13a77295195df342e",
+      "output": "/data/analysis/reports/windows-v1_4-20240826-restored-code-deadline-retry-20261205",
+      "startup_timeout_ms": 300000,
+      "retry_failed": "independent_fresh",
+      "seed_reference": {
+        "source_export_path": "/data/analysis/reports/windows-v1_4-20240826-restored-deadline-retry-20261205",
+        "source_index_path": "/data/analysis/reports/windows-v1_4-20240826-restored-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "e320eb54fe0d389bb74a500393e21e9df033ff5a8a93cf7e7b472950ffae5e23",
+        "source_journal_path": "/data/analysis/reports/windows-v1_4-20240826-restored-deadline-retry-20261205/decompile-journal.jsonl",
+        "source_journal_sha256": "a0e465ffa145acc1af5c49d0aeb2925ef522f19fb6c9268415d84222b2afe5f8",
+        "source_measurement_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.measurement.json",
+        "source_measurement_sha256": "a704996f097f72afc47ea79856a57a15f67f4e16af39c329404dc2ca22bdd3ed",
+        "analysis_profile_digest": "c9b57c817c0074211060b71476e70615979a2297a3f86d1271ebfd97626da5e7",
+        "previous_written_files": 1649,
+        "previous_failed_files": 1,
+        "failed_functions": [
+          {
+            "address": "0x4bb1d0",
+            "name": "FUN_004bb1d0",
+            "failure": {
+              "code": "deadline",
+              "message": "The decompiler deadline elapsed."
+            }
+          }
+        ],
+        "source_receipt_path": "/data/analysis/reports/application-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.receipt.json",
+        "source_receipt_sha256": "ff0a8b74d5ed1b136518e9f0453d089caaa9c1a99084cc0705aefd643a86e981",
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/windows-v1_4-20240826-restored/index.json",
+        "reference_journal_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/windows-v1_4-20240826-restored/journal.jsonl",
+        "reference_measurement_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/windows-v1_4-20240826-restored/measurement.json",
+        "reference_receipt_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/windows-v1_4-20240826-restored/receipt.json"
+      },
+      "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+      "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+      "eligibility_snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac"
+    },
+    {
+      "id": "windows-v1_7-embedded-original",
+      "target": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "output": "/data/analysis/reports/windows-v1_7-embedded-original-code-deadline-retry-20261205",
+      "startup_timeout_ms": 300000,
+      "retry_failed": "independent_fresh",
+      "seed_reference": {
+        "source_export_path": "/data/analysis/reports/windows-v1_7-embedded-original-decompile-20261204",
+        "source_index_path": "/data/analysis/reports/windows-v1_7-embedded-original-decompile-20261204/decompile-index.json",
+        "source_index_sha256": "e4edc32a7ff267f91f774ed52a9f70431506d941ab6c867c1ff3c8c836c4b723",
+        "source_journal_path": "/data/analysis/reports/windows-v1_7-embedded-original-decompile-20261204/decompile-journal.jsonl",
+        "source_journal_sha256": "822f506644960c61d9f8c53ef4eaf0680a357427c255485d5bb436ca38780251",
+        "source_measurement_path": "/data/analysis/reports/corpus-campaign-vfs-20261204/windows-v1_7-embedded-original.measurement.json",
+        "source_measurement_sha256": "b337dd93e6240dc7b6f27900112e6ccb30966878df2fc29e35ccc2dfffdcd4b4",
+        "analysis_profile_digest": "b1b804f5100fed6b9b0f45e1166d71dc86deef3a141f64eea214faa2de0197f2",
+        "previous_written_files": 1828,
+        "previous_failed_files": 1,
+        "failed_functions": [
+          {
+            "address": "0x4dfc50",
+            "name": "FUN_004dfc50",
+            "failure": {
+              "code": "deadline",
+              "message": "The decompiler deadline elapsed."
+            }
+          }
+        ],
+        "source_receipt_path": "/data/analysis/reports/corpus-campaign-vfs-20261204/windows-v1_7-embedded-original.receipt.json",
+        "source_receipt_sha256": "82fdf8b078a67bf9a81305e3861c3304b4ee1fbe2ca0e035b9873c7ba1f95c74",
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/windows-v1_7-embedded-original/index.json",
+        "reference_journal_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/windows-v1_7-embedded-original/journal.jsonl",
+        "reference_measurement_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/windows-v1_7-embedded-original/measurement.json",
+        "reference_receipt_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/windows-v1_7-embedded-original/receipt.json"
+      },
+      "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+      "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+      "eligibility_snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac"
+    }
+  ],
+  "results": [
+    {
+      "id": "android-v1_5-arm32",
+      "started_at_utc": "2026-12-05T14:34:19.058537+00:00",
+      "target": "/data/analysis/extracted/apk-corpus-20261204/android-v1_5/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.5_20250511_armeabi-v7a.so",
+      "expected_sha256": "72a6f981215928ee5dd881d598271904d2e08f5ba83ba18761163458924faddc",
+      "output": "/data/analysis/reports/android-v1_5-arm32-code-deadline-retry-20261205",
+      "target_execution": false,
+      "function_timeout_seconds": 180,
+      "wall_timeout_seconds": 600,
+      "startup_timeout_ms": 300000,
+      "state": "completed",
+      "observed_sha256": "72a6f981215928ee5dd881d598271904d2e08f5ba83ba18761163458924faddc",
+      "eligibility_validation": {
+        "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+        "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+        "snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac",
+        "eligible_failure_addresses": [
+          "0xba870"
+        ],
+        "issues": []
+      },
+      "command": [
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=30",
+        "600",
+        "/usr/local/bin/rea",
+        "decompile-all",
+        "/data/analysis/extracted/apk-corpus-20261204/android-v1_5/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.5_20250511_armeabi-v7a.so",
+        "--output",
+        "/data/analysis/reports/android-v1_5-arm32-code-deadline-retry-20261205",
+        "--provider",
+        "ghidra",
+        "--limit",
+        "32768",
+        "--json",
+        "--resume",
+        "--retry-failed",
+        "independent_fresh"
+      ],
+      "stdout_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.rea.json",
+      "stderr_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.stderr.log",
+      "exit_code": 0,
+      "evidence_id": "ev_be6208292fc616f15ac37aa9e968e90973a48c49c1e8f343ec7d07cca3711ff8",
+      "counts": {
+        "selected": 10591,
+        "excluded": 0,
+        "requested": 1,
+        "written": 1,
+        "failed": 0,
+        "external": 0,
+        "skipped": 10590,
+        "remaining": 0
+      },
+      "error_code": null,
+      "measurement_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_5-arm32.measurement.json",
+      "measurement_exit_code": 0,
+      "measurement_sha256": "cc5aa1eb634eb7ce5657a659e78d72c5cb06b04928c0d1d8a632389599846890",
+      "preservation": {
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_5-arm32/index.json",
+        "source_index_path": "/data/analysis/reports/android-v1_5-arm32-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "a496600cca033e9ecf89f462a6a90449b07537ea5c216659fd4955a51a3916c0",
+        "previous_written_files": 9667,
+        "previous_written_files_preserved": 9667,
+        "previous_failed_files": 1,
+        "resolved_failure_addresses": [
+          "0xba870"
+        ],
+        "source_export_unchanged": true,
+        "issues": []
+      },
+      "result_validation_issues": [],
+      "finished_at_utc": "2026-12-05T14:35:57.420869+00:00",
+      "elapsed_seconds": 98.362
+    },
+    {
+      "id": "android-v1_4-x86",
+      "started_at_utc": "2026-12-05T14:34:19.058191+00:00",
+      "target": "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/x86/libFilpsky_ESC_Tool_V1.4_20240826_x86.so",
+      "expected_sha256": "2ac39d1ee972f7e81e7165c842bfa701713709c17f3a5316675b1433e48c48c6",
+      "output": "/data/analysis/reports/android-v1_4-x86-code-deadline-retry-20261205",
+      "target_execution": false,
+      "function_timeout_seconds": 180,
+      "wall_timeout_seconds": 600,
+      "startup_timeout_ms": 300000,
+      "state": "completed",
+      "observed_sha256": "2ac39d1ee972f7e81e7165c842bfa701713709c17f3a5316675b1433e48c48c6",
+      "eligibility_validation": {
+        "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+        "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+        "snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac",
+        "eligible_failure_addresses": [
+          "0xff3e0"
+        ],
+        "issues": []
+      },
+      "command": [
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=30",
+        "600",
+        "/usr/local/bin/rea",
+        "decompile-all",
+        "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/x86/libFilpsky_ESC_Tool_V1.4_20240826_x86.so",
+        "--output",
+        "/data/analysis/reports/android-v1_4-x86-code-deadline-retry-20261205",
+        "--provider",
+        "ghidra",
+        "--limit",
+        "32768",
+        "--json",
+        "--resume",
+        "--retry-failed",
+        "independent_fresh"
+      ],
+      "stdout_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_4-x86.rea.json",
+      "stderr_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_4-x86.stderr.log",
+      "exit_code": 0,
+      "evidence_id": "ev_e9b5e621bc97370551fb51ea97c0052574c55ae0b1afa622b46bbdba72a36fa0",
+      "counts": {
+        "selected": 15485,
+        "excluded": 0,
+        "requested": 1,
+        "written": 1,
+        "failed": 0,
+        "external": 0,
+        "skipped": 15484,
+        "remaining": 0
+      },
+      "error_code": null,
+      "measurement_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_4-x86.measurement.json",
+      "measurement_exit_code": 0,
+      "measurement_sha256": "45209f8e3e6a318ffd63c80f8a04fde39c564565c13a1d324aba17f3042e1532",
+      "preservation": {
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_4-x86/index.json",
+        "source_index_path": "/data/analysis/reports/android-v1_4-x86-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "5468f7a42b5da3b3abd4d3603c95d654a03898f66c86cd00aeba9938ce1c4448",
+        "previous_written_files": 14591,
+        "previous_written_files_preserved": 14591,
+        "previous_failed_files": 1,
+        "resolved_failure_addresses": [
+          "0xff3e0"
+        ],
+        "source_export_unchanged": true,
+        "issues": []
+      },
+      "result_validation_issues": [],
+      "finished_at_utc": "2026-12-05T14:36:39.281976+00:00",
+      "elapsed_seconds": 140.224
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "started_at_utc": "2026-12-05T14:35:57.422095+00:00",
+      "target": "/data/analysis/extracted/apk-corpus-20261204/android-v1_6/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.6_20251014_armeabi-v7a.so",
+      "expected_sha256": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+      "output": "/data/analysis/reports/android-v1_6-arm32-code-deadline-retry-20261205",
+      "target_execution": false,
+      "function_timeout_seconds": 180,
+      "wall_timeout_seconds": 591,
+      "startup_timeout_ms": 300000,
+      "state": "completed",
+      "observed_sha256": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+      "eligibility_validation": {
+        "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+        "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+        "snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac",
+        "eligible_failure_addresses": [
+          "0xf0d48"
+        ],
+        "issues": []
+      },
+      "command": [
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=30",
+        "591",
+        "/usr/local/bin/rea",
+        "decompile-all",
+        "/data/analysis/extracted/apk-corpus-20261204/android-v1_6/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.6_20251014_armeabi-v7a.so",
+        "--output",
+        "/data/analysis/reports/android-v1_6-arm32-code-deadline-retry-20261205",
+        "--provider",
+        "ghidra",
+        "--limit",
+        "32768",
+        "--json",
+        "--resume",
+        "--retry-failed",
+        "independent_fresh"
+      ],
+      "stdout_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_6-arm32.rea.json",
+      "stderr_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_6-arm32.stderr.log",
+      "exit_code": 0,
+      "evidence_id": "ev_1c615ea660e0c067f524db59afcb40e12ebd6d7393d77ede10ae15620486414b",
+      "counts": {
+        "selected": 26254,
+        "excluded": 0,
+        "requested": 1,
+        "written": 1,
+        "failed": 0,
+        "external": 0,
+        "skipped": 26253,
+        "remaining": 0
+      },
+      "error_code": null,
+      "measurement_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/android-v1_6-arm32.measurement.json",
+      "measurement_exit_code": 0,
+      "measurement_sha256": "94f59992029e8fb47fa31dfd46d4145a114f86198a4eb835b19d93e49e4a8964",
+      "preservation": {
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/android-v1_6-arm32/index.json",
+        "source_index_path": "/data/analysis/reports/android-v1_6-arm32-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "337d0cca3bd07bdb4aa6bd9bd3c3fd9f387d9f5f2a79aa9cf26ca9a4b9bdc02f",
+        "previous_written_files": 25332,
+        "previous_written_files_preserved": 25332,
+        "previous_failed_files": 1,
+        "resolved_failure_addresses": [
+          "0xf0d48"
+        ],
+        "source_export_unchanged": true,
+        "issues": []
+      },
+      "result_validation_issues": [],
+      "finished_at_utc": "2026-12-05T14:37:49.711204+00:00",
+      "elapsed_seconds": 112.289
+    },
+    {
+      "id": "macos-v1_6",
+      "started_at_utc": "2026-12-05T14:36:39.283235+00:00",
+      "target": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+      "expected_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+      "output": "/data/analysis/reports/macos-v1_6-code-deadline-retry-20261205",
+      "target_execution": false,
+      "function_timeout_seconds": 180,
+      "wall_timeout_seconds": 549,
+      "startup_timeout_ms": 300000,
+      "state": "completed",
+      "observed_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+      "eligibility_validation": {
+        "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+        "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+        "snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac",
+        "eligible_failure_addresses": [
+          "0x100019660"
+        ],
+        "issues": []
+      },
+      "command": [
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=30",
+        "549",
+        "/usr/local/bin/rea",
+        "decompile-all",
+        "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+        "--output",
+        "/data/analysis/reports/macos-v1_6-code-deadline-retry-20261205",
+        "--provider",
+        "ghidra",
+        "--limit",
+        "32768",
+        "--json",
+        "--resume",
+        "--retry-failed",
+        "independent_fresh"
+      ],
+      "stdout_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/macos-v1_6.rea.json",
+      "stderr_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/macos-v1_6.stderr.log",
+      "exit_code": 0,
+      "evidence_id": "ev_8cc888cde660eb781f5e3ad8e93c3cb3e3efac78523aa4b16265f124e5c23edf",
+      "counts": {
+        "selected": 17456,
+        "excluded": 0,
+        "requested": 1,
+        "written": 1,
+        "failed": 0,
+        "external": 0,
+        "skipped": 17455,
+        "remaining": 0
+      },
+      "error_code": null,
+      "measurement_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/macos-v1_6.measurement.json",
+      "measurement_exit_code": 0,
+      "measurement_sha256": "95c59a702fc887ecc147ba87f2f822ab286c91287636e10a65dc968179edd1c0",
+      "preservation": {
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/macos-v1_6/index.json",
+        "source_index_path": "/data/analysis/reports/macos-v1_6-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "a43612888c93c19e0c224d7089b1876a6b8b8908baffb60b01e3b3ed13c50ab7",
+        "previous_written_files": 13112,
+        "previous_written_files_preserved": 13112,
+        "previous_failed_files": 1,
+        "resolved_failure_addresses": [
+          "0x100019660"
+        ],
+        "source_export_unchanged": true,
+        "issues": []
+      },
+      "result_validation_issues": [],
+      "finished_at_utc": "2026-12-05T14:38:45.761923+00:00",
+      "elapsed_seconds": 126.479
+    },
+    {
+      "id": "windows-v1_4-20240826-restored",
+      "started_at_utc": "2026-12-05T14:37:49.712589+00:00",
+      "target": "/data/analysis/extracted/evb-v1_4_20240826-20261204/restored/Flipsky_ESC_Tool_V1.4_20240826.analysis-restored.exe",
+      "expected_sha256": "43c25db8fd504438eda5c5d5c95250c1fbbc10ec3b3e2dd13a77295195df342e",
+      "output": "/data/analysis/reports/windows-v1_4-20240826-restored-code-deadline-retry-20261205",
+      "target_execution": false,
+      "function_timeout_seconds": 180,
+      "wall_timeout_seconds": 479,
+      "startup_timeout_ms": 300000,
+      "state": "completed",
+      "observed_sha256": "43c25db8fd504438eda5c5d5c95250c1fbbc10ec3b3e2dd13a77295195df342e",
+      "eligibility_validation": {
+        "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+        "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+        "snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac",
+        "eligible_failure_addresses": [
+          "0x4bb1d0"
+        ],
+        "issues": []
+      },
+      "command": [
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=30",
+        "479",
+        "/usr/local/bin/rea",
+        "decompile-all",
+        "/data/analysis/extracted/evb-v1_4_20240826-20261204/restored/Flipsky_ESC_Tool_V1.4_20240826.analysis-restored.exe",
+        "--output",
+        "/data/analysis/reports/windows-v1_4-20240826-restored-code-deadline-retry-20261205",
+        "--provider",
+        "ghidra",
+        "--limit",
+        "32768",
+        "--json",
+        "--resume",
+        "--retry-failed",
+        "independent_fresh"
+      ],
+      "stdout_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.rea.json",
+      "stderr_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.stderr.log",
+      "exit_code": 0,
+      "evidence_id": "ev_a8d639d61a8eaf8c3de4149a495c3a7fcd46bb9aa917b401dc31c8e30b0cc1b5",
+      "counts": {
+        "selected": 2489,
+        "excluded": 0,
+        "requested": 1,
+        "written": 1,
+        "failed": 0,
+        "external": 0,
+        "skipped": 2488,
+        "remaining": 0
+      },
+      "error_code": null,
+      "measurement_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/windows-v1_4-20240826-restored.measurement.json",
+      "measurement_exit_code": 0,
+      "measurement_sha256": "a5b367dc6bad37d7e9874b88c5663dcfcc788d38db44fc7682fb11d20d0bfe82",
+      "preservation": {
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/windows-v1_4-20240826-restored/index.json",
+        "source_index_path": "/data/analysis/reports/windows-v1_4-20240826-restored-deadline-retry-20261205/decompile-index.json",
+        "source_index_sha256": "e320eb54fe0d389bb74a500393e21e9df033ff5a8a93cf7e7b472950ffae5e23",
+        "previous_written_files": 1649,
+        "previous_written_files_preserved": 1649,
+        "previous_failed_files": 1,
+        "resolved_failure_addresses": [
+          "0x4bb1d0"
+        ],
+        "source_export_unchanged": true,
+        "issues": []
+      },
+      "result_validation_issues": [],
+      "finished_at_utc": "2026-12-05T14:39:41.377548+00:00",
+      "elapsed_seconds": 111.665
+    },
+    {
+      "id": "windows-v1_7-embedded-original",
+      "started_at_utc": "2026-12-05T14:38:45.763291+00:00",
+      "target": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "expected_sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "output": "/data/analysis/reports/windows-v1_7-embedded-original-code-deadline-retry-20261205",
+      "target_execution": false,
+      "function_timeout_seconds": 180,
+      "wall_timeout_seconds": 423,
+      "startup_timeout_ms": 300000,
+      "state": "completed",
+      "observed_sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "eligibility_validation": {
+        "eligibility_path": "/data/analysis/reports/final-code-retry-eligibility-20261205.json",
+        "eligibility_sha256": "235e64d61973f47a331517a5def73d1807fba9e819a2bbaf5b256968a4abb048",
+        "snapshot_sha256": "973d8dfe16cb991392178344b2326b2e3f0e1d522eed2a1450635cb1332312ac",
+        "eligible_failure_addresses": [
+          "0x4dfc50"
+        ],
+        "issues": []
+      },
+      "command": [
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=30",
+        "423",
+        "/usr/local/bin/rea",
+        "decompile-all",
+        "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.7_20261029.exe",
+        "--output",
+        "/data/analysis/reports/windows-v1_7-embedded-original-code-deadline-retry-20261205",
+        "--provider",
+        "ghidra",
+        "--limit",
+        "32768",
+        "--json",
+        "--resume",
+        "--retry-failed",
+        "independent_fresh"
+      ],
+      "stdout_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/windows-v1_7-embedded-original.rea.json",
+      "stderr_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/windows-v1_7-embedded-original.stderr.log",
+      "exit_code": 0,
+      "evidence_id": "ev_bb22df85535c997cd90916424d56b09e95c6bf6761cc7926c8ed51d1d10b1f52",
+      "counts": {
+        "selected": 2772,
+        "excluded": 0,
+        "requested": 1,
+        "written": 1,
+        "failed": 0,
+        "external": 0,
+        "skipped": 2771,
+        "remaining": 0
+      },
+      "error_code": null,
+      "measurement_path": "/data/analysis/reports/final-code-deadline-retry-campaign-20261205/windows-v1_7-embedded-original.measurement.json",
+      "measurement_exit_code": 0,
+      "measurement_sha256": "0fb93fc5b54034182994e399b3487a5c41265ff9dc2d743aa586b72ddff6dd31",
+      "preservation": {
+        "reference_index_path": "/data/analysis/reports/final-code-deadline-retry-preparation-20261205/windows-v1_7-embedded-original/index.json",
+        "source_index_path": "/data/analysis/reports/windows-v1_7-embedded-original-decompile-20261204/decompile-index.json",
+        "source_index_sha256": "e4edc32a7ff267f91f774ed52a9f70431506d941ab6c867c1ff3c8c836c4b723",
+        "previous_written_files": 1828,
+        "previous_written_files_preserved": 1828,
+        "previous_failed_files": 1,
+        "resolved_failure_addresses": [
+          "0x4dfc50"
+        ],
+        "source_export_unchanged": true,
+        "issues": []
+      },
+      "result_validation_issues": [],
+      "finished_at_utc": "2026-12-05T14:41:16.861077+00:00",
+      "elapsed_seconds": 151.098
+    }
+  ],
+  "limitations": [
+    "The provider inventory is not proof of all application code.",
+    "Written pseudocode is not original source or proof of behavior.",
+    "The wall budget reserves 180 seconds for measurement and 30 seconds for timeout cleanup."
+  ],
+  "finished_at_utc": "2026-12-05T14:41:16.870135+00:00"
+}
