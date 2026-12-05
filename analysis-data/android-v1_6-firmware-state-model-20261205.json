@@ -201,10 +201,11 @@
       "from": "block_wait",
       "to": "client_failure",
       "condition": "third timeout or negative response",
-      "action": "helper returns -20 or -1; updater returns -8",
+      "action": "helper returns -20 or -1; consume local chunk before checking that result; updater returns -8",
       "evidence": [
         "0x331628",
-        "0x335320"
+        "0x335320",
+        "consume_and_progress"
       ],
       "authority": "static-client-path"
     },

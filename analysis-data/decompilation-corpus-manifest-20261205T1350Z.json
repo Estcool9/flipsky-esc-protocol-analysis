@@ -1,0 +1,1367 @@
+{
+  "schema_version": 2,
+  "consolidated_at_utc": "2026-12-05T13:49:48.453040+00:00",
+  "script_sha256": "bcab181eef4e3139eec56b12dd6850f18e5fad9ce25a764bb38a906ad9179e90",
+  "baseline_path": "/data/analysis/reports/decompilation-corpus-manifest-20261204T1751Z.json",
+  "baseline_sha256": "78ead417ecc4793ead024a33e1ac12b4c3726914c1b96fd57d26da94c0718b18",
+  "campaign_sources": [
+    "/data/analysis/reports/corpus-recovery-20261205",
+    "/data/analysis/reports/native-campaign-20261205"
+  ],
+  "images": [
+    {
+      "id": "android-v1_4-arm64",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_4/lib/arm64-v8a/libFilpsky_ESC_Tool_V1.4_20240826_arm64-v8a.so",
+      "target_sha256": "c6d00c07c85fdb8e57ac039f7b7354f6bfaa4cbdc10fd63cfc2e99b2abdd83c0",
+      "target_bytes": 5313576,
+      "container_links": [
+        {
+          "artifact_id": "android-v1_4",
+          "sha256": "81737802180f8e09b2fe71050c4ee307f0020c88d15d6117a5b2eb27e80e7a9f",
+          "relationship": "reverified-archive-member-bytes",
+          "entry": "lib/arm64-v8a/libFilpsky_ESC_Tool_V1.4_20240826_arm64-v8a.so",
+          "inventory_path": "/data/analysis/reports/native-application-image-inventory-20261205.json",
+          "inventory_sha256": "d4a124cc90e9183337ff662424d2052c5d56916741ab9784f7ac938dccd2f5e3"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "b181bc925542db24a14639aca46a0065e484272efb66d3d135a248d8f7f72d44",
+      "index_path": "/data/analysis/reports/android-v1_4-arm64-decompile-20261205/decompile-index.json",
+      "index_sha256": "60a708709317370236db8c78074235d59e60d43125a6d27f3c9d00b1adaa9dc0",
+      "measurement_path": "/data/analysis/reports/native-campaign-20261205/android-v1_4-arm64.measurement.json",
+      "measurement_sha256": "cf2bf574ca67aba51502024a4f0f219c5151ceafaf609dbdb88cedff71643824",
+      "observed_at_utc": "2026-12-05T13:42:16.982814+00:00",
+      "index_rows": 15106,
+      "selected_in_latest_run": 15106,
+      "status_counts": {
+        "external": 891,
+        "failed": 1,
+        "written": 14214
+      },
+      "verified_written_files": 14214,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 891,
+        "Could not recover jumptable": 6,
+        "WARNING:": 3571,
+        "halt_baddata": 891
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "android-v1_5-arm64",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_5/lib/arm64-v8a/libFilpsky_ESC_Tool_V1.5_20250511_arm64-v8a.so",
+      "target_sha256": "01b1c2f643cb72481b077b3d4888b2b9aa5399112fb67fd3c3bec755c6a17397",
+      "target_bytes": 8416016,
+      "container_links": [
+        {
+          "artifact_id": "android-v1_5",
+          "sha256": "35e6ec43fddd08071e7ec61fb4be5534cc6fc16ad9aaf431d3723eeda25dffc9",
+          "relationship": "reverified-archive-member-bytes",
+          "entry": "lib/arm64-v8a/libFilpsky_ESC_Tool_V1.5_20250511_arm64-v8a.so",
+          "inventory_path": "/data/analysis/reports/native-application-image-inventory-20261205.json",
+          "inventory_sha256": "d4a124cc90e9183337ff662424d2052c5d56916741ab9784f7ac938dccd2f5e3"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "692ec1b2a884a69e67f2bd6edf963903714615c08e39a1eb1e5d8f85004a18e0",
+      "index_path": "/data/analysis/reports/android-v1_5-arm64-decompile-20261205/decompile-index.json",
+      "index_sha256": "d948f0e78c57ae150f6ed96eb397eb22bbdb144b2af69be1f824b1f28163e9b9",
+      "measurement_path": "/data/analysis/reports/native-campaign-20261205/android-v1_5-arm64.measurement.json",
+      "measurement_sha256": "e237be3631d49c7fc14b605f63159f3dd217ecc006b7f7a9fe089461f942552c",
+      "observed_at_utc": "2026-12-05T13:49:35.686233+00:00",
+      "index_rows": 15209,
+      "selected_in_latest_run": 15209,
+      "status_counts": {
+        "external": 906,
+        "failed": 1,
+        "written": 14302
+      },
+      "verified_written_files": 14302,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 906,
+        "Could not recover jumptable": 6,
+        "WARNING:": 3619,
+        "halt_baddata": 906
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "target_path": "/data/analysis/extracted/apk-corpus-20261204/android-v1_6/lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.6_20251014_armeabi-v7a.so",
+      "target_sha256": "8ba92821d1310762ae582a9cbb07918e7e1d416238ac8110be6a04063d8b0562",
+      "target_bytes": 8491756,
+      "container_links": [
+        {
+          "artifact_id": "android-v1_6",
+          "sha256": "26404ff6467971ff7c0fedbe1f326c6b0ccb5722571b7309d9913818960b4d7e",
+          "relationship": "reverified-archive-member-bytes",
+          "entry": "lib/armeabi-v7a/libFilpsky_ESC_Tool_V1.6_20251014_armeabi-v7a.so",
+          "inventory_path": "/data/analysis/reports/native-application-image-inventory-20261205.json",
+          "inventory_sha256": "d4a124cc90e9183337ff662424d2052c5d56916741ab9784f7ac938dccd2f5e3"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "ca00d673a642aaf27dc75f6bf6f9684f6955a9ed5daf46605ffd1798a727e35c",
+      "index_path": "/data/analysis/reports/android-v1_6-arm32-decompile-20261205/decompile-index.json",
+      "index_sha256": "cc3483969e202aad3f15f4556ec1a2ba64ea544ee6fba5ad3e87d8d23115a946",
+      "measurement_path": "/data/analysis/reports/native-campaign-20261205/android-v1_6-arm32.measurement.json",
+      "measurement_sha256": "bb2634e720e0463bb0f1f35270e7e328bae78497ae4c26cf267f674127398f16",
+      "observed_at_utc": "2026-12-05T13:48:16.112037+00:00",
+      "index_rows": 26254,
+      "selected_in_latest_run": 26254,
+      "status_counts": {
+        "external": 921,
+        "failed": 1,
+        "written": 25332
+      },
+      "verified_written_files": 25332,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 921,
+        "Could not recover jumptable": 103,
+        "WARNING:": 8575,
+        "halt_baddata": 921
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "android-v1_6-arm64",
+      "target_path": "/data/analysis/extracted/v1.6_ble_native/lib/arm64-v8a/libFilpsky_ESC_Tool_V1.6_20251014_arm64-v8a.so",
+      "target_sha256": "7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc",
+      "target_bytes": 8998672,
+      "container_links": [
+        {
+          "artifact_id": "android-v1_6",
+          "sha256": "26404ff6467971ff7c0fedbe1f326c6b0ccb5722571b7309d9913818960b4d7e",
+          "relationship": "verified-APK-member-digest",
+          "entry": "lib/arm64-v8a/libFilpsky_ESC_Tool_V1.6_20251014_arm64-v8a.so"
+        },
+        {
+          "artifact_id": "android-v1_6",
+          "sha256": "26404ff6467971ff7c0fedbe1f326c6b0ccb5722571b7309d9913818960b4d7e",
+          "relationship": "reverified-archive-member-bytes",
+          "entry": "lib/arm64-v8a/libFilpsky_ESC_Tool_V1.6_20251014_arm64-v8a.so",
+          "inventory_path": "/data/analysis/reports/native-application-image-inventory-20261205.json",
+          "inventory_sha256": "d4a124cc90e9183337ff662424d2052c5d56916741ab9784f7ac938dccd2f5e3"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "6ad470d97abeee2ee20271a9343b98b6e3f48331a6ea9f26503f91e9fac8fbbf",
+      "index_path": "/data/analysis/reports/android-v1_6-arm64-decompile-20261204/decompile-index.json",
+      "index_sha256": "2f705f4d242115b33f05f351b6972ed7745e0ef489b8624fe6e825219b5497ff",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-20261204/android-v1_6-arm64.measurement.json",
+      "measurement_sha256": "f140c5186b92d48696e553ef00360c1bdc16cf49e09fd8a65ed37c6e24fb4d6f",
+      "observed_at_utc": "2026-12-04T17:39:28.089630+00:00",
+      "index_rows": 15283,
+      "selected_in_latest_run": 15283,
+      "status_counts": {
+        "external": 909,
+        "failed": 1,
+        "written": 14373
+      },
+      "verified_written_files": 14373,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 909,
+        "Could not recover jumptable": 6,
+        "WARNING:": 3635,
+        "halt_baddata": 909
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "macos-v1_4",
+      "target_path": "/data/analysis/extracted/macos-v1_4-20261204/files/_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/MacOS/Filpsky_ESC_Tool_V1.4_20240826",
+      "target_sha256": "db439b3f3a5ac0da6ff75b6a05ca514ffe5cc5ac84b4b78a2f901d1353a64f65",
+      "target_bytes": 4500184,
+      "container_links": [
+        {
+          "artifact_id": "macos-v1_4-20241113",
+          "sha256": "cbbe51f29e3f2736c3a38f4bd785b233e3d57fa5e98d020f576bf5a602d5d549",
+          "relationship": "reverified-archive-member-bytes",
+          "entry": "_Users_mac_ftesc_tool_tool_v1.4_20241113_mac_beta_dmg_Filpsky_ESC_Tool_V1.4_20241113_beta/Filpsky_ESC_Tool_V1.4_20241113_beta.app/Contents/MacOS/Filpsky_ESC_Tool_V1.4_20240826",
+          "inventory_path": "/data/analysis/reports/native-application-image-inventory-20261205.json",
+          "inventory_sha256": "d4a124cc90e9183337ff662424d2052c5d56916741ab9784f7ac938dccd2f5e3"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "295391861e583f45fb7cf7b90e800f2b645b14da549800ad51352601a59d1a01",
+      "index_path": "/data/analysis/reports/macos-v1_4-decompile-20261204/decompile-index.json",
+      "index_sha256": "887d199b723cac8303ec501d29a0060334ba45a8a62002ed382f85948f17622e",
+      "measurement_path": "/data/analysis/reports/macos-v1_4-decompile-measurement-20261204.json",
+      "measurement_sha256": "773c9551ec198080a14cad7dc24ddc08d961764012dae6d937ce28064c82496d",
+      "observed_at_utc": "2026-12-04T17:15:58.402758+00:00",
+      "index_rows": 4858,
+      "selected_in_latest_run": 4858,
+      "status_counts": {
+        "external": 878,
+        "written": 3980
+      },
+      "verified_written_files": 3980,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 130,
+        "Could not recover jumptable": 784,
+        "WARNING:": 1091,
+        "halt_baddata": 130
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "macos-v1_5",
+      "target_path": "/data/analysis/extracted/macos-v1_5-20261204/files/_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/MacOS/Filpsky_ESC_Tool_V1.5_20250511",
+      "target_sha256": "4bdc81625e193adffa86b1453abb7b28bbafed22153116fa25febe4a5262b566",
+      "target_bytes": 7574448,
+      "container_links": [
+        {
+          "artifact_id": "macos-v1_5-20250511",
+          "sha256": "96601fd43e3a4e6e735036a32c21d5bb1c0d635a98b2e5d4bb65d426518b212f",
+          "relationship": "reverified-archive-member-bytes",
+          "entry": "_Users_mac_ftesc_tool_tool_V1.5_20250322_mac_release_Filpsky_ESC_Tool_V1.5_20250511/Filpsky_ESC_Tool_V1.5_20250511.app/Contents/MacOS/Filpsky_ESC_Tool_V1.5_20250511",
+          "inventory_path": "/data/analysis/reports/native-application-image-inventory-20261205.json",
+          "inventory_sha256": "d4a124cc90e9183337ff662424d2052c5d56916741ab9784f7ac938dccd2f5e3"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "80499edc7bd98019efcbe87098da8db4f5f1874d755dc2228276d1ff0eda13c9",
+      "index_path": "/data/analysis/reports/macos-v1_5-decompile-20261205/decompile-index.json",
+      "index_sha256": "80063df0f5cb2f49c2c3f2cc7584e443b046ddb8be16f5a33060c35b23a79d5d",
+      "measurement_path": "/data/analysis/reports/native-campaign-20261205/macos-v1_5.measurement.json",
+      "measurement_sha256": "c5276e79929333e98848f022072086f13c23975eeba00c922ade8b9852ec2536",
+      "observed_at_utc": "2026-12-05T13:35:02.435980+00:00",
+      "index_rows": 4881,
+      "selected_in_latest_run": 4881,
+      "status_counts": {
+        "external": 878,
+        "written": 4003
+      },
+      "verified_written_files": 4003,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 130,
+        "Could not recover jumptable": 784,
+        "WARNING:": 1098,
+        "halt_baddata": 130
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "macos-v1_6",
+      "target_path": "/data/analysis/extracted/macos-v1_6-20261204/files/_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+      "target_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+      "target_bytes": 8680648,
+      "container_links": [
+        {
+          "artifact_id": "macos-v1_6-20251014",
+          "sha256": "eb183f54412df2d512f4fc350dcf113f0f80c737026c716045fa320cd36cfadd",
+          "relationship": "reverified-archive-member-bytes",
+          "entry": "_Users_mac_ftesc_tool_tool_V1.6_20251014_tool_V1.6_IOS_release_MAC_Filpsky_ESC_Tool_V1.6_20251014/Filpsky_ESC_Tool_V1.6_20251014.app/Contents/MacOS/Filpsky_ESC_Tool_V1.6_20251014",
+          "inventory_path": "/data/analysis/reports/native-application-image-inventory-20261205.json",
+          "inventory_sha256": "d4a124cc90e9183337ff662424d2052c5d56916741ab9784f7ac938dccd2f5e3"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "35dc08a05e81b95a2aa3caae57b1b50a471ae6e6534909655d77768db17141a0",
+      "index_path": "/data/analysis/reports/macos-v1_6-decompile-20261204/decompile-index.json",
+      "index_sha256": "d4571fd950874f4a09fca3bcd30aaa71c3aff929e4f880d5c8d73fe8da1ac44f",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-20261204/macos-v1_6.measurement.json",
+      "measurement_sha256": "d3b74892fd935ba267e64d8be077f30a4c14c3236b42a4f2e4b5bbab23c7ccbd",
+      "observed_at_utc": "2026-12-04T17:37:31.686869+00:00",
+      "index_rows": 17456,
+      "selected_in_latest_run": 17456,
+      "status_counts": {
+        "external": 4343,
+        "failed": 1,
+        "written": 13112
+      },
+      "verified_written_files": 13112,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 131,
+        "Could not recover jumptable": 4241,
+        "WARNING:": 4701,
+        "halt_baddata": 131
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "v16-20251014",
+      "target_path": "/data/analysis/pe/v1.6_20251014/Flipsky_ESC_Tool_V1.6_20251014.exe",
+      "target_sha256": "1dc93bd84f4dab1a3ee7b3946fa0522c78fc870227523d8d5fe6d6e187ea2b07",
+      "target_bytes": 97949184,
+      "container_links": [
+        {
+          "artifact_id": "windows-v1_6-20251014",
+          "sha256": "1dc93bd84f4dab1a3ee7b3946fa0522c78fc870227523d8d5fe6d6e187ea2b07",
+          "relationship": "same-file-digest"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "bd2929b01a3229824f5a8932dceefe71f2bdf87b1eb7be8b1c6765bf39d4df57",
+      "index_path": "/data/analysis/reports/v16-20251014-decompile-20261204/decompile-index.json",
+      "index_sha256": "77be04e8bc19940168f25f304c1341fb960d061dbaa4b4707c2ec4df3e8d48d5",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-20261204/v16-20251014.measurement.json",
+      "measurement_sha256": "9333c9c6c031ef4c2a0dcf040a9c804266df8d438aa6c9f7ff40c2f0362aa2fb",
+      "observed_at_utc": "2026-12-04T17:28:32.073020+00:00",
+      "index_rows": 3976,
+      "selected_in_latest_run": 3976,
+      "status_counts": {
+        "external": 200,
+        "failed": 55,
+        "written": 3721
+      },
+      "verified_written_files": 3721,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {
+        "failed": 52,
+        "written": 663
+      },
+      "written_files_with_text_markers": {
+        "Bad instruction": 513,
+        "Could not recover jumptable": 393,
+        "WARNING:": 1171,
+        "halt_baddata": 513
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "v16-20260806",
+      "target_path": "/data/analysis/pe/v1.6_20260806/Flipsky_ESC_Tool_V1.6_20260806.exe",
+      "target_sha256": "94cfd851a5ccce38b8c42c9f154128e10fa2906ce9efc9cddfa39c4a00361a03",
+      "target_bytes": 44867072,
+      "container_links": [
+        {
+          "artifact_id": "windows-v1_6-20260806",
+          "sha256": "94cfd851a5ccce38b8c42c9f154128e10fa2906ce9efc9cddfa39c4a00361a03",
+          "relationship": "same-file-digest"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "0335e77c4362c2e10d0c9465e8014b4b6d5df53d4e60cea6ac45be5c03a364e6",
+      "index_path": "/data/analysis/reports/v16-20260806-decompile-20261204/decompile-index.json",
+      "index_sha256": "4984574f4aed9a90fe36e69e74b88ab765db1c335b30b6f0b2f83dc6c49a17bf",
+      "measurement_path": "/data/analysis/reports/v16-20260806-decompile-measurement-20261204.json",
+      "measurement_sha256": "8a7c86b614a6e25d6c89034c28cdecb4a307b0706cd29869f1d9a983cff2c98c",
+      "observed_at_utc": "2026-12-04T17:13:17.480833+00:00",
+      "index_rows": 3992,
+      "selected_in_latest_run": 3992,
+      "status_counts": {
+        "external": 200,
+        "failed": 56,
+        "written": 3736
+      },
+      "verified_written_files": 3736,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {
+        "failed": 54,
+        "written": 664
+      },
+      "written_files_with_text_markers": {
+        "Bad instruction": 484,
+        "Could not recover jumptable": 389,
+        "WARNING:": 1158,
+        "halt_baddata": 484
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "v16-20260912",
+      "target_path": "/data/analysis/pe/v1.6_20260912/Flipsky_ESC_Tool_V1.6_20260912.exe",
+      "target_sha256": "051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968",
+      "target_bytes": 45582336,
+      "container_links": [
+        {
+          "artifact_id": "windows-v1_6-20260912",
+          "sha256": "051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968",
+          "relationship": "same-file-digest"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "7707445c2417d46b91472df971c6fbf3392e3718da43fb9fa1e35dcfa72acfbb",
+      "index_path": "/data/analysis/reports/v16-20260912-decompile-20261204/decompile-index.json",
+      "index_sha256": "51df4fe82ce55df2f1099d020a9234589506820006cb344303dd5fb33634cf34",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-20261204/v16-20260912.measurement.json",
+      "measurement_sha256": "4895df75775ecd054a8cd74276dd27a788ab5fdde682c0ff55a005bc3f40697e",
+      "observed_at_utc": "2026-12-04T17:31:44.679870+00:00",
+      "index_rows": 4006,
+      "selected_in_latest_run": 4006,
+      "status_counts": {
+        "external": 200,
+        "failed": 63,
+        "written": 3743
+      },
+      "verified_written_files": 3743,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {
+        "failed": 43,
+        "written": 675
+      },
+      "written_files_with_text_markers": {
+        "Bad instruction": 504,
+        "Could not recover jumptable": 386,
+        "WARNING:": 1173,
+        "halt_baddata": 504
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "v17",
+      "target_path": "/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "target_sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38",
+      "target_bytes": 50611200,
+      "container_links": [
+        {
+          "artifact_id": "windows-v1_7-20261029",
+          "sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38",
+          "relationship": "same-file-digest"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "794b661d9302b9aaf4da524f36a83ecae620c565622da4e1919640fb90489151",
+      "index_path": "/data/analysis/reports/v17-decompile-20261204/decompile-index.json",
+      "index_sha256": "05f28400cb8f90888f60ee72d6c707d77882471c2f3b77ef4df5421bf38190e6",
+      "measurement_path": "/data/analysis/reports/v17-decompile-measurement-20261204.json",
+      "measurement_sha256": "88c8b5fee66581e61bba488dd1bff31e72335440b2d2cb3d41c9838d5597fb1b",
+      "observed_at_utc": "2026-12-04T17:11:19.843443+00:00",
+      "index_rows": 4019,
+      "selected_in_latest_run": 4019,
+      "status_counts": {
+        "external": 200,
+        "failed": 63,
+        "written": 3756
+      },
+      "verified_written_files": 3756,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {
+        "failed": 63,
+        "written": 660
+      },
+      "written_files_with_text_markers": {
+        "Bad instruction": 495,
+        "Could not recover jumptable": 404,
+        "WARNING:": 1163,
+        "halt_baddata": 495
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "windows-v1_1",
+      "target_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_1/Flipsky_ESC_Tool_V1.1.exe",
+      "target_sha256": "36933cdc24993ccc3386ea30540046b7c0eb4b915280b7d4720f239f072727fc",
+      "target_bytes": 25850368,
+      "container_links": [
+        {
+          "artifact_id": "windows-v1_1",
+          "sha256": "36933cdc24993ccc3386ea30540046b7c0eb4b915280b7d4720f239f072727fc",
+          "relationship": "same-file-digest"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "981951ed6893b372d9b0fd84cc972f63dee96b5112f47276ac9cf830df5a5c36",
+      "index_path": "/data/analysis/reports/windows-v1_1-decompile-20261204/decompile-index.json",
+      "index_sha256": "e7c03dc4a45929a6b9b5d222d01699ff0be83b121f4cef2de314cc015d2c82ec",
+      "measurement_path": "/data/analysis/reports/windows-v1_1-decompile-measurement-20261204.json",
+      "measurement_sha256": "986ef5b5387ca718842f951bfec26145590f4dd480d331e5150f44e013ad5f8d",
+      "observed_at_utc": "2026-12-04T17:15:56.866671+00:00",
+      "index_rows": 3074,
+      "selected_in_latest_run": 3074,
+      "status_counts": {
+        "external": 200,
+        "failed": 4,
+        "written": 2870
+      },
+      "verified_written_files": 2870,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 26,
+        "Could not recover jumptable": 369,
+        "WARNING:": 552,
+        "halt_baddata": 26
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "windows-v1_2",
+      "target_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_2/Flipsky_ESC_Tool_V1.2.exe",
+      "target_sha256": "646f54ec2a6c7b448920f9327d5bef248afdbe2de9b3c150c16e6df196776236",
+      "target_bytes": 28235776,
+      "container_links": [
+        {
+          "artifact_id": "windows-v1_2",
+          "sha256": "646f54ec2a6c7b448920f9327d5bef248afdbe2de9b3c150c16e6df196776236",
+          "relationship": "same-file-digest"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "03bcb8865abe8bbe9d4d1af6e7919896c2a870cf5420d755b84e9c84a0a147fb",
+      "index_path": "/data/analysis/reports/windows-v1_2-decompile-20261204/decompile-index.json",
+      "index_sha256": "7dc715ba33623d8f1826a5022988af139698f3bc29e6163cd93e30152601e968",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-20261204/windows-v1_2.measurement.json",
+      "measurement_sha256": "6057012361e7fc7543191239855a7099beb201377664e70bfda1177013063690",
+      "observed_at_utc": "2026-12-04T17:19:07.668275+00:00",
+      "index_rows": 3107,
+      "selected_in_latest_run": 3107,
+      "status_counts": {
+        "external": 200,
+        "failed": 4,
+        "written": 2903
+      },
+      "verified_written_files": 2903,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 26,
+        "Could not recover jumptable": 368,
+        "WARNING:": 560,
+        "halt_baddata": 26
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "windows-v1_3",
+      "target_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_3/Flipsky_ESC_Tool_V1.3.exe",
+      "target_sha256": "a11061dd9ae9e1b4d6ad7680b0881e3fd4ca4609a9abb745137d93e12528fe72",
+      "target_bytes": 28941312,
+      "container_links": [
+        {
+          "artifact_id": "windows-v1_3",
+          "sha256": "a11061dd9ae9e1b4d6ad7680b0881e3fd4ca4609a9abb745137d93e12528fe72",
+          "relationship": "same-file-digest"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "9a8653096c2a67f196cb29ffbe0f999cf4ce07cbea294d86491b59526a6c29b2",
+      "index_path": "/data/analysis/reports/windows-v1_3-decompile-20261204/decompile-index.json",
+      "index_sha256": "f050dd9cdd082fed1c61419c946c1ad2085ef35336e625e82ff52cac24fd72d5",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-20261204/windows-v1_3.measurement.json",
+      "measurement_sha256": "baead053249dd400b20a461c17e88b255ed907873cfa55af6a5aa7b328e2c4b2",
+      "observed_at_utc": "2026-12-04T17:19:05.042548+00:00",
+      "index_rows": 3120,
+      "selected_in_latest_run": 3120,
+      "status_counts": {
+        "external": 200,
+        "failed": 10,
+        "written": 2910
+      },
+      "verified_written_files": 2910,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 1,
+        "Could not recover jumptable": 374,
+        "WARNING:": 543,
+        "halt_baddata": 1
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "windows-v1_4-20240826",
+      "target_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_4-20240826/Flipsky_ESC_Tool_V1.4_20240826.exe",
+      "target_sha256": "3c76e4cb9930583563eff1ab12179014a51e0509d49e93949ccb3f3a622f258f",
+      "target_bytes": 18999808,
+      "container_links": [
+        {
+          "artifact_id": "windows-v1_4-20240826",
+          "sha256": "3c76e4cb9930583563eff1ab12179014a51e0509d49e93949ccb3f3a622f258f",
+          "relationship": "same-file-digest"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "dc76f0e2f89ccc5a17931788f19a17dae4ac9fcb307908718820cb5e3feb24f8",
+      "index_path": "/data/analysis/reports/windows-v1_4-20240826-decompile-20261204/decompile-index.json",
+      "index_sha256": "dbde5dd21621cb2f157545de7d4382dc017769060d309344427efd4b47278785",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-20261204/windows-v1_4-20240826.measurement.json",
+      "measurement_sha256": "f2a65d23781007be738a320a22901b6a3ba9dbe31637f4eae52818b4f0e0ef73",
+      "observed_at_utc": "2026-12-04T17:23:13.677373+00:00",
+      "index_rows": 3144,
+      "selected_in_latest_run": 3144,
+      "status_counts": {
+        "external": 200,
+        "failed": 39,
+        "written": 2905
+      },
+      "verified_written_files": 2905,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Bad instruction": 2,
+        "Could not recover jumptable": 377,
+        "WARNING:": 545,
+        "halt_baddata": 2
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "windows-v1_5-20250511",
+      "target_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_5-20250511/Flipsky_ESC_Tool_V1.5_20250511.exe",
+      "target_sha256": "6aff4ac60b4d0ed872b23acb397f53c5942622948f8dbfcbd0bc2a2a919b73b4",
+      "target_bytes": 97531904,
+      "container_links": [
+        {
+          "artifact_id": "windows-v1_5-20250511",
+          "sha256": "6aff4ac60b4d0ed872b23acb397f53c5942622948f8dbfcbd0bc2a2a919b73b4",
+          "relationship": "same-file-digest"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "d1f791896889215f94144058cc82a2b0f775274d069217160427245bb65d85b1",
+      "index_path": "/data/analysis/reports/windows-v1_5-20250511-decompile-20261204/decompile-index.json",
+      "index_sha256": "e636829cdd725f92fe710f251d6cf2714ca81e91f35bc5215ff78bf97be3be9d",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-20261204/windows-v1_5-20250511.measurement.json",
+      "measurement_sha256": "12b336ced0a791b6be03f73fb091421b2da0ecd80000558c02aafa2ab9b29a53",
+      "observed_at_utc": "2026-12-04T17:30:40.352869+00:00",
+      "index_rows": 3952,
+      "selected_in_latest_run": 3952,
+      "status_counts": {
+        "external": 200,
+        "failed": 93,
+        "written": 3659
+      },
+      "verified_written_files": 3659,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {
+        "failed": 72,
+        "written": 629
+      },
+      "written_files_with_text_markers": {
+        "Bad instruction": 441,
+        "Could not recover jumptable": 381,
+        "WARNING:": 1099,
+        "halt_baddata": 441
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "target_path": "/data/analysis/extracted/evb-v1_5_20250511-20261204/restored/Flipsky_ESC_Tool_V1.5_20250511.analysis-restored.exe",
+      "target_sha256": "2db71ada2b39a76b819fb6d6a3a4cbebee7fe01e7b029b09b7d658d2f75ab059",
+      "target_bytes": 7460864,
+      "container_links": [
+        {
+          "relationship": "metadata-restoration-for-static-analysis",
+          "source_path": "/data/analysis/incoming/nextcloud-20261204/windows-v1_5-20250511/Flipsky_ESC_Tool_V1.5_20250511.exe",
+          "source_sha256": "6aff4ac60b4d0ed872b23acb397f53c5942622948f8dbfcbd0bc2a2a919b73b4",
+          "manifest_path": "/data/analysis/extracted/evb-v1_5_20250511-20261204/restored/Flipsky_ESC_Tool_V1.5_20250511.analysis-restored.restoration-manifest.json",
+          "manifest_sha256": "53ba6d853ce1dcddd7cd0df23a96f48804fc83edfec13746713fef860a49f22b"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "8e23d1a3ef94c72b726899a7a091a3806376828be899b852660f39c84c82cd91",
+      "index_path": "/data/analysis/reports/windows-v1_5-20250511-restored-decompile-20261204/decompile-index.json",
+      "index_sha256": "5cc5b2c9c9740db8fb4ac09aeff1dd8942e3876d6228d2382ac518896441edde",
+      "measurement_path": "/data/analysis/reports/corpus-recovery-20261205/windows-v1_5-20250511-restored.measurement.json",
+      "measurement_sha256": "2e353df089aa0c614767c72d80fc5c6def9a7275e2acaadb4c89faa90651f322",
+      "observed_at_utc": "2026-12-05T13:28:19.429728+00:00",
+      "index_rows": 2684,
+      "selected_in_latest_run": 2684,
+      "status_counts": {
+        "external": 911,
+        "failed": 1,
+        "written": 1772
+      },
+      "verified_written_files": 1772,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Could not recover jumptable": 170,
+        "WARNING:": 259
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "target_path": "/data/analysis/extracted/evb-v1_6_20251014-20261204/restored/Flipsky_ESC_Tool_V1.6_20251014.analysis-restored.exe",
+      "target_sha256": "05b95a5b6375b9ab0fb5bbcc7bae2a818ae86bd79850e89dc2a214eaac1143a5",
+      "target_bytes": 7878144,
+      "container_links": [
+        {
+          "relationship": "metadata-restoration-for-static-analysis",
+          "source_path": "/data/analysis/pe/v1.6_20251014/Flipsky_ESC_Tool_V1.6_20251014.exe",
+          "source_sha256": "1dc93bd84f4dab1a3ee7b3946fa0522c78fc870227523d8d5fe6d6e187ea2b07",
+          "manifest_path": "/data/analysis/extracted/evb-v1_6_20251014-20261204/restored/Flipsky_ESC_Tool_V1.6_20251014.analysis-restored.restoration-manifest.json",
+          "manifest_sha256": "31f47905eaaafef0a6825a8d48505175eaf10c8f8c1b01f10ee8c4fbae3571c4"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "5297193e5ce105af7851d21eb38deccce34ae42995e8b0ea3d797e2f32e0ebe9",
+      "index_path": "/data/analysis/reports/windows-v1_6-20251014-restored-decompile-20261204/decompile-index.json",
+      "index_sha256": "d534ed92aa82521f05de1a6b50db8d54f32ec7ab1992cd9c1e4a9b9260eaba2e",
+      "measurement_path": "/data/analysis/reports/corpus-recovery-20261205/windows-v1_6-20251014-restored.measurement.json",
+      "measurement_sha256": "34aeef5294b81170c6b78fc6ef248a82615a57de0136a9d739108379475913f1",
+      "observed_at_utc": "2026-12-05T13:28:24.012441+00:00",
+      "index_rows": 2720,
+      "selected_in_latest_run": 2720,
+      "status_counts": {
+        "external": 925,
+        "failed": 2,
+        "written": 1793
+      },
+      "verified_written_files": 1793,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Could not recover jumptable": 177,
+        "WARNING:": 264
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "target_path": "/data/analysis/extracted/evb-v1_6-20260806-20261204/vfs-main/files/Filpsky_ESC_Tool_V1.6_20260806.exe",
+      "target_sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "target_bytes": 8261120,
+      "container_links": [
+        {
+          "relationship": "exact-vfs-extraction",
+          "source_path": "/data/analysis/pe/v1.6_20260806/Flipsky_ESC_Tool_V1.6_20260806.exe",
+          "source_sha256": "94cfd851a5ccce38b8c42c9f154128e10fa2906ce9efc9cddfa39c4a00361a03",
+          "manifest_path": "/data/analysis/extracted/evb-v1_6-20260806-20261204/vfs-main/extraction-manifest.json",
+          "manifest_sha256": "df71eb061ebd6ba9aff939d533e3bd495975bb1bcfee8ee752177c85110720da"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "f0b32e3ebee6e16b8f20210c8f13f95ba4c83d2bb3700550e85f32e6cb399344",
+      "index_path": "/data/analysis/reports/windows-v1_6-20260806-embedded-original-decompile-20261204/decompile-index.json",
+      "index_sha256": "d6c686ca987e8db6c0c82c9e0f0cd7944215dc02337d48fe207f3c2162b6c4db",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-derived-extra-20261204/windows-v1_6-20260806-embedded-original.measurement.json",
+      "measurement_sha256": "a18299431f96cc7b0dac5937884ccc1143fb78858fede46421206ff2cacf1d92",
+      "observed_at_utc": "2026-12-04T17:50:58.631578+00:00",
+      "index_rows": 2744,
+      "selected_in_latest_run": 2744,
+      "status_counts": {
+        "external": 937,
+        "failed": 1,
+        "written": 1806
+      },
+      "verified_written_files": 1806,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Could not recover jumptable": 176,
+        "WARNING:": 264
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "target_path": "/data/analysis/extracted/evb-v1_6-20260912-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.6_20260912.exe",
+      "target_sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "target_bytes": 8759296,
+      "container_links": [
+        {
+          "relationship": "exact-vfs-extraction",
+          "source_path": "/data/analysis/pe/v1.6_20260912/Flipsky_ESC_Tool_V1.6_20260912.exe",
+          "source_sha256": "051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968",
+          "manifest_path": "/data/analysis/extracted/evb-v1_6-20260912-20261204/vfs-main/extraction-manifest.json",
+          "manifest_sha256": "a0a60282fa5b5c95baf5a7fe22ba4e85b2c5bae7a902198fdb87e468bf66716b"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "57785bf83f404c1c479fe5717f775c21e53965f72641de86934af7d66e1ef9a2",
+      "index_path": "/data/analysis/reports/windows-v1_6-20260912-embedded-original-decompile-20261204/decompile-index.json",
+      "index_sha256": "2fa71418eca21763509f83f3a7dff9da64b63dc77550bb3dfc78bf0deed891de",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-derived-extra-20261204/windows-v1_6-20260912-embedded-original.measurement.json",
+      "measurement_sha256": "7b6b0834f0065ac037f72004069ebc43a724081a8ca2c334b7875d1212e132ce",
+      "observed_at_utc": "2026-12-04T17:51:02.236203+00:00",
+      "index_rows": 2744,
+      "selected_in_latest_run": 2744,
+      "status_counts": {
+        "external": 937,
+        "failed": 1,
+        "written": 1806
+      },
+      "verified_written_files": 1806,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Could not recover jumptable": 176,
+        "WARNING:": 264
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    },
+    {
+      "id": "windows-v1_7-embedded-original",
+      "target_path": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "target_sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "target_bytes": 11924480,
+      "container_links": [
+        {
+          "relationship": "exact-vfs-extraction",
+          "source_path": "/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe",
+          "source_sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38",
+          "manifest_path": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/extraction-manifest.json",
+          "manifest_sha256": "74b030e5fa9e8505269912a58f8bc428bb5ef56cbf0fb089798201018a2a5b3a"
+        }
+      ],
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "analysis_profile_digest": "b1b804f5100fed6b9b0f45e1166d71dc86deef3a141f64eea214faa2de0197f2",
+      "index_path": "/data/analysis/reports/windows-v1_7-embedded-original-decompile-20261204/decompile-index.json",
+      "index_sha256": "e4edc32a7ff267f91f774ed52a9f70431506d941ab6c867c1ff3c8c836c4b723",
+      "measurement_path": "/data/analysis/reports/corpus-campaign-vfs-20261204/windows-v1_7-embedded-original.measurement.json",
+      "measurement_sha256": "b337dd93e6240dc7b6f27900112e6ccb30966878df2fc29e35ccc2dfffdcd4b4",
+      "observed_at_utc": "2026-12-04T17:44:36.995036+00:00",
+      "index_rows": 2772,
+      "selected_in_latest_run": 2772,
+      "status_counts": {
+        "external": 943,
+        "failed": 1,
+        "written": 1828
+      },
+      "verified_written_files": 1828,
+      "all_unfiltered_provider_inventory_rows_accounted_for": true,
+      "index_matches_measurement_now": true,
+      "non_executable_PE_section_entry_status_counts": {},
+      "written_files_with_text_markers": {
+        "Could not recover jumptable": 176,
+        "WARNING:": 263
+      },
+      "issues": [],
+      "semantic_coverage": "unknown",
+      "hardware_coverage": "not-measured"
+    }
+  ],
+  "reviewed_job_receipts": [
+    {
+      "id": "android-v1_4-arm64",
+      "receipt_path": "/data/analysis/reports/native-campaign-20261205/android-v1_4-arm64.receipt.json",
+      "receipt_sha256": "fd5fe1ecb42cc807a0c3ce9effd545b13f2f63c0550493477e8b498c3286b0ca",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_a41a11ae4137b9cfde95992926ea7c283deb6cc4073d6e4de3d4ab684bb6c072",
+      "run_counts": {
+        "selected": 15106,
+        "excluded": 0,
+        "requested": 15106,
+        "written": 14214,
+        "failed": 1,
+        "external": 891,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 434.57
+    },
+    {
+      "id": "android-v1_5-arm64",
+      "receipt_path": "/data/analysis/reports/native-campaign-20261205/android-v1_5-arm64.receipt.json",
+      "receipt_sha256": "574743a85e7bf380a5d1656829889aeb79e9ab9f649231976604cb06c0a7eb8d",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_492cfc947b30c0c1ceaea7bb15c71ba3ae23766923f4e4364ac092f371847a38",
+      "run_counts": {
+        "selected": 15209,
+        "excluded": 0,
+        "requested": 15209,
+        "written": 14302,
+        "failed": 1,
+        "external": 906,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 438.702
+    },
+    {
+      "id": "android-v1_6-arm32",
+      "receipt_path": "/data/analysis/reports/native-campaign-20261205/android-v1_6-arm32.receipt.json",
+      "receipt_sha256": "75f361096a96829b7b05967919936da12b27291c9b556644cccc06994a7ac91f",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_2daac3519dc119bde8b62d7ed76615e6a13e307e08fe6365d2978560e68a02a3",
+      "run_counts": {
+        "selected": 26254,
+        "excluded": 0,
+        "requested": 26254,
+        "written": 25332,
+        "failed": 1,
+        "external": 921,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 1011.534
+    },
+    {
+      "id": "android-v1_6-arm64",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-20261204/android-v1_6-arm64.receipt.json",
+      "receipt_sha256": "e0b6bd3c7ed011af77dcaeea91837c637ffb64b209bc8bade6617a9758b7df77",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_f47721abf5d766d3697fedb398d45d317deb599d6407e85ebb14ab6c37961466",
+      "run_counts": {
+        "selected": 15283,
+        "excluded": 0,
+        "requested": 15283,
+        "written": 14373,
+        "failed": 1,
+        "external": 909,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 463.429
+    },
+    {
+      "id": "macos-v1_5",
+      "receipt_path": "/data/analysis/reports/native-campaign-20261205/macos-v1_5.receipt.json",
+      "receipt_sha256": "f3cbdff7030e5ef4e7abbe29e9d0b5db5658e7f13027814ae5f44c0898859154",
+      "recorded_state": "completed",
+      "reviewed_state": "completed",
+      "review_issues": [],
+      "evidence_id": "ev_1f9ce57c44f25914591ac4aab0168f9e818fc81a75c63e7044f0c522a95adf70",
+      "run_counts": {
+        "selected": 4881,
+        "excluded": 0,
+        "requested": 4881,
+        "written": 4003,
+        "failed": 0,
+        "external": 878,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 217.812
+    },
+    {
+      "id": "macos-v1_6",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-20261204/macos-v1_6.receipt.json",
+      "receipt_sha256": "03a465a489f84e6af488dfe6cc819beea61481ad96cb6a853b0393dddbd8917b",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_fa791984c57add46c8e895524928801f0f38a1bae02dc4e38ed3fe56180d73eb",
+      "run_counts": {
+        "selected": 17456,
+        "excluded": 0,
+        "requested": 17456,
+        "written": 13112,
+        "failed": 1,
+        "external": 4343,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 411.353
+    },
+    {
+      "id": "v16-20251014",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-20261204/v16-20251014.receipt.json",
+      "receipt_sha256": "0005346c829d00c0a3e8c14c105d0ed3f27a46708f4ab1989616d559658a7099",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_1c6ceba419035e068fdc7c09219d0ff834be61df6917bf5092482048ac8614f6",
+      "run_counts": {
+        "selected": 3976,
+        "excluded": 0,
+        "requested": 3976,
+        "written": 3721,
+        "failed": 55,
+        "external": 200,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 318.396
+    },
+    {
+      "id": "v16-20260912",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-20261204/v16-20260912.receipt.json",
+      "receipt_sha256": "50c51814fd102c115853a7afe7d1a99d01b74993b2c6f1e1ec9c81cc1f82c9e5",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_b5c27cc5c6b8282d17c9d6b7f13b4beca4ee1091f7460647938baecc0f847177",
+      "run_counts": {
+        "selected": 4006,
+        "excluded": 0,
+        "requested": 3835,
+        "written": 3572,
+        "failed": 63,
+        "external": 200,
+        "skipped": 171,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 192.607
+    },
+    {
+      "id": "windows-v1_2",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-20261204/windows-v1_2.receipt.json",
+      "receipt_sha256": "ee039537ef112863d510fa5d9c80c72d2f22166e753cd8a86cc56903afc8e3c8",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_5893abeaee8b03813f95e6f6d615433fb4603267fd38b7345bf24506d9c80dac",
+      "run_counts": {
+        "selected": 3107,
+        "excluded": 0,
+        "requested": 3107,
+        "written": 2903,
+        "failed": 4,
+        "external": 200,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 229.317
+    },
+    {
+      "id": "windows-v1_3",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-20261204/windows-v1_3.receipt.json",
+      "receipt_sha256": "42551c11e0889e09299aaf41ee6e28c115601a55fd44f712d56d13a450b800b1",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_cb363b07c318821bd8544a212196d8581a5a3690c706c996621f79be9e9f4962",
+      "run_counts": {
+        "selected": 3120,
+        "excluded": 0,
+        "requested": 3120,
+        "written": 2910,
+        "failed": 10,
+        "external": 200,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 226.691
+    },
+    {
+      "id": "windows-v1_4-20240826",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-20261204/windows-v1_4-20240826.receipt.json",
+      "receipt_sha256": "b9d65e03a28c9e3ad1338c703c514bc8827cafbf20f52ab77a0c916ea0bd7bdb",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_bc7eaa11f51cc8cd146c8e6d77d4932d1269c49adab50f58c1210e4e885e2b3d",
+      "run_counts": {
+        "selected": 3144,
+        "excluded": 0,
+        "requested": 3144,
+        "written": 2905,
+        "failed": 39,
+        "external": 200,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 248.634
+    },
+    {
+      "id": "windows-v1_5-20250511",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-20261204/windows-v1_5-20250511.receipt.json",
+      "receipt_sha256": "7078b6e2dbe800e8fb0601980315a59648749557733a71807fd6b685ce298acd",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_1ce1d8277679ef6a713d262d50babc959b9106ec5029d76fddd6d543ec035b37",
+      "run_counts": {
+        "selected": 3952,
+        "excluded": 0,
+        "requested": 3952,
+        "written": 3659,
+        "failed": 93,
+        "external": 200,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 692.684
+    },
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "receipt_path": "/data/analysis/reports/corpus-recovery-20261205/windows-v1_5-20250511-restored.receipt.json",
+      "receipt_sha256": "2d98e86c9c48b4f1400497250d7e60b99f1efd92b707c215c5410f340f190c79",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_25a7cbe9c2bddae3c96b5c3ed0c9f0e2fab3aedf2248132b3015311af6500415",
+      "run_counts": {
+        "selected": 2684,
+        "excluded": 0,
+        "requested": 1401,
+        "written": 489,
+        "failed": 1,
+        "external": 911,
+        "skipped": 1283,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 65.498
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "receipt_path": "/data/analysis/reports/corpus-recovery-20261205/windows-v1_6-20251014-restored.receipt.json",
+      "receipt_sha256": "98f88fa534aa2f483246ad4ff45e2e9ad5c4f1dc4e430c27199d59e0a0f76829",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_b6bde6cc669536f3ec9b8370a04e444ed5feb76d020fc3b8a9d18431e5a87183",
+      "run_counts": {
+        "selected": 2720,
+        "excluded": 0,
+        "requested": 1414,
+        "written": 487,
+        "failed": 2,
+        "external": 925,
+        "skipped": 1306,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 70.08
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-derived-extra-20261204/windows-v1_6-20260806-embedded-original.receipt.json",
+      "receipt_sha256": "88dabbf4f62f5e3943384dcfa30916486d1bb64bd73cbe8314bbeae1fe416e88",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_ec263712da1609cafc2ef53e51c74203ef976523e4247091e26c1d0bbc39a903",
+      "run_counts": {
+        "selected": 2744,
+        "excluded": 0,
+        "requested": 2744,
+        "written": 1806,
+        "failed": 1,
+        "external": 937,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 246.433
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-derived-extra-20261204/windows-v1_6-20260912-embedded-original.receipt.json",
+      "receipt_sha256": "da508b98d9a2d5b1ef0c5ef58fa4ab1b9fc120065b6a6d94b2312c014da76992",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_1b7ac71a29d8015ca9c2841a034f8a60fde1a60573200e5feaff86ef225ef3bf",
+      "run_counts": {
+        "selected": 2744,
+        "excluded": 0,
+        "requested": 2744,
+        "written": 1806,
+        "failed": 1,
+        "external": 937,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 250.038
+    },
+    {
+      "id": "windows-v1_7-embedded-original",
+      "receipt_path": "/data/analysis/reports/corpus-campaign-vfs-20261204/windows-v1_7-embedded-original.receipt.json",
+      "receipt_sha256": "82fdf8b078a67bf9a81305e3861c3304b4ee1fbe2ca0e035b9873c7ba1f95c74",
+      "recorded_state": "completed_with_function_failures",
+      "reviewed_state": "completed_with_function_failures",
+      "review_issues": [],
+      "evidence_id": "ev_53f91706e77f2055e7bb220119d33135a48bb819e177e48e19046930fb881257",
+      "run_counts": {
+        "selected": 2772,
+        "excluded": 0,
+        "requested": 2772,
+        "written": 1828,
+        "failed": 1,
+        "external": 943,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 255.716
+    }
+  ],
+  "pending_job_receipts": [
+    {
+      "id": "android-v1_4-x86",
+      "state": "started",
+      "receipt_path": "/data/analysis/reports/native-campaign-20261205/android-v1_4-x86.receipt.json"
+    },
+    {
+      "id": "android-v1_4-x86_64",
+      "state": "started",
+      "receipt_path": "/data/analysis/reports/native-campaign-20261205/android-v1_4-x86_64.receipt.json"
+    }
+  ],
+  "skipped_job_receipts": [],
+  "totals_across_images": {
+    "image_exports": 21,
+    "distinct_target_sha256": 21,
+    "status_counts": {
+      "external": 16179,
+      "failed": 398,
+      "written": 128524
+    },
+    "verified_written_files": 128524,
+    "images_with_integrity_issues": 0
+  },
+  "limitations": [
+    "Counts sum separately analyzed versions and ABIs; they are not unique application function counts.",
+    "Provider inventory exhaustion does not establish discovery of every instruction or function.",
+    "Pseudocode can include framework code, import thunks and faulty decompilation; behavior remains unvalidated.",
+    "This snapshot rehashes target and index bytes; individual pseudocode hashes were verified at each referenced measurement time.",
+    "No target execution, ESC transmission, hardware validation, or firmware flashing was performed."
+  ]
+}

@@ -2,6 +2,7 @@
 
 **Initial research:** 2026-11-22
 **Source recheck and evidence reconciliation:** 2026-12-04
+**Windows V1.7 CAN/BLE/firmware proof reconciliation:** 2026-12-05
 **FTESC binary:** `Flipsky_ESC_Tool_V1.7_20261029.exe`, SHA-256 `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`
 
 ## Executive conclusion
@@ -42,6 +43,12 @@ Some CAN identifier and command semantics belong to the firmware rather than the
   - [`documentation/comm_can.md`](https://github.com/vedderb/bldc/blob/6fda11c299a475d5e6a6d1c5f5efd2539643d70b/documentation/comm_can.md)
 
 The file hashes and commit identities are also recorded in [`analysis-data/vesc-reference-manifest.json`](../analysis-data/vesc-reference-manifest.json).
+
+The VESC columns below retain these November source pins. The separately
+pinned [5 December upstream delta](VESC_UPSTREAM_DELTA_2026-12-05.md)
+records later changes, including MTU-dependent BLE slicing. Windows V1.7
+updates in this document come from its exact original PE and preserved
+imports; Android/macOS observations are not substituted for Windows proof.
 
 ## 2. Application architecture: similar toolkit, different product
 
@@ -115,7 +122,7 @@ Additional collisions matter for configuration and firmware integration:
 | Numeric command | FTESC meaning and evidence scope | VESC meaning at the pinned commit |
 |---|---|---|
 | `0x01` | Windows V1.7 `ftescObtainIdOverCan` request | Jump to bootloader |
-| `0x10` | Published FTESC UART V1.6 CAN forwarding | Write app configuration |
+| `0x10` | Published FTESC UART V1.6 and independently proven Windows V1.7 CAN forwarding | Write app configuration |
 | `0x11` | Windows V1.7 firmware identity query | Read app configuration |
 | `0x22` | Android V1.6 `writeMcuEncrypt` authorization request | Forward a VESC command over CAN |
 
@@ -132,9 +139,9 @@ Both tools can address a remote ESC through a UART forwarding command:
 | UART forwarding command | `0x10` | `COMM_FORWARD_CAN = 34 = 0x22` |
 | Target ID | one-byte slave ESC ID | one-byte `mCanId` |
 | Nested content | slave command followed by slave DATA | VESC command followed by DATA |
-| Desktop implementation observed | Mac V1.4/V1.5/V1.6 native prepend calls prove `[0x10, id, INFO]`; Windows V1.7 invokes its helper with id then 0x10, with final helper bytes still unresolved | `Commands::emitData()` prepends `COMM_FORWARD_CAN` and `mCanId` when CAN forwarding is enabled |
+| Desktop implementation observed | Windows V1.7 original imports and Mac V1.4/V1.5/V1.6 native calls independently prove `[0x10, id, INFO]` | `Commands::emitData()` prepends `COMM_FORWARD_CAN` and `mCanId` when CAN forwarding is enabled |
 
-The command families use different opcodes. [The three Mac artifacts](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) now establish their native wrapper bytes; [the Windows V1.7 helper trace](V1_7_TOPFLOW_CAN_FORWARD_TRACE.md) establishes its two calls but leaves exact helper semantics and slave-response correlation open. The standalone `build_can_forward_info()` implements the versioned FTESC protocol envelope; it does not reproduce every V1.7 UI call path.
+The command families use different opcodes. [The three Mac artifacts](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) establish their native wrapper bytes. The [Windows V1.7 original-import proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md) separately resolves IAT `0xF591C0` to `QByteArray::prepend(char)`: prepend ID, then prepend `0x10`. It supersedes the [older helper trace's](V1_7_TOPFLOW_CAN_FORWARD_TRACE.md) claim that protected code obscured the final bytes; the mistaken targets were import-name RVAs. Gateway behavior and slave-response correlation remain open. The standalone `build_can_forward_info()` implements the versioned FTESC protocol envelope; it does not reproduce every V1.7 UI call path.
 
 ## 6. Direct CAN: identifier layout, command IDs and payloads differ
 
@@ -219,13 +226,14 @@ For a new application, retain the exact profile identifier, ordered field list, 
 | Area | FTESC recovered behavior | VESC Tool pinned source |
 |---|---|---|
 | Basic boot/erase/write opcodes | `0x13 / 0x16 / 0x18` in the analyzed Windows V1.7 and Android V1.6 paths | `0x01 / 0x02 / 0x03`; additional explicit all-CAN, hardware-targeted and LZO variants exist |
-| Erase message | FTESC-specific erase path | `eraseNewApp` appends a 32-bit firmware size |
-| Write message | FTESC-specific transform/block layout | `writeNewAppData` appends a 32-bit offset followed by the supplied data; LZO variant also appends a 16-bit decompressed length |
+| Erase message | Windows V1.7: CMD `0x16` plus original-image size as BE32, before adding the upload footer | `eraseNewApp` appends a 32-bit firmware size |
+| Write message | Windows V1.7: CMD `0x18` plus per-block XOR-transformed bytes, sequentially; no explicit offset field observed | `writeNewAppData` appends a 32-bit offset followed by the supplied data; LZO variant also appends a 16-bit decompressed length |
+| Complete upload stream | Windows V1.7: original image, then original size BE32 and image CRC16/MODBUS BE16; the suffix is appended before chunking/XOR | No equivalence to this FTESC suffix is established by the compared VESC builders |
 | Preflight | Android V1.6 uses a 16-byte TEA input and a distinct `0x22` request; complete device-side validation semantics remain unknown | No equivalence to the FTESC challenge/response is established by the compared functions |
-| Image slices | At most 240 bytes per block in the analyzed FTESC flow | The command builder accepts its supplied data; this inspection does not establish one universal upload chunk size |
-| Retry evidence | Android V1.6 ARM64 helper `0x00231628`: at most three total attempts, associated 2,000 ms response timer | Not reconstructed here; do not transfer the FTESC constants into VESC or other FTESC builds |
+| Image slices | Windows V1.7: at most 240 bytes from the image-plus-footer stream; Android V1.6 has its own independent proof | The command builder accepts its supplied data; this inspection does not establish one universal upload chunk size |
+| Retry evidence | Windows V1.7 `0x00485130`: 2,000 ms per block attempt, three total attempts only on timeout; false ACK exits. Erase waits 20,000 ms once. Android V1.6 is separately documented | Not reconstructed here; do not transfer the FTESC constants into VESC or other FTESC builds |
 
-See [ANDROID_V1_6_NATIVE_VALUESETUP_FIRMWARE_CODEC.md](ANDROID_V1_6_NATIVE_VALUESETUP_FIRMWARE_CODEC.md) for addresses and [FIRMWARE_UPDATE_FLOW.md](FIRMWARE_UPDATE_FLOW.md) for the Windows investigation. The bytewise XOR layer is an observed transform, not evidence of image authentication. Exact hardware/image compatibility, failure recovery, full state machines and live behavior remain open. No key material or firmware image is included in this comparison.
+The [Windows V1.7 instruction/import proof](WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md) resolves the previously unknown size/CRC-buffer consumer: `QByteArray::append` at `0x485226` appends the six-byte footer to the original image. The CRC covers the original image only. Erase/write response data is reduced to a boolean, then internal result `+1` or `-1`; this is client interpretation, not proof of device acceptance. See [FIRMWARE_UPDATE_FLOW.md](FIRMWARE_UPDATE_FLOW.md) and the separate [Android V1.6 state machine](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md). The bytewise XOR layer is an observed transform, not evidence of image authentication. Exact hardware/image compatibility, preflight/device-side validation, failure recovery, remaining bootloader transitions and live behavior remain open. No key material or firmware image is included in this comparison.
 
 ## 8. BLE: distinct GATT services with a shared stream-transport pattern
 
@@ -237,13 +245,13 @@ The earlier UUID-unknown statement is superseded by the Windows V1.7 constructor
 | Configured application TX / write characteristic | FTESC member named TX: `0000fff2-0000-1000-8000-00805f9b34fb` | Final call resolves the configured characteristic; exact UUID mapping is not newly established here | VESC member named RX: `6e400002-b5a3-f393-e0a9-e50e24dcca9e` |
 | Configured application RX / notification characteristic | FTESC member named RX: `0000fff1-0000-1000-8000-00805f9b34fb` | Exact UUID mapping is not newly established here | VESC member named TX: `6e400003-b5a3-f393-e0a9-e50e24dcca9e` |
 | Application chunk size | 20 bytes in `FUN_004050C0` | 20 bytes in ARM64 `BleUart::writeData` at `0x000FE09C`, independently corroborated on ARMv7 | 20 bytes in `BleUart::writeData` |
-| Characteristic write mode | Candidate argument `1` at protected indirect call `0x00404FEC`; exact target not proven | Direct Qt call at `0x000FE2C4` with C++ enum `1`: WriteWithoutResponse | Explicit WriteWithoutResponse |
-| Notification CCCD value | Exact Windows literal-to-call chain remains unresolved | ARM64 `serviceStateChanged` at `0x000FF648` writes bytes `01 00`; ARMv7 literal-to-call link remains weaker | `serviceStateChanged` writes `01 00` on the notification characteristic |
+| Characteristic write mode | Original IAT `0xF590E0` resolves call `0x00404FEC` to `writeCharacteristic`; argument `1` establishes WriteWithoutResponse | Direct Qt call at `0x000FE2C4` with C++ enum `1`: WriteWithoutResponse | Explicit WriteWithoutResponse |
+| Notification CCCD value | RX FFF1 descriptor `0x2902`; literal `0100` → `fromHex` → `writeDescriptor` at `0x401D4C`, requesting bytes `01 00` | ARM64 `serviceStateChanged` at `0x000FF648` writes bytes `01 00`; ARMv7 literal-to-call link remains weaker | `serviceStateChanged` writes `01 00` on the notification characteristic |
 | Application receive payload | Shared FTESC AA/BB stream parser | Shared FTESC stream-parser slot; constructor connection edge remains separately unresolved | `updateData` emits received characteristic bytes for the VESC stream path |
 
-Windows constructor `FUN_004051C0` assigns the UUID literals at VAs `0x005206A0 / 0x005206C8 / 0x005206F0`. These and the named members are **static evidence**; they do not prove a live peripheral accepted an operation. See [BLE_GATT_V1_7_REVERSE_ENGINEERED.md](BLE_GATT_V1_7_REVERSE_ENGINEERED.md) and [ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md](ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md). VESC details are directly visible in [`bleuart.cpp`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/bleuart.cpp), functions `BleUart`, `writeData`, `serviceStateChanged` and `updateData`.
+Windows constructor `FUN_004051C0` assigns the UUID literals at VAs `0x005206A0 / 0x005206C8 / 0x005206F0`. The [original-import BLE proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md) closes the final API/argument and notification-literal chains. The earlier supposed protected target `0xB5A1D0` is an unbound import-name RVA, not the address of a native helper. These are **static Windows client observations**; they do not prove a live peripheral accepted either operation. The [historical Windows report](BLE_GATT_V1_7_REVERSE_ENGINEERED.md) and [independent Android report](ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md) retain their scopes. VESC details are directly visible in [`bleuart.cpp`](https://github.com/vedderb/vesc_tool/blob/04614bf50909b78f23716af694bf19ab9745e7df/bleuart.cpp), functions `BleUart`, `writeData`, `serviceStateChanged` and `updateData`.
 
-The two applications share a 20-byte application segmentation pattern. That number is **not the negotiated ATT MTU** and does not imply matching GATT UUIDs, identical write-queue scheduling, or compatible command payloads. Runtime MTU, reconnect behavior and controller-specific acceptance have not been measured. A new application can share a generic byte-stream transport interface while supplying the GATT profile and UART codec explicitly for each supported build.
+At the November VESC source pin, the two applications share a 20-byte application segmentation pattern. The [December VESC delta](VESC_UPSTREAM_DELTA_2026-12-05.md) records its later MTU-dependent slicing. The FTESC slice size is **not a negotiated ATT MTU measurement** and does not imply matching GATT UUIDs, identical write-queue scheduling, or compatible command payloads. Runtime MTU, reconnect behavior and controller-specific acceptance have not been measured. A new application can share a generic byte-stream transport interface while supplying the GATT profile and UART codec explicitly for each supported build.
 
 ## 9. Compatibility verdict
 
@@ -267,9 +275,9 @@ The VESC Tool repository declares GPL-3.0. This project records protocol and arc
 
 1. Obtain and hash a legitimate VESC Tool binary only if binary-to-source analysis is needed; the current comparison uses the VESC public source.
 2. Compare VESC and FTESC receive-buffer handling under identical fragmented/concatenated synthetic packet sequences using independent test harnesses.
-3. Finish the Windows protected GATT-call mapping and verify the Android UUID-constructor mapping per APK; preserve the already recovered Windows FFF0/FFF2/FFF1 evidence.
+3. Verify the Android UUID-constructor mapping per APK and compare runtime BLE behavior when captures are available; Windows V1.7's GATT call, write mode and notification request are now independently resolved.
 4. Extend the configuration comparison from the explicit order/prefix semantics below to versioned field units and signatures; do not translate VESC source into the FTESC implementation.
-5. Keep V1.7's final CAN helper bytes, slave reply routing, exact SKU/firmware selection and live behavior in the residual-unknown list. [TopFlow XML identity is now resolved](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md) through the Qt resource tree.
+5. Keep V1.7's slave reply routing, exact SKU/firmware selection, bootloader recovery and live behavior in the residual-unknown list. Its outgoing CAN prefix is resolved, and [TopFlow XML identity is established](WINDOWS_V1_7_QT_RESOURCE_BINDINGS.md) through the Qt resource tree.
 
 No ESC was connected and no VESC/FTESC control command was transmitted.
 
@@ -294,10 +302,10 @@ These details validate a separate VESC adapter; they do not make FTESC compatibl
 |---|---:|---|
 | VESC Tool / VESC UART | `0x22` | target VESC ID, then inner VESC command and DATA; confirmed in `Commands::emitData()` |
 | Published FTESC V1.6 UART | `0x10` | slave ESC ID, then inner FTESC command and DATA |
-| FTESC Tool V1.7 normal UartComm path | helper receives id then `0x10` | `FUN_00495910` invokes the helper twice when forwarding is active; the earlier unchanged-INFO statement is superseded, while emitted bytes remain unresolved in wrapper-image evidence |
+| FTESC Tool V1.7 normal UartComm path | `0x10` | `FUN_00495910` uses imported `QByteArray::prepend(char)` twice when forwarding is active, proving `[0x10, id, INFO]` in the exact original/wrapper pair |
 | FTESC macOS V1.4/V1.5/V1.6 | `0x10` | Native `QByteArray::prepend(char)` calls prove `[0x10, id, INFO]` for each of the three exact Mach-O artifacts |
 
-Use separate VESC and FTESC forwarding adapters. Keep [Windows helper evidence](V1_7_TOPFLOW_CAN_FORWARD_TRACE.md) and [Mac native byte evidence](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) scoped by artifact; neither proves every UI path or slave-response behavior.
+Use separate VESC and FTESC forwarding adapters. Keep [Windows import/byte evidence](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md) and [Mac native byte evidence](MACOS_V1_4_V1_5_V1_6_STATIC_COMPARISON.md) scoped by artifact; neither proves every UI path or slave-response behavior.
 
 ### Flipsky's current product-family and Gateway statements
 

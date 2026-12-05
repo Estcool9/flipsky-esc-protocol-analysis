@@ -4,6 +4,11 @@
 
 The three acquired Android distributions were re-read on 5 December 2026. Each contains one conventional root `classes.dex` member, 226,716 bytes, with **130 class definitions: 41 top-level descriptors and 89 nested descriptors**. The previously generated JADX 1.5.7 trees contain **41 Java files each**. All **123 recorded files** were re-hashed and match their acquisition/export records. The 1,771 method identifiers in each DEX include referenced methods; they are not an implemented-method denominator.
 
+Here, the labels “top-level” and “nested” use a descriptor-name convention:
+41 names contain no `$`, and 89 contain `$`. The script does not inspect
+`InnerClass` or enclosing-class annotations, so these labels are not a
+verified Java nesting classification.
+
 The DEX files differ only in their header checksum/signature bytes and **one version-string byte at file offset 155154**. The rest of the exact DEX bytes are identical across the three pairs. After replacing only the exact, verified input path in a full-line JADX provenance comment, 40 of 41 reconstructed source files are byte-identical for each pair. The sole changed source is `org/qtproject/example/BuildConfig.java`, with version string 1.4, 1.5 or 1.6. This comparison does not imply equality of native libraries, QML, resources, firmware assets or runtime behavior.
 
 Evidence: [DEX/output audit](../analysis-data/android-dex-audit-20261205.json), [REA package metadata](../analysis-data/android-package-metadata-20261205.json), and [reproducible script](../scripts/audit_android_dex_outputs.py). Original DEX and decompiled Java bodies stay on the analysis host.

@@ -1,5 +1,7 @@
 # Flipsky ESC Tool V1.7 — BLE GATT reconstruction
 
+> **Supersession — 2026-12-05:** The exact Windows V1.7 final BLE call is now resolved through the preserved original PE import table. `0x00B5A1D0` is an import-name RVA, not the protected code address previously inferred. The native call at `0x404FEC` requests **WriteWithoutResponse (1)**; the native RX CCCD path writes **01 00** to **0x2902**. See [the Windows import-resolution report](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md) and [reproducible evidence](../analysis-data/windows-v1_7-ble-import-proof-20261205.json). The older unknown/protected-target statements below are retained as historical analysis. They no longer describe these three static facts. Negotiated MTU, effective timing and live behavior remain open; historical percentage estimates are not new completion measurements.
+
 **Artifact:** `Flipsky_ESC_Tool_V1.7_20261029.exe`  
 **SHA-256:** `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`  
 **Static analysis:** Ghidra 12.2 / REA, PE32 x86  
