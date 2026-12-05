@@ -1,5 +1,8 @@
 # Audit final des diagnostics du pseudocode — 5 décembre 2026
 
+> **This report preserves the T1442Z diagnostic checkpoint.** The later [T1848Z Windows continuation](../docs/REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md) adds four verified files, reads/hashes those four, and reuses 184,225 earlier diagnostics. Its [audit](../analysis-data/pseudocode-warning-audit-20261205T1848Z.json) and [delta](../analysis-data/pseudocode-warning-audit-delta-20261205T1848Z.json) retain 41,327 application files with motifs and 70,895 WARNING records. No new diagnostic was added; semantic equivalence remains unknown.
+
+
 ## Résultat
 
 Le snapshot final **T1442Z** contient **184 225 fichiers de pseudocode vérifiés dans les mesures d’export** : 154 022 dans les 20 images applicatives principales et 30 203 dans les 9 wrappers. L’audit textuel relève des motifs diagnostiques dans **41 327 fichiers applicatifs** et **7 983 fichiers de wrappers**. Ces nombres décrivent le texte produit par le décompilateur. Ils ne mesurent ni la compréhension du logiciel, ni la correction du pseudocode, ni la compatibilité avec le matériel.

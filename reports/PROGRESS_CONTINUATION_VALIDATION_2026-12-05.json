@@ -1,0 +1,227 @@
+{
+  "base_commit": "967a577d04bff473f1e158d98bc3987d1becf4d1",
+  "snapshot": "T1848Z",
+  "steps": [
+    {
+      "label": "offline tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-q"
+      ],
+      "exit_code": 0,
+      "seconds": 1.837,
+      "stdout": "",
+      "stderr": "{\"artifact_id\": \"left\", \"profiles\": 1, \"unique_xml\": 1, \"families\": {\"motor_setup\": 1}}\n{\"artifact_id\": \"right\", \"profiles\": 1, \"unique_xml\": 1, \"families\": {\"motor_setup\": 1}}\n{\"artifact_id\": \"sample\", \"profiles\": 1, \"unique_xml\": 2, \"families\": {\"motor_setup\": 1}}\n{\"artifact_id\": \"sample\", \"profiles\": 1, \"unique_xml\": 1, \"families\": {\"motor_setup\": 1}}\n----------------------------------------------------------------------\nRan 286 tests in 1.562s\n\nOK\n"
+    },
+    {
+      "label": "compile",
+      "command": [
+        "python3",
+        "-m",
+        "compileall",
+        "-q",
+        "scripts",
+        "tests"
+      ],
+      "exit_code": 0,
+      "seconds": 0.137,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "generated progress",
+      "command": [
+        "python3",
+        "scripts/render_project_progress.py",
+        "--root",
+        ".",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.057,
+      "stdout": "{\"application_files\": [154026, 154026], \"application_percent\": \"100\", \"earned_points\": \"79.9\", \"mode\": \"check\", \"outputs\": [\"README.md\", \"docs/assets/project-progress.svg\", \"docs/PROJECT_PROGRESS.md\"], \"readiness_percent\": \"72.6\", \"remaining_application_failures\": 0, \"weight_points\": \"110\"}\n",
+      "stderr": ""
+    },
+    {
+      "label": "catalog regeneration",
+      "command": [
+        "python3",
+        "scripts/build_parameter_catalog.py",
+        "embedded-xml/original",
+        "--out",
+        "/root/work/flipsky-progress-20261205/validation/catalog"
+      ],
+      "exit_code": 0,
+      "seconds": 0.811,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "profile regeneration",
+      "command": [
+        "python3",
+        "scripts/ftesc_profiles.py",
+        "embedded-xml/original",
+        "--out",
+        "/root/work/flipsky-progress-20261205/validation/profiles"
+      ],
+      "exit_code": 0,
+      "seconds": 0.133,
+      "stdout": "profiles=19 ordered_values=1135 omitted_values=17\n",
+      "stderr": ""
+    }
+  ],
+  "regenerated_outputs": [
+    {
+      "path": "analysis-data/parameter-catalog.csv",
+      "sha256": "ba0f0dac4dc9322075317dbbb332c997434645573abc78d18d484d3fbd6c3c74",
+      "identical": true
+    },
+    {
+      "path": "analysis-data/parameter-catalog.json",
+      "sha256": "e5c9642782a6befe1d50d1be12995b20c661b068e43d62b26ea3066b99448bdf",
+      "identical": true
+    },
+    {
+      "path": "analysis-data/parameter-ids.json",
+      "sha256": "c6c9d2e597a0d077cc0bee69291c85ee0d76dc5ce8319bf07e167ecf8ea3ead6",
+      "identical": true
+    },
+    {
+      "path": "analysis-data/profile-order.csv",
+      "sha256": "78d1cd46457591fddd353078047f0a5cc928009082ad649008685e3f142e9a19",
+      "identical": true
+    },
+    {
+      "path": "analysis-data/profile-order.json",
+      "sha256": "23acecb0926472531832b447bfeea1230a423b6704671c12198f5fc8587e23c5",
+      "identical": true
+    }
+  ],
+  "profile_summary": {
+    "profiles": 19,
+    "sequence_entries": 1135,
+    "omitted_entries": 17
+  },
+  "relative_links": {
+    "checked": 364,
+    "missing": []
+  },
+  "matrix": {
+    "claims": 33,
+    "sources": 32,
+    "scopes": 14,
+    "namespace_collisions": 7,
+    "current_source_identity_checks": [
+      {
+        "source": "ftesc-macos-semantic",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-v17-topflow-qrc",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-v17-can-import-proof",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-v17-ble-import-proof",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-da32-contract",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-v16-qbytearray-contracts",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-android-v16-firmware-evidence",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-android-v16-firmware-state-model",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-v17-firmware-stream-proof",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-v17-firmware-flow-report",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-v17-firmware-offline-codec",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-v17-can-receive-association-proof",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      },
+      {
+        "source": "ftesc-v17-can-receive-association-script",
+        "checks": [
+          "sha256",
+          "git_blob"
+        ]
+      }
+    ],
+    "historical_revision_sources": [
+      "ftesc-v17-wire",
+      "ftesc-v17-ble",
+      "ftesc-android-v16-ble",
+      "ftesc-android-v16-config-fw",
+      "ftesc-uart-v16-doc",
+      "ftesc-can-v14-doc",
+      "ftesc-v17-requests",
+      "ftesc-v17-forward"
+    ]
+  },
+  "svg_xml": "pass",
+  "sample_execution": false,
+  "hardware_commands": false
+}
