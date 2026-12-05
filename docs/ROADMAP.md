@@ -7,14 +7,17 @@
 
 - [x] Reverify all 15 distribution files and define 20 principal application images with explicit provenance.
 - [x] Audit the bundled libraries, VFS files and macOS resources outside the principal-image denominator.
-- [x] Complete a measured export inventory for all 20 principal images (100% of that explicit image cohort), retaining all discovery/semantic limitations; the initial 21 application deadlines fall to 10 after the first bounded retry.
+- [x] Complete a measured export inventory for all 20 principal images (100% of that explicit image cohort), retaining all discovery/semantic limitations; the initial 21 application deadlines fall to four after the two bounded retries.
 - [x] Complete a first bounded retry in copied output directories: 11 additional verified bodies, 15 accepted replacements, two cancelled jobs and one unstarted job kept at baseline.
-- [ ] Finish and measure the final selected retry without changing prior indexes, bodies or denominators.
+- [x] Close and measure the final selected retry: six of six accepted, six additional bodies, all 66,179 prior bodies preserved. See [final results](APPLICATION_DEADLINE_RETRY_RESULTS_2026-12-05.md).
+- [ ] Investigate the four retained Windows application deadlines and wrapper failure classes from the [remaining-work ledger](../analysis-data/remaining-work-ledger-20261205T1442Z.json), without presenting untried 180-second cases as final failures.
 - [x] Independently review retry accounting, with four adverse/valid fixtures and preservation of the historical denominator.
 - [x] Audit ELF entry-section placement and overlapping pseudocode diagnostics separately from export success and semantic understanding.
 - [x] Independently resolve the three Windows V1.6 UUID/MCU copy contracts and CAN prefix.
 - [x] Correct DA32 zero/sign and supported-domain behavior, with native review and all 717 initializer encodings unchanged.
 - [ ] Establish a classified semantic/function ownership ledger and source/behavior equivalence; exported bodies alone do not close this work.
+
+The [reconstruction backlog](RECONSTRUCTION_REMAINING_WORK_2026-12-05.md) gives evidence requirements and acceptance criteria for the semantic, runtime and replacement work.
 
 ## Phase A — Artifact intake and static reverse engineering
 

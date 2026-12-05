@@ -120,20 +120,17 @@ The BLE path is now linked to the same application framing layer used by UART.
 
 **Conclusion:** the shared outbound path sends the already-framed byte array into a fixed 20-byte application-chunk queue for BLE. This is not proof that the negotiated ATT MTU is 20 bytes or that the chunk size is dynamically negotiated.
 
-### Likely write call site (not yet proven)
+### GATT write boundary resolved — 5 December 2026
 
-The queue pump `FUN_00404E80` has an indirect call at `0x00404FEC` with the BLE service object in ECX, a characteristic-like object, a queued `QByteArray`, and integer `1` as the third argument. Ghidra resolves its computed reference to protected target `0x00B5A1D0`. This argument shape strongly resembles `QLowEnergyService::writeCharacteristic(characteristic, QByteArray, WriteMode)`, and the matching mangled Qt symbol string is present in the executable. The target decompiles as invalid Enigma-protected code, so the final target-to-symbol mapping is not proven and the semantic meaning of argument `1` is unknown.
+The [Windows V1.7 original-import proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md) resolves the queue pump's call at `0x00404FEC` through IAT `0x00F590E0` to `QLowEnergyService::writeCharacteristic`. Its integer argument `1` is `WriteWithoutResponse`, and the characteristic is TX FFF2. The RX FFF1 path independently constructs bytes `01 00` and calls `writeDescriptor` at `0x00401D4C` for CCCD UUID `0x2902`, requesting notifications.
 
-Evidence: `ev_c6c574f4a7ccf94925be53eafce0df3c280bdcd98d789a023f7cbfe863da9949`, `ev_090dc82edec65beddd376fa5846a60d42657cb3321d854ee86984a3165050b51`, `ev_7a13690a90241ef5b49b36e0b1b571472b9aa6f90edb1f4d180a109a5eaaf10b`.
+The earlier `0x00B5A1D0` protected-code interpretation was incorrect: it is an unbound import-name RVA, not the address of a native helper. The original PE import table and instruction windows establish the call-site/API/argument chain; the historical invalid decompilation is retained only as analysis history. The [shipped QtCore and API comparison](QTCORE_DEPENDENCY_IDENTITY_2026-12-05.md) corroborates the enum against the identified 5.14.2 libraries and the earlier 5.15.2 reference.
 
-### Exact GATT write boundary still unresolved
-
-The executable contains the mangled symbol string for `QLowEnergyService::writeCharacteristic(const QLowEnergyCharacteristic&, const QByteArray&, QLowEnergyService::WriteMode)`. However, the PE import descriptor at RVA `0xB9F000` has ambiguous/non-contiguous virtual mapping, and the protected indirect-dispatch path has not yielded a proven call-site-to-import edge. Therefore the exact API call, write-with-response versus write-without-response mode, and descriptor value remain unknown. The already observed lookup of descriptor UUID `0x2902` is not enough to infer its value.
+Historical evidence anchors, superseded for the protected-target conclusion: `ev_c6c574f4a7ccf94925be53eafce0df3c280bdcd98d789a023f7cbfe863da9949`, `ev_090dc82edec65beddd376fa5846a60d42657cb3321d854ee86984a3165050b51`, `ev_7a13690a90241ef5b49b36e0b1b571472b9aa6f90edb1f4d180a109a5eaaf10b`.
 
 Remaining BLE unknowns:
 
-- Exact `writeCharacteristic` call target and `WriteMode`.
-- Exact CCCD `0x2902` value and notification sequencing.
+- Successful peripheral acceptance and effective notification sequencing.
 - Negotiated ATT MTU and whether the fixed 20-byte application chunks vary by device/connection.
 - Queue retry, error, timeout, disconnect and reconnection semantics.
 - Independent passive BLE capture and model/firmware applicability.

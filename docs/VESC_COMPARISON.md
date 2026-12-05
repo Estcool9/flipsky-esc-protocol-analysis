@@ -320,6 +320,8 @@ The new `scripts/vesc_uart.py` and `scripts/vesc_can.py` modules are independent
 
 [`analysis-data/protocol-capabilities.json`](../analysis-data/protocol-capabilities.json) records the current framing, command namespaces, BLE profiles, CAN envelopes and configuration/firmware boundaries as scoped claims. Every claim names its build/document scope and evidence references. A null value with UNKNOWN confidence is an unresolved observation, not a feature flag set to false.
 
+The 5 December reconciliation records 32 claims, 14 scopes and 30 sources. It preserves the older VESC pins and adds a distinct current Tool BLE claim, plus the independently established Windows V1.7 firmware stream. Android firmware ACK/timer semantics are enriched with the corrected native evidence. Derived state models and offline codecs are referenced separately from native/source evidence; neither hardware validation nor coverage of every Flipsky version is claimed.
+
 Use the matrix to choose adapters and label capability support; it is not permission to transmit commands or evidence that every released Flipsky version behaves identically. Capture and replay code should retain the protocol family alongside the command byte. Checks at the 255/256 boundary must distinguish canonical transmitter output from the broader parser acceptance, and the 10,000-byte application defaults from the representable wire length.
 
 This update re-read the pinned VESC source files and reconciled the existing hash/address-backed FTESC reports. It does not claim a new hardware capture or a complete decompilation.

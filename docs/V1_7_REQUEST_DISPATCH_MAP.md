@@ -180,16 +180,18 @@ The request map now lines up with the response dispatcher:
 - CMD `0x29` → nine-value IMU calibration response.
 - CMD `0x3A`–`0x3D` → TopFlow setup response family.
 
-Some mappings are based on matching command/response semantics and the method names; exact acknowledgement callback-to-signal indexes still need confirmation. See [V1_7_RESPONSE_DISPATCH_MAP.md](V1_7_RESPONSE_DISPATCH_MAP.md).
+Some mappings are based on matching command/response semantics and the method names; callback-to-signal indexes outside the proven cases still need confirmation. The [5 December Windows firmware proof](WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md) independently resolves erase/write signal indexes 4/6, their boolean callbacks and their wait/retry paths. See [V1_7_RESPONSE_DISPATCH_MAP.md](V1_7_RESPONSE_DISPATCH_MAP.md) for the other response families.
 
 ## 7. Still unresolved
 
+**CAN/BLE/firmware reconciliation, 5 December 2026:** the outgoing [CAN prefix](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md), [BLE write mode and notification request](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md), [shared BLE framing](TRANSPORT_PIPELINE.md) and [firmware footer, boolean ACKs and timeout-only retries](WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md) are established for the exact V1.7 application. They are no longer open helper/format questions. The remaining work includes:
+
 - CMD `0x02` one-shot control/telemetry path and the separate `ftescGetRealtimeDataOnce` API.
 - Exact payload fields for setup commands `0x07`, `0x1B`, `0x1C`, `0x3A`, `0x3B`, `0x3C`.
-- CAN-forward nested payload structure and the full motor-identification request schema.
+- CAN slave-response routing/correlation and the remaining motor-identification request questions.
 - IMU calibration request/response units and exact member names.
-- Full firmware-update sequencing, block numbering, acknowledgements, retry and bootloader transitions.
-- BLE framing and whether it reuses the same INFO payload.
+- Firmware preflight/device-side authorization, remaining bootloader transitions, image/model compatibility, late or duplicate response correlation and interruption recovery.
+- BLE negotiated MTU, effective queue timing, error handling and disconnect/reconnect behavior.
 - Runtime validation against passive captures or a safe isolated ESC setup.
 
 No serial/BLE traffic was sent. The project remains static-analysis plus offline tests.

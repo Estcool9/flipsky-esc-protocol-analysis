@@ -4,7 +4,7 @@
 
 Use the generated [application-image dashboard](DECOMPILATION_PROGRESS.md) for the explicitly declared **20 application images**: nine Windows application images, eight Android native libraries and three macOS executables. The nine Windows wrappers remain a separate cohort. A measured export may still contain function failures; unknown function denominators are never replaced with zero.
 
-The 5 December snapshot consolidated at **14:28:47 UTC** records **20/20 principal application images with measured exports**, and **154,016/154,026 verified bodies** in their observed inventories, retaining **10 deadlines**. Across the 29 application-plus-wrapper observations, there are **184,219/184,616 verified bodies**, **397 failures**, and **23,136 external rows**. This 100% image-cohort coverage does not establish complete function discovery or correct reconstruction. Targeted retries preserve the earlier files and denominators; the generated dashboard identifies the latest accepted snapshot.
+The 5 December final snapshot consolidated at **14:42:21 UTC** records **20/20 principal application images with measured exports**, and **154,022/154,026 verified bodies** in their observed inventories, retaining **four deadlines**. Across the 29 application-plus-wrapper observations, there are **184,225/184,616 verified bodies**, **391 failures**, and **23,136 external rows**. This 100% image-cohort coverage does not establish complete function discovery or correct reconstruction. The two [bounded retry campaigns](APPLICATION_DEADLINE_RETRY_RESULTS_2026-12-05.md) are closed and preserve the earlier files and denominators; the generated dashboard identifies the final accepted snapshot.
 
 ## Earlier 5 December cohort
 
