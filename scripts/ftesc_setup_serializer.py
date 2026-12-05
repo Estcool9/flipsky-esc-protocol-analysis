@@ -10,6 +10,8 @@ from dataclasses import dataclass
 from collections.abc import Iterable, Mapping
 from typing import Any
 
+from scripts.ftesc_da32 import Da32Error, decode_da32, encode_da32
+
 
 class SetupValueError(ValueError):
     """Unsupported setup type or value outside the encoded range."""
@@ -70,9 +72,9 @@ def encode_setup_value(
             return struct.pack(">i", scaled)
         if value_tet == 9:
             try:
-                return struct.pack(">f", float(value_dou))
-            except (OverflowError, struct.error) as exc:
-                raise SetupValueError("value outside IEEE-754 float32 range") from exc
+                return encode_da32(value_dou)
+            except Da32Error as exc:
+                raise SetupValueError(str(exc)) from exc
         raise SetupValueError(f"unsupported floating valueTET {value_tet!r}")
 
     if val_type == 2:
@@ -203,7 +205,10 @@ def decode_profile_block(
             elif value_tet == 9:
                 if cursor + 4 > len(raw):
                     raise SetupValueError("setup block is truncated")
-                value = struct.unpack_from(">f", raw, cursor)[0]
+                try:
+                    value = decode_da32(raw[cursor:cursor + 4])
+                except Da32Error as exc:
+                    raise SetupValueError(f"DA32 value for {xml_id!r}: {exc}") from exc
                 cursor += 4
                 decoded[xml_id] = {"value_dou": value}
             else:
