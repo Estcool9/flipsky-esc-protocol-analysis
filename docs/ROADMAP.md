@@ -1,6 +1,6 @@
 # Technical roadmap — open-source Flipsky client
 
-**Current resource/corpus update:** 2026-12-04. The dated milestones below retain their original scope; the percentage is the historical replacement-readiness estimate.
+**Current resource/corpus update:** 2026-12-05. The dated milestones below retain their original scope; the percentage is the historical replacement-readiness estimate.
 **Overall project progress: 72.6% unrounded (73% rounded)** (weighted whole-product estimate; scoring table in [STATUS.md](STATUS.md); 79.9 / 110 = 72.64%).
 
 ## Phase A — Artifact intake and static reverse engineering
@@ -40,7 +40,8 @@
 - [x] Map the V1.7 CAN target UI state, ID discovery and request call sites.
 - [x] Trace the standard V1.7 UartComm helper calls with canId then 0x10; the older unchanged-INFO claim is superseded.
 - [x] Prove `[0x10, slave_id, INFO]` through native Qt prepend calls on macOS V1.4, V1.5 and V1.6.
-- [ ] Resolve the V1.7 helper's exact emitted bytes and the subsequent Gateway/slave response path.
+- [x] Prove the V1.7 native prefix `10 | canId | INFO` through the preserved import table and both prepend branches.
+- [ ] Validate the subsequent Gateway/slave response path and correlation.
 - [ ] Recover slave response correlation and error/time-out mapping.
 - [x] Recover the V1.7 BLE UART service, TX and RX UUIDs from the native `BleUart` constructor.
 - [x] Map BLE controller/service signal registration, service discovery, characteristic-change callback and missing-characteristic paths.
@@ -113,7 +114,7 @@
 ## Current blockers
 
 1. **TopFlow:** Qt name-to-XML binding is complete for V1.7. Exact SKU, target firmware and marker behavior remain open.
-2. **CAN target path:** the V1.7 send path invokes the helper with canId then 0x10. The final bytes and response correlation remain open in that wrapper-image analysis. All three Mac artifacts independently prove the expected envelope.
+2. **CAN target path:** the V1.7 prefix bytes are now statically proven through original Qt imports. Gateway behavior, response correlation and runtime validation remain open. See [the Windows proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
 3. **Firmware update:** the authorization and block codec are partially recovered; image container/recovery state is incomplete.
 4. **Desktop application:** no serial/BLE UI or device integration has been implemented yet.
 5. **BLE:** Windows V1.7's final protected write edge remains open. Android V1.6 and all three Mac artifacts establish their own write mode/CCCD; negotiated ATT MTU, retries and live behavior remain unverified. The static application-level chunk stride is 20 bytes.

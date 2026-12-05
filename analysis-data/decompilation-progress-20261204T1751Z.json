@@ -520,7 +520,9 @@
   ],
   "schema_version": 1,
   "semantic_coverage": "unknown",
-  "source_manifest_sha256": "d35a508d5d16700e66ddfb2181dd949d20abfb2b93933116e9275e42a08278e8",
+  "skipped_job_receipts": [],
+  "source_manifest_sha256": "78ead417ecc4793ead024a33e1ac12b4c3726914c1b96fd57d26da94c0718b18",
+  "source_schema_version": 1,
   "totals": {
     "distinct_target_provider_profiles": 15,
     "export_inventory_fraction": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "purpose": "Evidence-indexed offline adapter specification for an independent replacement application.",
   "verification": {
     "vesc": "Pinned official source re-read.",
@@ -54,6 +54,12 @@
       "artifact_type": "Mach-O x86-64 application executable",
       "sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
       "inventory": "analysis-data/macos-build-comparison-2026-12-04.json"
+    },
+    "ftesc-windows-v17-embedded-original": {
+      "artifact": "VFS-extracted original Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "derived_from": "ftesc-windows-v17",
+      "extraction_manifest_sha256": "74b030e5fa9e8505269912a58f8bc428bb5ef56cbf0fb089798201018a2a5b3a"
     }
   },
   "sources": {
@@ -272,6 +278,34 @@
       "locators": [
         "tree node 10: :/ftesc/1.7/TopFlowSetupValueTable.xml",
         "tree node 16: :/ftesc/1.6/TopFlowSetupValueTable.xml"
+      ]
+    },
+    "ftesc-v17-can-import-proof": {
+      "kind": "static-analysis-report",
+      "repository": "https://github.com/Estcool9/flipsky-esc-protocol-analysis",
+      "path": "analysis-data/windows-v1_7-can-import-proof-20261205.json",
+      "sha256": "cc3dcc71b5b0a33c4a9fd6cf22f40a288bd4a7bee414fff536dff8564d0fa934",
+      "blob_sha": "ef6516f4e0e1c7ec7bc4d073d9bddc2cc716f848",
+      "locators": [
+        "imports: IAT 0xF591C0 and 0xF591F0",
+        "identical_sections: complete .text and .idata",
+        "code_windows: diagnostic_prepend_pair and ordinary_prepend_pair",
+        "static_contract"
+      ],
+      "report_path": "docs/WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md"
+    },
+    "qt5-qbytearray-prepend": {
+      "kind": "official-source",
+      "repository": "https://github.com/qt/qtbase",
+      "commit": "40143c189b7c1bf3c2058b77d00ea5c4e3be8b28",
+      "path": "src/corelib/text/qbytearray.cpp",
+      "blob_sha": "9a72df58d36777236f1ce4141235ddf90df83bc5",
+      "url": "https://github.com/qt/qtbase/blob/40143c189b7c1bf3c2058b77d00ea5c4e3be8b28/src/corelib/text/qbytearray.cpp",
+      "locators": [
+        "QByteArray::prepend(char)"
+      ],
+      "limitations": [
+        "Documents Qt API semantics; this source pin is not asserted to identify the packaged DLL build."
       ]
     }
   },
@@ -551,18 +585,38 @@
     {
       "id": "ftesc-v17-can-insertion",
       "applies_to": [
-        "ftesc-windows-v17"
+        "ftesc-windows-v17",
+        "ftesc-windows-v17-embedded-original"
       ],
       "layer": "uart-can",
       "property": "native_wrapper_insertion",
-      "value": null,
-      "confidence": "UNKNOWN",
+      "value": {
+        "command": 16,
+        "field_order": [
+          "command_u8",
+          "slave_id_u8",
+          "inner_info"
+        ],
+        "insertion_address": "0x495910",
+        "flag_member_offset": 12,
+        "id_member_offset": 16,
+        "operation_order": [
+          "QByteArray::prepend(canId)",
+          "QByteArray::prepend(0x10)"
+        ],
+        "prepend_iat_va": "0xf591c0",
+        "send_signal_address": "0x4bbc20",
+        "send_signal_index": 0
+      },
+      "confidence": "CONFIRMED",
       "source_refs": [
-        "ftesc-v17-forward"
+        "ftesc-v17-can-import-proof",
+        "qt5-qbytearray-prepend"
       ],
       "limitations": [
-        "FUN_00495910 invokes the preserved helper slot with canId then 0x10 when forwarding is active. The earlier unchanged-INFO claim was superseded on 2026-11-25.",
-        "The final emitted byte sequence and helper API identity remain unresolved in this wrapper-image evidence; native Mac proof is scoped separately."
+        "Static application contract for this exact wrapper/original-image pair; no live transmission or runtime import binding was observed.",
+        "The two previously unresolved values are unbound import-name RVAs, not absolute protected-function addresses.",
+        "The field order is an INFO envelope, not a physical direct-CAN frame. Slave identity correlation, gateway firmware behavior and retries remain unresolved."
       ]
     },
     {

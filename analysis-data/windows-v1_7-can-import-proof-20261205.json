@@ -1,0 +1,644 @@
+{
+  "analysis_date": "2026-12-05",
+  "code_windows": [
+    {
+      "byte_identical_in_wrapper": true,
+      "bytes_hex": "0fbe43108b4d088b35c091f500890424ffd683ec048b4d08c7042410000000ffd683ec04",
+      "file_offset": "0x94d6e",
+      "instructions": [
+        {
+          "bytes_hex": "0fbe4310",
+          "mnemonic": "movsx",
+          "operands": "eax, byte ptr [ebx + 0x10]",
+          "va": "0x49596e"
+        },
+        {
+          "bytes_hex": "8b4d08",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [ebp + 8]",
+          "va": "0x495972"
+        },
+        {
+          "bytes_hex": "8b35c091f500",
+          "mnemonic": "mov",
+          "operands": "esi, dword ptr [0xf591c0]",
+          "va": "0x495975"
+        },
+        {
+          "bytes_hex": "890424",
+          "mnemonic": "mov",
+          "operands": "dword ptr [esp], eax",
+          "va": "0x49597b"
+        },
+        {
+          "bytes_hex": "ffd6",
+          "mnemonic": "call",
+          "operands": "esi",
+          "va": "0x49597e"
+        },
+        {
+          "bytes_hex": "83ec04",
+          "mnemonic": "sub",
+          "operands": "esp, 4",
+          "va": "0x495980"
+        },
+        {
+          "bytes_hex": "8b4d08",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [ebp + 8]",
+          "va": "0x495983"
+        },
+        {
+          "bytes_hex": "c7042410000000",
+          "mnemonic": "mov",
+          "operands": "dword ptr [esp], 0x10",
+          "va": "0x495986"
+        },
+        {
+          "bytes_hex": "ffd6",
+          "mnemonic": "call",
+          "operands": "esi",
+          "va": "0x49598d"
+        },
+        {
+          "bytes_hex": "83ec04",
+          "mnemonic": "sub",
+          "operands": "esp, 4",
+          "va": "0x49598f"
+        }
+      ],
+      "label": "diagnostic_prepend_pair",
+      "sha256": "8e9f74fcdc0ae1a93a633b2d9dc48c38c651cf25825cacbde8bf60790ceaa030",
+      "size_bytes": 36,
+      "start_va": "0x49596e"
+    },
+    {
+      "byte_identical_in_wrapper": true,
+      "bytes_hex": "0fbe43108b4d088b35c091f500890424ffd6508b4d08c7042410000000ffd652e96cfaffff",
+      "file_offset": "0x952a0",
+      "instructions": [
+        {
+          "bytes_hex": "0fbe4310",
+          "mnemonic": "movsx",
+          "operands": "eax, byte ptr [ebx + 0x10]",
+          "va": "0x495ea0"
+        },
+        {
+          "bytes_hex": "8b4d08",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [ebp + 8]",
+          "va": "0x495ea4"
+        },
+        {
+          "bytes_hex": "8b35c091f500",
+          "mnemonic": "mov",
+          "operands": "esi, dword ptr [0xf591c0]",
+          "va": "0x495ea7"
+        },
+        {
+          "bytes_hex": "890424",
+          "mnemonic": "mov",
+          "operands": "dword ptr [esp], eax",
+          "va": "0x495ead"
+        },
+        {
+          "bytes_hex": "ffd6",
+          "mnemonic": "call",
+          "operands": "esi",
+          "va": "0x495eb0"
+        },
+        {
+          "bytes_hex": "50",
+          "mnemonic": "push",
+          "operands": "eax",
+          "va": "0x495eb2"
+        },
+        {
+          "bytes_hex": "8b4d08",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [ebp + 8]",
+          "va": "0x495eb3"
+        },
+        {
+          "bytes_hex": "c7042410000000",
+          "mnemonic": "mov",
+          "operands": "dword ptr [esp], 0x10",
+          "va": "0x495eb6"
+        },
+        {
+          "bytes_hex": "ffd6",
+          "mnemonic": "call",
+          "operands": "esi",
+          "va": "0x495ebd"
+        },
+        {
+          "bytes_hex": "52",
+          "mnemonic": "push",
+          "operands": "edx",
+          "va": "0x495ebf"
+        },
+        {
+          "bytes_hex": "e96cfaffff",
+          "mnemonic": "jmp",
+          "operands": "0x495931",
+          "va": "0x495ec0"
+        }
+      ],
+      "label": "ordinary_prepend_pair",
+      "sha256": "bf4d61d24ec1e3fba8fb29d1dad1a6822d5787ba04a494c15a6c4df24c22087d",
+      "size_bytes": 37,
+      "start_va": "0x495ea0"
+    },
+    {
+      "byte_identical_in_wrapper": true,
+      "bytes_hex": "83ec2c8b442430c744241800000000c744240800000000c744240448f25100890c248944241c8d4424188944240cff15f091f50083c42cc20400",
+      "file_offset": "0xbb020",
+      "instructions": [
+        {
+          "bytes_hex": "83ec2c",
+          "mnemonic": "sub",
+          "operands": "esp, 0x2c",
+          "va": "0x4bbc20"
+        },
+        {
+          "bytes_hex": "8b442430",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [esp + 0x30]",
+          "va": "0x4bbc23"
+        },
+        {
+          "bytes_hex": "c744241800000000",
+          "mnemonic": "mov",
+          "operands": "dword ptr [esp + 0x18], 0",
+          "va": "0x4bbc27"
+        },
+        {
+          "bytes_hex": "c744240800000000",
+          "mnemonic": "mov",
+          "operands": "dword ptr [esp + 8], 0",
+          "va": "0x4bbc2f"
+        },
+        {
+          "bytes_hex": "c744240448f25100",
+          "mnemonic": "mov",
+          "operands": "dword ptr [esp + 4], 0x51f248",
+          "va": "0x4bbc37"
+        },
+        {
+          "bytes_hex": "890c24",
+          "mnemonic": "mov",
+          "operands": "dword ptr [esp], ecx",
+          "va": "0x4bbc3f"
+        },
+        {
+          "bytes_hex": "8944241c",
+          "mnemonic": "mov",
+          "operands": "dword ptr [esp + 0x1c], eax",
+          "va": "0x4bbc42"
+        },
+        {
+          "bytes_hex": "8d442418",
+          "mnemonic": "lea",
+          "operands": "eax, [esp + 0x18]",
+          "va": "0x4bbc46"
+        },
+        {
+          "bytes_hex": "8944240c",
+          "mnemonic": "mov",
+          "operands": "dword ptr [esp + 0xc], eax",
+          "va": "0x4bbc4a"
+        },
+        {
+          "bytes_hex": "ff15f091f500",
+          "mnemonic": "call",
+          "operands": "dword ptr [0xf591f0]",
+          "va": "0x4bbc4e"
+        },
+        {
+          "bytes_hex": "83c42c",
+          "mnemonic": "add",
+          "operands": "esp, 0x2c",
+          "va": "0x4bbc54"
+        },
+        {
+          "bytes_hex": "c20400",
+          "mnemonic": "ret",
+          "operands": "4",
+          "va": "0x4bbc57"
+        }
+      ],
+      "label": "send_signal",
+      "sha256": "a2b9602d830684db57c221893f6d0bcb16cb4f5caf9adc8885cf7335dcda5dd9",
+      "size_bytes": 58,
+      "start_va": "0x4bbc20"
+    },
+    {
+      "byte_identical_in_wrapper": true,
+      "bytes_hex": "80fb3d0f87e7010000ff24b5680e5300",
+      "file_offset": "0x98e80",
+      "instructions": [
+        {
+          "bytes_hex": "80fb3d",
+          "mnemonic": "cmp",
+          "operands": "bl, 0x3d",
+          "va": "0x499a80"
+        },
+        {
+          "bytes_hex": "0f87e7010000",
+          "mnemonic": "ja",
+          "operands": "0x499c70",
+          "va": "0x499a83"
+        },
+        {
+          "bytes_hex": "ff24b5680e5300",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [esi*4 + 0x530e68]",
+          "va": "0x499a89"
+        }
+      ],
+      "label": "response_dispatch",
+      "sha256": "3b6ebd9c680702b717d1ace1d4b5778fd47dc16068764ec937dc0967fe1fdde8",
+      "size_bytes": 16,
+      "start_va": "0x499a80"
+    },
+    {
+      "byte_identical_in_wrapper": true,
+      "bytes_hex": "8b8510ffffff8b1085d2742483faff740cf08328018b8510ffffff74138d65f45b5e5f5dc20400",
+      "file_offset": "0x99070",
+      "instructions": [
+        {
+          "bytes_hex": "8b8510ffffff",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ebp - 0xf0]",
+          "va": "0x499c70"
+        },
+        {
+          "bytes_hex": "8b10",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [eax]",
+          "va": "0x499c76"
+        },
+        {
+          "bytes_hex": "85d2",
+          "mnemonic": "test",
+          "operands": "edx, edx",
+          "va": "0x499c78"
+        },
+        {
+          "bytes_hex": "7424",
+          "mnemonic": "je",
+          "operands": "0x499ca0",
+          "va": "0x499c7a"
+        },
+        {
+          "bytes_hex": "83faff",
+          "mnemonic": "cmp",
+          "operands": "edx, -1",
+          "va": "0x499c7c"
+        },
+        {
+          "bytes_hex": "740c",
+          "mnemonic": "je",
+          "operands": "0x499c8d",
+          "va": "0x499c7f"
+        },
+        {
+          "bytes_hex": "f0832801",
+          "mnemonic": "lock sub",
+          "operands": "dword ptr [eax], 1",
+          "va": "0x499c81"
+        },
+        {
+          "bytes_hex": "8b8510ffffff",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ebp - 0xf0]",
+          "va": "0x499c85"
+        },
+        {
+          "bytes_hex": "7413",
+          "mnemonic": "je",
+          "operands": "0x499ca0",
+          "va": "0x499c8b"
+        },
+        {
+          "bytes_hex": "8d65f4",
+          "mnemonic": "lea",
+          "operands": "esp, [ebp - 0xc]",
+          "va": "0x499c8d"
+        },
+        {
+          "bytes_hex": "5b",
+          "mnemonic": "pop",
+          "operands": "ebx",
+          "va": "0x499c90"
+        },
+        {
+          "bytes_hex": "5e",
+          "mnemonic": "pop",
+          "operands": "esi",
+          "va": "0x499c91"
+        },
+        {
+          "bytes_hex": "5f",
+          "mnemonic": "pop",
+          "operands": "edi",
+          "va": "0x499c92"
+        },
+        {
+          "bytes_hex": "5d",
+          "mnemonic": "pop",
+          "operands": "ebp",
+          "va": "0x499c93"
+        },
+        {
+          "bytes_hex": "c20400",
+          "mnemonic": "ret",
+          "operands": "4",
+          "va": "0x499c94"
+        }
+      ],
+      "label": "response_default_return",
+      "sha256": "4db634fbedb4e976fc3b63286c4de33672a3ffcd3f04cdbf1cb6ea0266b1d987",
+      "size_bytes": 39,
+      "start_va": "0x499c70"
+    }
+  ],
+  "decompilation": {
+    "analysis_profile_digest": "b1b804f5100fed6b9b0f45e1166d71dc86deef3a141f64eea214faa2de0197f2",
+    "index_path": "/data/analysis/reports/windows-v1_7-embedded-original-decompile-20261204/decompile-index.json",
+    "index_sha256": "e4edc32a7ff267f91f774ed52a9f70431506d941ab6c867c1ff3c8c836c4b723",
+    "provider": {
+      "id": "ghidra",
+      "name": "Ghidra",
+      "version": "12.2"
+    },
+    "verified_selected_exports": [
+      {
+        "address": "0x495910",
+        "hash_matches_index": true,
+        "relative_path": "functions/0x495910.c",
+        "role": "UartComm common send helper; two prepend branches",
+        "sha256": "a61f80f4631b2f9a50af51a414f8a59db15f9d3595db60c2306a43dd8e8cbb92",
+        "size_bytes": 8760
+      },
+      {
+        "address": "0x4bbc20",
+        "hash_matches_index": true,
+        "relative_path": "functions/0x4bbc20.c",
+        "role": "UartComm send signal, local signal index zero",
+        "sha256": "0757d229ee8ae801084ee5c0ef4195ebdf2a0539a28894ca9ff5ad6238b80145",
+        "size_bytes": 3037
+      },
+      {
+        "address": "0x4972f0",
+        "hash_matches_index": true,
+        "relative_path": "functions/0x4972f0.c",
+        "role": "TopFlow setup-read command 0x3B",
+        "sha256": "0f0eb64545291cb31fbe664f635390ea8b4a4149db5674fec2a3242ceb105fc1",
+        "size_bytes": 8618
+      },
+      {
+        "address": "0x49ce30",
+        "hash_matches_index": true,
+        "relative_path": "functions/0x49ce30.c",
+        "role": "QByteArray append-char thunk used by command construction",
+        "sha256": "e6e7ac6eac675e90f2bba647128c49a6e515f648cebd342a442cef0ce0220da1",
+        "size_bytes": 3039
+      },
+      {
+        "address": "0x4819c0",
+        "hash_matches_index": true,
+        "relative_path": "functions/0x4819c0.c",
+        "role": "FtescLowLevelFace send-to-frame wrapper",
+        "sha256": "e2de22010cdb0710ce8f6eebb7699bb3487dcdae910e430f159011c0d43befc1",
+        "size_bytes": 3104
+      },
+      {
+        "address": "0x49c5c0",
+        "hash_matches_index": true,
+        "relative_path": "functions/0x49c5c0.c",
+        "role": "AA/BB outer frame builder",
+        "sha256": "c3cfa13d176cca8024e77ac7e8a18ce4325c1a0a0a364da8ec85272af7bd9396",
+        "size_bytes": 4459
+      },
+      {
+        "address": "0x481930",
+        "hash_matches_index": true,
+        "relative_path": "functions/0x481930.c",
+        "role": "FtescLowLevelFace INFO receive forwarding slot",
+        "sha256": "4f539422cde177f981b691ad13047e61967415c9498c18447c4723b7409ab058",
+        "size_bytes": 3352
+      },
+      {
+        "address": "0x4997a0",
+        "hash_matches_index": true,
+        "relative_path": "functions/0x4997a0.c",
+        "role": "UartComm response dispatcher",
+        "sha256": "4454516f33209f39b5ce7fdf984d06a295e995221b7b6a5c267fb3c7e01eded5",
+        "size_bytes": 39661
+      },
+      {
+        "address": "0x49c830",
+        "hash_matches_index": true,
+        "relative_path": "functions/0x49c830.c",
+        "role": "AA/BB candidate parser preserving the full INFO bytes",
+        "sha256": "5827da30688ce5dc25969533513a1f3cac3cfb75fb2a88e82100b66bc2bcd80c",
+        "size_bytes": 5115
+      },
+      {
+        "address": "0x49ca30",
+        "hash_matches_index": true,
+        "relative_path": "functions/0x49ca30.c",
+        "role": "Incremental parser emitting collected INFO payloads",
+        "sha256": "644813ba4c11b14901d638874999742e980af762f313ae5cac340006e32c45b7",
+        "size_bytes": 7585
+      }
+    ]
+  },
+  "embedded_application": {
+    "image_base": "0x400000",
+    "import_directory_rva": "0xb58000",
+    "path": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.7_20261029.exe",
+    "sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+    "size_bytes": 11924480
+  },
+  "extraction": {
+    "entry": {
+      "chunk_table_size": 2184,
+      "chunks": 182,
+      "compression": "aPLib",
+      "first_8_bytes_hex": "4d5a900003000000",
+      "path": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "relative_path": "Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "size_bytes": 11924480
+    },
+    "manifest_path": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/extraction-manifest.json",
+    "manifest_sha256": "74b030e5fa9e8505269912a58f8bc428bb5ef56cbf0fb089798201018a2a5b3a",
+    "stored_file_offset": 13431111,
+    "stored_size": 5743467
+  },
+  "identical_sections": [
+    {
+      "byte_identical_in_wrapper": true,
+      "file_offset": "0x400",
+      "name": ".text",
+      "raw_sha256": "2505411c14f4b5790540bf7286084da4cbef960d15ec582bd69c8fe9752fed1f",
+      "raw_size": 1167872,
+      "rva": "0x1000",
+      "virtual_size": 1167744
+    },
+    {
+      "byte_identical_in_wrapper": true,
+      "file_offset": "0xb53000",
+      "name": ".idata",
+      "raw_sha256": "d180468be318925d9192f59ea07f531db15db1c45769237a115de46ec16975b7",
+      "raw_size": 49152,
+      "rva": "0xb58000",
+      "virtual_size": 48796
+    }
+  ],
+  "imports": [
+    {
+      "byte_identical_in_wrapper": true,
+      "dll": "Qt5Core.dll",
+      "hint_name_file_offset": "0xb55a48",
+      "hint_name_va": "0xf5aa48",
+      "iat_bytes_hex": "48aab500",
+      "iat_file_offset": "0xb541ac",
+      "iat_va": "0xf591ac",
+      "mangled_name": "_ZN10QByteArray6appendEc",
+      "unbound_iat_u32_is_rva": "0xb5aa48"
+    },
+    {
+      "byte_identical_in_wrapper": true,
+      "dll": "Qt5Core.dll",
+      "hint_name_file_offset": "0xb55adc",
+      "hint_name_va": "0xf5aadc",
+      "iat_bytes_hex": "dcaab500",
+      "iat_file_offset": "0xb541c0",
+      "iat_va": "0xf591c0",
+      "mangled_name": "_ZN10QByteArray7prependEc",
+      "unbound_iat_u32_is_rva": "0xb5aadc"
+    },
+    {
+      "byte_identical_in_wrapper": true,
+      "dll": "Qt5Core.dll",
+      "hint_name_file_offset": "0xb55c7c",
+      "hint_name_va": "0xf5ac7c",
+      "iat_bytes_hex": "7cacb500",
+      "iat_file_offset": "0xb541f0",
+      "iat_va": "0xf591f0",
+      "mangled_name": "_ZN11QMetaObject8activateEP7QObjectPKS_iPPv",
+      "unbound_iat_u32_is_rva": "0xb5ac7c"
+    }
+  ],
+  "limitations": [
+    "The two former protected-helper addresses were unbound import-name RVAs, not recovered runtime function addresses.",
+    "Imported QByteArray prepend semantics follow the published Qt API; no packaged DLL function or sample was executed.",
+    "Equal application sections and import bytes support this exact wrapper/extracted pair, not other versions.",
+    "The dispatcher sends command 0x10 to cleanup/default; this bounded receive path does not prove gateway firmware routing, slave identity correlation or retries.",
+    "No serial/CAN/BLE capture or hardware validation is claimed."
+  ],
+  "method": "hash-pinned file comparison, original PE import parsing, bounded aligned x86 disassembly and export-file verification",
+  "response_dispatch_table": {
+    "byte_identical_in_wrapper": true,
+    "command_0x10_target": "0x499c70",
+    "default_target": "0x499c70",
+    "entries": 62,
+    "file_offset": "0x12e868",
+    "sha256": "ae7b048eb4cd060f3236a6371f3244792aec635c013ae78313e35fdf698d6898",
+    "targets_by_command": [
+      "0x499a90",
+      "0x49af10",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x49b3b0",
+      "0x49aed1",
+      "0x499c70",
+      "0x499c70",
+      "0x49b550",
+      "0x49b2c2",
+      "0x49b435",
+      "0x499c70",
+      "0x49a730",
+      "0x499c70",
+      "0x499c70",
+      "0x49aaf0",
+      "0x499c70",
+      "0x49aac0",
+      "0x499c70",
+      "0x49aa90",
+      "0x499c70",
+      "0x49aa80",
+      "0x49b280",
+      "0x49ab84",
+      "0x49a6d1",
+      "0x49a5c0",
+      "0x499c70",
+      "0x499c70",
+      "0x49a4e3",
+      "0x49a4b1",
+      "0x499c70",
+      "0x49a580",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x49a382",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x499c70",
+      "0x49a340",
+      "0x499e83",
+      "0x499e83",
+      "0x499e00"
+    ],
+    "va": "0x530e68"
+  },
+  "schema_version": 1,
+  "script_sha256": "9f1771a6c3225f0b22d122b58642761a1a33ec58be139d23e00d892d64e7ec4c",
+  "static_contract": {
+    "condition": "UartComm byte at this+0x0C is nonzero",
+    "next": "FUN_004bbc20 -> QMetaObject::activate(UartComm, signal 0, QByteArray argument)",
+    "operations": [
+      "QByteArray::prepend(canId)",
+      "QByteArray::prepend(0x10)"
+    ],
+    "resulting_info_order": [
+      "0x10",
+      "canId_u8",
+      "original_INFO"
+    ],
+    "target_byte": "low byte of UartComm integer at this+0x10"
+  },
+  "tool_versions": {
+    "capstone": "5.0.7",
+    "pefile": "2024.8.26"
+  },
+  "wrapper": {
+    "image_base": "0x400000",
+    "import_directory_rva": "0xb9f000",
+    "path": "/data/analysis/pe/v1.7_20261029/Flipsky_ESC_Tool_V1.7_20261029.exe",
+    "sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38",
+    "size_bytes": 50611200
+  }
+}

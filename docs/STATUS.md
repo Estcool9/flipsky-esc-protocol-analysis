@@ -2,7 +2,7 @@
 
 ## Current measurement notice — 5 December 2026
 
-The historical **72.6%** work-package estimate below measures replacement readiness. It is not a multi-version decompilation percentage. The newly audited native export snapshot has **67,108 / 67,500 = 99.419259%** verified body-file coverage for its 15 listed native image inventories; 392 failures, pending exports and unsupported images remain explicit. All 67,108 recorded files were hash-reverified today. Application semantics and complete functional equivalence remain unknown; hardware validation remains 0%. See [coverage definitions](RE_COVERAGE_METRICS.md), [current session journal](SESSION_2026-12-05.md) and [source delta against current VESC](VESC_UPSTREAM_DELTA_2026-12-05.md). The integrated offline suite passes **251 tests**. Dated sections below retain their historical results.
+The historical **72.6%** work-package estimate below measures replacement readiness. It is not a multi-version decompilation percentage. The newly audited native export snapshot has **67,108 / 67,500 = 99.419259%** verified body-file coverage for its 15 listed native image inventories; 392 failures, pending exports and unsupported images remain explicit. All 67,108 recorded files were hash-reverified today. Application semantics and complete functional equivalence remain unknown; hardware validation remains 0%. See [coverage definitions](RE_COVERAGE_METRICS.md), [current session journal](SESSION_2026-12-05.md) and [source delta against current VESC](VESC_UPSTREAM_DELTA_2026-12-05.md). The integrated offline suite passes **269 tests**. Dated sections below retain their historical results.
 
 > **4 December 2026 update:** the verified acquisition now includes all 15 Windows/Android/macOS distributions in the ESC Tool subtree. See [the current source inventory](NEXTCLOUD_SOFTWARE_INVENTORY.md), [corpus manifest](../analysis-data/corpus-manifest-20261204.json) and [triage method](CORPUS_STATIC_TRIAGE.md). The dated observations and estimates below are historical and do not measure complete multi-version decompilation.
 
@@ -172,7 +172,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 ### V1.7 CAN target-state mapping
 - UartComm fields at +0x0C and +0x10 hold CAN-forward enabled and target ID; accessors and setter are mapped.
 - UI target selection/clear flows, ID discovery request 0x01, per-target setup reads 0x1C and TopFlow reads 0x3B are traced.
-- The generic V1.7 CMD 0x10 wrapper insertion and slave response routing remain unresolved. See [CAN_FORWARDING_STATE.md](CAN_FORWARDING_STATE.md).
+- **Corrected 2026-12-05:** the V1.7 CMD 0x10 prefix is statically proven as `10 | canId | INFO` through the preserved Qt prepend import. Slave response correlation remains unresolved. See [CAN_FORWARDING_STATE.md](CAN_FORWARDING_STATE.md).
 
 
 ### V1.7 CMD 0x02 one-shot path
@@ -258,7 +258,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 - Decompiled `FUN_004A10C0` marker validation and `FUN_004A0B70` per-value decode.
 - Added inverse ValueSeque decoder supporting float32, scaled signed16/32, signed/unsigned byte, signed/unsigned16 and signed/unsigned32.
 - Decoder supports sequential marker blocks via `next_offset`, including the optional second CMD 0x1B block.
-- The setup decoder's U32 marker mismatch is a separate validation path. Firmware authorization independently emits ftescMotorSignalSecretKeyCheckAck(int) and accepts only ACK value 0; the V1.6 UI contains a distinct Invalid SecretKey failure string. Do not conflate these errors.
+- The setup decoder's U32 marker mismatch is a separate validation path. **Corrected 2026-12-05:** firmware CMD 0x22 emits writeEncryptSuccess(bool); its callback stores the value and quits, while the caller checks timer activity without re-reading it. The integer ACK-equals-zero check belongs to configuration CMD 0x1C; the V1.6 UI contains a distinct Invalid SecretKey failure string. Do not conflate these errors.
 - See [V1_7_SETUP_RESPONSE_DECODER.md](V1_7_SETUP_RESPONSE_DECODER.md).
 
 
@@ -302,7 +302,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 ## Remaining blockers
 
 1. The V1.7 TopFlow resource identity is resolved; exact device/SKU mapping and target firmware/configuration-marker compatibility remain open.
-2. V1.7 invokes the CAN helper with canId then 0x10, but its final emitted byte sequence, gateway behavior and response correlation still need independent evidence.
+2. The V1.7 native CAN prefix is now proven as `10 | canId | INFO`. Gateway behavior and response correlation still need independent evidence; see [import-resolution proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
 3. Firmware image layout, full retry/rollback flow and complete bootloader state machine remain open.
 4. The desktop UI, actual serial/BLE transports, read-only session discovery and passive capture replay are not implemented.
 5. Windows V1.7 protected GATT write target/runtime MTU, function-level V1.6 PE diff and controlled hardware validation remain open. Android V1.6 app-selected mode/CCCD and ARM64/ARMv7 receive parser are statically established.
@@ -394,7 +394,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 - `ValueSetters.qml` maps metadata types to double, integer, enum, long-enum and short-enum editor components.
 - FTESC control setup resource grows 24 → 69 sequence entries from version 1.0 to 1.6. V1.6 motor official table has 94 metadata values but 93 ordered serialized values; `motor_rated_current` is not in `ValueSeque`. Do not serialize metadata-only fields automatically.
 - Firmware resource group has 31 entries / 17 unique images, each 165,880 bytes. All 17 have a first vector word in SRAM and a reset vector `0x08009019`, consistent with a Cortex-M flash image near `0x08009000`; exact MCU/model and protection format remain unknown.
-- Static firmware UI/API map: `qmlfirmwareList`, `qmlfirmwareData`, master-only update restriction, bootloader warning, erase-before-write call, custom-file 150 KiB limit and result codes -1..-8. The 150 KiB note is on the custom-file UI path; embedded images are larger and use a separate bundled path.
+- Static firmware UI/API map: `qmlfirmwareList`, `qmlfirmwareData`, master-only update restriction, bootloader warning, erase-before-write call, 150 Kbyte error-message wording and result codes -1..-8. **Corrected 2026-12-05:** both file-selection paths converge on a native limit of 200,600 bytes; see the instruction-backed Android firmware state-machine report.
 - Android static UI/resource reconstruction sub-workstream: **80%**. Remaining: resolve every QML/native binding, runtime editor behavior, full firmware image mapping/protection, Qt signal-slot edge and compare against Windows desktop.
 - Overall weighted product estimate unchanged: **72.6%** (79.9 / 110). No desktop UI implementation or hardware validation is claimed.
 - Detailed report: [ANDROID_V1_6_QML_VALUESETUPS_AND_FIRMWARE_RESOURCES.md](ANDROID_V1_6_QML_VALUESETUPS_AND_FIRMWARE_RESOURCES.md).

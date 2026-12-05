@@ -1,4 +1,4 @@
-# Analysis checkpoint — 2026-12-04
+# Analysis checkpoint — 2026-12-05
 
 **Repository:** `Estcool9/flipsky-esc-protocol-analysis`  
 **Overall project progress: 72.6% unrounded (73% rounded)** (weighted full open-source desktop replacement; 79.9 / 110 points; authoritative weights in [STATUS.md](STATUS.md)).  
@@ -7,7 +7,16 @@
 
 This is the authoritative hand-off note. Update it at every significant milestone. The latest V1.7 findings below supersede the earlier V1.7 CAN-wrapper negative conclusion.
 
-## Latest milestone: TopFlow Qt name-to-XML binding established (2026-12-04)
+## Current milestone — 5 December 2026
+
+- Exact application-image universe: 20 images across 15 supplied distributions; wrapper exports are separate. See [measured progress](DECOMPILATION_PROGRESS.md) and [coverage definitions](RE_COVERAGE_METRICS.md). The historical 72.6% estimate below is not a decompilation percentage.
+- V1.7 CAN prefix resolved: `0x10 | canId | INFO`. Two supposed protected function addresses were import hint/name RVAs; original `.text` and `.idata` bytes are preserved in the exact VFS application. See [reproducible proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
+- Android V1.6 firmware trace establishes the common 200,600-byte limit, appended length/CRC trailer, boolean ACK families and timeout-only retry. It corrects the former integer firmware-ACK interpretation. See [state machine](ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md).
+- All three Android Java-shell outputs are hash-reverified and compared; header SHA-1 inconsistencies remain explicit. See [DEX comparison](ANDROID_DEX_COMPARISON_2026-12-05.md).
+- Current VESC source deltas and offline codec correction are recorded against immutable pins. See [comparison](VESC_UPSTREAM_DELTA_2026-12-05.md).
+- The 5 December [session journal](SESSION_2026-12-05.md) records bounded campaigns and subsequent measurements. Dated sections below retain their chronology and are superseded where explicitly corrected.
+
+## Previous milestone: TopFlow Qt name-to-XML binding established (2026-12-04)
 
 - Source identity remains V1.7 SHA `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`.
 - Static registration routines pass format version 3 and tree/name/data VAs `0x5e4d20`, `0x5e50c0`, `0x5e52e0`, corresponding to file offsets `0x1e2720`, `0x1e2ac0`, `0x1e2ce0`.
@@ -22,7 +31,7 @@ This is the authoritative hand-off note. Update it at every significant mileston
 - REA/Ghidra 12.2 decompiled `FUN_00492ab0` (V1.6 2026-09-12 common TX send helper).
 - **CONFIRMED:** UartComm offset `+0x0C` = CAN-forward enable (byte). UartComm offset `+0x10` = CAN slave target ID (byte).
 - **CONFIRMED:** When canForward active, V1.6 TX helper calls UUID helper `PTR_FUN_00c53314` twice — first with the slave ID (from `+0x10`), then with the value `0x10` (CMD byte). This is the inline CAN-forward wrapper insertion.
-- **CONFIRMED ARCHITECTURAL DIFFERENCE:** V1.6 inserts CMD 0x10 inline in its TX helper. V1.7's equivalent (`FUN_00495910`) does NOT insert any CAN envelope in the normal transmit chain.
+- **Historical conclusion, superseded:** the earlier claim that V1.7 did not insert a CAN envelope was incorrect. The 5 December import proof establishes its exact `10 | canId | INFO` prefix.
 - 229 evidence records, 148 MB retained in Ghidra checkpoint.
 - Evidence IDs: `ev_9407521b152a83ed0c9eb9e261cdfff4faea8a455c2c11d9a5c1fbe5020ed0ca` (analyze_function summary), pseudocode in `ev_8bdacaa9c6eb4c4e31b3c9da89f2389f5dd77756f2f86b4b36a1d7f7cd97ca07` context.
 - Commit: `7464055983d5de47cf25ea54f1e884b118c0e2fe`

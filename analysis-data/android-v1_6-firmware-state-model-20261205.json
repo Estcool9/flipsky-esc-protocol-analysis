@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "scope": "android-v1_6-arm64 exact SHA-256; normal QML modes 0/1 and confirmed=true",
+  "target_sha256": "7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc",
+  "evidence_file": "analysis-data/android-v1_6-firmware-evidence-20261205.json",
+  "states": [
+    "ui_ready",
+    "connected_boot_mode",
+    "image_loaded",
+    "uuid_wait",
+    "authorization_wait",
+    "erase_wait",
+    "prepare_stream",
+    "block_wait",
+    "next_block",
+    "client_success",
+    "client_failure"
+  ],
+  "transitions": [
+    {
+      "id": "T01",
+      "from": "ui_ready",
+      "to": "client_failure",
+      "condition": "connection unavailable",
+      "action": "return -1",
+      "evidence": [
+        "0x33316c"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T02",
+      "from": "ui_ready",
+      "to": "client_failure",
+      "condition": "status != 0xAC",
+      "action": "return -2",
+      "evidence": [
+        "0x33316c"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T03",
+      "from": "ui_ready",
+      "to": "connected_boot_mode",
+      "condition": "connection available and status == 0xAC",
+      "action": "select mode0 resource or mode1 custom file",
+      "evidence": [
+        "0x33316c"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T04",
+      "from": "connected_boot_mode",
+      "to": "client_failure",
+      "condition": "custom filename rejected or open failure",
+      "action": "return -3 or -4 respectively",
+      "evidence": [
+        "0x33316c"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T05",
+      "from": "connected_boot_mode",
+      "to": "image_loaded",
+      "condition": "file bytes read",
+      "action": "apply common size guard",
+      "evidence": [
+        "0x33316c"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T06",
+      "from": "image_loaded",
+      "to": "client_failure",
+      "condition": "N >= 200601",
+      "action": "return -5",
+      "evidence": [
+        "common_size_gate"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T07",
+      "from": "image_loaded",
+      "to": "uuid_wait",
+      "condition": "N <= 200600 and confirmed true",
+      "action": "request UUID CMD0x21; wait2000ms",
+      "evidence": [
+        "uuid_timer",
+        "0x33316c"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T08",
+      "from": "uuid_wait",
+      "to": "client_failure",
+      "condition": "UUID wait times out",
+      "action": "return -6",
+      "evidence": [
+        "uuid_timer",
+        "uuid_padding"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T09",
+      "from": "uuid_wait",
+      "to": "authorization_wait",
+      "condition": "UUID callback arrives before timeout",
+      "action": "copy12 response bytes, add01010101, existing TEA preflight, CMD0x22; wait2000ms",
+      "evidence": [
+        "uuid_reply_copy",
+        "uuid_padding",
+        "authorization_timer"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T10",
+      "from": "authorization_wait",
+      "to": "client_failure",
+      "condition": "timer expired when checked",
+      "action": "return -7",
+      "evidence": [
+        "authorization_result_gate"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T11",
+      "from": "authorization_wait",
+      "to": "erase_wait",
+      "condition": "writeEncryptSuccess callback ends wait before timer expiry; stored bool is not read by caller",
+      "action": "start erase with original N",
+      "evidence": [
+        "authorization_dispatch",
+        "authorization_callback",
+        "authorization_result_gate",
+        "writer_erase_argument"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T12",
+      "from": "erase_wait",
+      "to": "client_failure",
+      "condition": "erase helper !=1",
+      "action": "updater returns -8",
+      "evidence": [
+        "0x330ea4",
+        "0x334cb0",
+        "0x330bf0"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T13",
+      "from": "erase_wait",
+      "to": "prepare_stream",
+      "condition": "erase true response maps to1",
+      "action": "calculate CRC over image and append N_BE32 then CRC_BE16",
+      "evidence": [
+        "original_size_crc_and_append",
+        "u16_byte_order",
+        "i32_byte_order"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T14",
+      "from": "prepare_stream",
+      "to": "block_wait",
+      "condition": "stream nonempty",
+      "action": "select <=240 bytes; CMD0x18 transform/dispatch remains separate",
+      "evidence": [
+        "chunk_size_and_slice",
+        "0x331628"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T15",
+      "from": "block_wait",
+      "to": "block_wait",
+      "condition": "timeout(-10), attempt count below3",
+      "action": "retransmit same selected chunk",
+      "evidence": [
+        "0x331628",
+        "block_timer"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T16",
+      "from": "block_wait",
+      "to": "client_failure",
+      "condition": "third timeout or negative response",
+      "action": "helper returns -20 or -1; updater returns -8",
+      "evidence": [
+        "0x331628",
+        "0x335320"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T17",
+      "from": "block_wait",
+      "to": "next_block",
+      "condition": "response boolean true maps to1",
+      "action": "consume chunk; update completed_bytes/N",
+      "evidence": [
+        "0x335320",
+        "consume_and_progress"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T18",
+      "from": "next_block",
+      "to": "block_wait",
+      "condition": "remaining stream bytes",
+      "action": "select next <=240 bytes",
+      "evidence": [
+        "0x3310b4",
+        "chunk_size_and_slice"
+      ],
+      "authority": "static-client-path"
+    },
+    {
+      "id": "T19",
+      "from": "next_block",
+      "to": "client_success",
+      "condition": "stream exhausted after accepted block response",
+      "action": "emit progress1; native returns1; QML waits5000ms then disconnects",
+      "evidence": [
+        "0x3310b4",
+        "0x33316c",
+        "qml:delayWithTimeout("
+      ],
+      "authority": "static-client-path"
+    }
+  ],
+  "constants": {
+    "max_original_image_size": 200600,
+    "stream_trailer_size": 6,
+    "chunk_size": 240,
+    "uuid_timeout_ms": 2000,
+    "authorization_timeout_ms": 2000,
+    "erase_timeout_ms": 20000,
+    "block_timeout_ms": 2000,
+    "block_total_attempts_on_timeout": 3,
+    "post_success_qml_wait_ms": 5000
+  },
+  "byte_layout": {
+    "erase_argument": "original image byte count N",
+    "transfer_stream": "image[N] || I32_BE(N) || U16_BE(CRC16_MODBUS(image))",
+    "crc_polynomial_reflected": "0xa001",
+    "crc_initial": "0xffff",
+    "crc_check_123456789": "0x4b37",
+    "scope": "before CMD0x18 per-block transform"
+  },
+  "superseded_claims": [
+    {
+      "old": "Firmware preflight uses integer ACK==0 from ftescMotorSignalSecretKeyCheckAck",
+      "replacement": "CMD0x22 emits writeEncryptSuccess(bool); integer setup-secret ACK belongs to CMD0x1C"
+    },
+    {
+      "old": "150Kbyte native limit only applies to custom images",
+      "replacement": "common native upper bound200600 bytes;150Kbyte is UI text"
+    },
+    {
+      "old": "Android firmware size/CRC buffer downstream consumer unknown",
+      "replacement": "six serialized bytes appended after image before240-byte chunking"
+    }
+  ],
+  "unknowns": [
+    "Device-side acceptance and authorization semantics",
+    "Hardware/SKU mapping and flash layout",
+    "Late/duplicate ACK correlation",
+    "Interrupted update recovery or rollback",
+    "Malformed response/unsupported native invocation behavior",
+    "Any equivalence to Windows V1.7 or other builds",
+    "Hardware outcome and runtime UI behavior"
+  ]
+}
