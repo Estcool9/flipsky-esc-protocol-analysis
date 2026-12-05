@@ -1,0 +1,120 @@
+{
+  "proof_sha256": "f7b47fbd2770876c7d86940ad48d57433ca8b82de7a90c258dfa9a0b9de437b3",
+  "review_method": "manual PE32 mapping/import parser + independent Capstone verification; no collector import or binary execution",
+  "builds": [
+    {
+      "build": "20251014",
+      "derivation": "metadata-restoration-for-static-analysis",
+      "verified_image_hashes": 2,
+      "verified_sections": 3,
+      "verified_index_hashes": 1,
+      "verified_exports": 8,
+      "verified_instruction_windows": 9,
+      "verified_instructions": 137,
+      "replace_slot_va": "0xb7c178",
+      "prepend_slot_va": "0xb7c174",
+      "prepend_name": "_ZN10QByteArray7prependEc",
+      "prepend_load": {
+        "va": "0x4927a6",
+        "bytes": "8b3d74c1b700",
+        "mnemonic": "mov",
+        "operands": "edi, dword ptr [0xb7c174]"
+      },
+      "prepend_calls": [
+        {
+          "va": "0x4927b1",
+          "bytes": "ffd7",
+          "mnemonic": "call",
+          "operands": "edi"
+        },
+        {
+          "va": "0x4927bf",
+          "bytes": "ffd7",
+          "mnemonic": "call",
+          "operands": "edi"
+        }
+      ],
+      "cmd21_branch_va": "0x494ac5",
+      "replace_call_vas": [
+        "0x493423",
+        "0x494af4"
+      ]
+    },
+    {
+      "build": "20260806",
+      "derivation": "exact-vfs-extraction",
+      "verified_image_hashes": 2,
+      "verified_sections": 3,
+      "verified_index_hashes": 1,
+      "verified_exports": 8,
+      "verified_instruction_windows": 9,
+      "verified_instructions": 241,
+      "replace_slot_va": "0xbd9318",
+      "prepend_slot_va": "0xbd9314",
+      "prepend_name": "_ZN10QByteArray7prependEc",
+      "prepend_load": {
+        "va": "0x492c99",
+        "bytes": "8b1d1493bd00",
+        "mnemonic": "mov",
+        "operands": "ebx, dword ptr [0xbd9314]"
+      },
+      "prepend_calls": [
+        {
+          "va": "0x492ca4",
+          "bytes": "ffd3",
+          "mnemonic": "call",
+          "operands": "ebx"
+        },
+        {
+          "va": "0x492cb2",
+          "bytes": "ffd3",
+          "mnemonic": "call",
+          "operands": "ebx"
+        }
+      ],
+      "cmd21_branch_va": "0x494fe5",
+      "replace_call_vas": [
+        "0x493943",
+        "0x495014"
+      ]
+    },
+    {
+      "build": "20260912",
+      "derivation": "exact-vfs-extraction",
+      "verified_image_hashes": 2,
+      "verified_sections": 3,
+      "verified_index_hashes": 1,
+      "verified_exports": 8,
+      "verified_instruction_windows": 9,
+      "verified_instructions": 241,
+      "replace_slot_va": "0xc53318",
+      "prepend_slot_va": "0xc53314",
+      "prepend_name": "_ZN10QByteArray7prependEc",
+      "prepend_load": {
+        "va": "0x492c99",
+        "bytes": "8b1d1433c500",
+        "mnemonic": "mov",
+        "operands": "ebx, dword ptr [0xc53314]"
+      },
+      "prepend_calls": [
+        {
+          "va": "0x492ca4",
+          "bytes": "ffd3",
+          "mnemonic": "call",
+          "operands": "ebx"
+        },
+        {
+          "va": "0x492cb2",
+          "bytes": "ffd3",
+          "mnemonic": "call",
+          "operands": "ebx"
+        }
+      ],
+      "cmd21_branch_va": "0x494fe5",
+      "replace_call_vas": [
+        "0x493943",
+        "0x495014"
+      ]
+    }
+  ]
+}

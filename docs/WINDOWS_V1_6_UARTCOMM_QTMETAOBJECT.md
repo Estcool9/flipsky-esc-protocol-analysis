@@ -1,5 +1,7 @@
 # Windows V1.6 UartComm QMetaObject and firmware-method map
 
+> **Correction, 5 December 2026:** the three V1.6 slots previously treated as protected UUID/MCU helpers resolve to `QByteArray::replace(int, int, QByteArray const&)`. CMD21 passes the complete remaining DATA to its signal; CMD22 builds `22 | entire_argument`. The constants 12 and 16 are destination replacement lengths, not source-size limits. The same per-build evidence independently proves the CAN prefix `10 | canId | INFO`. See [the corrected native contract](WINDOWS_V1_6_QBYTEARRAY_CONTRACTS_2026-12-05.md). The historical protected-target and unknown-transform interpretations below are superseded for these exact calls.
+
 **Reference date:** 2026-11-22  
 **Artifact:** `Flipsky_ESC_Tool_V1.6_20260912.exe`  
 **SHA-256:** `051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968`  
@@ -137,7 +139,7 @@ The method checks a throttle field at `this+0x28`; after expiry it copies the in
 
 ### MCU encryption writer — index 32, `FUN_004938f0`
 
-The method has one argument and a throttle field at `this+0x2c`. It appends command byte `0x22`, then calls a helper pointer with arguments shaped as `(1, 0x10, param_1)`, and sends the resulting QByteArray through `FUN_00492ab0`. The pointer resolves into an opaque/protected area around `0x00855110`; Ghidra does not identify an ordinary function there and Rizin reports no function at the address. The helper's exact byte semantics, key/challenge selection and secret material remain unresolved. No key bytes or protected tables are included in this report.
+The method has one argument and a throttle field at `this+0x2c`. It appends command byte `0x22`, then calls a helper pointer with arguments shaped as `(1, 0x10, param_1)`, and sends the resulting QByteArray through `FUN_00492ab0`. The stored value `0x00855110` is an import-name RVA, naming `QByteArray::replace(int,int,QByteArray const&)`; it is not the absolute address of an opaque routine. Its arguments now establish `22 | entire_argument`. Upstream key/challenge preparation and controller requirements remain unresolved. No key bytes or protected tables are included in this report.
 
 ### Obtain ESC ID over CAN — index 44, `FUN_004945b0`
 

@@ -323,3 +323,18 @@ The new `scripts/vesc_uart.py` and `scripts/vesc_can.py` modules are independent
 Use the matrix to choose adapters and label capability support; it is not permission to transmit commands or evidence that every released Flipsky version behaves identically. Capture and replay code should retain the protocol family alongside the command byte. Checks at the 255/256 boundary must distinguish canonical transmitter output from the broader parser acceptance, and the 10,000-byte application defaults from the representable wire length.
 
 This update re-read the pinned VESC source files and reconciled the existing hash/address-backed FTESC reports. It does not claim a new hardware capture or a complete decompilation.
+
+
+## DA32 and VESC float32-auto — 5 December 2026
+
+The [source-pinned numerical comparison](DA32_VESC_FLOAT32_AUTO_COMPARISON_2026-12-05.md)
+compares the recovered Flipsky DA32 helper with the current VESC Tool and
+firmware float32-auto implementations. Their mantissa/exponent decode
+formula agrees, while the VESC encoders apply an absolute-value clamp below
+`1.5e-38` that is absent from the established Flipsky helpers. This includes
+some normal binary32 numbers: the minimum positive normal `2^-126` is
+predicted to encode as `00800000` in Flipsky and zero in both VESC helpers.
+The report also distinguishes Tool's double-before-conversion threshold
+from the firmware's already-float input. These are source/formula findings
+under explicit floating-point assumptions, not device observations or
+whole-protocol compatibility. No VESC codec was changed by this comparison.

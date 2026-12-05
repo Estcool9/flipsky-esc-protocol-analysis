@@ -1,5 +1,7 @@
 # Windows V1.6 UUID / MCU helper — three-build call-graph comparison
 
+> **Correction, 5 December 2026:** the three V1.6 slots previously treated as protected UUID/MCU helpers resolve to `QByteArray::replace(int, int, QByteArray const&)`. CMD21 passes the complete remaining DATA to its signal; CMD22 builds `22 | entire_argument`. The constants 12 and 16 are destination replacement lengths, not source-size limits. The same per-build evidence independently proves the CAN prefix `10 | canId | INFO`. See [the corrected native contract](WINDOWS_V1_6_QBYTEARRAY_CONTRACTS_2026-12-05.md). The historical protected-target and unknown-transform interpretations below are superseded for these exact calls.
+
 **Reference date:** 2026-11-23  
 **Scope:** static disassembly of the three staged Windows V1.6 PE32 builds. No protected routine was executed and no ESC was contacted.
 
