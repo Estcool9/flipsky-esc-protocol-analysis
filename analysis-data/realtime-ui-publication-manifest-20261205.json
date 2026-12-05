@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "scope": "Bounded frameRealtime static contract; five Windows builds, ten existing setup/translation bodies",
+  "snapshot_sha256": "ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de",
+  "extractor_sha256": "602d34c2d09bcf436141617fd72c895e25127a778f619550f8daabff5df5447e",
+  "expanded_evidence_sha256": "b7d546a7cb8df70379562fe63364634c7ec06a8ded6be997ce9b8e527fbee11f",
+  "native_provider_invocations": 0,
+  "target_execution": false,
+  "semantic_percent": null,
+  "files": [
+    {
+      "path": "analysis-data/realtime-ui-contract-20261205.json",
+      "bytes": 40634,
+      "sha256": "fae48408abcde994f1442642c03f16bb3bbf5f3b0592a951ce149311efbfac56"
+    },
+    {
+      "path": "analysis-data/realtime-ui-native-evidence-20261205.json.gz.b64",
+      "bytes": 177517,
+      "sha256": "d3aa1de688a4790e83998e0daa00d4448a0817b87f089da3ae258cd88bb7b3fa"
+    },
+    {
+      "path": "docs/REALTIME_UI_STATIC_CONTRACT_2026-12-05.md",
+      "bytes": 17021,
+      "sha256": "e1620329dbcc8ca57c4ce98a6ca264355cf4404f807a538a26f3ca218bf6feca"
+    },
+    {
+      "path": "scripts/extract_realtime_ui_contract.py",
+      "bytes": 25692,
+      "sha256": "602d34c2d09bcf436141617fd72c895e25127a778f619550f8daabff5df5447e"
+    },
+    {
+      "path": "scripts/package_realtime_ui_contract.py",
+      "bytes": 4825,
+      "sha256": "51b4a35896e5d9b0d248cf9d72e8dc62baa5e0b65bb954e341b110cc8bc22e3d"
+    }
+  ],
+  "validation": {
+    "python_sources_compiled_in_memory": 2,
+    "compressed_evidence_roundtrip": true,
+    "package_reproduction_exact_match": true,
+    "relative_report_links": [
+      {
+        "path": "docs/../analysis-data/realtime-ui-contract-20261205.json",
+        "exists": true
+      },
+      {
+        "path": "docs/../analysis-data/realtime-ui-native-evidence-20261205.json.gz.b64",
+        "exists": true
+      },
+      {
+        "path": "docs/../scripts/extract_realtime_ui_contract.py",
+        "exists": true
+      },
+      {
+        "path": "docs/../scripts/package_realtime_ui_contract.py",
+        "exists": true
+      },
+      {
+        "path": "docs/REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md",
+        "exists": true
+      },
+      {
+        "path": "docs/../analysis-data/decompilation-corpus-manifest-20261205T1848Z.json",
+        "exists": true
+      }
+    ]
+  }
+}

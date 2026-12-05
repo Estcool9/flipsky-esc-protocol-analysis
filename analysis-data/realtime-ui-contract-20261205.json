@@ -1,0 +1,1607 @@
+{
+  "schema_version": 1,
+  "snapshot_sha256": "ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de",
+  "script_sha256": "602d34c2d09bcf436141617fd72c895e25127a778f619550f8daabff5df5447e",
+  "scope": "Five Windows setup bodies and their existing directly called translation bodies",
+  "native_provider_invocations": 0,
+  "target_execution": false,
+  "semantic_percent": null,
+  "limitations": [
+    "This is a deliberately bounded static value tracker, not general symbolic execution.",
+    "Only the first contiguous provider body range is interpreted; out-of-line cleanup/name branches remain recorded and outside the map.",
+    "Supported moves, local/import function pointers, explicit stack arguments and literal floating loads are tracked; unsupported writes and width extensions lose information.",
+    "Every branch and branch destination clears temporaries, locals, argument strings and floating state. Prologue-defined callee-saved UI/buffer registers survive only where must-analysis proves their value before subsequent clobbers; cached IAT locals survive only under unique-write-value, non-escaped-address and must-definite-assignment checks on the full observed direct CFG.",
+    "Numeric Ed setters require an explicit eight-byte floating stack store; Ei and Eb use distinct guarded scalar paths.",
+    "Retained producer/argument chains stay within branch-delimited windows; runtime reachability and Qt cleanup behavior remain unknown.",
+    "Object names require a resolved setObjectName receiver and a producer-linked string argument.",
+    "Displayed text records translation source strings; installed translations and runtime locale are unknown.",
+    "Numeric setter values are UI configuration, not wire-protocol ranges or physical safety limits.",
+    "No parent hierarchy, layout ordering, signal-slot edge, live value binding, complete widget census or hardware behavior is inferred."
+  ],
+  "evidence": {
+    "path": "realtime-ui-native-evidence-20261205.json.gz.b64",
+    "expanded_path": "realtime-ui-native-evidence-20261205.json",
+    "expanded_sha256": "b7d546a7cb8df70379562fe63364634c7ec06a8ded6be997ce9b8e527fbee11f",
+    "expanded_bytes": 3223378,
+    "gzip_sha256": "d0b44f67b7168764e5bb25036ebad23e3a84e9b5093bba3d02007af094ca6002",
+    "encoded_sha256": "d3aa1de688a4790e83998e0daa00d4448a0817b87f089da3ae258cd88bb7b3fa"
+  },
+  "common_recovered_contract": [
+    {
+      "slot_index": 0,
+      "object_name": "gridLayout_25",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 1,
+      "object_name": "verticalLayout",
+      "constructor_class": "QVBoxLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 2,
+      "object_name": "frame_3",
+      "constructor_class": "QFrame",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 3,
+      "object_name": "gridLayout_24",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 4,
+      "object_name": "speedPlot",
+      "constructor_class": null,
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 5,
+      "object_name": "temperaturePlot",
+      "constructor_class": null,
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 6,
+      "object_name": "powerPlot",
+      "constructor_class": null,
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 7,
+      "object_name": "currentPlot",
+      "constructor_class": null,
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 8,
+      "object_name": "focCurrentPlot",
+      "constructor_class": null,
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 9,
+      "object_name": "ImuAnglePlot",
+      "constructor_class": null,
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 10,
+      "object_name": "horizontalLayout",
+      "constructor_class": "QHBoxLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 11,
+      "object_name": "frame",
+      "constructor_class": "QFrame",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 12,
+      "object_name": "gridLayout",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 13,
+      "object_name": "groupBox",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Current Control(A)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 14,
+      "object_name": "gridLayout_3",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 15,
+      "object_name": "currentBox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -2000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          2000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          1.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setValue",
+          5.0
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 16,
+      "object_name": "currentButton",
+      "constructor_class": "QPushButton",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Current"
+        ]
+      ]
+    },
+    {
+      "slot_index": 17,
+      "object_name": "groupBox_17",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Position Control(°)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 18,
+      "object_name": "gridLayout_18",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 19,
+      "object_name": "PositionBox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          2
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          0.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          360.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          1.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setValue",
+          0.0
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 20,
+      "object_name": "PositionButton",
+      "constructor_class": "QPushButton",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Position"
+        ]
+      ]
+    },
+    {
+      "slot_index": 21,
+      "object_name": "groupBox_16",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Speed Control(Erpm)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 22,
+      "object_name": "gridLayout_2",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 23,
+      "object_name": "speedBox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -500000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          500000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          100.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setValue",
+          3500.0
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 24,
+      "object_name": "speedButton",
+      "constructor_class": "QPushButton",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Speed"
+        ]
+      ]
+    },
+    {
+      "slot_index": 25,
+      "object_name": "groupBox_4",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Graphics Control(Hz)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 26,
+      "object_name": "gridLayout_4",
+      "constructor_class": null,
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 27,
+      "object_name": "verticalcheckBox",
+      "constructor_class": "QCheckBox",
+      "properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Vertical"
+        ],
+        [
+          "QAbstractButton",
+          "setChecked",
+          1
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 28,
+      "object_name": "autogetvaluehzspinBox",
+      "constructor_class": "QSpinBox",
+      "properties": [
+        [
+          "QSpinBox",
+          "setMinimum",
+          50
+        ],
+        [
+          "QSpinBox",
+          "setMaximum",
+          1000
+        ],
+        [
+          "QSpinBox",
+          "setSingleStep",
+          50
+        ],
+        [
+          "QSpinBox",
+          "setValue",
+          100
+        ]
+      ],
+      "translated_properties": [
+        [
+          "QSpinBox",
+          "setSuffix",
+          " Hz"
+        ]
+      ]
+    },
+    {
+      "slot_index": 29,
+      "object_name": "horizontalcheckBox",
+      "constructor_class": "QCheckBox",
+      "properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Horizontal"
+        ],
+        [
+          "QAbstractButton",
+          "setChecked",
+          1
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 30,
+      "object_name": "realtimecheckBox",
+      "constructor_class": "QCheckBox",
+      "properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Display"
+        ],
+        [
+          "QAbstractButton",
+          "setChecked",
+          0
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 31,
+      "object_name": "autogetvaluehzspinBox_2",
+      "constructor_class": "QSpinBox",
+      "properties": [
+        [
+          "QSpinBox",
+          "setMinimum",
+          1
+        ],
+        [
+          "QSpinBox",
+          "setMaximum",
+          10
+        ],
+        [
+          "QSpinBox",
+          "setValue",
+          1
+        ]
+      ],
+      "translated_properties": [
+        [
+          "QSpinBox",
+          "setPrefix",
+          "x"
+        ]
+      ]
+    },
+    {
+      "slot_index": 32,
+      "object_name": "resetGraphicsButton",
+      "constructor_class": "QToolButton",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Reset"
+        ]
+      ]
+    },
+    {
+      "slot_index": 33,
+      "object_name": "groupBox_2",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Duty Control(%)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 34,
+      "object_name": "gridLayout_16",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 35,
+      "object_name": "dutyBox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -100.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          100.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.2
+        ],
+        [
+          "QDoubleSpinBox",
+          "setValue",
+          5.0
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 36,
+      "object_name": "dutyButton",
+      "constructor_class": "QPushButton",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Duty"
+        ]
+      ]
+    },
+    {
+      "slot_index": 37,
+      "object_name": "groupBox_15",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Others"
+        ]
+      ]
+    },
+    {
+      "slot_index": 38,
+      "object_name": "gridLayout_17",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 39,
+      "object_name": "reversecheckBox",
+      "constructor_class": "QCheckBox",
+      "properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Reverse"
+        ],
+        [
+          "QAbstractButton",
+          "setChecked",
+          0
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 40,
+      "object_name": "reversecheckBox_2",
+      "constructor_class": "QCheckBox",
+      "properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Switch"
+        ],
+        [
+          "QAbstractButton",
+          "setChecked",
+          1
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 41,
+      "object_name": "releaseButton",
+      "constructor_class": "QPushButton",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Release"
+        ]
+      ]
+    },
+    {
+      "slot_index": 42,
+      "object_name": "groupBox_3",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Brake Control(A)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 43,
+      "object_name": "gridLayout_19",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 44,
+      "object_name": "brakeCurrBox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          0.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          2000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          1.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setValue",
+          5.0
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 45,
+      "object_name": "brakeCurrButton",
+      "constructor_class": "QPushButton",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QAbstractButton",
+          "setText",
+          "Brake"
+        ]
+      ]
+    },
+    {
+      "slot_index": 46,
+      "object_name": "frame_2",
+      "constructor_class": "QFrame",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 47,
+      "object_name": "gridLayout_15",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 48,
+      "object_name": "groupBox_8",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Battery Voltage(V)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 49,
+      "object_name": "gridLayout_8",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 50,
+      "object_name": "voltagebox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          2
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          200.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 51,
+      "object_name": "groupBox_6",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Battery Current(A)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 52,
+      "object_name": "gridLayout_6",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 53,
+      "object_name": "battcurrentbox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          2
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -1000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          1000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 54,
+      "object_name": "groupBox_7",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Motor Current(A)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 55,
+      "object_name": "gridLayout_7",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 56,
+      "object_name": "motorcurrentbox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          2
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -1000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          1000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 57,
+      "object_name": "groupBox_19",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Roll Angle(°)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 58,
+      "object_name": "gridLayout_21",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 59,
+      "object_name": "rollAnglebox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -180.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          180.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 60,
+      "object_name": "groupBox_5",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "ESC Power(W)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 61,
+      "object_name": "gridLayout_5",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 62,
+      "object_name": "powerbox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -100000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          100000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 63,
+      "object_name": "groupBox_9",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Motor Erpm"
+        ]
+      ]
+    },
+    {
+      "slot_index": 64,
+      "object_name": "gridLayout_9",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 65,
+      "object_name": "erpmbox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -1000000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          1000000.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 66,
+      "object_name": "groupBox_18",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Motor Position(°)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 67,
+      "object_name": "gridLayout_20",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 68,
+      "object_name": "motorpositionbox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          0.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          360.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 69,
+      "object_name": "groupBox_20",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Pitch Angle(°)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 70,
+      "object_name": "gridLayout_22",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 71,
+      "object_name": "pitchAnglebox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -180.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          180.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 72,
+      "object_name": "groupBox_10",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Duty(%)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 73,
+      "object_name": "gridLayout_10",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 74,
+      "object_name": "dutybox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          2
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -100.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          100.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ],
+        [
+          "QDoubleSpinBox",
+          "setValue",
+          0.0
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 75,
+      "object_name": "groupBox_11",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "MOS Temperatrue(℃)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 76,
+      "object_name": "gridLayout_11",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 77,
+      "object_name": "mostempbox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          2
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -60.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          150.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 78,
+      "object_name": "groupBox_12",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Motor Temperatrue(℃)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 79,
+      "object_name": "gridLayout_12",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 80,
+      "object_name": "motortempbox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          2
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -60.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          150.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 81,
+      "object_name": "groupBox_21",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Yaw Angle(°)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 82,
+      "object_name": "gridLayout_23",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 83,
+      "object_name": "yawAnglebox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMinimum",
+          -180.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          180.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 84,
+      "object_name": "groupBox_14",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "Error Code"
+        ]
+      ]
+    },
+    {
+      "slot_index": 85,
+      "object_name": "gridLayout_14",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 86,
+      "object_name": "errorcodelabel",
+      "constructor_class": "QLabel",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QLabel",
+          "setText",
+          "None"
+        ]
+      ]
+    },
+    {
+      "slot_index": 87,
+      "object_name": "groupBox_13",
+      "constructor_class": "QGroupBox",
+      "properties": [],
+      "translated_properties": [
+        [
+          "QGroupBox",
+          "setTitle",
+          "CPU Load(%)"
+        ]
+      ]
+    },
+    {
+      "slot_index": 88,
+      "object_name": "gridLayout_13",
+      "constructor_class": "QGridLayout",
+      "properties": [],
+      "translated_properties": []
+    },
+    {
+      "slot_index": 89,
+      "object_name": "cpuloadbox",
+      "constructor_class": "QDoubleSpinBox",
+      "properties": [
+        [
+          "QAbstractSpinBox",
+          "setReadOnly",
+          1
+        ],
+        [
+          "QDoubleSpinBox",
+          "setDecimals",
+          2
+        ],
+        [
+          "QDoubleSpinBox",
+          "setMaximum",
+          100.0
+        ],
+        [
+          "QDoubleSpinBox",
+          "setSingleStep",
+          0.01
+        ]
+      ],
+      "translated_properties": []
+    }
+  ],
+  "common_contract_sha256": "880d90eee2c230e71be233e1600b8daf83121949219db9aaa5fd5a778239b9ce",
+  "comparison_with_v1_7": [
+    {
+      "image": "windows-v1_5-20250511-restored",
+      "reference": "windows-v1_7-embedded-original",
+      "exact_matching_recovered_object_contracts": 90,
+      "differences": [],
+      "basis": "Exact equality only of the explicitly recovered field/name/class/setter tuples; no whole-UI equivalence"
+    },
+    {
+      "image": "windows-v1_6-20251014-restored",
+      "reference": "windows-v1_7-embedded-original",
+      "exact_matching_recovered_object_contracts": 90,
+      "differences": [],
+      "basis": "Exact equality only of the explicitly recovered field/name/class/setter tuples; no whole-UI equivalence"
+    },
+    {
+      "image": "windows-v1_6-20260806-embedded-original",
+      "reference": "windows-v1_7-embedded-original",
+      "exact_matching_recovered_object_contracts": 90,
+      "differences": [],
+      "basis": "Exact equality only of the explicitly recovered field/name/class/setter tuples; no whole-UI equivalence"
+    },
+    {
+      "image": "windows-v1_6-20260912-embedded-original",
+      "reference": "windows-v1_7-embedded-original",
+      "exact_matching_recovered_object_contracts": 90,
+      "differences": [],
+      "basis": "Exact equality only of the explicitly recovered field/name/class/setter tuples; no whole-UI equivalence"
+    }
+  ],
+  "builds": [
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "target_path": "/data/analysis/extracted/evb-v1_5_20250511-20261204/restored/Flipsky_ESC_Tool_V1.5_20250511.analysis-restored.exe",
+      "target_sha256": "2db71ada2b39a76b819fb6d6a3a4cbebee7fe01e7b029b09b7d658d2f75ab059",
+      "index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_5-20250511-restored-remaining-retry-published-20261205t1840z/decompile-index.json",
+      "index_sha256": "60ce5cff9dbad03bb2bef8112fab23fd2cfdc2b50d56c3ac9e19056225b1724d",
+      "setup": {
+        "path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_5-20250511-restored-remaining-retry-published-20261205t1840z/functions/0x4d5910.c",
+        "sha256": "c5ba4252307505f3ef2ca55a7ef0d927adabecc845da3ca9924de65fb162372d",
+        "entry": "0x4d5910"
+      },
+      "translation": {
+        "path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_5-20250511-restored-remaining-retry-published-20261205t1840z/functions/0x4d3b60.c",
+        "sha256": "e911a11630a99bc107d609cb408e34f58fdd45c2e1965c2b97dafb6f9a9a1d8c",
+        "entry": "0x4d3b60",
+        "direct_call": {
+          "va": "0x4dbb8b",
+          "bytes": "e8d07fffff",
+          "mnemonic": "call",
+          "operands": "0x4d3b60"
+        }
+      },
+      "counts": {
+        "named_objects": 90,
+        "setup_property_calls": 106,
+        "translated_property_calls": 31,
+        "unresolved_selected_calls": 38,
+        "unresolved_call_targets": 24
+      },
+      "normalized_contract_sha256": "880d90eee2c230e71be233e1600b8daf83121949219db9aaa5fd5a778239b9ce"
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "target_path": "/data/analysis/extracted/evb-v1_6_20251014-20261204/restored/Flipsky_ESC_Tool_V1.6_20251014.analysis-restored.exe",
+      "target_sha256": "05b95a5b6375b9ab0fb5bbcc7bae2a818ae86bd79850e89dc2a214eaac1143a5",
+      "index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20251014-restored-remaining-retry-published-20261205t1840z/decompile-index.json",
+      "index_sha256": "3af2888629ece5f60fd86a4f5b8daff7bd2b468cbb7631e7beb36135d8ec28a8",
+      "setup": {
+        "path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20251014-restored-remaining-retry-published-20261205t1840z/functions/0x4da290.c",
+        "sha256": "e61f47c8802911baf8d39e0ac8d14ce2fe28d975ad9192cc3fca7ca9595d98cf",
+        "entry": "0x4da290"
+      },
+      "translation": {
+        "path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20251014-restored-remaining-retry-published-20261205t1840z/functions/0x4d84e0.c",
+        "sha256": "1caecbafba5d04606279dee065fb0476df365eea3a40202f5da71c08108a059f",
+        "entry": "0x4d84e0",
+        "direct_call": {
+          "va": "0x4e050b",
+          "bytes": "e8d07fffff",
+          "mnemonic": "call",
+          "operands": "0x4d84e0"
+        }
+      },
+      "counts": {
+        "named_objects": 90,
+        "setup_property_calls": 106,
+        "translated_property_calls": 31,
+        "unresolved_selected_calls": 38,
+        "unresolved_call_targets": 24
+      },
+      "normalized_contract_sha256": "880d90eee2c230e71be233e1600b8daf83121949219db9aaa5fd5a778239b9ce"
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "target_path": "/data/analysis/extracted/evb-v1_6-20260806-20261204/vfs-main/files/Filpsky_ESC_Tool_V1.6_20260806.exe",
+      "target_sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260806-embedded-original-remaining-retry-published-20261205t1840z/decompile-index.json",
+      "index_sha256": "1ed9b09f0c91d526c6cf68d1b779aef3c6d987fa9f6429f79f46a7e3306a28cb",
+      "setup": {
+        "path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260806-embedded-original-remaining-retry-published-20261205t1840z/functions/0x4daa00.c",
+        "sha256": "6b635b86b77f52477c551c8afe601dd8c3d45a823ad14877650b62777670b29f",
+        "entry": "0x4daa00"
+      },
+      "translation": {
+        "path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260806-embedded-original-remaining-retry-published-20261205t1840z/functions/0x4d8c50.c",
+        "sha256": "272b4ff56675ee6e0be2ee51b7c6b8f3c103cf857665ede544191e213cfec31f",
+        "entry": "0x4d8c50",
+        "direct_call": {
+          "va": "0x4e0c7b",
+          "bytes": "e8d07fffff",
+          "mnemonic": "call",
+          "operands": "0x4d8c50"
+        }
+      },
+      "counts": {
+        "named_objects": 90,
+        "setup_property_calls": 106,
+        "translated_property_calls": 31,
+        "unresolved_selected_calls": 38,
+        "unresolved_call_targets": 24
+      },
+      "normalized_contract_sha256": "880d90eee2c230e71be233e1600b8daf83121949219db9aaa5fd5a778239b9ce"
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "target_path": "/data/analysis/extracted/evb-v1_6-20260912-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.6_20260912.exe",
+      "target_sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "index_path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260912-embedded-original-remaining-retry-published-20261205t1840z/decompile-index.json",
+      "index_sha256": "b385c4fa1eb45589a15ce58ac011a76843d3b90136f51829cfcd9bc7708f78f9",
+      "setup": {
+        "path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260912-embedded-original-remaining-retry-published-20261205t1840z/functions/0x4daa00.c",
+        "sha256": "ab64d3c3befe90d18ffb3bc417da22db1aa624dcb3ff976742dd2ca52b6686a9",
+        "entry": "0x4daa00"
+      },
+      "translation": {
+        "path": "/data/analysis/reports/remaining-windows-retry-20261205T1840Z/windows-v1_6-20260912-embedded-original-remaining-retry-published-20261205t1840z/functions/0x4d8c50.c",
+        "sha256": "1550368a7127a1c0d5f99a0d8a75ec4059cdc44c2c1905c23b7fbcce75216f37",
+        "entry": "0x4d8c50",
+        "direct_call": {
+          "va": "0x4e0c7b",
+          "bytes": "e8d07fffff",
+          "mnemonic": "call",
+          "operands": "0x4d8c50"
+        }
+      },
+      "counts": {
+        "named_objects": 90,
+        "setup_property_calls": 106,
+        "translated_property_calls": 31,
+        "unresolved_selected_calls": 38,
+        "unresolved_call_targets": 24
+      },
+      "normalized_contract_sha256": "880d90eee2c230e71be233e1600b8daf83121949219db9aaa5fd5a778239b9ce"
+    },
+    {
+      "id": "windows-v1_7-embedded-original",
+      "target_path": "/data/analysis/extracted/evb-v1_7-20261204/vfs-main/files/Flipsky_ESC_Tool_V1.7_20261029.exe",
+      "target_sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "index_path": "/data/analysis/reports/windows-v1_7-embedded-original-code-deadline-retry-20261205/decompile-index.json",
+      "index_sha256": "d86765f45bb80d46b5e2fc8e15b6cff929b831243a7b36ebcd314a9ce7c13778",
+      "setup": {
+        "path": "/data/analysis/reports/windows-v1_7-embedded-original-code-deadline-retry-20261205/functions/0x4dfc50.c",
+        "sha256": "df4429fb504165738ca8be09fe94b37df47d0316fc40101d2d3a3f5e98062b25",
+        "entry": "0x4dfc50"
+      },
+      "translation": {
+        "path": "/data/analysis/reports/windows-v1_7-embedded-original-code-deadline-retry-20261205/functions/0x4ddea0.c",
+        "sha256": "5c117b5e1e2abb12d9363c6279dcff4fffadddb6267f297da13b54ccce26878a",
+        "entry": "0x4ddea0",
+        "direct_call": {
+          "va": "0x4e5ecb",
+          "bytes": "e8d07fffff",
+          "mnemonic": "call",
+          "operands": "0x4ddea0"
+        }
+      },
+      "counts": {
+        "named_objects": 90,
+        "setup_property_calls": 106,
+        "translated_property_calls": 31,
+        "unresolved_selected_calls": 38,
+        "unresolved_call_targets": 24
+      },
+      "normalized_contract_sha256": "880d90eee2c230e71be233e1600b8daf83121949219db9aaa5fd5a778239b9ce"
+    }
+  ],
+  "unresolved": {
+    "parent_hierarchy": "not reconstructed",
+    "layout_ordering": "not reconstructed",
+    "signal_slot_edges": "not reconstructed",
+    "runtime_bindings": "not reconstructed",
+    "per_build_unresolved_argument_calls": 38,
+    "per_build_unresolved_call_targets": 24,
+    "constructor_class_unknown_objects": [
+      "speedPlot",
+      "temperaturePlot",
+      "powerPlot",
+      "currentPlot",
+      "focCurrentPlot",
+      "ImuAnglePlot",
+      "gridLayout_4"
+    ]
+  }
+}
