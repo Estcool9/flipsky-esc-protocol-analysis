@@ -1,5 +1,7 @@
 # Qualité des exports natifs — snapshot T1412Z du 5 décembre 2026
 
+> **Complément final T1442Z :** le [nouvel audit](../reports/PSEUDOCODE_WARNING_FINAL_AUDIT_2026-12-05.md) distingue 17 nouveaux corps relus/hashés et 184 208 diagnostics repris du cache sous la chaîne de préservation. Il relève 41 327 fichiers applicatifs avec motifs sur 154 022 corps. Les chiffres ci-dessous conservent explicitement leur référence historique T1412Z.
+
 ## Conclusion et périmètre figé
 
 Les exports sont traçables par leurs index, profils et empreintes. Cela ne
