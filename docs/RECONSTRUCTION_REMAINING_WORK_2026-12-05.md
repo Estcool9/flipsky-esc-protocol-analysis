@@ -1,5 +1,14 @@
 # Travaux restants — des exports natifs au client de remplacement
 
+## Mise à jour courante — T1848Z
+
+Les [quatre derniers exports applicatifs Windows](REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md) sont désormais récupérés après qualification native. Le [snapshot T1848Z](../analysis-data/decompilation-corpus-manifest-20261205T1848Z.json) contient **154 026 / 154 026 corps applicatifs recensés et zéro échec applicatif** ; les 387 échecs des enveloppes restent séparés dans le [registre courant](../analysis-data/remaining-work-ledger-20261205T1848Z.json). Aucun dénominateur n'a été réduit.
+
+Le [contrat de réception CAN V1.7](WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md) établit une association côté hôte par objet partagé et signaux d'ACK, sans identifiant cible explicite dans les signatures étudiées. L'identité physique des réponses et le comportement de la passerelle restent ouverts. Le score historique de préparation reste 72,6 %.
+
+Les sections de référence T1428Z/T1442Z ci-dessous sont conservées pour la traçabilité. Les tâches sémantiques R2–R8 restent ouvertes ; R1 couvre maintenant la troisième campagne achevée.
+
+
 **État de référence : 5 décembre 2026, 14:28:47 UTC (18:28:47 à La Réunion).**
 Rédaction le 5 décembre à 14:35 UTC (18:35 à La Réunion), avant réception du
 ledger de clôture de la dernière vague à 180 secondes. Les tâches ci-dessous
@@ -61,9 +70,9 @@ sont supersédées : elles ne doivent pas recréer des tickets d'algorithme inco
 
 ## Backlog proposé
 
-### R1 — Clore le ledger d’export — achevé pour ces campagnes
+### R1 — Clore le ledger d’export — achevé pour les trois campagnes
 
-Les reçus, mesures et décisions d’acceptation sont publiés dans le [rapport final](APPLICATION_DEADLINE_RETRY_RESULTS_2026-12-05.md). Le snapshot est lié au SHA de T1428Z, aux images, profils, index et anciennes sorties. Les six nouveaux corps sont vérifiés et les anciennes sorties préservées ; les quatre non-sélections restent dans le dénominateur. Les annulations historiques restent traçables. Aucune nouvelle augmentation du délai n’a été engagée après cette dernière vague. La clôture de la campagne ne ferme pas la reconstruction sémantique des fonctions.
+Les [résultats cumulatifs](APPLICATION_DEADLINE_RETRY_RESULTS_2026-12-05.md) et la [clôture Windows](REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md) relient les reçus, mesures, identités, profils, index et anciennes sorties. Les trois campagnes ont récupéré les 21 échecs applicatifs présents à T1412Z. La dernière ajoute quatre corps tout en préservant 7 178 anciens fichiers. Les annulations historiques restent traçables. Les 387 échecs d'enveloppes et la reconstruction sémantique conservent leurs propres périmètres.
 
 ### R2 — Reconstruire les grandes fonctions UI par contrats vérifiables
 
@@ -78,9 +87,10 @@ pas d'un symbole COFF récupéré.
 aux ressources, chaînes, métadonnées Qt et plages d'instructions pertinentes,
 avec les branches encore inconnues. Utiliser les versions dont les exports
 sont disponibles pour formuler des comparaisons, puis prouver les
-correspondances avant de les reporter. Pour les quatre Windows non
-sélectionnés, qualifier d'abord l'entrée et ses callers ; ne pas leur
-attribuer automatiquement le nom `setupUi`. La réussite d'un export immense
+correspondances avant de les reporter. Les quatre Windows autrefois non
+sélectionnés ont maintenant leurs entrées, callers et imports Qt qualifiés
+dans la [clôture Windows](REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md) ;
+le nom source `setupUi` n'est toujours pas présenté comme un symbole COFF récupéré. La réussite d'un export immense
 ne ferme pas ce ticket sans reconstruction de ses contrats.
 
 ### R3 — Qualifier les entrées `.rodata`, les imports synthétiques et les diagnostics

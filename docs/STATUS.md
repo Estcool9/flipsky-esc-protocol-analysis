@@ -1,8 +1,17 @@
 # Project status
 
+## Current accepted snapshot — T1848Z, 5 December 2026
+
+All **20 / 20 principal application images** have measured exports. The [T1848Z corpus](../analysis-data/decompilation-corpus-manifest-20261205T1848Z.json) contains **154,026 / 154,026 verified application body files (100% of the discovered provider inventory)**, with **zero application export failures**. Across 29 application-plus-wrapper observations, there are **184,229 / 184,616 verified files (99.790376%)** and **387 separate wrapper failures**. The 23,136 external rows remain outside that denominator.
+
+The [four-entry Windows continuation](REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md) preserves 7,178 earlier bodies and changes no denominator, provider profile or address inventory. The [independent review](../reports/REMAINING_WINDOWS_RETRY_INDEPENDENT_REVIEW_2026-12-05.md) reconciles the final measurements. The [quality delta](../analysis-data/pseudocode-warning-audit-delta-20261205T1848Z.json) adds four files and no diagnostic motifs; 41,327 application files still match a diagnostic rule.
+
+This closes the four measured application export failures. Complete function discovery, original-source recovery and semantic equivalence remain unknown. Hardware validation has zero sessions. The historical readiness score remains **79.9 / 110 points = 72.6%**, as shown in the [generated project scorecard](PROJECT_PROGRESS.md). The [new CAN receive proof](WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md) scopes host setup-ACK association without proving physical slave identity.
+
+
 > Current progress presentation: [project dashboard, detailed scorecard and acceptance criteria](PROJECT_PROGRESS.md). Historical readiness estimates remain separate from measured native export coverage.
 
-## Current measurement notice — 5 December 2026
+## Earlier measurement notice — T1442Z, 5 December 2026
 
 The historical **72.6%** work-package estimate below measures replacement readiness. It is not a multi-version decompilation percentage. At **14:42:21 UTC on 5 December**, all **20 / 20 principal application images have a measured export (100.0% of this image cohort)**, with **154,022 / 154,026 verified body files (99.997403%)** and four retained deadline failures. Across all **29 application-plus-wrapper observations**, the final snapshot contains **184,225 / 184,616 verified body files (99.788209%)**, 391 failures and 23,136 external rows. The two bounded retry campaigns add 17 verified bodies without changing the denominators. All six final selected attempts succeeded; the four remaining Windows application deadlines were outside that final selection. The nine wrappers retain 387 failures separately. All counted written files have hash-verified measurements, and the bounded native campaigns are closed. Application semantics and complete functional equivalence remain unknown; hardware validation remains 0%. See the [application dashboard](DECOMPILATION_PROGRESS.md), [broader distribution scope](DISTRIBUTION_SCOPE_BEYOND_MAIN_IMAGES_2026-12-05.md), [coverage definitions](RE_COVERAGE_METRICS.md) and [session journal](SESSION_2026-12-05.md). The integrated offline suite passes **286 tests**. Dated sections below retain their historical results. See [retry closure](APPLICATION_DEADLINE_RETRY_RESULTS_2026-12-05.md) and [remaining reconstruction work](RECONSTRUCTION_REMAINING_WORK_2026-12-05.md).
 

@@ -10,6 +10,8 @@
 > See [the full import/address proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md)
 > and section 13. Slave correlation and runtime behavior remain separate unknowns.
 
+> **Receive-path refinement — 5 December 2026:** the selected setup-response paths now show contextual association through one shared UartComm and its pending counters. Motor/signal and TopFlow ACKs carry `QString,bool`, without an explicit CAN target or request token; the examined UI wait connects the chosen signal directly to event-loop quit. Physical slave identity, late responses and gateway firmware behavior remain unknown. See [the bounded receive-association proof](WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md) and section 14. Sections 1–12 retain their dated historical observations; sections 13–14 provide the later corrections.
+
 **Binary:** `Flipsky_ESC_Tool_V1.7_20261029.exe`  
 **SHA-256:** `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`  
 **Analysis date:** 2026-11-25
@@ -235,3 +237,15 @@ inspection; this V1.7 result is not automatically transferred to them.
 
 Full proof, SHA-256 values, code windows, reproducible command and limitations:
 [V1.7 CAN import resolution](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
+
+## 14. Setup-response association and shared Qt ACKs (2026-12-05)
+
+The exact V1.7 VFS image routes incoming INFO through `FtescLowLevelFace+0x20` to the shared UartComm dispatcher. CMD `0x1C` clears pending counter `+0x2C` before marker validation and accesses configuration objects at `+0x18/+0x1C`; CMD `0x3B/0x3C` clears `+0x44` and accesses `+0x20`. CMD `0x10` continues to route to cleanup in the examined dispatcher.
+
+The native UartComm local signals 7 and 9 are `ftescMotorSignalReadAck(QString,bool)` and `ftescTopFlowSetupReadAck(QString,bool)`. Neither carries an explicit target ID or request token. The write ACK for `0x1B` also uses signal 7, so its name alone does not distinguish every transaction. Both signals connect to the same low-level setup-received slot in the six verified QObject connections.
+
+One examined target-selection path sets the chosen ID, sends the setup read and waits for the named shared signal with a 200 ms QTimer. The helper connects that signal directly to QEventLoop::quit without an argument-filtering callback. This is a bounded host-side association mechanism; it does not prove which controller produced a response, transaction exclusivity or reliable handling of late responses.
+
+A future client must retain requested target and evidence-backed response identity separately, with unknown identity explicit. No extra identity byte is invented for the offline response codec. Capture/replay cases for target changes, timeouts and late replies remain required.
+
+See [native instructions, Qt metadata, six connections and reproduction](WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md). This continuation changes neither the export denominator nor the historical readiness score.

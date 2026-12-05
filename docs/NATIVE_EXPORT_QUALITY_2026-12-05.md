@@ -1,5 +1,8 @@
 # Qualité des exports natifs — snapshot T1412Z du 5 décembre 2026
 
+> **Latest extension — T1848Z:** the [four newly recovered Windows bodies](REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md) have been read/hashed and classified under the existing rules. The [new audit](../analysis-data/pseudocode-warning-audit-20261205T1848Z.json) reuses 184,225 earlier file diagnostics under the preserved SHA chain. Four new references and four new SHA values add zero motifs: 41,327 application files and 70,895 WARNING records remain unchanged. The application file denominator is now 154,026. Earlier snapshot-specific results below remain historical; these diagnostics do not measure semantic correctness.
+
+
 > **Complément final T1442Z :** le [nouvel audit](../reports/PSEUDOCODE_WARNING_FINAL_AUDIT_2026-12-05.md) distingue 17 nouveaux corps relus/hashés et 184 208 diagnostics repris du cache sous la chaîne de préservation. Il relève 41 327 fichiers applicatifs avec motifs sur 154 022 corps. Les chiffres ci-dessous conservent explicitement leur référence historique T1412Z.
 
 ## Conclusion et périmètre figé
