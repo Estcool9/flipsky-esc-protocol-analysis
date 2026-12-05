@@ -7,8 +7,9 @@
 
 - [x] Reverify all 15 distribution files and define 20 principal application images with explicit provenance.
 - [x] Audit the bundled libraries, VFS files and macOS resources outside the principal-image denominator.
-- [x] Complete a measured export inventory for all 20 principal images (100% of that explicit image cohort), retaining 21 application deadlines and all discovery/semantic limitations.
-- [ ] Retry the remaining application deadlines in copied output directories, retaining prior indexes, bodies and denominators.
+- [x] Complete a measured export inventory for all 20 principal images (100% of that explicit image cohort), retaining all discovery/semantic limitations; the initial 21 application deadlines fall to 10 after the first bounded retry.
+- [x] Complete a first bounded retry in copied output directories: 11 additional verified bodies, 15 accepted replacements, two cancelled jobs and one unstarted job kept at baseline.
+- [ ] Finish and measure the final selected retry without changing prior indexes, bodies or denominators.
 - [x] Independently review retry accounting, with four adverse/valid fixtures and preservation of the historical denominator.
 - [x] Audit ELF entry-section placement and overlapping pseudocode diagnostics separately from export success and semantic understanding.
 - [x] Independently resolve the three Windows V1.6 UUID/MCU copy contracts and CAN prefix.
