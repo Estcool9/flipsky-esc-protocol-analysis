@@ -76,6 +76,9 @@ Les [résultats cumulatifs](APPLICATION_DEADLINE_RETRY_RESULTS_2026-12-05.md) et
 
 ### R2 — Reconstruire les grandes fonctions UI par contrats vérifiables
 
+**Avancée partielle — 5 décembre :** la [carte native de frameRealtime](REALTIME_UI_STATIC_CONTRACT_2026-12-05.md) établit 90 champs nommés, 106 appels de configuration et 31 appels de texte/traduction dans chacun de cinq builds Windows. Les tuples récupérés sont identiques dans cette projection, sans preuve d'équivalence de l'interface complète. Les 38 arguments non établis, 24 cibles indirectes et sept classes inconnues restent visibles. Les parents, layouts, gestionnaires, signaux et bindings continuent de relever des critères ci-dessous. Les bornes de widgets ne sont pas ajoutées aux codecs du protocole.
+
+
 **Preuve manquante :** comportement complet des constructeurs UI concernés,
 y compris arbre de widgets, propriétés, connexions signaux/slots et valeurs
 initiales. Le nom symbolisé des quatre cibles ELF/Mach-O ne donne pas leur

@@ -2,6 +2,9 @@
 
 ## Current accepted snapshot — T1848Z, 5 December 2026
 
+**Partial UI reconstruction now available:** the [five-build frameRealtime map](REALTIME_UI_STATIC_CONTRACT_2026-12-05.md) identifies 90 named fields and their supported setter tuples per build. The independent CFG/ABI reviews preserve explicit unknowns and distinguish UI properties from protocol limits. Parent/layout relationships, handlers, telemetry bindings and replacement-client implementation remain open.
+
+
 All **20 / 20 principal application images** have measured exports. The [T1848Z corpus](../analysis-data/decompilation-corpus-manifest-20261205T1848Z.json) contains **154,026 / 154,026 verified application body files (100% of the discovered provider inventory)**, with **zero application export failures**. Across 29 application-plus-wrapper observations, there are **184,229 / 184,616 verified files (99.790376%)** and **387 separate wrapper failures**. The 23,136 external rows remain outside that denominator.
 
 The [four-entry Windows continuation](REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md) preserves 7,178 earlier bodies and changes no denominator, provider profile or address inventory. The [independent review](../reports/REMAINING_WINDOWS_RETRY_INDEPENDENT_REVIEW_2026-12-05.md) reconciles the final measurements. The [quality delta](../analysis-data/pseudocode-warning-audit-delta-20261205T1848Z.json) adds four files and no diagnostic motifs; 41,327 application files still match a diagnostic rule.

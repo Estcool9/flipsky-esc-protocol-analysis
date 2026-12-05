@@ -1,0 +1,382 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-05T19:07:28.813952+00:00",
+  "result": "pass_for_published_partial_contract_scope",
+  "checks_passed": 7684,
+  "check_categories": {
+    "script-identity": 1,
+    "native-evidence-identity": 1,
+    "snapshot-identity": 1,
+    "script-links": 1,
+    "snapshot-links": 1,
+    "encoded-payload-identity": 1,
+    "gzip-payload-identity": 1,
+    "expanded-evidence-identity": 1,
+    "no-semantic-percentage": 1,
+    "static-only-scope": 1,
+    "five-build-scope": 1,
+    "canonical-image-link": 5,
+    "compact-build-fields": 5,
+    "translation-direct-call-rel32": 5,
+    "object-count": 5,
+    "property-counts": 5,
+    "explicit-unknown-counts": 5,
+    "setup-barrier-count": 5,
+    "setup-import-proof-records": 5,
+    "setup-ui-anchor": 5,
+    "setup-cfg-observation": 5,
+    "translation-barrier-count": 5,
+    "translation-import-proof-records": 5,
+    "translation-ui-anchor": 5,
+    "translation-cfg-observation": 5,
+    "member-offset": 450,
+    "name-binding": 450,
+    "unreconstructed-hierarchy": 450,
+    "event-owner": 685,
+    "unique-recovered-call-events": 5,
+    "mangled-api-identity": 1135,
+    "setter-window": 1135,
+    "string-bytes": 630,
+    "explicit-string-length": 475,
+    "string-chain-within-block": 630,
+    "translation-context": 155,
+    "int32-argument": 125,
+    "double-abi-store": 290,
+    "floating-constant-width": 250,
+    "decoded-floating-constant": 290,
+    "floating-chain-within-block": 290,
+    "x87-constant": 40,
+    "bool-argument": 90,
+    "normalization": 5,
+    "normalized-contract-sha": 5,
+    "common-partial-contract": 5,
+    "compact-comparison": 1,
+    "partial-tuple-comparison": 4,
+    "comparison-limitation": 4,
+    "ui-boundary-explicit": 1,
+    "abi-receipt-identity": 1,
+    "abi-receipt-inputs": 1,
+    "abi-receipt-event-counts": 1
+  },
+  "issues": [],
+  "review_scope": "code review and identity/relationship/constant validation of existing published native evidence",
+  "native_provider_invocations": 0,
+  "target_execution": false,
+  "original_native_binaries_reread_by_this_review_script": false,
+  "inputs": {
+    "snapshot_sha256": "ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de",
+    "script_sha256": "602d34c2d09bcf436141617fd72c895e25127a778f619550f8daabff5df5447e",
+    "native_evidence_sha256": "b7d546a7cb8df70379562fe63364634c7ec06a8ded6be997ce9b8e527fbee11f",
+    "compact_map_sha256": "fae48408abcde994f1442642c03f16bb3bbf5f3b0592a951ce149311efbfac56",
+    "encoded_payload_sha256": "d3aa1de688a4790e83998e0daa00d4448a0817b87f089da3ae258cd88bb7b3fa",
+    "native_evidence_bytes": 3223378
+  },
+  "builds": [
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "named_objects": 90,
+      "setup_property_calls": 106,
+      "translated_property_calls": 31,
+      "unresolved_selected_calls": 38,
+      "unresolved_call_targets": 24,
+      "abi_counts": {
+        "double": 58,
+        "int32": 25,
+        "bool": 18,
+        "string": 126
+      },
+      "immutable_import_locals": {
+        "setup": 34,
+        "translation": 6
+      },
+      "setup_entry": "0x4d5910",
+      "translation_entry": "0x4d3b60",
+      "unclassified_constructor_fields": [
+        "speedPlot",
+        "temperaturePlot",
+        "powerPlot",
+        "currentPlot",
+        "focCurrentPlot",
+        "ImuAnglePlot",
+        "gridLayout_4"
+      ]
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "named_objects": 90,
+      "setup_property_calls": 106,
+      "translated_property_calls": 31,
+      "unresolved_selected_calls": 38,
+      "unresolved_call_targets": 24,
+      "abi_counts": {
+        "double": 58,
+        "int32": 25,
+        "bool": 18,
+        "string": 126
+      },
+      "immutable_import_locals": {
+        "setup": 34,
+        "translation": 6
+      },
+      "setup_entry": "0x4da290",
+      "translation_entry": "0x4d84e0",
+      "unclassified_constructor_fields": [
+        "speedPlot",
+        "temperaturePlot",
+        "powerPlot",
+        "currentPlot",
+        "focCurrentPlot",
+        "ImuAnglePlot",
+        "gridLayout_4"
+      ]
+    },
+    {
+      "id": "windows-v1_6-20260806-embedded-original",
+      "named_objects": 90,
+      "setup_property_calls": 106,
+      "translated_property_calls": 31,
+      "unresolved_selected_calls": 38,
+      "unresolved_call_targets": 24,
+      "abi_counts": {
+        "double": 58,
+        "int32": 25,
+        "bool": 18,
+        "string": 126
+      },
+      "immutable_import_locals": {
+        "setup": 34,
+        "translation": 6
+      },
+      "setup_entry": "0x4daa00",
+      "translation_entry": "0x4d8c50",
+      "unclassified_constructor_fields": [
+        "speedPlot",
+        "temperaturePlot",
+        "powerPlot",
+        "currentPlot",
+        "focCurrentPlot",
+        "ImuAnglePlot",
+        "gridLayout_4"
+      ]
+    },
+    {
+      "id": "windows-v1_6-20260912-embedded-original",
+      "named_objects": 90,
+      "setup_property_calls": 106,
+      "translated_property_calls": 31,
+      "unresolved_selected_calls": 38,
+      "unresolved_call_targets": 24,
+      "abi_counts": {
+        "double": 58,
+        "int32": 25,
+        "bool": 18,
+        "string": 126
+      },
+      "immutable_import_locals": {
+        "setup": 34,
+        "translation": 6
+      },
+      "setup_entry": "0x4daa00",
+      "translation_entry": "0x4d8c50",
+      "unclassified_constructor_fields": [
+        "speedPlot",
+        "temperaturePlot",
+        "powerPlot",
+        "currentPlot",
+        "focCurrentPlot",
+        "ImuAnglePlot",
+        "gridLayout_4"
+      ]
+    },
+    {
+      "id": "windows-v1_7-embedded-original",
+      "named_objects": 90,
+      "setup_property_calls": 106,
+      "translated_property_calls": 31,
+      "unresolved_selected_calls": 38,
+      "unresolved_call_targets": 24,
+      "abi_counts": {
+        "double": 58,
+        "int32": 25,
+        "bool": 18,
+        "string": 126
+      },
+      "immutable_import_locals": {
+        "setup": 34,
+        "translation": 6
+      },
+      "setup_entry": "0x4dfc50",
+      "translation_entry": "0x4ddea0",
+      "unclassified_constructor_fields": [
+        "speedPlot",
+        "temperaturePlot",
+        "powerPlot",
+        "currentPlot",
+        "focCurrentPlot",
+        "ImuAnglePlot",
+        "gridLayout_4"
+      ]
+    }
+  ],
+  "event_method_counts_across_five_builds": {
+    "setObjectName": 450,
+    "setTitle": 105,
+    "setDecimals": 90,
+    "setMinimum": 90,
+    "setMaximum": 100,
+    "setSingleStep": 95,
+    "setValue": 40,
+    "setText": 65,
+    "setChecked": 25,
+    "setSuffix": 5,
+    "setPrefix": 5,
+    "setReadOnly": 65
+  },
+  "abi_review": {
+    "path": "reports/realtime-ui-abi-independent-review-20261205.json",
+    "sha256": "3aebd5caf3c84790f813318d10c70bc5f36a5f6d22157887f42057fcffe5f741",
+    "scope": {
+      "images": [
+        "windows-v1_5-20250511-restored",
+        "windows-v1_6-20251014-restored",
+        "windows-v1_6-20260806-embedded-original",
+        "windows-v1_6-20260912-embedded-original",
+        "windows-v1_7-embedded-original"
+      ],
+      "phases": [
+        "setup",
+        "translation"
+      ],
+      "primary_contiguous_provider_ranges": 10,
+      "additional_provider_ranges_reviewed": false,
+      "setup_instructions_per_image": 6116,
+      "translation_instructions_per_image": 1361,
+      "total_decoded_instructions": 37385,
+      "named_object_events_per_image": 90,
+      "other_setup_property_events_per_image": 106,
+      "translated_property_events_per_image": 31,
+      "retained_events_per_image": 227,
+      "retained_events_total": 1135,
+      "retained_Ed_numeric_events_per_image": 58,
+      "retained_Ed_numeric_events_total": 290
+    },
+    "untriggered_general_tracker_limits": [
+      "The tracker preserves its x87 stack model across CALL. None of the 290 retained floating producer-to-store chains crosses a call; arbitrary future call-crossing flow is not covered.",
+      "The same-register XOR handler lacks a width guard. No partial-width same-register XOR occurs in the ten reviewed primary ranges.",
+      "The FSTP handler does not fully model x87 register destinations. No register-destination FSTP occurs in the reviewed primary ranges.",
+      "Unknown or oversized fromUtf8_helper lengths can fall back to NUL-terminated interpretation in the general code path. Every retained fromUtf8 event in this cohort carries an established explicit length.",
+      "The tracker does not provide general stack-pointer/alias analysis. The specifically checked retained argument and QString chains contain none of the tested conflicting instruction patterns."
+    ]
+  },
+  "common_recovered_contract_sha256": "880d90eee2c230e71be233e1600b8daf83121949219db9aaa5fd5a778239b9ce",
+  "ui_property_examples": [
+    {
+      "object_name": "currentBox",
+      "class": "QDoubleSpinBox",
+      "properties": [
+        {
+          "method": "setDecimals",
+          "value": 1,
+          "call_va": "0x4e0821"
+        },
+        {
+          "method": "setMinimum",
+          "value": -2000.0,
+          "call_va": "0x4e083e"
+        },
+        {
+          "method": "setMaximum",
+          "value": 2000.0,
+          "call_va": "0x4e085b"
+        },
+        {
+          "method": "setSingleStep",
+          "value": 1.0,
+          "call_va": "0x4e0873"
+        },
+        {
+          "method": "setValue",
+          "value": 5.0,
+          "call_va": "0x4e0890"
+        }
+      ]
+    },
+    {
+      "object_name": "motorpositionbox",
+      "class": "QDoubleSpinBox",
+      "properties": [
+        {
+          "method": "setReadOnly",
+          "value": 1,
+          "call_va": "0x4e4619"
+        },
+        {
+          "method": "setDecimals",
+          "value": 1,
+          "call_va": "0x4e4649"
+        },
+        {
+          "method": "setMinimum",
+          "value": 0.0,
+          "call_va": "0x4e465f"
+        },
+        {
+          "method": "setMaximum",
+          "value": 360.0,
+          "call_va": "0x4e4679"
+        },
+        {
+          "method": "setSingleStep",
+          "value": 0.01,
+          "call_va": "0x4e4693"
+        }
+      ]
+    },
+    {
+      "object_name": "cpuloadbox",
+      "class": "QDoubleSpinBox",
+      "properties": [
+        {
+          "method": "setReadOnly",
+          "value": 1,
+          "call_va": "0x4e5d65"
+        },
+        {
+          "method": "setDecimals",
+          "value": 2,
+          "call_va": "0x4e5d95"
+        },
+        {
+          "method": "setMaximum",
+          "value": 100.0,
+          "call_va": "0x4e5daf"
+        },
+        {
+          "method": "setSingleStep",
+          "value": 0.01,
+          "call_va": "0x4e5dc9"
+        }
+      ]
+    }
+  ],
+  "interpretation": {
+    "wire_protocol_limits_inferred": false,
+    "physical_limits_inferred": false,
+    "full_ui_equivalence": "unknown",
+    "signal_slot_edges": "not reconstructed",
+    "runtime_bindings": "not reconstructed",
+    "semantic_percent": null
+  },
+  "reviewed_corrections": [
+    "Branch/destination barriers invalidate transient register/local/argument/string/x87 state.",
+    "Only prologue-register and immutable-import-local facts admitted by observed-CFG must-definition survive barriers.",
+    "Numeric setter arguments are distinguished by Ed/Ei/Eb ABI; eight-byte x87 stores required for Ed.",
+    "Unresolved selected arguments and unresolved indirect callees are reported separately."
+  ],
+  "limitations": [
+    "Review bounds are the five exact setup/translation pairs and retained event subset.",
+    "Only direct observed CFG flow is used; runtime reachability and complete function semantics are not established.",
+    "Prototype tracker is not a generally validated x86 interpreter; unsupported flow remains unknown.",
+    "Equality applies to recovered tuples only; missing properties do not receive Qt defaults or protocol meanings."
+  ]
+}

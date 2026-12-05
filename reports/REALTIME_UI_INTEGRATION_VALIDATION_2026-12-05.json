@@ -1,0 +1,44 @@
+{
+  "base_commit": "e3ff02d5afbbfe6cbc926428ef0cc1e5c5c6dd88",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "payload_restoration": {
+    "expanded_bytes": 3223378,
+    "sha256": "b7d546a7cb8df70379562fe63364634c7ec06a8ded6be997ce9b8e527fbee11f"
+  },
+  "package_reproduction": {
+    "outputs": 2,
+    "byte_identical": true,
+    "python_3_12_receipt": "reports/REALTIME_UI_PACKAGE_PORTABILITY_2026-12-05.json"
+  },
+  "python_sources_compiled": 2,
+  "payload_manifest_files_verified": 5,
+  "dashboard_check": {
+    "application_files": [
+      154026,
+      154026
+    ],
+    "application_percent": "100",
+    "earned_points": "79.9",
+    "mode": "check",
+    "outputs": [
+      "README.md",
+      "docs/assets/project-progress.svg",
+      "docs/PROJECT_PROGRESS.md"
+    ],
+    "readiness_percent": "72.6",
+    "remaining_application_failures": 0,
+    "weight_points": "110"
+  },
+  "relative_links": {
+    "checked": 185,
+    "missing": []
+  },
+  "native_provider_invocations": 0,
+  "target_execution": false,
+  "semantic_percent": null,
+  "contract_common_sha256": "880d90eee2c230e71be233e1600b8daf83121949219db9aaa5fd5a778239b9ce",
+  "review_document": "reports/REALTIME_UI_CONTRACT_INDEPENDENT_REVIEW_2026-12-05.md",
+  "unit_tests_reference": "reports/PROGRESS_CONTINUATION_VALIDATION_2026-12-05.json",
+  "unit_tests_rerun_locally_in_this_validation": false,
+  "ci_addition": "Repackage the restored evidence and compare compact map and archive byte for byte under Python3.11."
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "review": "Independent bounded ABI and constant-flow review of the realtime UI contract",
+  "review_date": "2026-12-05",
+  "reviewer": "can_receive_contract",
+  "inputs": {
+    "extractor": {
+      "path": "/root/work/flipsky-progress-20261205/realtime_ui_contract/extract_realtime_ui_contract.py",
+      "sha256": "602d34c2d09bcf436141617fd72c895e25127a778f619550f8daabff5df5447e",
+      "identity_verified_in_this_review": true
+    },
+    "evidence": {
+      "path": "/data/analysis/reports/realtime-ui-contract-20261205T1855Z/realtime-ui-contract-guarded-20261205.json",
+      "sha256": "b7d546a7cb8df70379562fe63364634c7ec06a8ded6be997ce9b8e527fbee11f",
+      "identity_verified_in_this_review": true
+    },
+    "native_identity_policy": "Native paths and provider ranges were selected from the hash-verified evidence/index references. This review decoded their bytes; it did not independently repeat every whole-image SHA check performed by the extractor."
+  },
+  "scope": {
+    "images": [
+      "windows-v1_5-20250511-restored",
+      "windows-v1_6-20251014-restored",
+      "windows-v1_6-20260806-embedded-original",
+      "windows-v1_6-20260912-embedded-original",
+      "windows-v1_7-embedded-original"
+    ],
+    "phases": [
+      "setup",
+      "translation"
+    ],
+    "primary_contiguous_provider_ranges": 10,
+    "additional_provider_ranges_reviewed": false,
+    "setup_instructions_per_image": 6116,
+    "translation_instructions_per_image": 1361,
+    "total_decoded_instructions": 37385,
+    "named_object_events_per_image": 90,
+    "other_setup_property_events_per_image": 106,
+    "translated_property_events_per_image": 31,
+    "retained_events_per_image": 227,
+    "retained_events_total": 1135,
+    "retained_Ed_numeric_events_per_image": 58,
+    "retained_Ed_numeric_events_total": 290
+  },
+  "checks": [
+    {
+      "predicate": "Partial-width same-register XOR in the ten decoded primary ranges",
+      "observed_count": 0
+    },
+    {
+      "predicate": "FSTP to an x87 register in the ten decoded primary ranges",
+      "observed_count": 0
+    },
+    {
+      "predicate": "Intervening CALL between the literal floating producer and FSTP of a retained Ed event",
+      "observed_count": 0,
+      "events_checked": 290
+    },
+    {
+      "predicate": "Direct CALL or Capstone-reported ECX write before the selected prologue UI anchor",
+      "observed_count": 0,
+      "anchors_checked": 10
+    },
+    {
+      "predicate": "ESP modification after an explicit stack-argument write and before a retained setter call, within the branch-delimited segment",
+      "observed_count": 0
+    },
+    {
+      "predicate": "Memory write with a base other than ESP/EBP between a retained QString producer and setter",
+      "observed_count": 0
+    },
+    {
+      "predicate": "Retained fromUtf8_helper event whose source explicit_length is null",
+      "observed_count": 0,
+      "includes_object_name_events": true
+    },
+    {
+      "predicate": "Ed/Ei/Eb admission paths in the reviewed extractor",
+      "result": "Ed requires a tracked eight-byte floating stack store; Ei interprets int32; Eb admits only tracked 0 or 1. No cross-type fallback was found in these admission branches."
+    }
+  ],
+  "observations": {
+    "outcome": "No incorrect retained tuple was demonstrated by the checked ABI/constant-flow predicates in this exact five-image cohort.",
+    "ui_semantics_only": true,
+    "wire_range_or_physical_safety_inference": false,
+    "whole_ui_equivalence_established": false,
+    "general_symbolic_execution_verified": false
+  },
+  "untriggered_general_tracker_limits": [
+    "The tracker preserves its x87 stack model across CALL. None of the 290 retained floating producer-to-store chains crosses a call; arbitrary future call-crossing flow is not covered.",
+    "The same-register XOR handler lacks a width guard. No partial-width same-register XOR occurs in the ten reviewed primary ranges.",
+    "The FSTP handler does not fully model x87 register destinations. No register-destination FSTP occurs in the reviewed primary ranges.",
+    "Unknown or oversized fromUtf8_helper lengths can fall back to NUL-terminated interpretation in the general code path. Every retained fromUtf8 event in this cohort carries an established explicit length.",
+    "The tracker does not provide general stack-pointer/alias analysis. The specifically checked retained argument and QString chains contain none of the tested conflicting instruction patterns."
+  ],
+  "provenance": {
+    "openterminal_readonly_processes": [
+      "20261205-190302-a96993",
+      "20261205-190400-449db8",
+      "20261205-190447-0dcd3f"
+    ],
+    "method": "Read extractor source, verify extractor/evidence hashes, decode existing native PE body ranges using Capstone, and cross-check the retained evidence event chains against those instruction sequences.",
+    "new_native_provider_calls": 0,
+    "target_executions": 0,
+    "source_files_modified": 0,
+    "hardware_commands": 0,
+    "receipt_written_after_review": true
+  },
+  "limitations": [
+    "This is an independent bounded review, not a proof of all transfer functions or a general correctness certification of the extractor.",
+    "The checks apply to the exact script and evidence digests above. A changed cohort or extractor requires its own review.",
+    "QObject reachability, runtime translations, widget hierarchy, callbacks, wire protocol ranges and hardware behavior are outside this review.",
+    "The receipt records completed read-only observations; no native reads were repeated merely to write this receipt."
+  ]
+}
