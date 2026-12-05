@@ -10,8 +10,10 @@ magnetometer, anchoring and thruster configuration.
 
 This resolves resource identity for the exact Windows executable with SHA-256
 `dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38`
-(50,611,200 bytes). Device/SKU selection, firmware compatibility, the protected
-CAN helper's actual emitted bytes and live behavior remain separate questions.
+(50,611,200 bytes). Device/SKU selection, firmware compatibility, gateway
+response correlation and live behavior remain separate questions. The later
+[Windows CAN import proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md)
+independently resolves the local outgoing prefix to `10 | canId | INFO`.
 
 ## Evidence available for review and reuse
 
@@ -136,8 +138,8 @@ arrays. The resource bytes had already been recovered, while their TopFlow name
 binding had not. The registration/table evidence now closes that gap.
 
 The remaining unknowns are the exact product/SKU mapping, target firmware and
-configuration-marker behavior, full response/retry correlation, final protected
-CAN-envelope semantics and hardware verification. No target execution, ESC
+configuration-marker behavior, full response/retry and gateway correlation,
+and hardware verification. No target execution, ESC
 connection or parameter/firmware write was performed.
 
 ## Reproduction and tests

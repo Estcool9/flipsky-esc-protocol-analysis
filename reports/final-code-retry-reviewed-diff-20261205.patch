@@ -1,0 +1,205 @@
+--- scripts/prepare_application_deadline_retry.py
++++ scripts/prepare_final_code_deadline_retry.py
+@@ -33,8 +33,9 @@
+     parser.add_argument("--universe", type=Path, required=True)
+     parser.add_argument("--preparation", type=Path, required=True)
+     parser.add_argument("--export-parent", type=Path, required=True)
+-    parser.add_argument("--suffix", default="deadline-retry-20261205")
++    parser.add_argument("--suffix", default="code-deadline-retry-20261205")
+     parser.add_argument("--dry-run", action="store_true")
++    parser.add_argument("--eligibility", type=Path, required=True)
+     args = parser.parse_args()
+     if not args.suffix or any(c not in "abcdefghijklmnopqrstuvwxyz0123456789_-" for c in args.suffix):
+         raise SystemExit("Unsafe output suffix")
+@@ -49,9 +50,21 @@
+         raise SystemExit("Expected the explicit twenty-image application cohort")
+     if not all(x["target_sha256"] in images for x in u["images"]):
+         raise SystemExit("Complete the initial application exports before preparing retries")
++    eligibility = read(args.eligibility)
++    if eligibility.get("snapshot_sha256") != sha(args.snapshot):
++        raise SystemExit("Eligibility evidence belongs to another snapshot")
++    approved = eligibility.get("targets", [])
++    chosen = {e["id"]: e for e in approved}
++    if not (1 <= len(chosen) == len(approved) <= 6):
++        raise SystemExit("The final wave requires one to six distinct eligible images")
++    if any(e.get("eligible") is not True or not e.get("code_evidence") for e in approved):
++        raise SystemExit("Every final target requires affirmative code evidence")
+     checked = []
+     receipts = {r["id"]: r for r in s.get("reviewed_job_receipts", [])}
+     for application in u["images"]:
++        if application["id"] not in chosen:
++            continue
++        approval = chosen[application["id"]]
+         image = images[application["target_sha256"]]
+         if not image["all_unfiltered_provider_inventory_rows_accounted_for"] or image["issues"]:
+             raise SystemExit("Incomplete or invalid baseline inventory: " + image["id"])
+@@ -61,7 +74,13 @@
+         data = read(index)
+         failures = [r for r in data["functions"] if r["status"] == "failed"]
+         if not failures:
+-            continue
++            raise SystemExit("Selected image has no remaining failure")
++        if (approval.get("target_sha256") != image["target_sha256"] or
++                approval.get("index_sha256") != image["index_sha256"] or
++                approval.get("analysis_profile_digest") != image["analysis_profile_digest"] or
++                set(approval.get("failed_addresses", [])) != {r["address"] for r in failures} or
++                {r["address"] for r in approval["code_evidence"]} != {r["address"] for r in failures}):
++            raise SystemExit("Eligibility identity or exact failed-address set differs")
+         if any(r.get("failure", {}).get("code") != "deadline" for r in failures):
+             raise SystemExit("Non-deadline failure requires separate review: " + image["id"])
+         if sha(image["target_path"]) != image["target_sha256"]:
+@@ -103,8 +122,14 @@
+         checked.append({"id": application["id"], "target": image["target_path"],
+                         "sha256": image["target_sha256"], "output": str(new_export),
+                         "startup_timeout_ms": 300000, "retry_failed": "independent_fresh",
+-                        "seed_reference": reference})
+-    summary = {"schema_version": 1, "prepared_at_utc": datetime.now(timezone.utc).isoformat(),
++                        "seed_reference": reference,
++                        "eligibility_path": str(args.eligibility),
++                        "eligibility_sha256": sha(args.eligibility),
++                        "eligibility_snapshot_sha256": sha(args.snapshot)})
++    if len(checked) != len(chosen):
++        raise SystemExit("An approved image is absent from the application cohort")
++    summary = {"eligibility_path": str(args.eligibility), "eligibility_sha256": sha(args.eligibility),
++               "maximum_retry_images": 6, "schema_version": 1, "prepared_at_utc": datetime.now(timezone.utc).isoformat(),
+                "script_sha256": sha(__file__), "snapshot_path": str(args.snapshot),
+                "snapshot_sha256": sha(args.snapshot), "universe_path": str(args.universe),
+                "universe_sha256": sha(args.universe), "application_images": 20,
+@@ -119,6 +144,7 @@
+         print(json.dumps(summary))
+         return
+     args.preparation.mkdir(parents=True, exist_ok=False)
++    shutil.copyfile(args.eligibility, args.preparation / "eligibility.json")
+     shutil.copyfile(args.snapshot, args.preparation / "source-snapshot.json")
+     shutil.copyfile(args.universe, args.preparation / "application-universe.json")
+     for job in checked:
+--- scripts/run_rea_corpus_retry_reviewed.py
++++ scripts/run_rea_final_code_retry_reviewed.py
+@@ -53,6 +53,11 @@
+ def classify_export_result(receipt, evidence, measurement):
+     """Require both a typed export result and independently verified outputs."""
+     issues = []
++    if receipt.get("function_timeout_seconds", 0) > 60:
++        eligibility = receipt.get("eligibility_validation")
++        if (not isinstance(eligibility, dict) or eligibility.get("issues") != [] or
++                not eligibility.get("eligible_failure_addresses")):
++            return "integrity_failed", ["missing-or-failed-code-eligibility-validation"]
+     if "--retry-failed" in receipt.get("command", []):
+         preservation = receipt.get("preservation")
+         if (not isinstance(preservation, dict) or preservation.get("issues") != [] or
+@@ -177,6 +182,34 @@
+             "source_export_unchanged": source_unchanged, "issues": issues}
+ 
+ 
++def verify_final_code_eligibility(job):
++    path = Path(job["eligibility_path"])
++    if digest(path) != job["eligibility_sha256"]:
++        raise ValueError("Code eligibility evidence changed")
++    document = json.loads(path.read_bytes())
++    if document.get("snapshot_sha256") != job["eligibility_snapshot_sha256"]:
++        raise ValueError("Code eligibility snapshot changed")
++    candidates = [r for r in document.get("targets", []) if r["id"] == job["id"]]
++    if len(candidates) != 1:
++        raise ValueError("Missing or duplicated eligibility target")
++    proof = candidates[0]
++    reference = job["seed_reference"]
++    previous = json.loads(Path(reference["source_index_path"]).read_bytes())
++    failures = [r for r in previous["functions"] if r["status"] == "failed"]
++    addresses = {r["address"] for r in failures}
++    if (proof.get("eligible") is not True or not proof.get("code_evidence") or
++            proof.get("target_sha256") != job["sha256"] or
++            proof.get("index_sha256") != reference["source_index_sha256"] or
++            proof.get("analysis_profile_digest") != previous["analysis_profile_digest"] or
++            set(proof.get("failed_addresses", [])) != addresses or
++            {r["address"] for r in proof["code_evidence"]} != addresses or
++            any(r.get("failure", {}).get("code") != "deadline" for r in failures)):
++        raise ValueError("Exact remaining failures are not all corroborated code targets")
++    return {"eligibility_path": str(path), "eligibility_sha256": job["eligibility_sha256"],
++            "snapshot_sha256": document["snapshot_sha256"],
++            "eligible_failure_addresses": sorted(addresses), "issues": []}
++
++
+ def run_one(job, directory, seconds, function_seconds):
+     started = time.monotonic()
+     startup_ms = job.get("startup_timeout_ms", 300000)
+@@ -195,6 +228,8 @@
+             raise ValueError("Source SHA-256 mismatch; analysis not started")
+         if job.get("retry_failed") is not None:
+             verify_seed(job)
++        if function_seconds > 60:
++            receipt["eligibility_validation"] = verify_final_code_eligibility(job)
+         output = Path(job["output"])
+         index = output / "decompile-index.json"
+         command = ["timeout", "--signal=TERM", "--kill-after=30", str(seconds),
+--- scripts/run_application_retry_queue_20261205.py
++++ scripts/run_final_code_retry_queue_20261205.py
+@@ -1,6 +1,6 @@
+ """Bounded application deadline retry queue with preserved historical exports.
+ 
+-Companion: run_rea_corpus_retry_reviewed.py in the same directory. It supplies the
++Companion: run_rea_final_code_retry_reviewed.py in the same directory. It supplies the
+ hash-checked REA invocation, resume support, and independent file measurement.
+ A dependency requires a completed, measured provider export. Provider startup
+ failure prevents analogous dependent jobs from running blindly.
+@@ -35,7 +35,7 @@
+     )
+ 
+ def load_worker():
+-    path = Path(__file__).with_name("run_rea_corpus_retry_reviewed.py")
++    path = Path(__file__).with_name("run_rea_final_code_retry_reviewed.py")
+     spec = importlib.util.spec_from_file_location("reviewed_rea_worker", path)
+     module = importlib.util.module_from_spec(spec)
+     spec.loader.exec_module(module)
+@@ -47,19 +47,19 @@
+     parser.add_argument("output", type=Path)
+     parser.add_argument("--workers", type=int, choices=(1, 2), default=2)
+     parser.add_argument("--seconds-per-target", type=int, default=600)
+-    parser.add_argument("--function-seconds", type=int, default=60)
++    parser.add_argument("--function-seconds", type=int, default=180)
+     parser.add_argument("--total-seconds", type=int, default=900)
+     args = parser.parse_args()
+     if os.getuid() == 0:
+         raise SystemExit("Run under the unprivileged rea account")
+     if not (1 <= args.seconds_per_target <= 600 and
+-            1 <= args.function_seconds <= 60 and
++            1 <= args.function_seconds <= 180 and
+             211 <= args.total_seconds <= 900):
+         raise SystemExit("Invalid bounded-resource setting")
+     raw = args.queue.read_bytes()
+     jobs = json.loads(raw)
+-    if not isinstance(jobs, list) or not jobs:
+-        raise SystemExit("A nonempty JSON job list is required")
++    if not isinstance(jobs, list) or not 1 <= len(jobs) <= 6:
++        raise SystemExit("The final wave requires one to six prepared jobs")
+     seen = set()
+     for job in jobs:
+         if (not re.fullmatch(r"[a-z0-9_-]+", job["id"]) or job["id"] in seen or
+@@ -69,6 +69,8 @@
+             raise SystemExit("Use exact absolute paths")
+         if job.get("retry_failed") != "independent_fresh" or not isinstance(job.get("seed_reference"), dict):
+             raise SystemExit("Only prepared application failure retries are supported")
++        if not job.get("eligibility_path") or not job.get("eligibility_sha256"):
++            raise SystemExit("Missing final code eligibility evidence")
+         dependency = job.get("requires_provider_start")
+         if dependency is not None and dependency not in seen:
+             raise SystemExit("Dependencies must name an earlier job")
+--- scripts/consolidate_corpus_snapshot_with_retry.py
++++ scripts/consolidate_corpus_snapshot_final_retry.py
+@@ -11,7 +11,7 @@
+ import hashlib
+ import json
+ from pathlib import Path
+-from run_rea_corpus_retry_reviewed import classify_export_result
++from run_rea_final_code_retry_reviewed import classify_export_result
+ 
+ def read(path):
+     return json.loads(Path(path).read_bytes())
+@@ -97,6 +97,8 @@
+                 image = from_measurement(r, mp)
+                 if "--retry-failed" in r.get("command", []):
+                     image["prior_export_preservation"] = r["preservation"]
++                    if r.get("function_timeout_seconds", 0) > 60:
++                        image["retry_eligibility_validation"] = r["eligibility_validation"]
+                 old = images.get(image["target_sha256"])
+                 if old and old["analysis_profile_digest"] != image["analysis_profile_digest"]:
+                     raise SystemExit("Changed analysis profile requires explicit selection: " + identifier)

@@ -124,7 +124,7 @@ For the recovered Windows V1.6 response readers:
 - No numeric codec change was required; the new tests increase coverage of signed IMU values.
 - CMD14 did contain a native-vs-Python length discrepancy and is now corrected; CMD24 deliberately retains full byte-array length.
 
-The remaining gaps are not these primitive integer readers. They are semantic naming of ADC/IMU fields, CMD01 meaning, additional setup/motor-signal variants, firmware state/ACK correlation, protected encryption helper behavior, and runtime/hardware validation.
+The remaining gaps are semantic naming of ADC/IMU fields, CMD01 meaning, additional setup/motor-signal variants, Windows V1.6 firmware state/ACK correlation, upstream authorization preparation and controller-side acceptance, and runtime/hardware validation. The [5 December per-build byte-array proof](WINDOWS_V1_6_QBYTEARRAY_CONTRACTS_2026-12-05.md) closes the former protected-helper question: CMD21 passes the complete remaining DATA to its signal and CMD22 builds `22 | entire_argument` through `QByteArray::replace`. Those local copies do not establish a canonical controller UUID length or an authorization algorithm. Windows V1.7 and Android firmware findings are not substituted for the V1.6 Windows state machine.
 
 ## 6. Safety and provenance
 

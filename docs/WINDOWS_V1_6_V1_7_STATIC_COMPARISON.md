@@ -3,6 +3,8 @@
 **Reference date:** 2026-11-22  
 **Scope:** static PE32 inspection only; no executable was run. Ghidra 12.2 was used through REA 6.10.1, with Rizin 0.9.1 for independent reference/disassembly cross-checks.
 
+> **Interpretation update, 5 December 2026:** the marker tables and marker-pass conclusions below retain their original scope. The selected Windows V1.7 BLE call is now resolved by its [independent import proof](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md); the former protected-target interpretation was an import-name RVA error. The three Windows V1.6 builds independently have [resolved UUID/MCU copies and CAN prefixes](WINDOWS_V1_6_QBYTEARRAY_CONTRACTS_2026-12-05.md). These bounded findings do not complete the cross-build PE diff or establish the BLE call paths of those V1.6 builds.
+
 ## Artifacts and identities
 
 | Build | SHA-256 | REA evidence |
@@ -71,14 +73,16 @@ Rizin emitted warnings that some large PE string-search regions exceeded its con
 
 ## Android V1.6 cross-check
 
-The existing Android V1.6 native report independently establishes the app-selected BLE write mode (`WriteWithoutResponse`), CCCD notifications value `01 00`, 20-byte application chunks and routing into the shared FTESC parser on ARM64 and ARMv7. Windows V1.6/V1.7 marker presence and Qt API imports are consistent with a related BLE UART path, but the Windows protected write call is not yet proven equivalent to the Android call.
+The existing Android V1.6 native report independently establishes app-selected BLE behavior, with its documented ABI-specific qualifications: `WriteWithoutResponse`, notification CCCD handling, 20-byte application chunks and routing into the shared FTESC parser. The [Windows V1.7 proof of 5 December](WINDOWS_V1_7_BLE_IMPORT_RESOLUTION_2026-12-05.md) separately resolves its final write import, `WriteMode=1` and CCCD bytes `01 00`; Android is not used to establish those Windows facts. The marker-level observations for the three Windows V1.6 builds do not prove their final BLE call arguments or runtime equivalence.
 
 See:
 - [ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md](ANDROID_V1_6_NATIVE_BLE_REVERSE_ENGINEERED.md)
 - [BLE_GATT_V1_7_REVERSE_ENGINEERED.md](BLE_GATT_V1_7_REVERSE_ENGINEERED.md)
 - [V1_7_OUTBOUND_TRANSMIT_CHAIN.md](V1_7_OUTBOUND_TRANSMIT_CHAIN.md)
 
-## Conclusions and unresolved work
+## Historical marker-pass conclusions
+
+The following conclusions describe the original marker-only pass. The interpretation update above and the function-level follow-on below supersede the specific helper/dispatch gaps they resolve; the dated progress estimate is retained as history.
 
 1. The three Windows V1.6 builds and V1.7 share the same high-level FTESC, BLE UART, CAN and firmware-update marker families.
 2. The Qt `uartPackData` dispatch stub pattern is structurally similar between the latest V1.6 and V1.7, but the actual function bodies behind the indirect dispatch remain unresolved.
@@ -94,4 +98,4 @@ All operations were static analysis of immutable binaries. No Windows/Android ap
 
 ## Function-level UART follow-on
 
-The targeted marker pass was followed by static decompilation of the V1.6 UART frame builder, candidate parser and stream handler, including their Qt wrappers. See [WINDOWS_V1_6_UART_FRAME_PARSER.md](WINDOWS_V1_6_UART_FRAME_PARSER.md) for exact function addresses and behavior. This closes the main V1.6 UART framing/parser role comparison, but not the complete PE function diff or protected BLE write path.
+The targeted marker pass was followed by static decompilation of the V1.6 UART frame builder, candidate parser and stream handler, including their Qt wrappers. See [WINDOWS_V1_6_UART_FRAME_PARSER.md](WINDOWS_V1_6_UART_FRAME_PARSER.md) for exact function addresses and behavior. This closes the main V1.6 UART framing/parser role comparison. The complete PE function diff, each Windows V1.6 build's BLE call-path reconstruction and dynamic behavior remain separate work; the selected V1.7 BLE import is already resolved by its own proof.
