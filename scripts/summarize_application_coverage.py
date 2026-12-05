@@ -111,7 +111,7 @@ def markdown(data: dict) -> str:
         f"| Images without an unambiguous verified export | {data['missing_or_unverified_image_count']} | Their function counts are unknown |",
         '| Complete software reconstruction | Unknown | No complete semantic or source-equivalence denominator |',
         '| Hardware validation | Not measured here | See the separately maintained project hardware record |', '',
-        'These are separate measures. A written body can contain incomplete or incorrect pseudocode. Wrapper observations are excluded from this table. The [distribution scope audit](DISTRIBUTION_SCOPE_BEYOND_MAIN_IMAGES_2026-12-05.md) records bundled dependencies and resource layers outside this principal-image metric.', '',
+        'These are separate measures. A written body can contain incomplete or incorrect pseudocode. Wrapper observations are excluded from this table. The [distribution scope audit](DISTRIBUTION_SCOPE_BEYOND_MAIN_IMAGES_2026-12-05.md) records bundled dependencies and resource layers outside this principal-image metric. The [native export quality audit](NATIVE_EXPORT_QUALITY_2026-12-05.md) separately records section placement and overlapping pseudocode diagnostics; neither changes these provider-inventory denominators.', '',
         '| Application image | State | Native rows | Verified bodies | Failed / unavailable |',
         '|---|---|---:|---:|---:|',
     ]
