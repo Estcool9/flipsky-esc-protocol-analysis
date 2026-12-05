@@ -21,6 +21,11 @@ jobs:
           python-version: "3.11"
       - name: Restore compressed research artifacts
         run: python scripts/restore_payloads.py --root .
+      - name: Verify recovered realtime UI evidence package
+        run: |
+          python scripts/package_realtime_ui_contract.py --evidence analysis-data/realtime-ui-native-evidence-20261205.json --output-directory /tmp/realtime-ui-package
+          cmp analysis-data/realtime-ui-contract-20261205.json /tmp/realtime-ui-package/realtime-ui-contract-20261205.json
+          cmp analysis-data/realtime-ui-native-evidence-20261205.json.gz.b64 /tmp/realtime-ui-package/realtime-ui-native-evidence-20261205.json.gz.b64
       - name: Check generated progress dashboard
         run: python scripts/render_project_progress.py --root . --check
       - name: Rebuild parameter catalog

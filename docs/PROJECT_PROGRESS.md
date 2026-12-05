@@ -158,7 +158,7 @@ The following criteria guide future work. They are not retroactively claimed as 
 
 **Acceptance evidence:** Provide a reproducible desktop build, explicit family/version selection, read-only connection and telemetry, raw logging and replay, followed by version-scoped configuration and transport recovery.
 
-**Sources:** [Roadmap](../docs/ROADMAP.md) · [Offline capture contract](../docs/OFFLINE_CAPTURE_INTEGRATION.md)
+**Sources:** [Roadmap](../docs/ROADMAP.md) · [Offline capture contract](../docs/OFFLINE_CAPTURE_INTEGRATION.md) · [Bounded native realtime UI map](../docs/REALTIME_UI_STATIC_CONTRACT_2026-12-05.md)
 
 <a id="reproducibility"></a>
 
@@ -207,3 +207,4 @@ The generator uses only the Python standard library and local repository evidenc
 
 - **2026-12-05:** Replace the buried score table with a generated dashboard and explicit evidence/acceptance criteria. Preserve all historical weights and package estimates.
 - **2026-12-05:** Accepted four qualified Windows retries at T1848Z: 154026/154026 verified application body files, unchanged denominator and historical readiness. Added scoped CAN receive-association evidence; physical response identity remains open.
+- **2026-12-05:** Published a bounded native realtime UI map for five Windows builds: 90 named field tuples per build, with explicit unresolved calls and no whole-UI equivalence or readiness-score change.

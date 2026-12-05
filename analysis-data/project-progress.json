@@ -164,6 +164,10 @@
           [
             "Offline capture contract",
             "docs/OFFLINE_CAPTURE_INTEGRATION.md"
+          ],
+          [
+            "Bounded native realtime UI map",
+            "docs/REALTIME_UI_STATIC_CONTRACT_2026-12-05.md"
           ]
         ]
       },
@@ -223,6 +227,10 @@
     {
       "date": "2026-12-05",
       "change": "Accepted four qualified Windows retries at T1848Z: 154026/154026 verified application body files, unchanged denominator and historical readiness. Added scoped CAN receive-association evidence; physical response identity remains open."
+    },
+    {
+      "date": "2026-12-05",
+      "change": "Published a bounded native realtime UI map for five Windows builds: 90 named field tuples per build, with explicit unresolved calls and no whole-UI equivalence or readiness-score change."
     }
   ]
 }
