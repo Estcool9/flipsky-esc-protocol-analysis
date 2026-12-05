@@ -1,0 +1,34 @@
+{
+  "all_catalog_rows": 1152,
+  "catalog": {
+    "path": "/workspace/scratch/4cf0cd64bb45/repo/analysis-data/parameter-catalog.json",
+    "sha256": "e5c9642782a6befe1d50d1be12995b20c661b068e43d62b26ea3066b99448bdf",
+    "size_bytes": 959082
+  },
+  "changed_initializers": [],
+  "classification_after_binary32_narrowing": {
+    "maximum_dou": {
+      "normal": 679,
+      "positive_zero": 38
+    },
+    "minimum_dou": {
+      "normal": 229,
+      "positive_zero": 488
+    },
+    "value_dou": {
+      "normal": 695,
+      "positive_zero": 22
+    }
+  },
+  "da32_rows": 717,
+  "date": "2026-12-05",
+  "initializers_compared": 717,
+  "limitations": [
+    "Rows include repeated IDs across embedded profiles; this is not a hardware or unique-parameter denominator.",
+    "Initializer agreement does not prove that every value inside the declared min/max interval is supported.",
+    "This is an offline comparison with the previous struct.pack codec, not target-process execution."
+  ],
+  "schema_version": 1,
+  "script_sha256": "47aab526556faea4ad67450d82b8335ad2da2d87ca80df0f724c1cc80508b003",
+  "unsupported_initializers": []
+}
