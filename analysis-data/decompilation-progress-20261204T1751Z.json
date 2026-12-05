@@ -1,0 +1,540 @@
+{
+  "fresh_body_verification": false,
+  "hardware_coverage": "not-measured",
+  "images": [
+    {
+      "analysis_profile_digest": "6ad470d97abeee2ee20271a9343b98b6e3f48331a6ea9f26503f91e9fac8fbbf",
+      "export_inventory_fraction": {
+        "denominator": 14374,
+        "numerator": 14373,
+        "percent": 99.993043,
+        "unavailable_reasons": []
+      },
+      "id": "android-v1_6-arm64",
+      "index_rows": 15283,
+      "index_sha256": "2f705f4d242115b33f05f351b6972ed7745e0ef489b8624fe6e825219b5497ff",
+      "issues": [],
+      "measurement_sha256": "f140c5186b92d48696e553ef00360c1bdc16cf49e09fd8a65ed37c6e24fb4d6f",
+      "observed_at_utc": "2026-12-04T17:39:28.089630+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 909,
+        "failed": 1,
+        "written": 14373
+      },
+      "target_sha256": "7fba6a69f3719b70dfb7eee87c97e41aad2d8f48d1feec7058a0e5975a5ea2fc",
+      "written_files_with_text_markers": {
+        "Bad instruction": 909,
+        "Could not recover jumptable": 6,
+        "WARNING:": 3635,
+        "halt_baddata": 909
+      }
+    },
+    {
+      "analysis_profile_digest": "295391861e583f45fb7cf7b90e800f2b645b14da549800ad51352601a59d1a01",
+      "export_inventory_fraction": {
+        "denominator": 3980,
+        "numerator": 3980,
+        "percent": 100.0,
+        "unavailable_reasons": []
+      },
+      "id": "macos-v1_4",
+      "index_rows": 4858,
+      "index_sha256": "887d199b723cac8303ec501d29a0060334ba45a8a62002ed382f85948f17622e",
+      "issues": [],
+      "measurement_sha256": "773c9551ec198080a14cad7dc24ddc08d961764012dae6d937ce28064c82496d",
+      "observed_at_utc": "2026-12-04T17:15:58.402758+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 878,
+        "written": 3980
+      },
+      "target_sha256": "db439b3f3a5ac0da6ff75b6a05ca514ffe5cc5ac84b4b78a2f901d1353a64f65",
+      "written_files_with_text_markers": {
+        "Bad instruction": 130,
+        "Could not recover jumptable": 784,
+        "WARNING:": 1091,
+        "halt_baddata": 130
+      }
+    },
+    {
+      "analysis_profile_digest": "35dc08a05e81b95a2aa3caae57b1b50a471ae6e6534909655d77768db17141a0",
+      "export_inventory_fraction": {
+        "denominator": 13113,
+        "numerator": 13112,
+        "percent": 99.992374,
+        "unavailable_reasons": []
+      },
+      "id": "macos-v1_6",
+      "index_rows": 17456,
+      "index_sha256": "d4571fd950874f4a09fca3bcd30aaa71c3aff929e4f880d5c8d73fe8da1ac44f",
+      "issues": [],
+      "measurement_sha256": "d3b74892fd935ba267e64d8be077f30a4c14c3236b42a4f2e4b5bbab23c7ccbd",
+      "observed_at_utc": "2026-12-04T17:37:31.686869+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 4343,
+        "failed": 1,
+        "written": 13112
+      },
+      "target_sha256": "83679e6dbe8de7647c27e3eda1176c1ddc2f0bce85a2a40bef0dd23d37bf0b4f",
+      "written_files_with_text_markers": {
+        "Bad instruction": 131,
+        "Could not recover jumptable": 4241,
+        "WARNING:": 4701,
+        "halt_baddata": 131
+      }
+    },
+    {
+      "analysis_profile_digest": "bd2929b01a3229824f5a8932dceefe71f2bdf87b1eb7be8b1c6765bf39d4df57",
+      "export_inventory_fraction": {
+        "denominator": 3776,
+        "numerator": 3721,
+        "percent": 98.543432,
+        "unavailable_reasons": []
+      },
+      "id": "v16-20251014",
+      "index_rows": 3976,
+      "index_sha256": "77be04e8bc19940168f25f304c1341fb960d061dbaa4b4707c2ec4df3e8d48d5",
+      "issues": [],
+      "measurement_sha256": "9333c9c6c031ef4c2a0dcf040a9c804266df8d438aa6c9f7ff40c2f0362aa2fb",
+      "observed_at_utc": "2026-12-04T17:28:32.073020+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 200,
+        "failed": 55,
+        "written": 3721
+      },
+      "target_sha256": "1dc93bd84f4dab1a3ee7b3946fa0522c78fc870227523d8d5fe6d6e187ea2b07",
+      "written_files_with_text_markers": {
+        "Bad instruction": 513,
+        "Could not recover jumptable": 393,
+        "WARNING:": 1171,
+        "halt_baddata": 513
+      }
+    },
+    {
+      "analysis_profile_digest": "0335e77c4362c2e10d0c9465e8014b4b6d5df53d4e60cea6ac45be5c03a364e6",
+      "export_inventory_fraction": {
+        "denominator": 3792,
+        "numerator": 3736,
+        "percent": 98.523207,
+        "unavailable_reasons": []
+      },
+      "id": "v16-20260806",
+      "index_rows": 3992,
+      "index_sha256": "4984574f4aed9a90fe36e69e74b88ab765db1c335b30b6f0b2f83dc6c49a17bf",
+      "issues": [],
+      "measurement_sha256": "8a7c86b614a6e25d6c89034c28cdecb4a307b0706cd29869f1d9a983cff2c98c",
+      "observed_at_utc": "2026-12-04T17:13:17.480833+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 200,
+        "failed": 56,
+        "written": 3736
+      },
+      "target_sha256": "94cfd851a5ccce38b8c42c9f154128e10fa2906ce9efc9cddfa39c4a00361a03",
+      "written_files_with_text_markers": {
+        "Bad instruction": 484,
+        "Could not recover jumptable": 389,
+        "WARNING:": 1158,
+        "halt_baddata": 484
+      }
+    },
+    {
+      "analysis_profile_digest": "7707445c2417d46b91472df971c6fbf3392e3718da43fb9fa1e35dcfa72acfbb",
+      "export_inventory_fraction": {
+        "denominator": 3806,
+        "numerator": 3743,
+        "percent": 98.344719,
+        "unavailable_reasons": []
+      },
+      "id": "v16-20260912",
+      "index_rows": 4006,
+      "index_sha256": "51df4fe82ce55df2f1099d020a9234589506820006cb344303dd5fb33634cf34",
+      "issues": [],
+      "measurement_sha256": "4895df75775ecd054a8cd74276dd27a788ab5fdde682c0ff55a005bc3f40697e",
+      "observed_at_utc": "2026-12-04T17:31:44.679870+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 200,
+        "failed": 63,
+        "written": 3743
+      },
+      "target_sha256": "051d57a776782ae8daaeaa45179f9b568f7e89b4a78ab8dd8e558ecd3e53b968",
+      "written_files_with_text_markers": {
+        "Bad instruction": 504,
+        "Could not recover jumptable": 386,
+        "WARNING:": 1173,
+        "halt_baddata": 504
+      }
+    },
+    {
+      "analysis_profile_digest": "794b661d9302b9aaf4da524f36a83ecae620c565622da4e1919640fb90489151",
+      "export_inventory_fraction": {
+        "denominator": 3819,
+        "numerator": 3756,
+        "percent": 98.350353,
+        "unavailable_reasons": []
+      },
+      "id": "v17",
+      "index_rows": 4019,
+      "index_sha256": "05f28400cb8f90888f60ee72d6c707d77882471c2f3b77ef4df5421bf38190e6",
+      "issues": [],
+      "measurement_sha256": "88c8b5fee66581e61bba488dd1bff31e72335440b2d2cb3d41c9838d5597fb1b",
+      "observed_at_utc": "2026-12-04T17:11:19.843443+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 200,
+        "failed": 63,
+        "written": 3756
+      },
+      "target_sha256": "dba48a24cf8a65c16e752037ffa93407c0ebf9fa39883d03180db35bce557b38",
+      "written_files_with_text_markers": {
+        "Bad instruction": 495,
+        "Could not recover jumptable": 404,
+        "WARNING:": 1163,
+        "halt_baddata": 495
+      }
+    },
+    {
+      "analysis_profile_digest": "981951ed6893b372d9b0fd84cc972f63dee96b5112f47276ac9cf830df5a5c36",
+      "export_inventory_fraction": {
+        "denominator": 2874,
+        "numerator": 2870,
+        "percent": 99.860821,
+        "unavailable_reasons": []
+      },
+      "id": "windows-v1_1",
+      "index_rows": 3074,
+      "index_sha256": "e7c03dc4a45929a6b9b5d222d01699ff0be83b121f4cef2de314cc015d2c82ec",
+      "issues": [],
+      "measurement_sha256": "986ef5b5387ca718842f951bfec26145590f4dd480d331e5150f44e013ad5f8d",
+      "observed_at_utc": "2026-12-04T17:15:56.866671+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 200,
+        "failed": 4,
+        "written": 2870
+      },
+      "target_sha256": "36933cdc24993ccc3386ea30540046b7c0eb4b915280b7d4720f239f072727fc",
+      "written_files_with_text_markers": {
+        "Bad instruction": 26,
+        "Could not recover jumptable": 369,
+        "WARNING:": 552,
+        "halt_baddata": 26
+      }
+    },
+    {
+      "analysis_profile_digest": "03bcb8865abe8bbe9d4d1af6e7919896c2a870cf5420d755b84e9c84a0a147fb",
+      "export_inventory_fraction": {
+        "denominator": 2907,
+        "numerator": 2903,
+        "percent": 99.862401,
+        "unavailable_reasons": []
+      },
+      "id": "windows-v1_2",
+      "index_rows": 3107,
+      "index_sha256": "7dc715ba33623d8f1826a5022988af139698f3bc29e6163cd93e30152601e968",
+      "issues": [],
+      "measurement_sha256": "6057012361e7fc7543191239855a7099beb201377664e70bfda1177013063690",
+      "observed_at_utc": "2026-12-04T17:19:07.668275+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 200,
+        "failed": 4,
+        "written": 2903
+      },
+      "target_sha256": "646f54ec2a6c7b448920f9327d5bef248afdbe2de9b3c150c16e6df196776236",
+      "written_files_with_text_markers": {
+        "Bad instruction": 26,
+        "Could not recover jumptable": 368,
+        "WARNING:": 560,
+        "halt_baddata": 26
+      }
+    },
+    {
+      "analysis_profile_digest": "9a8653096c2a67f196cb29ffbe0f999cf4ce07cbea294d86491b59526a6c29b2",
+      "export_inventory_fraction": {
+        "denominator": 2920,
+        "numerator": 2910,
+        "percent": 99.657534,
+        "unavailable_reasons": []
+      },
+      "id": "windows-v1_3",
+      "index_rows": 3120,
+      "index_sha256": "f050dd9cdd082fed1c61419c946c1ad2085ef35336e625e82ff52cac24fd72d5",
+      "issues": [],
+      "measurement_sha256": "baead053249dd400b20a461c17e88b255ed907873cfa55af6a5aa7b328e2c4b2",
+      "observed_at_utc": "2026-12-04T17:19:05.042548+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 200,
+        "failed": 10,
+        "written": 2910
+      },
+      "target_sha256": "a11061dd9ae9e1b4d6ad7680b0881e3fd4ca4609a9abb745137d93e12528fe72",
+      "written_files_with_text_markers": {
+        "Bad instruction": 1,
+        "Could not recover jumptable": 374,
+        "WARNING:": 543,
+        "halt_baddata": 1
+      }
+    },
+    {
+      "analysis_profile_digest": "dc76f0e2f89ccc5a17931788f19a17dae4ac9fcb307908718820cb5e3feb24f8",
+      "export_inventory_fraction": {
+        "denominator": 2944,
+        "numerator": 2905,
+        "percent": 98.675272,
+        "unavailable_reasons": []
+      },
+      "id": "windows-v1_4-20240826",
+      "index_rows": 3144,
+      "index_sha256": "dbde5dd21621cb2f157545de7d4382dc017769060d309344427efd4b47278785",
+      "issues": [],
+      "measurement_sha256": "f2a65d23781007be738a320a22901b6a3ba9dbe31637f4eae52818b4f0e0ef73",
+      "observed_at_utc": "2026-12-04T17:23:13.677373+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 200,
+        "failed": 39,
+        "written": 2905
+      },
+      "target_sha256": "3c76e4cb9930583563eff1ab12179014a51e0509d49e93949ccb3f3a622f258f",
+      "written_files_with_text_markers": {
+        "Bad instruction": 2,
+        "Could not recover jumptable": 377,
+        "WARNING:": 545,
+        "halt_baddata": 2
+      }
+    },
+    {
+      "analysis_profile_digest": "d1f791896889215f94144058cc82a2b0f775274d069217160427245bb65d85b1",
+      "export_inventory_fraction": {
+        "denominator": 3752,
+        "numerator": 3659,
+        "percent": 97.521322,
+        "unavailable_reasons": []
+      },
+      "id": "windows-v1_5-20250511",
+      "index_rows": 3952,
+      "index_sha256": "e636829cdd725f92fe710f251d6cf2714ca81e91f35bc5215ff78bf97be3be9d",
+      "issues": [],
+      "measurement_sha256": "12b336ced0a791b6be03f73fb091421b2da0ecd80000558c02aafa2ab9b29a53",
+      "observed_at_utc": "2026-12-04T17:30:40.352869+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 200,
+        "failed": 93,
+        "written": 3659
+      },
+      "target_sha256": "6aff4ac60b4d0ed872b23acb397f53c5942622948f8dbfcbd0bc2a2a919b73b4",
+      "written_files_with_text_markers": {
+        "Bad instruction": 441,
+        "Could not recover jumptable": 381,
+        "WARNING:": 1099,
+        "halt_baddata": 441
+      }
+    },
+    {
+      "analysis_profile_digest": "f0b32e3ebee6e16b8f20210c8f13f95ba4c83d2bb3700550e85f32e6cb399344",
+      "export_inventory_fraction": {
+        "denominator": 1807,
+        "numerator": 1806,
+        "percent": 99.94466,
+        "unavailable_reasons": []
+      },
+      "id": "windows-v1_6-20260806-embedded-original",
+      "index_rows": 2744,
+      "index_sha256": "d6c686ca987e8db6c0c82c9e0f0cd7944215dc02337d48fe207f3c2162b6c4db",
+      "issues": [],
+      "measurement_sha256": "a18299431f96cc7b0dac5937884ccc1143fb78858fede46421206ff2cacf1d92",
+      "observed_at_utc": "2026-12-04T17:50:58.631578+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 937,
+        "failed": 1,
+        "written": 1806
+      },
+      "target_sha256": "2142b1e55b161e3638513b1ef2a2238c6d53e743bde199687c83afcc25329cef",
+      "written_files_with_text_markers": {
+        "Could not recover jumptable": 176,
+        "WARNING:": 264
+      }
+    },
+    {
+      "analysis_profile_digest": "57785bf83f404c1c479fe5717f775c21e53965f72641de86934af7d66e1ef9a2",
+      "export_inventory_fraction": {
+        "denominator": 1807,
+        "numerator": 1806,
+        "percent": 99.94466,
+        "unavailable_reasons": []
+      },
+      "id": "windows-v1_6-20260912-embedded-original",
+      "index_rows": 2744,
+      "index_sha256": "2fa71418eca21763509f83f3a7dff9da64b63dc77550bb3dfc78bf0deed891de",
+      "issues": [],
+      "measurement_sha256": "7b6b0834f0065ac037f72004069ebc43a724081a8ca2c334b7875d1212e132ce",
+      "observed_at_utc": "2026-12-04T17:51:02.236203+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 937,
+        "failed": 1,
+        "written": 1806
+      },
+      "target_sha256": "fa081ee4c8ae07025c27562b41cf66487312dc1cf2dbf2853d43f18d97244b61",
+      "written_files_with_text_markers": {
+        "Could not recover jumptable": 176,
+        "WARNING:": 264
+      }
+    },
+    {
+      "analysis_profile_digest": "b1b804f5100fed6b9b0f45e1166d71dc86deef3a141f64eea214faa2de0197f2",
+      "export_inventory_fraction": {
+        "denominator": 1829,
+        "numerator": 1828,
+        "percent": 99.945325,
+        "unavailable_reasons": []
+      },
+      "id": "windows-v1_7-embedded-original",
+      "index_rows": 2772,
+      "index_sha256": "e4edc32a7ff267f91f774ed52a9f70431506d941ab6c867c1ff3c8c836c4b723",
+      "issues": [],
+      "measurement_sha256": "b337dd93e6240dc7b6f27900112e6ccb30966878df2fc29e35ccc2dfffdcd4b4",
+      "observed_at_utc": "2026-12-04T17:44:36.995036+00:00",
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "semantic_coverage": "unknown",
+      "status_counts": {
+        "external": 943,
+        "failed": 1,
+        "written": 1828
+      },
+      "target_sha256": "e0cb1d84b8e2ee836c0a52270e07ee8c6038f4710a5b950b6dfea1bb2394911c",
+      "written_files_with_text_markers": {
+        "Could not recover jumptable": 176,
+        "WARNING:": 263
+      }
+    }
+  ],
+  "issues": [],
+  "jobs_without_successful_export_observation": [
+    {
+      "id": "android-v1_6-arm32",
+      "receipt_sha256": "f80bbdc7e0fe109e450f851758f3f58fa672935717b0cb07eda6094d45656847",
+      "state": "provider_error"
+    }
+  ],
+  "limitations": [
+    "Input measurement hashes and counts are checked for consistency, not independently re-observed from remote bytes.",
+    "Denominators exclude declared external functions; thunks and every other provider-discovered native row remain included.",
+    "Distinct versions, wrappers and extracted native images are counted separately; their functions may overlap.",
+    "Inventory exhaustion does not establish complete code discovery, source reconstruction or semantic correctness.",
+    "Warning-marker counts overlap and do not measure the fraction of correct or usable pseudocode."
+  ],
+  "metric": "measured-export-files-over-listed-provider-native-inventories",
+  "observation_consolidated_at_utc": "2026-12-04T17:51:37.385379+00:00",
+  "pending_job_receipts": [
+    {
+      "id": "windows-v1_5-20250511-restored",
+      "state": "started"
+    },
+    {
+      "id": "windows-v1_6-20251014-restored",
+      "state": "started"
+    }
+  ],
+  "schema_version": 1,
+  "semantic_coverage": "unknown",
+  "source_manifest_sha256": "d35a508d5d16700e66ddfb2181dd949d20abfb2b93933116e9275e42a08278e8",
+  "totals": {
+    "distinct_target_provider_profiles": 15,
+    "export_inventory_fraction": {
+      "denominator": 67500,
+      "numerator": 67108,
+      "percent": 99.419259,
+      "unavailable_reasons": []
+    },
+    "external_inventory_rows": 10747,
+    "failed_rows": 392,
+    "image_count": 15,
+    "native_inventory_rows": 67500,
+    "unavailable_rows": 0,
+    "verified_written_files": 67108
+  },
+  "whole_project_percent": null
+}
