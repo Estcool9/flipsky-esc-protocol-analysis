@@ -34,8 +34,8 @@ This marker validation is distinct from firmware authorization, which uses a UUI
 
 | Outer `valType` | `valueTET` | Native reader | Decoded representation |
 |---:|---:|---|---|
-| 1 | 7 | `FUN_0049D540(evalScl)` | signed int16 ÷ scale |
-| 1 | 8 | `FUN_0049D510(evalScl)` | signed int32 ÷ scale |
+| 1 | 7 | `FUN_0049D540(valDouScl)` | signed int16 ÷ scale |
+| 1 | 8 | `FUN_0049D510(valDouScl)` | signed int32 ÷ scale |
 | 1 | 9 | `FUN_0049D570()` | DA32 BE; finite normal/zero domain validated by the offline decoder |
 | 2 | 1 | `FUN_0049D370()` | unsigned byte |
 | 2 | 2 | `FUN_0049D330()` | signed byte |
@@ -56,7 +56,7 @@ Added to `scripts/ftesc_setup_serializer.py`:
 The decoder:
 - validates the 32-bit marker;
 - consumes values in the exact `ValueSeque` order;
-- uses `valType`, `valueTET` and `evalScl` from the selected XML resource;
+- uses `valType`, `valueTET` and `valDouScl` from the selected XML resource;
 - returns `value_dou` for floating entries and `value_int` for integer/byte entries;
 - allows a caller to decode an optional second block from the returned `next_offset`.
 

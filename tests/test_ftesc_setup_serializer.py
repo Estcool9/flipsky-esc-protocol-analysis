@@ -6,25 +6,25 @@ from scripts.ftesc_setup_serializer import SetupValueError, decode_profile_block
 
 class SetupValueSerializerTests(unittest.TestCase):
     def test_float_tet_7_scaled_signed_16(self):
-        self.assertEqual(encode_setup_value(val_type=1, value_tet=7, value_dou=-1.25, eval_scl=100),
+        self.assertEqual(encode_setup_value(val_type=1, value_tet=7, value_dou=-1.25, wire_scl=100),
                          struct.pack(">h", -125))
 
     def test_float_tet_7_rounds_away_from_zero(self):
-        self.assertEqual(encode_setup_value(val_type=1, value_tet=7, value_dou=1.235, eval_scl=100),
+        self.assertEqual(encode_setup_value(val_type=1, value_tet=7, value_dou=1.235, wire_scl=100),
                          struct.pack(">h", 124))
 
     def test_float_tet_7_negative_halfway_rounds_away_from_zero(self):
-        self.assertEqual(encode_setup_value(val_type=1, value_tet=7, value_dou=-1.235, eval_scl=100),
+        self.assertEqual(encode_setup_value(val_type=1, value_tet=7, value_dou=-1.235, wire_scl=100),
                          struct.pack(">h", -124))
-        self.assertEqual(encode_setup_value(val_type=1, value_tet=7, value_dou=-1.234, eval_scl=100),
+        self.assertEqual(encode_setup_value(val_type=1, value_tet=7, value_dou=-1.234, wire_scl=100),
                          struct.pack(">h", -123))
 
     def test_float_tet_8_negative_halfway_rounds_away_from_zero(self):
-        self.assertEqual(encode_setup_value(val_type=1, value_tet=8, value_dou=-12.5, eval_scl=1),
+        self.assertEqual(encode_setup_value(val_type=1, value_tet=8, value_dou=-12.5, wire_scl=1),
                          struct.pack(">i", -13))
 
     def test_float_tet_8_scaled_signed_32(self):
-        self.assertEqual(encode_setup_value(val_type=1, value_tet=8, value_dou=12.5, eval_scl=1000),
+        self.assertEqual(encode_setup_value(val_type=1, value_tet=8, value_dou=12.5, wire_scl=1000),
                          struct.pack(">i", 12500))
 
     def test_float_tet_9_normal_value_big_endian(self):
@@ -142,11 +142,11 @@ class SetupValueSerializerTests(unittest.TestCase):
         with self.assertRaises(SetupValueError):
             encode_setup_value(val_type=2, value_tet=3, value_int=65536)
         with self.assertRaises(SetupValueError):
-            encode_setup_value(val_type=1, value_tet=7, value_dou=1000, eval_scl=100)
+            encode_setup_value(val_type=1, value_tet=7, value_dou=1000, wire_scl=100)
 
     def test_rejects_non_finite_scaled_values(self):
         with self.assertRaises(SetupValueError):
-            encode_setup_value(val_type=1, value_tet=7, value_dou=float("inf"), eval_scl=1)
+            encode_setup_value(val_type=1, value_tet=7, value_dou=float("inf"), wire_scl=1)
 
 
 if __name__ == "__main__":

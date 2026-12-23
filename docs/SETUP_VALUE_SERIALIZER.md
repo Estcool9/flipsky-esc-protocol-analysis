@@ -34,7 +34,7 @@ The extracted `ValueSetups` XML resources contain:
 - `value_int`;
 - `value_dou`.
 
-The serializer's outer discriminator matches the XML `valType` domain. Its inner discriminator at metadata offset `+0x48` matches the observed `valueTET` domain; the scaling field at `+0x50` is used as the multiplier for scaled floating values and matches `evalScl`.
+The serializer's outer discriminator matches the XML `valType` domain. Its inner discriminator at metadata offset `+0x48` matches the observed `valueTET` domain; the scaling field at `+0x50` is used as the multiplier for scaled floating values. It holds `valDouScl`; `evalScl` is stored at `+0x60` and only scales the display (corrected 2026-12-24, see [the ledger](PROTOCOL_LEDGER_2026-12-24.md)).
 
 Observed XML `(valType, valueTET)` pairs across the 736 catalog rows:
 
@@ -57,8 +57,8 @@ Counts are across profile variants, so the same logical parameter may occur in s
 
 | Outer `valType` | Inner `valueTET` | Source value | Native writer | Encoded form |
 |---:|---:|---|---|---|
-| 1 | 7 | `value_dou × evalScl`, rounded | `FUN_0049D1E0` → `FUN_0049CE50` | signed 16-bit BE |
-| 1 | 8 | `value_dou × evalScl`, rounded | `FUN_0049D150` → `FUN_0049CFB0` | signed 32-bit BE |
+| 1 | 7 | `value_dou × valDouScl`, rounded | `FUN_0049D1E0` → `FUN_0049CE50` | signed 16-bit BE |
+| 1 | 8 | `value_dou × valDouScl`, rounded | `FUN_0049D150` → `FUN_0049CFB0` | signed 32-bit BE |
 | 1 | 9 | `value_dou` cast to float | `FUN_0049D270` → `FUN_0049D080` | DA32 BE; finite normal/zero domain, encoded zero canonicalized |
 | 2 | 1 | `value_int` | `FUN_0049CE40` | unsigned byte |
 | 2 | 2 | `value_int` | `FUN_0049CE40` | signed byte (native reader) |
