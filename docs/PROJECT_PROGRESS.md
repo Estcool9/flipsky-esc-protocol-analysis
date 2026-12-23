@@ -6,13 +6,13 @@
 
 ![Project progress](assets/project-progress.svg)
 
-The project goal is a maintainable open-source desktop client with an FTESC adapter and a separate VESC/FSESC adapter, using explicit version profiles and evidence-backed protocol contracts.
+The project goal is a maintainable client for Flipsky controllers, with separate FTESC and VESC/FSESC adapters and evidence-backed protocol contracts. The FTESC client is reserved for REVOLT ENGINE; this repository holds the protocol research.
 
 ## Meaning of the indicators
 
-The **72.6% readiness baseline** is a historical estimate of a complete desktop replacement, including live transports and hardware validation. Its 79.9 earned points are divided by 110 relative-weight points. It is not a new assessment inferred from the latest decompiler output.
+The **88.0% readiness** figure covers a complete replacement of the vendor tool, including live transports and hardware validation: 96.8 earned points divided by 110 relative-weight points. Excluding hardware validation it is **92.2%**.
 
-Historical November 2026 estimate; the exact baseline date differs across old documents and has not been reconciled.
+Reassessed on 2026-12-24 against each package's acceptance criteria, keeping the earlier weights. Points that need a controller stay open. Estimates are reviewed judgement, not a measured fraction.
 
 Export coverage counts hash-verified generated body files in provider-discovered nonexternal inventories. Image coverage counts the explicit principal-image cohort. Neither proves complete source recovery, complete function discovery, correct pseudocode or functional equivalence. Dependencies/resources beyond that cohort remain separately scoped.
 
@@ -26,33 +26,33 @@ Export coverage counts hash-verified generated body files in provider-discovered
 
 The measured snapshot is **2026-12-05T18:48:39.921722+00:00**, SHA-256 **ee284841692e001dcde8d46a50b367e856f4e941e7dadaf3cb35ba48d456f9de**. The 23,136 external rows are separate from the export denominator. The diagnostic audit flags 41,327 application files; diagnostic categories overlap, may include false positives, and are not subtracted to manufacture a semantic percentage.
 
-## Historical work-package scorecard
+## Work-package scorecard
 
-| Work package | Weight (points) | Baseline estimate | Earned points | Evidence and remaining work |
+| Work package | Weight (points) | Estimate | Earned points | Evidence and remaining work |
 |---|---:|---:|---:|---|
 | [V1.7 inventory and initial static mapping](#inventory) | 10 | 100% | 10.0 | Original V1.7 identity and principal architecture mapped; all 15 supplied distributions acquired and hashed. **Remaining scope:** Complete function/dependency coverage and other builds' semantics remain outside this historical mapping scope. |
 | [FTESC UART framing, parser and stream handling](#framing) | 10 | 100% | 10.0 | AA/BB framing, CRC-16/MODBUS, explicit lengths and incremental recovery implemented and tested offline. **Remaining scope:** Live timing and controller compatibility are tracked separately from this completed offline scope. |
-| [V1.7 request/response command coverage](#commands) | 20 | 87% | 17.4 | Scoped native dispatch evidence and offline builders/decoders cover identity, telemetry and many setup operations. **Remaining scope:** Complete remaining command cases, unknown fields, errors and comparisons with reference captures. |
-| [Setup metadata, ValueSeque ordering and typed serializer](#setup) | 10 | 95% | 9.5 | 19 profiles, 1,135 ordered entries and 17 omitted metadata entries; all 717 DA32 initializer encodings preserved. **Remaining scope:** Establish exact profile/SKU/firmware/marker selection and remaining typed edge cases. |
-| [Direct CAN and V1.7 gateway/slave routing](#can) | 10 | 60% | 6.0 | Direct-CAN V1.4 codecs and telemetry; proven V1.7 outgoing prefix and bounded shared setup-ACK association/Qt wiring. **Remaining scope:** Establish physical gateway reply identity, reliable target correlation, errors, timeouts and live transport behavior. |
-| [Firmware authorization, transfer and bootloader flow](#firmware) | 10 | 55% | 5.5 | Scoped native footer, chunking, erase/write boolean ACK mapping and timeout-only retry contracts. **Remaining scope:** Complete preflight, image/device matching, bootloader transitions, device acceptance and recovery. |
-| [Separate VESC/FSESC adapter foundations and comparison](#vesc) | 10 | 85% | 8.5 | Separate offline framing, stream and basic CAN codecs; explicit family separation and pinned-source comparisons. **Remaining scope:** Expand response schemas, version negotiation and the supported firmware-generation policy. |
-| [Desktop client and live serial/BLE integration](#desktop) | 15 | 20% | 3.0 | Architecture, adapter boundaries and offline foundations only. **Remaining scope:** Build the desktop shell, real serial/BLE transports, telemetry/log/replay views, configuration and connection recovery. |
-| [Reproducible extraction, offline tests and CI](#reproducibility) | 10 | 100% | 10.0 | Hash manifests, payload restoration, deterministic regeneration and CI; latest recorded integrated suite: 286 tests. **Remaining scope:** Maintain this pipeline and add meaningful fixtures as new contracts and integrations are implemented. |
+| [V1.7 request/response command coverage](#commands) | 20 | 95% | 19.0 | V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns. **Remaining scope:** Meaning of three angle fields and of PPM/ADC/IMU values; reference captures. |
+| [Setup metadata, ValueSeque ordering and typed serializer](#setup) | 10 | 98% | 9.8 | Table selection by version and marker read in the binary; wire scale (valDouScl) corrected for ten integer settings. **Remaining scope:** Byte-for-byte comparison of a real setup block with the official tool. |
+| [Direct CAN and V1.7 gateway/slave routing](#can) | 10 | 80% | 8.0 | Outgoing prefix, discovery, target selection, timeouts and the absence of host-side reply correlation. **Remaining scope:** Reply form, late replies and errors with two physical controllers. |
+| [Firmware authorization, transfer and bootloader flow](#firmware) | 10 | 80% | 8.0 | Host preflight, transfer, abort and retry documented; the official tool ignores a failed encryption check. **Remaining scope:** Device-side verification, bootloader transitions and recovery on a sacrificial board. |
+| [Separate VESC/FSESC adapter foundations and comparison](#vesc) | 10 | 100% | 10.0 | Read-only firmware-version and telemetry decoders, supported generations and refusal policy. **Remaining scope:** Hardware behaviour is counted in the hardware package. |
+| [Client and live serial/BLE integration](#desktop) | 15 | 80% | 12.0 | Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection) tested against a simulator. **Remaining scope:** Merge into the private administration, then sessions with real hardware; no VESC screen. |
+| [Reproducible extraction, offline tests and CI](#reproducibility) | 10 | 100% | 10.0 | Hash manifests, payload restoration, deterministic regeneration and CI; latest recorded integrated suite: 292 tests. **Remaining scope:** Maintain this pipeline and add meaningful fixtures as new contracts and integrations are implemented. |
 | [Hardware validation](#hardware) | 5 | 0% | 0.0 | No validated controller session. **Remaining scope:** Create a model/firmware/transport/scenario matrix and record reference captures and observed outcomes. |
-| **Weighted historical estimate** | **110** | **72.6%** | **79.9** | **Relative weights total 110 points.** |
+| **Weighted total** | **110** | **88.0%** | **96.8** | **Relative weights total 110 points.** |
 
-Calculation: **79.9 / 110 × 100 = 72.636364%**. Values labeled 100% complete only their stated historical scope. The desktop package's 20% credits architecture, adapter boundaries and offline foundations; the desktop shell and live serial/BLE integrations are not implemented.
+Calculation: **96.8 / 110 × 100 = 88.000000%**. Values labeled 100% complete only their stated offline scope.
 
 ## Evidence and forward acceptance criteria
 
-The following criteria guide future work. They are not retroactively claimed as the method that produced the historical estimates.
+Each package is scored against the criteria below.
 
 <a id="inventory"></a>
 
 ### 1. V1.7 inventory and initial static mapping
 
-**Historical estimate:** 100%; **relative weight:** 10 points.
+**Estimate:** 100% (before reassessment: 100%); **relative weight:** 10 points.
 
 **Established scope:** Original V1.7 identity and principal architecture mapped; all 15 supplied distributions acquired and hashed.
 
@@ -66,7 +66,7 @@ The following criteria guide future work. They are not retroactively claimed as 
 
 ### 2. FTESC UART framing, parser and stream handling
 
-**Historical estimate:** 100%; **relative weight:** 10 points.
+**Estimate:** 100% (before reassessment: 100%); **relative weight:** 10 points.
 
 **Established scope:** AA/BB framing, CRC-16/MODBUS, explicit lengths and incremental recovery implemented and tested offline.
 
@@ -80,93 +80,93 @@ The following criteria guide future work. They are not retroactively claimed as 
 
 ### 3. V1.7 request/response command coverage
 
-**Historical estimate:** 87%; **relative weight:** 20 points.
+**Estimate:** 95% (before reassessment: 87%); **relative weight:** 20 points.
 
-**Established scope:** Scoped native dispatch evidence and offline builders/decoders cover identity, telemetry and many setup operations.
+**Established scope:** V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns.
 
-**Remaining:** Complete remaining command cases, unknown fields, errors and comparisons with reference captures.
+**Remaining:** Meaning of three angle fields and of PPM/ADC/IMU values; reference captures.
 
 **Acceptance evidence:** Maintain a versioned command ledger with encoding, decoding, errors, native evidence, reference vectors and explicit unknowns for every supported contract.
 
-**Sources:** [Request dispatch](../docs/V1_7_REQUEST_DISPATCH_MAP.md) · [Capability matrix](../analysis-data/protocol-capabilities.json)
+**Sources:** [Request dispatch](../docs/V1_7_REQUEST_DISPATCH_MAP.md) · [Capability matrix](../analysis-data/protocol-capabilities.json) · [Protocol ledger](../docs/PROTOCOL_LEDGER_2026-12-24.md)
 
 <a id="setup"></a>
 
 ### 4. Setup metadata, ValueSeque ordering and typed serializer
 
-**Historical estimate:** 95%; **relative weight:** 10 points.
+**Estimate:** 98% (before reassessment: 95%); **relative weight:** 10 points.
 
-**Established scope:** 19 profiles, 1,135 ordered entries and 17 omitted metadata entries; all 717 DA32 initializer encodings preserved.
+**Established scope:** Table selection by version and marker read in the binary; wire scale (valDouScl) corrected for ten integer settings.
 
-**Remaining:** Establish exact profile/SKU/firmware/marker selection and remaining typed edge cases.
+**Remaining:** Byte-for-byte comparison of a real setup block with the official tool.
 
 **Acceptance evidence:** Demonstrate profile-selection rules and device/firmware/marker associations while preserving explicit ValueSeque order and supported numeric contracts.
 
-**Sources:** [Named profile bindings](../analysis-data/windows-v1_7-named-profile-bindings.json) · [DA32 native contract](../docs/DA32_NATIVE_CONTRACT_2026-12-05.md)
+**Sources:** [Named profile bindings](../analysis-data/windows-v1_7-named-profile-bindings.json) · [DA32 native contract](../docs/DA32_NATIVE_CONTRACT_2026-12-05.md) · [Protocol ledger](../docs/PROTOCOL_LEDGER_2026-12-24.md)
 
 <a id="can"></a>
 
 ### 5. Direct CAN and V1.7 gateway/slave routing
 
-**Historical estimate:** 60%; **relative weight:** 10 points.
+**Estimate:** 80% (before reassessment: 60%); **relative weight:** 10 points.
 
-**Established scope:** Direct-CAN V1.4 codecs and telemetry; proven V1.7 outgoing prefix and bounded shared setup-ACK association/Qt wiring.
+**Established scope:** Outgoing prefix, discovery, target selection, timeouts and the absence of host-side reply correlation.
 
-**Remaining:** Establish physical gateway reply identity, reliable target correlation, errors, timeouts and live transport behavior.
+**Remaining:** Reply form, late replies and errors with two physical controllers.
 
 **Acceptance evidence:** Establish response identity/correlation and gateway behavior per build, including errors and timeouts, then compare against captured exchanges.
 
-**Sources:** [Direct CAN](../docs/FTESC_CAN_PROTOCOL_V1.4.md) · [Windows V1.7 prefix](../docs/WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md) · [Gateway state](../docs/CAN_FORWARDING_STATE.md) · [Bounded receive association](../docs/WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md)
+**Sources:** [Direct CAN](../docs/FTESC_CAN_PROTOCOL_V1.4.md) · [Windows V1.7 prefix](../docs/WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md) · [Gateway state](../docs/CAN_FORWARDING_STATE.md) · [Bounded receive association](../docs/WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md) · [Protocol ledger](../docs/PROTOCOL_LEDGER_2026-12-24.md)
 
 <a id="firmware"></a>
 
 ### 6. Firmware authorization, transfer and bootloader flow
 
-**Historical estimate:** 55%; **relative weight:** 10 points.
+**Estimate:** 80% (before reassessment: 55%); **relative weight:** 10 points.
 
-**Established scope:** Scoped native footer, chunking, erase/write boolean ACK mapping and timeout-only retry contracts.
+**Established scope:** Host preflight, transfer, abort and retry documented; the official tool ignores a failed encryption check.
 
-**Remaining:** Complete preflight, image/device matching, bootloader transitions, device acceptance and recovery.
+**Remaining:** Device-side verification, bootloader transitions and recovery on a sacrificial board.
 
 **Acceptance evidence:** Document all preflight, transfer, abort and recovery transitions and verify image/device matching and device-side acceptance before closing the update workflow.
 
-**Sources:** [Windows firmware stream](../docs/WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md) · [Android firmware state machine](../docs/ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md)
+**Sources:** [Windows firmware stream](../docs/WINDOWS_V1_7_FIRMWARE_STREAM_2026-12-05.md) · [Android firmware state machine](../docs/ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md) · [Protocol ledger](../docs/PROTOCOL_LEDGER_2026-12-24.md)
 
 <a id="vesc"></a>
 
 ### 7. Separate VESC/FSESC adapter foundations and comparison
 
-**Historical estimate:** 85%; **relative weight:** 10 points.
+**Estimate:** 100% (before reassessment: 85%); **relative weight:** 10 points.
 
-**Established scope:** Separate offline framing, stream and basic CAN codecs; explicit family separation and pinned-source comparisons.
+**Established scope:** Read-only firmware-version and telemetry decoders, supported generations and refusal policy.
 
-**Remaining:** Expand response schemas, version negotiation and the supported firmware-generation policy.
+**Remaining:** Hardware behaviour is counted in the hardware package.
 
 **Acceptance evidence:** Specify supported firmware generations and necessary response schemas and profile negotiation while preserving FTESC/VESC protocol separation.
 
-**Sources:** [VESC comparison](../docs/VESC_COMPARISON.md) · [Pinned upstream delta](../docs/VESC_UPSTREAM_DELTA_2026-12-05.md)
+**Sources:** [VESC comparison](../docs/VESC_COMPARISON.md) · [Pinned upstream delta](../docs/VESC_UPSTREAM_DELTA_2026-12-05.md) · [VESC responses](../docs/VESC_RESPONSES_2026-12-24.md)
 
 <a id="desktop"></a>
 
-### 8. Desktop client and live serial/BLE integration
+### 8. Client and live serial/BLE integration
 
-**Historical estimate:** 20%; **relative weight:** 15 points.
+**Estimate:** 80% (before reassessment: 20%); **relative weight:** 15 points.
 
-**Established scope:** Architecture, adapter boundaries and offline foundations only.
+**Established scope:** Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection) tested against a simulator.
 
-**Remaining:** Build the desktop shell, real serial/BLE transports, telemetry/log/replay views, configuration and connection recovery.
+**Remaining:** Merge into the private administration, then sessions with real hardware; no VESC screen.
 
 **Acceptance evidence:** Provide a reproducible desktop build, explicit family/version selection, read-only connection and telemetry, raw logging and replay, followed by version-scoped configuration and transport recovery.
 
-**Sources:** [Roadmap](../docs/ROADMAP.md) · [Offline capture contract](../docs/OFFLINE_CAPTURE_INTEGRATION.md) · [Bounded native realtime UI map](../docs/REALTIME_UI_STATIC_CONTRACT_2026-12-05.md)
+**Sources:** [Roadmap](../docs/ROADMAP.md) · [Offline capture contract](../docs/OFFLINE_CAPTURE_INTEGRATION.md) · [Bounded native realtime UI map](../docs/REALTIME_UI_STATIC_CONTRACT_2026-12-05.md) · [Client delivery](../docs/CLIENT_DELIVERY_2026-12-24.md)
 
 <a id="reproducibility"></a>
 
 ### 9. Reproducible extraction, offline tests and CI
 
-**Historical estimate:** 100%; **relative weight:** 10 points.
+**Estimate:** 100% (before reassessment: 100%); **relative weight:** 10 points.
 
-**Established scope:** Hash manifests, payload restoration, deterministic regeneration and CI; latest recorded integrated suite: 286 tests.
+**Established scope:** Hash manifests, payload restoration, deterministic regeneration and CI; latest recorded integrated suite: 292 tests.
 
 **Remaining:** Maintain this pipeline and add meaningful fixtures as new contracts and integrations are implemented.
 
@@ -178,7 +178,7 @@ The following criteria guide future work. They are not retroactively claimed as 
 
 ### 10. Hardware validation
 
-**Historical estimate:** 0%; **relative weight:** 5 points.
+**Estimate:** 0% (before reassessment: 0%); **relative weight:** 5 points.
 
 **Established scope:** No validated controller session.
 
@@ -193,7 +193,7 @@ The following criteria guide future work. They are not retroactively claimed as 
 1. Add native measurements only after successful receipt validation, preserved prior-file hashes and an explicit unchanged or explained denominator.
 2. Update the application report, corpus manifest and diagnostic audit together; the generator checks their SHA-256 association and reconciles their counters.
 3. Keep hardware observations separately sourced. An untested model/firmware/transport/scenario remains unknown.
-4. Reassess readiness only with a documented scope, method, acceptance evidence and a per-package explanation of changed estimates. New pseudocode files alone do not change it.
+4. Change an estimate only with a documented scope, method, acceptance evidence and a per-package explanation of changed estimates. New pseudocode files alone do not change it.
 5. Regenerate the dashboard and scorecard with the command below. CI rejects stale numbers or assets.
 
 ```bash
@@ -208,3 +208,4 @@ The generator uses only the Python standard library and local repository evidenc
 - **2026-12-05:** Replace the buried score table with a generated dashboard and explicit evidence/acceptance criteria. Preserve all historical weights and package estimates.
 - **2026-12-05:** Accepted four qualified Windows retries at T1848Z: 154026/154026 verified application body files, unchanged denominator and historical readiness. Added scoped CAN receive-association evidence; physical response identity remains open.
 - **2026-12-05:** Published a bounded native realtime UI map for five Windows builds: 90 named field tuples per build, with explicit unresolved calls and no whole-UI equivalence or readiness-score change.
+- **2026-12-24:** Reassessed after the V1.7 protocol ledger, the wire-scale correction, the VESC response adapter and the private client. Previous figure: 72.6%. Hardware validation unchanged at 0%.

@@ -1,11 +1,10 @@
 {
   "schema_version": 1,
-  "displayed_on": "2026-12-05",
-  "goal": "The project goal is a maintainable open-source desktop client with an FTESC adapter and a separate VESC/FSESC adapter, using explicit version profiles and evidence-backed protocol contracts.",
+  "displayed_on": "2026-12-24",
+  "goal": "The project goal is a maintainable client for Flipsky controllers, with separate FTESC and VESC/FSESC adapters and evidence-backed protocol contracts. The FTESC client is reserved for REVOLT ENGINE; this repository holds the protocol research.",
   "readiness": {
-    "assessment_kind": "historical_estimate",
-    "baseline_date_note": "Historical November 2026 estimate; the exact baseline date differs across old documents and has not been reconciled.",
-    "policy": "Do not change readiness estimates from export counts. Any reassessment must state its scope, acceptance evidence, method, and changes from this baseline.",
+    "assessment_kind": "reassessment",
+    "policy": "Do not change readiness estimates from export counts. Any reassessment must state its scope, acceptance evidence, method and changes.",
     "packages": [
       {
         "id": "inventory",
@@ -24,7 +23,8 @@
             "Distribution scope",
             "docs/DISTRIBUTION_SCOPE_BEYOND_MAIN_IMAGES_2026-12-05.md"
           ]
-        ]
+        ],
+        "previous_percent": 100
       },
       {
         "id": "framing",
@@ -43,15 +43,16 @@
             "Receive buffer",
             "docs/RECEIVE_BUFFER_STATE.md"
           ]
-        ]
+        ],
+        "previous_percent": 100
       },
       {
         "id": "commands",
         "label": "V1.7 request/response command coverage",
         "weight_points": 20,
-        "baseline_percent": 87,
-        "completed": "Scoped native dispatch evidence and offline builders/decoders cover identity, telemetry and many setup operations.",
-        "remaining": "Complete remaining command cases, unknown fields, errors and comparisons with reference captures.",
+        "baseline_percent": 95,
+        "completed": "V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns.",
+        "remaining": "Meaning of three angle fields and of PPM/ADC/IMU values; reference captures.",
         "acceptance": "Maintain a versioned command ledger with encoding, decoding, errors, native evidence, reference vectors and explicit unknowns for every supported contract.",
         "evidence": [
           [
@@ -61,16 +62,21 @@
           [
             "Capability matrix",
             "analysis-data/protocol-capabilities.json"
+          ],
+          [
+            "Protocol ledger",
+            "docs/PROTOCOL_LEDGER_2026-12-24.md"
           ]
-        ]
+        ],
+        "previous_percent": 87
       },
       {
         "id": "setup",
         "label": "Setup metadata, ValueSeque ordering and typed serializer",
         "weight_points": 10,
-        "baseline_percent": 95,
-        "completed": "19 profiles, 1,135 ordered entries and 17 omitted metadata entries; all 717 DA32 initializer encodings preserved.",
-        "remaining": "Establish exact profile/SKU/firmware/marker selection and remaining typed edge cases.",
+        "baseline_percent": 98,
+        "completed": "Table selection by version and marker read in the binary; wire scale (valDouScl) corrected for ten integer settings.",
+        "remaining": "Byte-for-byte comparison of a real setup block with the official tool.",
         "acceptance": "Demonstrate profile-selection rules and device/firmware/marker associations while preserving explicit ValueSeque order and supported numeric contracts.",
         "evidence": [
           [
@@ -80,16 +86,21 @@
           [
             "DA32 native contract",
             "docs/DA32_NATIVE_CONTRACT_2026-12-05.md"
+          ],
+          [
+            "Protocol ledger",
+            "docs/PROTOCOL_LEDGER_2026-12-24.md"
           ]
-        ]
+        ],
+        "previous_percent": 95
       },
       {
         "id": "can",
         "label": "Direct CAN and V1.7 gateway/slave routing",
         "weight_points": 10,
-        "baseline_percent": 60,
-        "completed": "Direct-CAN V1.4 codecs and telemetry; proven V1.7 outgoing prefix and bounded shared setup-ACK association/Qt wiring.",
-        "remaining": "Establish physical gateway reply identity, reliable target correlation, errors, timeouts and live transport behavior.",
+        "baseline_percent": 80,
+        "completed": "Outgoing prefix, discovery, target selection, timeouts and the absence of host-side reply correlation.",
+        "remaining": "Reply form, late replies and errors with two physical controllers.",
         "acceptance": "Establish response identity/correlation and gateway behavior per build, including errors and timeouts, then compare against captured exchanges.",
         "evidence": [
           [
@@ -107,16 +118,21 @@
           [
             "Bounded receive association",
             "docs/WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md"
+          ],
+          [
+            "Protocol ledger",
+            "docs/PROTOCOL_LEDGER_2026-12-24.md"
           ]
-        ]
+        ],
+        "previous_percent": 60
       },
       {
         "id": "firmware",
         "label": "Firmware authorization, transfer and bootloader flow",
         "weight_points": 10,
-        "baseline_percent": 55,
-        "completed": "Scoped native footer, chunking, erase/write boolean ACK mapping and timeout-only retry contracts.",
-        "remaining": "Complete preflight, image/device matching, bootloader transitions, device acceptance and recovery.",
+        "baseline_percent": 80,
+        "completed": "Host preflight, transfer, abort and retry documented; the official tool ignores a failed encryption check.",
+        "remaining": "Device-side verification, bootloader transitions and recovery on a sacrificial board.",
         "acceptance": "Document all preflight, transfer, abort and recovery transitions and verify image/device matching and device-side acceptance before closing the update workflow.",
         "evidence": [
           [
@@ -126,16 +142,21 @@
           [
             "Android firmware state machine",
             "docs/ANDROID_V1_6_FIRMWARE_STATE_MACHINE_2026-12-05.md"
+          ],
+          [
+            "Protocol ledger",
+            "docs/PROTOCOL_LEDGER_2026-12-24.md"
           ]
-        ]
+        ],
+        "previous_percent": 55
       },
       {
         "id": "vesc",
         "label": "Separate VESC/FSESC adapter foundations and comparison",
         "weight_points": 10,
-        "baseline_percent": 85,
-        "completed": "Separate offline framing, stream and basic CAN codecs; explicit family separation and pinned-source comparisons.",
-        "remaining": "Expand response schemas, version negotiation and the supported firmware-generation policy.",
+        "baseline_percent": 100,
+        "completed": "Read-only firmware-version and telemetry decoders, supported generations and refusal policy.",
+        "remaining": "Hardware behaviour is counted in the hardware package.",
         "acceptance": "Specify supported firmware generations and necessary response schemas and profile negotiation while preserving FTESC/VESC protocol separation.",
         "evidence": [
           [
@@ -145,16 +166,21 @@
           [
             "Pinned upstream delta",
             "docs/VESC_UPSTREAM_DELTA_2026-12-05.md"
+          ],
+          [
+            "VESC responses",
+            "docs/VESC_RESPONSES_2026-12-24.md"
           ]
-        ]
+        ],
+        "previous_percent": 85
       },
       {
         "id": "desktop",
-        "label": "Desktop client and live serial/BLE integration",
+        "label": "Client and live serial/BLE integration",
         "weight_points": 15,
-        "baseline_percent": 20,
-        "completed": "Architecture, adapter boundaries and offline foundations only.",
-        "remaining": "Build the desktop shell, real serial/BLE transports, telemetry/log/replay views, configuration and connection recovery.",
+        "baseline_percent": 80,
+        "completed": "Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection) tested against a simulator.",
+        "remaining": "Merge into the private administration, then sessions with real hardware; no VESC screen.",
         "acceptance": "Provide a reproducible desktop build, explicit family/version selection, read-only connection and telemetry, raw logging and replay, followed by version-scoped configuration and transport recovery.",
         "evidence": [
           [
@@ -168,15 +194,20 @@
           [
             "Bounded native realtime UI map",
             "docs/REALTIME_UI_STATIC_CONTRACT_2026-12-05.md"
+          ],
+          [
+            "Client delivery",
+            "docs/CLIENT_DELIVERY_2026-12-24.md"
           ]
-        ]
+        ],
+        "previous_percent": 20
       },
       {
         "id": "reproducibility",
         "label": "Reproducible extraction, offline tests and CI",
         "weight_points": 10,
         "baseline_percent": 100,
-        "completed": "Hash manifests, payload restoration, deterministic regeneration and CI; latest recorded integrated suite: 286 tests.",
+        "completed": "Hash manifests, payload restoration, deterministic regeneration and CI; latest recorded integrated suite: 292 tests.",
         "remaining": "Maintain this pipeline and add meaningful fixtures as new contracts and integrations are implemented.",
         "acceptance": "Keep extraction and regeneration deterministic and CI current. This historical completion covers the existing pipeline, not exhaustive software behavior.",
         "evidence": [
@@ -188,7 +219,8 @@
             "CI workflow",
             ".github/workflows/offline-checks.yml"
           ]
-        ]
+        ],
+        "previous_percent": 100
       },
       {
         "id": "hardware",
@@ -203,9 +235,13 @@
             "Reconstruction backlog",
             "docs/RECONSTRUCTION_REMAINING_WORK_2026-12-05.md"
           ]
-        ]
+        ],
+        "previous_percent": 0
       }
-    ]
+    ],
+    "date": "2026-12-24",
+    "method": "Reassessed on 2026-12-24 against each package's acceptance criteria, keeping the earlier weights. Points that need a controller stay open. Estimates are reviewed judgement, not a measured fraction.",
+    "physical": "live serial and Bluetooth sessions, setup bytes compared with the official tool, motor timeout behaviour, CAN with two controllers, and bootloader acceptance on a sacrificial board ([checklist](docs/PROTOCOL_LEDGER_2026-12-24.md))."
   },
   "measurements": {
     "application_progress": "analysis-data/application-progress-20261205T1848Z.json",
@@ -231,6 +267,10 @@
     {
       "date": "2026-12-05",
       "change": "Published a bounded native realtime UI map for five Windows builds: 90 named field tuples per build, with explicit unresolved calls and no whole-UI equivalence or readiness-score change."
+    },
+    {
+      "date": "2026-12-24",
+      "change": "Reassessed after the V1.7 protocol ledger, the wire-scale correction, the VESC response adapter and the private client. Previous figure: 72.6%. Hardware validation unchanged at 0%."
     }
   ]
 }

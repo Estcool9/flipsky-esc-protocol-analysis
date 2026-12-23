@@ -43,13 +43,18 @@ def _pack_signed_byte(value: Any) -> bytes:
     return struct.pack(">b", n)
 
 
+def _wire_scale(item):
+    """valDouScl scales the wire integer; evalScl only scales the display. Fall back when the XML omits it."""
+    return item.get("valDouScl") or item.get("evalScl")
+
+
 def encode_setup_value(
     *,
     val_type: int,
     value_tet: int | None,
     value_int: int | None = None,
     value_dou: float | None = None,
-    eval_scl: float | None = None,
+    wire_scl: float | None = None,
 ) -> bytes:
     """Encode one XML ValueSetup using the V1.7 serializer's type branches.
 
@@ -60,9 +65,9 @@ def encode_setup_value(
         if value_dou is None:
             raise SetupValueError("floating ValueSetup requires value_dou")
         if value_tet in (7, 8):
-            if eval_scl is None:
-                raise SetupValueError("scaled float requires eval_scl")
-            scaled = _round_away_from_zero(float(value_dou) * float(eval_scl))
+            if wire_scl is None:
+                raise SetupValueError("scaled float requires wire_scl")
+            scaled = _round_away_from_zero(float(value_dou) * float(wire_scl))
             if value_tet == 7:
                 if not -0x8000 <= scaled <= 0x7FFF:
                     raise SetupValueError("scaled value outside signed 16-bit range")
@@ -119,7 +124,7 @@ def encode_setup_block(marker: int, values: Iterable[Mapping[str, Any]]) -> byte
                 value_tet=(int(item["valueTET"]) if item.get("valueTET") not in (None, "") else None),
                 value_int=(int(item["value_int"]) if item.get("value_int") not in (None, "") else None),
                 value_dou=(float(item["value_dou"]) if item.get("value_dou") not in (None, "") else None),
-                eval_scl=(float(item["evalScl"]) if item.get("evalScl") not in (None, "") else None),
+                wire_scl=(float(_wire_scale(item)) if _wire_scale(item) not in (None, "") else None),
             )
         )
     return bytes(output)
@@ -193,12 +198,12 @@ def decode_profile_block(
 
         if val_type == 1:
             if value_tet in (7, 8):
-                scale_raw = item.get("evalScl")
+                scale_raw = _wire_scale(item)
                 if scale_raw in (None, ""):
-                    raise SetupValueError(f"scaled float {xml_id!r} is missing evalScl")
+                    raise SetupValueError(f"scaled float {xml_id!r} is missing valDouScl")
                 scale = float(scale_raw)
                 if not math.isfinite(scale) or scale == 0:
-                    raise SetupValueError(f"scaled float {xml_id!r} has invalid evalScl")
+                    raise SetupValueError(f"scaled float {xml_id!r} has invalid valDouScl")
                 size = 2 if value_tet == 7 else 4
                 integer, cursor = _read_integer(raw, cursor, size, signed=True)
                 decoded[xml_id] = {"value_dou": integer / scale}

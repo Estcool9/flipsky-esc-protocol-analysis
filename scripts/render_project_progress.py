@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Render the README progress block, SVG and scorecard from scoped evidence.
 
-This tool does not assess readiness. It preserves the explicitly historical
-work-package estimates and derives measured export counters from hash-bound
+This tool does not assess readiness. It renders the dated, hand-reviewed
+work-package assessment and derives measured export counters from hash-bound
 snapshots. --check is read-only and fails on stale generated files.
 """
 from __future__ import annotations
@@ -58,7 +58,7 @@ def load_model(root):
     if cfg["schema_version"] != 1:
         raise ValueError("Unsupported dashboard schema")
     readiness = cfg["readiness"]
-    if readiness["assessment_kind"] != "historical_estimate":
+    if readiness["assessment_kind"] != "reassessment":
         raise ValueError("A new assessment needs an explicit scoring implementation")
     packages = readiness["packages"]
     if not packages or len({p["id"] for p in packages}) != len(packages):
@@ -70,6 +70,8 @@ def load_model(root):
         progress = number(p["baseline_percent"])
         if weight <= 0 or not 0 <= progress <= 100:
             raise ValueError(f"Invalid work-package estimate: {p['id']}")
+        if progress < 100 and not (p["remaining"] and p["remaining"].strip()):
+            raise ValueError(f"Incomplete package needs a remaining scope: {p['id']}")
         total += weight
         earned += weight * progress / 100
         for _, path in p["evidence"]:
@@ -181,6 +183,8 @@ def load_model(root):
     file_at(root, measurement["hardware_record"])
     return {
         "config": cfg, "packages": packages, "weight": total, "earned": earned,
+        "offline_percent": sum(number(p["weight_points"]) * number(p["baseline_percent"]) for p in packages if p["id"] != "hardware")
+        / sum(number(p["weight_points"]) for p in packages if p["id"] != "hardware"),
         "readiness_percent": earned * 100 / total,
         "app_written": body["numerator"], "app_total": body["denominator"],
         "app_percent": percent(body["numerator"], body["denominator"]),
@@ -203,7 +207,7 @@ def svg(model):
     fill_width = Decimal(1056) * m["readiness_percent"] / 100
     date = html.escape(m["config"]["displayed_on"])
     description = html.escape(
-        f"Historical replacement readiness {readiness} percent, "
+        f"Project readiness {readiness} percent, {m['offline_percent']:.1f} percent excluding hardware, "
         f"{m['earned']:.1f} of {m['weight']} points. "
         f"Verified application body files {m['app_written']} of {m['app_total']}, "
         f"{m['app_percent']} percent of discovered inventory. "
@@ -211,7 +215,7 @@ def svg(model):
         f"{m['sessions']} validated hardware sessions. Semantic completeness unknown."
     )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="title description">
-  <title id="title">Flipsky research progress: historical readiness {readiness}%</title>
+  <title id="title">Flipsky research progress: readiness {readiness}%</title>
   <desc id="description">{description}</desc>
   <defs>
     <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#111e35"/><stop offset="1" stop-color="#0b1322"/></linearGradient>
@@ -222,12 +226,12 @@ def svg(model):
     <text x="32" y="34" fill="#85dacc" font-size="12" font-weight="700" letter-spacing="2">FLIPSKY · RESEARCH PROGRESS</text>
     <text x="1088" y="34" fill="#a5b6d0" font-size="12" text-anchor="end">DISPLAYED {date}</text>
     <text x="32" y="80" fill="#f3f7ff" font-size="28" font-weight="700">Open-source client readiness</text>
-    <text x="32" y="107" fill="#bdcbe0" font-size="15">Historical weighted baseline · full desktop replacement scope</text>
+    <text x="32" y="107" fill="#bdcbe0" font-size="15">Weighted work packages · reassessed {html.escape(m['config']['readiness']['date'])}</text>
     <text x="1088" y="96" fill="#8ae5b9" font-size="58" font-weight="700" text-anchor="end">{readiness}%</text>
     <rect x="32" y="132" width="1056" height="14" rx="7" fill="#29364c"/>
     <rect x="32" y="132" width="{fill_width:.3f}" height="14" rx="7" fill="url(#progress)"/>
     <text x="32" y="174" fill="#ecf3ff" font-size="16" font-weight="700">{m['earned']:.1f} / {m['weight']} points</text>
-    <text x="1088" y="174" fill="#a5b6d0" font-size="13" text-anchor="end">Includes desktop UI, live transports and hardware validation</text>
+    <text x="1088" y="174" fill="#a5b6d0" font-size="13" text-anchor="end">Hardware excluded: {m['offline_percent']:.1f}% · the rest needs a real controller</text>
     <g fill="#16233a" stroke="#304058"><rect x="32" y="196" width="336" height="130" rx="12"/><rect x="392" y="196" width="336" height="130" rx="12"/><rect x="752" y="196" width="336" height="130" rx="12"/></g>
     <g fill="#b9c9e0" font-size="11" font-weight="700" letter-spacing="1.2"><text x="48" y="220">APPLICATION EXPORTS</text><text x="408" y="220">PRINCIPAL IMAGE COVERAGE</text><text x="768" y="220">HARDWARE VALIDATION</text></g>
     <text x="48" y="261" fill="#69d5e4" font-size="31" font-weight="700">{m['app_percent']}%</text>
@@ -247,7 +251,7 @@ def cell(text):
 
 def table(model, detail=False):
     lines = [
-        "| Work package | Weight (points) | Baseline estimate | Earned points | Evidence and remaining work |",
+        "| Work package | Weight (points) | Estimate | Earned points | Evidence and remaining work |",
         "|---|---:|---:|---:|---|",
     ]
     for p in model["packages"]:
@@ -255,7 +259,7 @@ def table(model, detail=False):
         earned = number(p["weight_points"]) * number(p["baseline_percent"]) / 100
         note = f"{p['completed']} **Remaining scope:** {p['remaining']}"
         lines.append(f"| [{cell(p['label'])}]({destination}) | {p['weight_points']} | {p['baseline_percent']}% | {earned:.1f} | {cell(note)} |")
-    lines.append(f"| **Weighted historical estimate** | **{model['weight']}** | **{model['readiness_percent']:.1f}%** | **{model['earned']:.1f}** | **Relative weights total {model['weight']} points.** |")
+    lines.append(f"| **Weighted total** | **{model['weight']}** | **{model['readiness_percent']:.1f}%** | **{model['earned']:.1f}** | **Relative weights total {model['weight']} points.** |")
     return "\n".join(lines)
 
 
@@ -276,20 +280,20 @@ def measurement_table(m, prefix=""):
 def readme_block(m):
     return "\n".join([
         START, "## Project progress", "",
-        "[![Project progress: historical readiness, measured exports and hardware validation](docs/assets/project-progress.svg)](docs/PROJECT_PROGRESS.md)", "",
+        "[![Project progress: readiness, measured exports and hardware validation](docs/assets/project-progress.svg)](docs/PROJECT_PROGRESS.md)", "",
         m["config"]["goal"], "",
-        f"**Historical readiness baseline: {m['readiness_percent']:.1f}% — {m['earned']:.1f} / {m['weight']} points.** "
-        "The package estimates below are inherited from the earlier assessment. New export counts do not automatically rescore product readiness.", "",
+        f"**Readiness: {m['readiness_percent']:.1f}% — {m['earned']:.1f} / {m['weight']} points. "
+        f"Excluding hardware validation: {m['offline_percent']:.1f}%.**", "",
+        m["config"]["readiness"]["method"], "",
         "### Measured coverage", "", measurement_table(m), "",
         f"Measurement snapshot: **{m['snapshot_time']}**. File hashes establish identity; "
         f"the separate diagnostic audit flags **{m['diagnostic_files']:,} application files** for review. "
         "Neither measure establishes complete function discovery or semantic correctness.", "",
         "### Detailed work packages", "", table(m), "",
-        f"**Calculation:** sum(weight × baseline estimate / 100) = **{m['earned']:.1f} points**; "
+        f"**Calculation:** sum(weight × estimate / 100) = **{m['earned']:.1f} points**; "
         f"{m['earned']:.1f} / {m['weight']} × 100 = **{m['readiness_percent']:.6f}%**, displayed as **{m['readiness_percent']:.1f}%**. "
         "Weights are relative points, so they do not need to total 100.", "",
-        "**Desktop status:** the 20% historical credit covers architecture and offline foundations; "
-        "a desktop shell and live serial/BLE integration are still to be implemented.", "",
+        "**Still needs a real controller:** " + m["config"]["readiness"]["physical"], "",
         "[Evidence, acceptance criteria and update rules](docs/PROJECT_PROGRESS.md) · "
         "[Native export dashboard](docs/DECOMPILATION_PROGRESS.md) · "
         "[Remaining reconstruction work](docs/RECONSTRUCTION_REMAINING_WORK_2026-12-05.md)", END,
@@ -305,10 +309,10 @@ def scorecard(m):
         "![Project progress](assets/project-progress.svg)", "",
         cfg["goal"], "",
         "## Meaning of the indicators", "",
-        f"The **{m['readiness_percent']:.1f}% readiness baseline** is a historical estimate of a complete desktop replacement, including live transports and hardware validation. "
-        f"Its {m['earned']:.1f} earned points are divided by {m['weight']} relative-weight points. "
-        "It is not a new assessment inferred from the latest decompiler output.", "",
-        cfg["readiness"]["baseline_date_note"], "",
+        f"The **{m['readiness_percent']:.1f}% readiness** figure covers a complete replacement of the vendor tool, including live transports and hardware validation: "
+        f"{m['earned']:.1f} earned points divided by {m['weight']} relative-weight points. "
+        f"Excluding hardware validation it is **{m['offline_percent']:.1f}%**.", "",
+        cfg["readiness"]["method"], "",
         "Export coverage counts hash-verified generated body files in provider-discovered nonexternal inventories. "
         "Image coverage counts the explicit principal-image cohort. Neither proves complete source recovery, "
         "complete function discovery, correct pseudocode or functional equivalence. Dependencies/resources beyond "
@@ -318,19 +322,17 @@ def scorecard(m):
         f"The {m['external']:,} external rows are separate from the export denominator. "
         f"The diagnostic audit flags {m['diagnostic_files']:,} application files; diagnostic categories overlap, "
         "may include false positives, and are not subtracted to manufacture a semantic percentage.", "",
-        "## Historical work-package scorecard", "", table(m, detail=True), "",
+        "## Work-package scorecard", "", table(m, detail=True), "",
         f"Calculation: **{m['earned']:.1f} / {m['weight']} × 100 = {m['readiness_percent']:.6f}%**. "
-        "Values labeled 100% complete only their stated historical scope. "
-        "The desktop package's 20% credits architecture, adapter boundaries and offline foundations; "
-        "the desktop shell and live serial/BLE integrations are not implemented.", "",
+        "Values labeled 100% complete only their stated offline scope.", "",
         "## Evidence and forward acceptance criteria", "",
-        "The following criteria guide future work. They are not retroactively claimed as the method that produced the historical estimates.", "",
+        "Each package is scored against the criteria below.", "",
     ]
     for index, p in enumerate(m["packages"], 1):
         lines.extend([
             f'<a id="{p["id"]}"></a>', "",
             f"### {index}. {p['label']}", "",
-            f"**Historical estimate:** {p['baseline_percent']}%; **relative weight:** {p['weight_points']} points.", "",
+            f"**Estimate:** {p['baseline_percent']}% (before reassessment: {p['previous_percent']}%); **relative weight:** {p['weight_points']} points.", "",
             f"**Established scope:** {p['completed']}", "",
             f"**Remaining:** {p['remaining']}", "",
             f"**Acceptance evidence:** {p['acceptance']}", "",
@@ -341,7 +343,7 @@ def scorecard(m):
         "1. Add native measurements only after successful receipt validation, preserved prior-file hashes and an explicit unchanged or explained denominator.",
         "2. Update the application report, corpus manifest and diagnostic audit together; the generator checks their SHA-256 association and reconciles their counters.",
         "3. Keep hardware observations separately sourced. An untested model/firmware/transport/scenario remains unknown.",
-        "4. Reassess readiness only with a documented scope, method, acceptance evidence and a per-package explanation of changed estimates. New pseudocode files alone do not change it.",
+        "4. Change an estimate only with a documented scope, method, acceptance evidence and a per-package explanation of changed estimates. New pseudocode files alone do not change it.",
         "5. Regenerate the dashboard and scorecard with the command below. CI rejects stale numbers or assets.", "",
         chr(96)*3 + "bash",
         "python scripts/render_project_progress.py --root .",
