@@ -11,7 +11,7 @@ Send path: every builder goes through `0x495910`. Receive path: `0x481930`, disp
 
 | Id | Name | Layout (request / response) | Builder / handler |
 |---|---|---|---|
-| 00 | realtime data (response only) | id u8, error i8, Vbus s16/100, Ibatt s32/1e6, Imotor s32/1e6, erpm s32, duty s16/1e4, Tmos s16/100, Tmotor s16/100, cpu s16/1e4, encoder s32/1e6, optional 3x angle s32/1e6 rad, PAS rpm s32 | - / 499a90 |
+| 00 | realtime data (response only) | id u8, error i8, Vbus s16/100, Ibatt s32/1e6, Imotor s32/1e6, erpm s32, duty s16/1e4, Tmos s16/100, Tmotor s16/100, cpu s16/1e4, encoder s32/1e6, optional roll, pitch, yaw s32/1e6 rad, last s32 (never read by V1.7) | - / 499a90 |
 | 01 | CAN ids | none / one id per byte; 2000 ms | 4992f0 / 49af10 |
 | 03 | duty | s32 ratio x1e5 | 496370 / - |
 | 04 | current | s32 A x1e3 (0 = stop) | 496480 / - |
@@ -19,9 +19,9 @@ Send path: every builder goes through `0x495910`. Receive path: `0x481930`, disp
 | 07 | set motor setup | D2C6EF10 + motor values | 498d60 / - |
 | 09 | get motor setup | none / D2C6EF10 + values | 497110 / 49b3b0 |
 | 0A | get control setup | none / 4879187D + values | 497200 / 49aed1 |
-| 0D | PPM signal | - / s32/1e6 | 498e70 / 49b550 |
-| 0E | ADC signal | - / 6x s32 (1e6,1e6,1,1,1,1e6) | 498f70 / 49b2c2 |
-| 0F | identify motor over CAN | u8, u8, s16, s16 x100, u8 / string + u8 | 499180 / 49b435 |
+| 0D | PPM signal | - / pulse width ms s32/1e6 | 498e70 / 49b550 |
+| 0E | ADC signal | - / ADC1 V/1e6, ADC2 V/1e6, PAS rpm, PAS angle, motor erpm (/1), motor A/1e6 | 498f70 / 49b2c2 |
+| 0F | identify motor over CAN | battery cells u8, CAN flag u8, rated A s16, per-cell cut-off V s16 x100, signal type u8 / string + u8 | 499180 / 49b435 |
 | 10 | CAN forward | 10, canId, original INFO (single wrap) | 495910 / none |
 | 11 | firmware version | none / major i8, minor i8, type u8 (AC = bootloader), name NUL, suffix i8 | 495ee0 / 49a730 |
 | 13 | enter bootloader | none | 496280 / - |
@@ -31,7 +31,7 @@ Send path: every builder goes through `0x495910`. Receive path: `0x481930`, disp
 | 1A | auto realtime | enable u8, rate u16 (UI: Hz, 50..1000) / ack | 4993f0 / 49aa80 |
 | 1B | write motor+control setup | both blocks / ack without status | 498540 / 49b280 |
 | 1C | read motor+control setup | none / both blocks; sizes must sum to len(INFO)-9 | 496bf0 / 49ab84 |
-| 1D | restore / reset | none or u8 flag / none | 497e20 / 49a6d1 |
+| 1D | restore / reset motor and control setup | none or CAN flag u8 / none | 497e20 / 49a6d1 |
 | 1E | all ids (response only) | as 01 | - / 49a5c0 |
 | 21 | MCU UUID | none / whole payload | 4969d0 / 49a4e3 |
 | 22 | encryption check | 16 bytes / bool | 496ad0 / 49a4b1 |
@@ -74,7 +74,14 @@ Readers return 0 or empty on short data; there is no error reply or NAK. Pending
 
 ## 5. Unknown
 
-Names of the three angles, PPM/ADC/IMU value meanings, `0x0F` argument names, `0x1D` flag, device-side behaviour.
+Read in a second static pass (Qt parameter names and widget bindings):
+
+- `0x29` returns nine s32/1e6: IMU roll, pitch, yaw, accelerometer X, Y, Z and gyroscope X, Y, Z offsets.
+- The 2 ADC tab shows only ADC1/ADC2; the PAS tab uses all six `0x0E` values.
+- The only caller of `0x1D` (Restore Factory Setup, non-TopFlow) passes flag 0.
+
+Still unknown: meaning of the last `0x00` value ("PAS rpm" comes from external documents), the `0x0F` signal type
+(always 0 there), firmware effect of `0x1D` with flag 1, real units and values, device-side behaviour.
 
 ## 6. Needs hardware
 

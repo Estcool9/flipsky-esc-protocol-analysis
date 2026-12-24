@@ -9,7 +9,7 @@ Static reverse engineering and protocol research for **Flipsky ESC Tool V1.1–V
 
 The project goal is a maintainable client for Flipsky controllers, with separate FTESC and VESC/FSESC adapters and evidence-backed protocol contracts. The FTESC client is reserved for REVOLT ENGINE; this repository holds the protocol research.
 
-**Readiness: 88.0% — 96.8 / 110 points. Excluding hardware validation: 92.2%.**
+**Readiness: 89.9% — 98.9 / 110 points. Excluding hardware validation: 94.2%.**
 
 Reassessed on 2026-12-24 against each package's acceptance criteria, keeping the earlier weights. Points that need a controller stay open. Estimates are reviewed judgement, not a measured fraction.
 
@@ -31,17 +31,17 @@ Measurement snapshot: **2026-12-05T18:48:39.921722+00:00**. File hashes establis
 |---|---:|---:|---:|---|
 | [V1.7 inventory and initial static mapping](docs/PROJECT_PROGRESS.md#inventory) | 10 | 100% | 10.0 | Original V1.7 identity and principal architecture mapped; all 15 supplied distributions acquired and hashed. **Remaining scope:** Complete function/dependency coverage and other builds' semantics remain outside this historical mapping scope. |
 | [FTESC UART framing, parser and stream handling](docs/PROJECT_PROGRESS.md#framing) | 10 | 100% | 10.0 | AA/BB framing, CRC-16/MODBUS, explicit lengths and incremental recovery implemented and tested offline. **Remaining scope:** Live timing and controller compatibility are tracked separately from this completed offline scope. |
-| [V1.7 request/response command coverage](docs/PROJECT_PROGRESS.md#commands) | 20 | 95% | 19.0 | V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns. **Remaining scope:** Meaning of three angle fields and of PPM/ADC/IMU values; reference captures. |
+| [V1.7 request/response command coverage](docs/PROJECT_PROGRESS.md#commands) | 20 | 98% | 19.6 | V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns. **Remaining scope:** Last telemetry field, one `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures. |
 | [Setup metadata, ValueSeque ordering and typed serializer](docs/PROJECT_PROGRESS.md#setup) | 10 | 98% | 9.8 | Table selection by version and marker read in the binary; wire scale (valDouScl) corrected for ten integer settings. **Remaining scope:** Byte-for-byte comparison of a real setup block with the official tool. |
 | [Direct CAN and V1.7 gateway/slave routing](docs/PROJECT_PROGRESS.md#can) | 10 | 80% | 8.0 | Outgoing prefix, discovery, target selection, timeouts and the absence of host-side reply correlation. **Remaining scope:** Reply form, late replies and errors with two physical controllers. |
 | [Firmware authorization, transfer and bootloader flow](docs/PROJECT_PROGRESS.md#firmware) | 10 | 80% | 8.0 | Host preflight, transfer, abort and retry documented; the official tool ignores a failed encryption check. **Remaining scope:** Device-side verification, bootloader transitions and recovery on a sacrificial board. |
 | [Separate VESC/FSESC adapter foundations and comparison](docs/PROJECT_PROGRESS.md#vesc) | 10 | 100% | 10.0 | Read-only firmware-version and telemetry decoders, supported generations and refusal policy. **Remaining scope:** Hardware behaviour is counted in the hardware package. |
-| [Client and live serial/BLE integration](docs/PROJECT_PROGRESS.md#desktop) | 15 | 80% | 12.0 | Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection) tested against a simulator. **Remaining scope:** Merge into the private administration, then sessions with real hardware; no VESC screen. |
+| [Client and live serial/BLE integration](docs/PROJECT_PROGRESS.md#desktop) | 15 | 90% | 13.5 | Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection), tested against a simulator, merged and deployed. **Remaining scope:** Sessions with real hardware; no VESC screen. |
 | [Reproducible extraction, offline tests and CI](docs/PROJECT_PROGRESS.md#reproducibility) | 10 | 100% | 10.0 | Hash manifests, payload restoration, deterministic regeneration and CI; latest recorded integrated suite: 292 tests. **Remaining scope:** Maintain this pipeline and add meaningful fixtures as new contracts and integrations are implemented. |
 | [Hardware validation](docs/PROJECT_PROGRESS.md#hardware) | 5 | 0% | 0.0 | No validated controller session. **Remaining scope:** Create a model/firmware/transport/scenario matrix and record reference captures and observed outcomes. |
-| **Weighted total** | **110** | **88.0%** | **96.8** | **Relative weights total 110 points.** |
+| **Weighted total** | **110** | **89.9%** | **98.9** | **Relative weights total 110 points.** |
 
-**Calculation:** sum(weight × estimate / 100) = **96.8 points**; 96.8 / 110 × 100 = **88.000000%**, displayed as **88.0%**. Weights are relative points, so they do not need to total 100.
+**Calculation:** sum(weight × estimate / 100) = **98.9 points**; 98.9 / 110 × 100 = **89.909091%**, displayed as **89.9%**. Weights are relative points, so they do not need to total 100.
 
 **Still needs a real controller:** live serial and Bluetooth sessions, setup bytes compared with the official tool, motor timeout behaviour, CAN with two controllers, and bootloader acceptance on a sacrificial board ([checklist](docs/PROTOCOL_LEDGER_2026-12-24.md)).
 
