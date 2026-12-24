@@ -31,7 +31,7 @@ Measurement snapshot: **2026-12-05T18:48:39.921722+00:00**. File hashes establis
 |---|---:|---:|---:|---|
 | [V1.7 inventory and initial static mapping](docs/PROJECT_PROGRESS.md#inventory) | 10 | 100% | 10.0 | Original V1.7 identity and principal architecture mapped; all 15 supplied distributions acquired and hashed. **Remaining scope:** Complete function/dependency coverage and other builds' semantics remain outside this historical mapping scope. |
 | [FTESC UART framing, parser and stream handling](docs/PROJECT_PROGRESS.md#framing) | 10 | 100% | 10.0 | AA/BB framing, CRC-16/MODBUS, explicit lengths and incremental recovery implemented and tested offline. **Remaining scope:** Live timing and controller compatibility are tracked separately from this completed offline scope. |
-| [V1.7 request/response command coverage](docs/PROJECT_PROGRESS.md#commands) | 20 | 98% | 19.6 | V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns. **Remaining scope:** Last telemetry field, one `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures. |
+| [V1.7 request/response command coverage](docs/PROJECT_PROGRESS.md#commands) | 20 | 98% | 19.6 | V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns. **Remaining scope:** One `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures. |
 | [Setup metadata, ValueSeque ordering and typed serializer](docs/PROJECT_PROGRESS.md#setup) | 10 | 98% | 9.8 | Table selection by version and marker read in the binary; wire scale (valDouScl) corrected for ten integer settings. **Remaining scope:** Byte-for-byte comparison of a real setup block with the official tool. |
 | [Direct CAN and V1.7 gateway/slave routing](docs/PROJECT_PROGRESS.md#can) | 10 | 80% | 8.0 | Outgoing prefix, discovery, target selection, timeouts and the absence of host-side reply correlation. **Remaining scope:** Reply form, late replies and errors with two physical controllers. |
 | [Firmware authorization, transfer and bootloader flow](docs/PROJECT_PROGRESS.md#firmware) | 10 | 80% | 8.0 | Host preflight, transfer, abort and retry documented; the official tool ignores a failed encryption check. **Remaining scope:** Device-side verification, bootloader transitions and recovery on a sacrificial board. |
@@ -250,10 +250,10 @@ For Windows V1.7, the [original-import proof](docs/WINDOWS_V1_7_BLE_IMPORT_RESOL
 3. Complete the remaining firmware preflight, bootloader transitions, recovery/resume and exact image-container/model mapping. Windows V1.7's upload footer, erase/write ACK mapping and timeout-only retries are now statically resolved; device-side acceptance remains untested.
 4. Complete function-level comparison of the three staged V1.6 Windows executables against V1.7; first-pass PE32 identity/marker comparison is now recorded.
 5. Resolve the remaining Android Qt signal/slot connection edge, dynamic QML/native method bindings and compare screen behavior with the Windows desktop version.
-6. Map the remaining dynamic UI/property behavior and implement the desktop replacement views.
+6. Map the remaining dynamic UI/property behavior and validate the deployed private web client with real hardware.
 7. Validate protocol assumptions against captured UART/CAN/BLE traffic and hardware, including negotiated ATT MTU, retransmission, UART baud selection and timing units. Windows V1.7 and Android V1.6 have separately established BLE application chunking and write-mode/CCCD evidence; those static contracts do not establish live outcomes.
 
-Hardware validation is still **0%**. The 72.6% weighted estimate reflects static evidence, offline implementation and CI-verified tests; it does not mean the protocol is safe or verified on a live ESC.
+Hardware validation is still **0%**. The 89.9% weighted estimate reflects static evidence, offline and simulator-tested implementation and CI-verified tests; it does not mean the protocol is safe or verified on a live ESC.
 
 ## Safety and scope
 

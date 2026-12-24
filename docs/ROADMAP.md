@@ -9,13 +9,13 @@ All **20 / 20 principal application images** have measured exports. The [T1848Z 
 
 The [four-entry Windows continuation](REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md) preserves 7,178 earlier bodies and changes no denominator, provider profile or address inventory. The [independent review](../reports/REMAINING_WINDOWS_RETRY_INDEPENDENT_REVIEW_2026-12-05.md) reconciles the final measurements. The [quality delta](../analysis-data/pseudocode-warning-audit-delta-20261205T1848Z.json) adds four files and no diagnostic motifs; 41,327 application files still match a diagnostic rule.
 
-This closes the four measured application export failures. Complete function discovery, original-source recovery and semantic equivalence remain unknown. Hardware validation has zero sessions. The historical readiness score remains **79.9 / 110 points = 72.6%**, as shown in the [generated project scorecard](PROJECT_PROGRESS.md). The [new CAN receive proof](WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md) scopes host setup-ACK association without proving physical slave identity.
+This closes the four measured application export failures. Complete function discovery, original-source recovery and semantic equivalence remain unknown. Hardware validation has zero sessions. Readiness on 24 December 2026 is **89.9% (94.2% excluding hardware)**, up from 72.6% on 5 December, as shown in the [generated project scorecard](PROJECT_PROGRESS.md). The [new CAN receive proof](WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md) scopes host setup-ACK association without proving physical slave identity.
 
 
 > Current progress presentation: [project dashboard, detailed scorecard and acceptance criteria](PROJECT_PROGRESS.md). Historical readiness estimates remain separate from measured native export coverage.
 
 **Current resource/corpus update:** 2026-12-05. The dated milestones below retain their original scope; the percentage is the historical replacement-readiness estimate.
-**Historical replacement-readiness estimate: 72.6% displayed (79.9 / 110 = 72.636…%; 73% to a whole percent)** (weighted whole-product estimate; scoring table in [STATUS.md](STATUS.md); 79.9 / 110 = 72.64%).
+**Current readiness (24 December 2026): 89.9% (94.2% excluding hardware)**, see [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md).
 
 ## Measured corpus work — 5 December 2026
 
@@ -112,6 +112,8 @@ The [reconstruction backlog](RECONSTRUCTION_REMAINING_WORK_2026-12-05.md) gives 
 
 ## Phase F — Open-source application implementation
 
+> 24 December 2026: the private FTESC web client (serial and Bluetooth, log and replay) is merged and deployed, but has never been run against real hardware; there is no VESC screen. The unchecked items below are the earlier open-source desktop plan.
+
 - [x] Define a separate protocol-adapter boundary and document family selection rules.
 - [ ] Build desktop app shell and project structure (Qt/PySide or another explicitly chosen stack).
 - [ ] Implement serial-port discovery and connection state as a read-only first milestone.
@@ -149,7 +151,7 @@ The [reconstruction backlog](RECONSTRUCTION_REMAINING_WORK_2026-12-05.md) gives 
 1. **TopFlow:** Qt name-to-XML binding is complete for V1.7. Exact SKU, target firmware and marker behavior remain open.
 2. **CAN target path:** the V1.7 prefix bytes are now statically proven through original Qt imports. Gateway behavior, response correlation and runtime validation remain open. See [the Windows proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
 3. **Firmware update:** Windows V1.7's upload suffix and erase/write ACK/retry path are resolved. Preflight/device-side validation, image-container compatibility and recovery remain incomplete.
-4. **Desktop application:** no serial/BLE UI or device integration has been implemented yet.
+4. **Client:** the private FTESC web client (serial and Bluetooth, log and replay) is merged and deployed, but has never been run against real hardware; there is no VESC screen.
 5. **BLE:** Windows V1.7's final write import, `WriteWithoutResponse` mode, RX CCCD `01 00` request and 20-byte application slicing are independently established. Android V1.6 and the three Mac artifacts retain their own evidence. Negotiated ATT MTU, effective timing, retry/reconnect and live outcomes remain unverified.
 6. **Hardware:** no live controller validation has occurred.
 7. **V1.6 binary comparison / Android BLE cross-check:** all four artifacts are staged and hash-verified; Android QML/FTESC/firmware resource collections are extracted; both Android ABIs prove 20-byte chunking, WriteWithoutResponse and shared parser routing. Windows marker-level comparison is complete, but full function-level PE diffs remain open. The selected V1.7 import proofs do not establish another build's behavior.

@@ -52,7 +52,7 @@
         "weight_points": 20,
         "baseline_percent": 98,
         "completed": "V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns.",
-        "remaining": "Last telemetry field, one `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures.",
+        "remaining": "One `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures.",
         "acceptance": "Maintain a versioned command ledger with encoding, decoding, errors, native evidence, reference vectors and explicit unknowns for every supported contract.",
         "evidence": [
           [
