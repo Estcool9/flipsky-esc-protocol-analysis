@@ -11,7 +11,7 @@ Send path: every builder goes through `0x495910`. Receive path: `0x481930`, disp
 
 | Id | Name | Layout (request / response) | Builder / handler |
 |---|---|---|---|
-| 00 | realtime data (response only) | id u8, error i8, Vbus s16/100, Ibatt s32/1e6, Imotor s32/1e6, erpm s32, duty s16/1e4, Tmos s16/100, Tmotor s16/100, cpu s16/1e4, encoder s32/1e6, optional roll, pitch, yaw s32/1e6 rad, last s32 (never read by V1.7) | - / 499a90 |
+| 00 | realtime data (response only) | id u8, error i8, Vbus s16/100, Ibatt s32/1e6, Imotor s32/1e6, erpm s32, duty s16/1e4, Tmos s16/100, Tmotor s16/100, cpu s16/1e4, encoder s32/1e6, optional roll, pitch, yaw s32/1e6 rad, PAS rpm s32 (parsed, never displayed) | - / 499a90 |
 | 01 | CAN ids | none / one id per byte; 2000 ms | 4992f0 / 49af10 |
 | 03 | duty | s32 ratio x1e5 | 496370 / - |
 | 04 | current | s32 A x1e3 (0 = stop) | 496480 / - |
@@ -80,7 +80,9 @@ Read in a second static pass (Qt parameter names and widget bindings):
 - The 2 ADC tab shows only ADC1/ADC2; the PAS tab uses all six `0x0E` values.
 - The only caller of `0x1D` (Restore Factory Setup, non-TopFlow) passes flag 0.
 
-Still unknown: meaning of the last `0x00` value ("PAS rpm" comes from external documents), the `0x0F` signal type
+The last `0x00` value is PAS rpm in the [V1.6 protocol](FTESC_UART_PROTOCOL_V1.6.md).
+
+Still unknown: the `0x0F` signal type
 (always 0 there), firmware effect of `0x1D` with flag 1, real units and values, device-side behaviour.
 
 ## 6. Needs hardware

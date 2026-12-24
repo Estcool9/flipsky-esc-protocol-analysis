@@ -6,7 +6,7 @@ All **20 / 20 principal application images** have measured exports. The [T1848Z 
 
 The [four-entry Windows continuation](REMAINING_WINDOWS_EXPORT_CLOSURE_2026-12-05.md) preserves 7,178 earlier bodies and changes no denominator, provider profile or address inventory. The [independent review](../reports/REMAINING_WINDOWS_RETRY_INDEPENDENT_REVIEW_2026-12-05.md) reconciles the final measurements. The [quality delta](../analysis-data/pseudocode-warning-audit-delta-20261205T1848Z.json) adds four files and no diagnostic motifs; 41,327 application files still match a diagnostic rule.
 
-This closes the four measured application export failures. Complete function discovery, original-source recovery and semantic equivalence remain unknown. Hardware validation has zero sessions. The historical readiness score remains **79.9 / 110 points = 72.6%**, as shown in the [generated project scorecard](PROJECT_PROGRESS.md). The [new CAN receive proof](WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md) scopes host setup-ACK association without proving physical slave identity.
+This closes the four measured application export failures. Complete function discovery, original-source recovery and semantic equivalence remain unknown. Hardware validation has zero sessions. Readiness on 24 December 2026 is **89.9% (94.2% excluding hardware)**, up from 72.6% on 5 December, as shown in the [generated project scorecard](PROJECT_PROGRESS.md). The [new CAN receive proof](WINDOWS_V1_7_CAN_RECEIVE_ASSOCIATION_2026-12-05.md) scopes host setup-ACK association without proving physical slave identity.
 
 
 > Current progress presentation: [project dashboard, detailed scorecard and acceptance criteria](PROJECT_PROGRESS.md). Historical readiness estimates remain separate from measured native export coverage.
@@ -332,7 +332,7 @@ Rizin 0.9.1 and Ghidra 12.2 are available on REA CT107. All three Windows V1.6 e
 1. The V1.7 TopFlow resource identity is resolved; exact device/SKU mapping and target firmware/configuration-marker compatibility remain open.
 2. The V1.7 native CAN prefix is now proven as `10 | canId | INFO`. Gateway behavior and response correlation still need independent evidence; see [import-resolution proof](WINDOWS_V1_7_CAN_IMPORT_RESOLUTION_2026-12-05.md).
 3. Firmware image-container/model compatibility, preflight/device validation, rollback/resume and remaining bootloader transitions remain open. The Windows V1.7 upload size/CRC footer and erase/write ACK/retry loop are independently resolved.
-4. The desktop UI, actual serial/BLE transports, read-only session discovery and passive capture replay are not implemented.
+4. The private FTESC web client (serial and Bluetooth, log and replay) is merged and deployed, but has never been run against real hardware; there is no VESC screen.
 5. Runtime BLE MTU, effective timing and recovery, full function-level V1.6 PE comparison and hardware validation remain open. Windows V1.7's final GATT call, write mode and notification request are now independently resolved; Android V1.6 retains its separately scoped mode/CCCD and parser evidence.
 
 

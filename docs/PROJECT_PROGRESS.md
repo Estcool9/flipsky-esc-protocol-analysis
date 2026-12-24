@@ -32,7 +32,7 @@ The measured snapshot is **2026-12-05T18:48:39.921722+00:00**, SHA-256 **ee28484
 |---|---:|---:|---:|---|
 | [V1.7 inventory and initial static mapping](#inventory) | 10 | 100% | 10.0 | Original V1.7 identity and principal architecture mapped; all 15 supplied distributions acquired and hashed. **Remaining scope:** Complete function/dependency coverage and other builds' semantics remain outside this historical mapping scope. |
 | [FTESC UART framing, parser and stream handling](#framing) | 10 | 100% | 10.0 | AA/BB framing, CRC-16/MODBUS, explicit lengths and incremental recovery implemented and tested offline. **Remaining scope:** Live timing and controller compatibility are tracked separately from this completed offline scope. |
-| [V1.7 request/response command coverage](#commands) | 20 | 98% | 19.6 | V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns. **Remaining scope:** Last telemetry field, one `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures. |
+| [V1.7 request/response command coverage](#commands) | 20 | 98% | 19.6 | V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns. **Remaining scope:** One `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures. |
 | [Setup metadata, ValueSeque ordering and typed serializer](#setup) | 10 | 98% | 9.8 | Table selection by version and marker read in the binary; wire scale (valDouScl) corrected for ten integer settings. **Remaining scope:** Byte-for-byte comparison of a real setup block with the official tool. |
 | [Direct CAN and V1.7 gateway/slave routing](#can) | 10 | 80% | 8.0 | Outgoing prefix, discovery, target selection, timeouts and the absence of host-side reply correlation. **Remaining scope:** Reply form, late replies and errors with two physical controllers. |
 | [Firmware authorization, transfer and bootloader flow](#firmware) | 10 | 80% | 8.0 | Host preflight, transfer, abort and retry documented; the official tool ignores a failed encryption check. **Remaining scope:** Device-side verification, bootloader transitions and recovery on a sacrificial board. |
@@ -84,7 +84,7 @@ Each package is scored against the criteria below.
 
 **Established scope:** V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns.
 
-**Remaining:** Last telemetry field, one `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures.
+**Remaining:** One `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures.
 
 **Acceptance evidence:** Maintain a versioned command ledger with encoding, decoding, errors, native evidence, reference vectors and explicit unknowns for every supported contract.
 
