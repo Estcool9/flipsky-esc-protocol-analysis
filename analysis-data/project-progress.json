@@ -50,9 +50,9 @@
         "id": "commands",
         "label": "V1.7 request/response command coverage",
         "weight_points": 20,
-        "baseline_percent": 95,
+        "baseline_percent": 98,
         "completed": "V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns.",
-        "remaining": "Meaning of three angle fields and of PPM/ADC/IMU values; reference captures.",
+        "remaining": "Last telemetry field, one `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures.",
         "acceptance": "Maintain a versioned command ledger with encoding, decoding, errors, native evidence, reference vectors and explicit unknowns for every supported contract.",
         "evidence": [
           [
@@ -178,9 +178,9 @@
         "id": "desktop",
         "label": "Client and live serial/BLE integration",
         "weight_points": 15,
-        "baseline_percent": 80,
-        "completed": "Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection) tested against a simulator.",
-        "remaining": "Merge into the private administration, then sessions with real hardware; no VESC screen.",
+        "baseline_percent": 90,
+        "completed": "Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection), tested against a simulator, merged and deployed.",
+        "remaining": "Sessions with real hardware; no VESC screen.",
         "acceptance": "Provide a reproducible desktop build, explicit family/version selection, read-only connection and telemetry, raw logging and replay, followed by version-scoped configuration and transport recovery.",
         "evidence": [
           [
@@ -271,6 +271,10 @@
     {
       "date": "2026-12-24",
       "change": "Reassessed after the V1.7 protocol ledger, the wire-scale correction, the VESC response adapter and the private client. Previous figure: 72.6%. Hardware validation unchanged at 0%."
+    },
+    {
+      "date": "2026-12-24",
+      "change": "Command unknowns narrowed by a second static pass and the private client merged and deployed. Previous figure: 88.0%. Hardware validation unchanged at 0%."
     }
   ]
 }

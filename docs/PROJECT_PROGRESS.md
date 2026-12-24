@@ -10,7 +10,7 @@ The project goal is a maintainable client for Flipsky controllers, with separate
 
 ## Meaning of the indicators
 
-The **88.0% readiness** figure covers a complete replacement of the vendor tool, including live transports and hardware validation: 96.8 earned points divided by 110 relative-weight points. Excluding hardware validation it is **92.2%**.
+The **89.9% readiness** figure covers a complete replacement of the vendor tool, including live transports and hardware validation: 98.9 earned points divided by 110 relative-weight points. Excluding hardware validation it is **94.2%**.
 
 Reassessed on 2026-12-24 against each package's acceptance criteria, keeping the earlier weights. Points that need a controller stay open. Estimates are reviewed judgement, not a measured fraction.
 
@@ -32,17 +32,17 @@ The measured snapshot is **2026-12-05T18:48:39.921722+00:00**, SHA-256 **ee28484
 |---|---:|---:|---:|---|
 | [V1.7 inventory and initial static mapping](#inventory) | 10 | 100% | 10.0 | Original V1.7 identity and principal architecture mapped; all 15 supplied distributions acquired and hashed. **Remaining scope:** Complete function/dependency coverage and other builds' semantics remain outside this historical mapping scope. |
 | [FTESC UART framing, parser and stream handling](#framing) | 10 | 100% | 10.0 | AA/BB framing, CRC-16/MODBUS, explicit lengths and incremental recovery implemented and tested offline. **Remaining scope:** Live timing and controller compatibility are tracked separately from this completed offline scope. |
-| [V1.7 request/response command coverage](#commands) | 20 | 95% | 19.0 | V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns. **Remaining scope:** Meaning of three angle fields and of PPM/ADC/IMU values; reference captures. |
+| [V1.7 request/response command coverage](#commands) | 20 | 98% | 19.6 | V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns. **Remaining scope:** Last telemetry field, one `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures. |
 | [Setup metadata, ValueSeque ordering and typed serializer](#setup) | 10 | 98% | 9.8 | Table selection by version and marker read in the binary; wire scale (valDouScl) corrected for ten integer settings. **Remaining scope:** Byte-for-byte comparison of a real setup block with the official tool. |
 | [Direct CAN and V1.7 gateway/slave routing](#can) | 10 | 80% | 8.0 | Outgoing prefix, discovery, target selection, timeouts and the absence of host-side reply correlation. **Remaining scope:** Reply form, late replies and errors with two physical controllers. |
 | [Firmware authorization, transfer and bootloader flow](#firmware) | 10 | 80% | 8.0 | Host preflight, transfer, abort and retry documented; the official tool ignores a failed encryption check. **Remaining scope:** Device-side verification, bootloader transitions and recovery on a sacrificial board. |
 | [Separate VESC/FSESC adapter foundations and comparison](#vesc) | 10 | 100% | 10.0 | Read-only firmware-version and telemetry decoders, supported generations and refusal policy. **Remaining scope:** Hardware behaviour is counted in the hardware package. |
-| [Client and live serial/BLE integration](#desktop) | 15 | 80% | 12.0 | Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection) tested against a simulator. **Remaining scope:** Merge into the private administration, then sessions with real hardware; no VESC screen. |
+| [Client and live serial/BLE integration](#desktop) | 15 | 90% | 13.5 | Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection), tested against a simulator, merged and deployed. **Remaining scope:** Sessions with real hardware; no VESC screen. |
 | [Reproducible extraction, offline tests and CI](#reproducibility) | 10 | 100% | 10.0 | Hash manifests, payload restoration, deterministic regeneration and CI; latest recorded integrated suite: 292 tests. **Remaining scope:** Maintain this pipeline and add meaningful fixtures as new contracts and integrations are implemented. |
 | [Hardware validation](#hardware) | 5 | 0% | 0.0 | No validated controller session. **Remaining scope:** Create a model/firmware/transport/scenario matrix and record reference captures and observed outcomes. |
-| **Weighted total** | **110** | **88.0%** | **96.8** | **Relative weights total 110 points.** |
+| **Weighted total** | **110** | **89.9%** | **98.9** | **Relative weights total 110 points.** |
 
-Calculation: **96.8 / 110 × 100 = 88.000000%**. Values labeled 100% complete only their stated offline scope.
+Calculation: **98.9 / 110 × 100 = 89.909091%**. Values labeled 100% complete only their stated offline scope.
 
 ## Evidence and forward acceptance criteria
 
@@ -80,11 +80,11 @@ Each package is scored against the criteria below.
 
 ### 3. V1.7 request/response command coverage
 
-**Estimate:** 95% (before reassessment: 87%); **relative weight:** 20 points.
+**Estimate:** 98% (before reassessment: 87%); **relative weight:** 20 points.
 
 **Established scope:** V1.7 ledger of command identifiers with layouts, handlers, timeouts, errors and explicit unknowns.
 
-**Remaining:** Meaning of three angle fields and of PPM/ADC/IMU values; reference captures.
+**Remaining:** Last telemetry field, one `0x0F` byte and the device-side effect of the `0x1D` flag; reference captures.
 
 **Acceptance evidence:** Maintain a versioned command ledger with encoding, decoding, errors, native evidence, reference vectors and explicit unknowns for every supported contract.
 
@@ -150,11 +150,11 @@ Each package is scored against the criteria below.
 
 ### 8. Client and live serial/BLE integration
 
-**Estimate:** 80% (before reassessment: 20%); **relative weight:** 15 points.
+**Estimate:** 90% (before reassessment: 20%); **relative weight:** 15 points.
 
-**Established scope:** Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection) tested against a simulator.
+**Established scope:** Private web client (serial and Bluetooth, telemetry, log and replay, setup, reconnection), tested against a simulator, merged and deployed.
 
-**Remaining:** Merge into the private administration, then sessions with real hardware; no VESC screen.
+**Remaining:** Sessions with real hardware; no VESC screen.
 
 **Acceptance evidence:** Provide a reproducible desktop build, explicit family/version selection, read-only connection and telemetry, raw logging and replay, followed by version-scoped configuration and transport recovery.
 
@@ -209,3 +209,4 @@ The generator uses only the Python standard library and local repository evidenc
 - **2026-12-05:** Accepted four qualified Windows retries at T1848Z: 154026/154026 verified application body files, unchanged denominator and historical readiness. Added scoped CAN receive-association evidence; physical response identity remains open.
 - **2026-12-05:** Published a bounded native realtime UI map for five Windows builds: 90 named field tuples per build, with explicit unresolved calls and no whole-UI equivalence or readiness-score change.
 - **2026-12-24:** Reassessed after the V1.7 protocol ledger, the wire-scale correction, the VESC response adapter and the private client. Previous figure: 72.6%. Hardware validation unchanged at 0%.
+- **2026-12-24:** Command unknowns narrowed by a second static pass and the private client merged and deployed. Previous figure: 88.0%. Hardware validation unchanged at 0%.
