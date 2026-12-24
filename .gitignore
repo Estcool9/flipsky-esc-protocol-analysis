@@ -42,3 +42,7 @@ embedded-xml/original/*.xml
 analysis-data/corpus-inventory-20261204.json
 analysis-data/distribution-scope-20261205.json
 analysis-data/realtime-ui-native-evidence-20261205.json
+
+# outputs of scripts/build_web_*.py, used by the private client only
+app/
+tests/web/
